@@ -27,6 +27,423 @@ export const AUTHORS = {
    To preview drafts locally, run the dev server with INSIGHTS_PREVIEW_DRAFTS=1. */
 const ALL_POSTS = [
   {
+    "slug": "logistics-leads",
+    "seoTitle": "Logistics Leads 2027: How to Get Logistics Clients",
+    "title": "Logistics Leads in 2027: How to Get Clients for Your Logistics Business",
+    "description": "Logistics leads in 2027: where freight, courier and haulage firms find clients, from search and AI answers to tenders and outreach, and how to win them.",
+    "date": "2026-11-28",
+    "author": "team",
+    "topics": [
+      "B2B"
+    ],
+    "industries": [
+      "Logistics"
+    ],
+    "image": "/insights/logistics-leads-banner.jpg",
+    "intro": "Ask any freight forwarder, courier or haulier what keeps them up at night and the answer is rarely the trucks. It is where the next contract comes from. Most logistics firms grow on referrals and a few big accounts, then hit a wall when one of those accounts leaves. Logistics leads are the enquiries, quote requests and tender opportunities that keep the pipeline full. This guide explains where logistics companies get clients in 2027, how to win leads from search, AI assistants and public tenders, why cold outreach needs to change, and how to turn a quote request into a signed account.",
+    "tldr": [
+      "Logistics leads are businesses that need goods moved, stored or delivered and have shown interest in your service, through a quote request, a tender, a referral or a reply to outreach.",
+      "The steadiest sources mix inbound (search, AI answers, quote forms, referrals) with targeted outbound (tenders, partner networks, relevant outreach).",
+      "61% of B2B buyers prefer a rep-free buying experience and 73% actively avoid suppliers who send irrelevant outreach (Gartner, 2025).",
+      "In our Manchester check, none of the three freight forwarders ChatGPT recommended appeared in Bing's local map listings for the same search, so you need to win both surfaces.",
+      "Track quote requests by source, reply time, quote-to-win rate and revenue per lead, not just enquiry volume."
+    ],
+    "body": [
+      {
+        "type": "h2",
+        "text": "What are logistics leads?"
+      },
+      {
+        "type": "callout",
+        "variant": "definition",
+        "title": "Definition",
+        "text": "Logistics leads are businesses or people who need goods moved, stored or delivered and have shown interest in your logistics service. A lead can be a quote request on your website, a phone call from a map listing, a public tender, a referral from a partner or a reply to an outreach message. A qualified lead also has a real lane, volume and timeline you can serve."
+      },
+      {
+        "type": "p",
+        "text": "In plain English, a lead is the start of a sales conversation. For a freight forwarder it might be an importer asking for a sea freight rate from Shanghai. For a courier it might be an online shop asking about next-day collections. For a haulier it might be a manufacturer with a regular full-load lane."
+      },
+      {
+        "type": "p",
+        "text": "It helps to split leads into two groups. **Inbound leads** come to you: search, AI answers, your quote form, referrals. **Outbound leads** are ones you go after: tenders, partner networks and outreach. The firms with the steadiest growth run both, so one quiet channel never empties the pipeline."
+      },
+      {
+        "type": "p",
+        "text": "This post focuses on getting clients and leads. For the wider brand and website plan, see our guides on [logistics marketing](/insights/logistics-marketing) and [3PL marketing](/insights/third-party-logistics-marketing)."
+      },
+      {
+        "type": "h2",
+        "text": "Where do logistics companies get clients in 2027?"
+      },
+      {
+        "type": "p",
+        "text": "**Logistics companies get clients from six main sources: search and AI answers, quote and booking forms, referrals and past clients, public and private tenders, partner networks, and targeted outreach.** The right mix depends on your service. A local courier lives on map listings and repeat customers. An international forwarder relies more on agent networks and tenders."
+      },
+      {
+        "type": "p",
+        "text": "Bing's AI answer for \"how to get clients for logistics business\" lists the usual advice: a clear selling point, referrals, past clients, target industries, digital marketing and networking. It is a fair summary, but it stops short of where buyers actually look today and how to turn an enquiry into a contract."
+      },
+      {
+        "type": "image",
+        "src": "/insights/logistics-leads-bing-answer.jpg",
+        "alt": "Bing AI answer for the search how to get clients for logistics business, listing defining a unique selling proposition, referrals, reconnecting with past clients, targeting specific industries, digital marketing and networking",
+        "caption": "Bing's AI answer for \"how to get clients for logistics business\", Bing UK, 28 November 2026."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Lead source",
+          "Best for",
+          "What it takes"
+        ],
+        "rows": [
+          [
+            "Google, Bing and map listings",
+            "Couriers, hauliers, local warehouses",
+            "A complete business profile, reviews, one page per service and area"
+          ],
+          [
+            "AI assistants (ChatGPT, Gemini, Copilot)",
+            "Forwarders and specialist carriers",
+            "Reviews, mentions on trusted sites, clear service pages"
+          ],
+          [
+            "Quote and booking forms",
+            "Every logistics firm",
+            "A short form, a fast reply and a named contact"
+          ],
+          [
+            "Referrals and past clients",
+            "Firms with a strong service record",
+            "A simple referral ask and regular check-ins"
+          ],
+          [
+            "Public tenders",
+            "Firms with compliance paperwork in place",
+            "Alerts, a bid library and capacity to respond"
+          ],
+          [
+            "Partner and agent networks",
+            "International forwarders",
+            "Membership, reliability and reciprocal work"
+          ],
+          [
+            "Targeted outreach",
+            "Firms with a clear niche",
+            "Relevant, specific messages to a short list"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "The table shows where effort usually pays off. Pick two or three sources that suit your service and do them well before adding more."
+      },
+      {
+        "type": "h2",
+        "text": "How do you get logistics leads from Google, Bing and AI assistants?"
+      },
+      {
+        "type": "p",
+        "text": "**To get logistics leads from search, you need to appear in three places: the local map listings, the normal search results and the shortlists AI assistants give.** Each one picks providers in a different way, so a firm that wins one can be invisible in another."
+      },
+      {
+        "type": "h3",
+        "text": "Map listings on Google and Bing"
+      },
+      {
+        "type": "p",
+        "text": "When a shipper searches \"freight forwarders manchester\", the first thing they see is a map with a handful of firms. Those listings are driven by your business profile, your category, your distance from the searcher and your reviews."
+      },
+      {
+        "type": "image",
+        "src": "/insights/logistics-leads-bing-local.jpg",
+        "alt": "Bing local results for freight forwarders manchester showing a sponsored listing, Global Corporate Logistics, Express Cargo UK and FedEx Trade Networks with a map of Manchester",
+        "caption": "Bing local results for \"freight forwarders manchester\", Bing UK, 28 November 2026."
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Claim both profiles.** Set up Google Business Profile and Bing Places for Business with the same name, address and phone number.",
+          "**Choose the exact category.** \"Freight forwarding service\", \"Courier service\" or \"Trucking company\" matters more than a long description.",
+          "**List every service.** Add air freight, customs clearance, pallet delivery or cold storage as separate services.",
+          "**Ask for reviews after each successful delivery.** Reviews that mention the lane or service help both map rankings and AI summaries."
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "AI assistants such as ChatGPT"
+      },
+      {
+        "type": "p",
+        "text": "Buyers now ask AI assistants for a shortlist before they ask for quotes. We asked ChatGPT with web search: \"Which 3 freight forwarders in Manchester should I ask for a quote?\" It named three firms and said it had prioritised established operators with good review signals."
+      },
+      {
+        "type": "image",
+        "src": "/insights/logistics-leads-chatgpt-shortlist.jpg",
+        "alt": "ChatGPT answer recommending three freight forwarders in Manchester to ask for a quote, Tuscor Lloyds, Charles Kendall Freight and Interspan Freight Solutions, each with a star rating, review count and services",
+        "caption": "ChatGPT answer with web search for \"Which 3 freight forwarders in Manchester should I ask for a quote?\", 28 November 2026."
+      },
+      {
+        "type": "callout",
+        "variant": "note",
+        "title": "Our Manchester check",
+        "text": "On 28 November 2026 we compared ChatGPT's three picks with Bing's local map listings for \"freight forwarders manchester\". None of the three ChatGPT firms appeared in the Bing map listings. ChatGPT's picks each had 15 to 57 reviews, while the first two unpaid Bing listings showed two reviews each. One check is not a study, but the pattern is clear: AI assistants lean on review volume and reputation across the web, while map listings lean on profile and location."
+      },
+      {
+        "type": "p",
+        "text": "For your business, that means reviews and mentions on trusted sites do double duty. They help your map listing and they give AI assistants a reason to name you. Our guide on [how to rank in ChatGPT](/insights/how-to-rank-in-chatgpt) covers the full process."
+      },
+      {
+        "type": "h3",
+        "text": "Service and lane pages on your website"
+      },
+      {
+        "type": "p",
+        "text": "Shippers search for the exact job they need: \"pallet delivery to Ireland\", \"temperature controlled transport Birmingham\", \"air freight from India to UK\". A page for each service and main lane gives you a chance to rank for those searches and gives AI tools a clear answer to quote."
+      },
+      {
+        "type": "list",
+        "items": [
+          "**One page per service or lane.** Say what you move, where, how often and how fast.",
+          "**Show proof.** Accreditations, insurance, fleet size, transit times and a short case story.",
+          "**Put the quote form on every page.** Ask only what you need for a first price."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "How do you win logistics clients from public tenders?"
+      },
+      {
+        "type": "p",
+        "text": "**Public tenders are one of the few lead sources where the buyer, budget and deadline are published for you.** In the UK, central and local government contracts are listed on Find a Tender, and smaller contracts on Contracts Finder. Other countries run their own portals, such as SAM.gov in the US and TED in the EU."
+      },
+      {
+        "type": "p",
+        "text": "When we searched Find a Tender for \"freight\" on 28 November 2026, open notices included a Ministry of Defence contract for worldwide conveyance of HM Forces mail, worth £14,472,000 including VAT, with a submission deadline of 5 January 2027."
+      },
+      {
+        "type": "image",
+        "src": "/insights/logistics-leads-find-a-tender.jpg",
+        "alt": "Find a Tender search results for freight showing an open Ministry of Defence tender for worldwide conveyance services of HM Forces mail worth 14,472,000 pounds including VAT with a deadline of 5 January 2027",
+        "caption": "Find a Tender search for \"freight\", open opportunities, 28 November 2026."
+      },
+      {
+        "type": "steps",
+        "title": "Set up a tender pipeline",
+        "items": [
+          {
+            "title": "Save searches with alerts",
+            "path": "Find a Tender > Search > Keywords > Save search",
+            "text": "Create searches for your services (freight, courier, haulage, warehousing, cold chain) and turn on email alerts."
+          },
+          {
+            "title": "Check the full notice",
+            "text": "Read the lots, value, contract length, location and award criteria before you decide to bid."
+          },
+          {
+            "title": "Build a bid library",
+            "text": "Keep insurance certificates, accreditations, policies, fleet details and case stories ready to reuse."
+          },
+          {
+            "title": "Bid where you can win",
+            "text": "Smaller lots and regional contracts often suit a mid-sized firm better than a national framework."
+          },
+          {
+            "title": "Ask for feedback",
+            "text": "Request scoring feedback on every bid, win or lose, and improve the next one."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Tenders take time to win, so treat them as a steady long-term source rather than a quick fix. Many firms also win work as a subcontractor to a larger supplier that holds the main contract."
+      },
+      {
+        "type": "h2",
+        "text": "Does cold outreach still work for logistics leads?"
+      },
+      {
+        "type": "p",
+        "text": "**Cold outreach still works for logistics leads when it is relevant, specific and sent to a short list of companies you can genuinely help.** Generic mass emails now do more harm than good, because buyers remember who wasted their time."
+      },
+      {
+        "type": "stats",
+        "title": "How B2B buyers want to buy",
+        "items": [
+          {
+            "value": "61%",
+            "label": "of B2B buyers prefer an overall rep-free buying experience"
+          },
+          {
+            "value": "73%",
+            "label": "of B2B buyers actively avoid suppliers who send irrelevant outreach"
+          },
+          {
+            "value": "632",
+            "label": "B2B buyers surveyed, August to September 2024"
+          }
+        ],
+        "source": {
+          "label": "Gartner",
+          "href": "https://www.gartner.com/en/newsroom/press-releases/2025-06-25-gartner-sales-survey-finds-61-percent-of-b2b-buyers-prefer-a-rep-free-buying-experience",
+          "note": "Sales survey, published 25 June 2025"
+        }
+      },
+      {
+        "type": "p",
+        "text": "The figures above show two things. Most buyers want to research on their own first, which is why search and AI visibility matter so much. And nearly three in four will avoid a supplier whose outreach is off the mark. [Gartner](https://www.gartner.com/en/newsroom/press-releases/2025-06-25-gartner-sales-survey-finds-61-percent-of-b2b-buyers-prefer-a-rep-free-buying-experience) also found buyers do want a seller's input when they are deciding whether a service fits their needs."
+      },
+      {
+        "type": "compare",
+        "title": "Logistics outreach: what works and what to avoid",
+        "columns": [
+          {
+            "title": "Works",
+            "tone": "good",
+            "items": [
+              "Targeting firms that ship on lanes you already run",
+              "Mentioning a specific trigger, such as a new warehouse, a new market or a seasonal peak",
+              "Offering something useful, such as a lane rate check or a customs question answered",
+              "A short message from a named person with a direct phone number",
+              "Following up with a relevant case story, not a reminder"
+            ]
+          },
+          {
+            "title": "Avoid",
+            "tone": "bad",
+            "items": [
+              "The same template sent to every importer on a list",
+              "Leading with your fleet size instead of their problem",
+              "Pitching services the company does not use",
+              "Long sequences with no new information",
+              "Buying large contact lists with no fit check"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "LinkedIn works the same way. A useful post about a lane, a port delay or a customs change does more for your pipeline than connection requests with a sales pitch attached."
+      },
+      {
+        "type": "h2",
+        "text": "How do you get more logistics clients from referrals and partners?"
+      },
+      {
+        "type": "p",
+        "text": "**Referrals and partners bring the warmest logistics leads, because someone the buyer trusts has already vouched for you.** Most firms get some referrals by accident. The ones that grow ask for them on purpose."
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Ask at the right moment.** After a smooth delivery or a problem solved well, ask the client who else they know who ships.",
+          "**Stay in touch with past clients.** A quarterly check-in on rates or capacity brings back accounts that drifted away.",
+          "**Join a forwarder or agent network.** International networks pass inbound work between members in different countries.",
+          "**Partner with businesses that sit next to you.** Customs brokers, packaging suppliers, ecommerce platforms and warehouses all meet your buyers first.",
+          "**Be easy to recommend.** A clear one-line description of what you do best makes it easy for others to pass your name on."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "How do you turn a logistics lead into a client?"
+      },
+      {
+        "type": "p",
+        "text": "**You turn a logistics lead into a client by replying fast, qualifying the job properly and making the first shipment easy.** Many leads are lost after the enquiry arrives, not before."
+      },
+      {
+        "type": "checklist",
+        "title": "From quote request to signed account",
+        "items": [
+          "**Reply the same working day.** A buyer asking for quotes is usually asking several firms at once.",
+          "**Qualify the lane and volume.** Origin, destination, goods, weight, frequency and deadline tell you whether the job fits.",
+          "**Send a clear quote.** Show what is included, transit time, terms and the next step in plain language.",
+          "**Offer a trial shipment.** One successful load lowers the risk of switching for the buyer.",
+          "**Follow up with a named contact.** Give one person who answers the phone and knows the account.",
+          "**Review after 90 days.** Share performance, fix any issues and ask for the next lane or a referral."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "If search is part of your plan, our guide on [whether SEO can generate leads](/insights/can-seo-generate-leads) explains how to connect search visibility to real enquiries."
+      },
+      {
+        "type": "h2",
+        "text": "How do you measure logistics lead generation?"
+      },
+      {
+        "type": "p",
+        "text": "**Measure logistics lead generation by what each source brings in revenue, not by the number of enquiries.** Ten qualified quote requests on lanes you run well are worth more than a hundred one-off parcel enquiries."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Metric",
+          "What it tells you",
+          "Where to find it"
+        ],
+        "rows": [
+          [
+            "Leads by source",
+            "Which channels bring enquiries",
+            "CRM source field, Google Analytics 4"
+          ],
+          [
+            "Reply time",
+            "How fast your team responds",
+            "CRM or shared inbox timestamps"
+          ],
+          [
+            "Quote-to-win rate",
+            "How many quotes become clients",
+            "CRM pipeline stages"
+          ],
+          [
+            "Revenue per lead source",
+            "Which channels bring profitable work",
+            "CRM linked to invoicing"
+          ],
+          [
+            "Map listing calls and clicks",
+            "How local search performs",
+            "Google Business Profile > Performance"
+          ],
+          [
+            "AI visibility",
+            "Whether assistants name you",
+            "The same prompts checked each month"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "To see visits from ChatGPT and other AI tools in your analytics, follow our guide on [how to track AI traffic for free](/insights/track-ai-traffic). Review the numbers monthly and move effort towards the sources that bring profitable, repeat work."
+      }
+    ],
+    "faq": [
+      {
+        "q": "How do I get clients for my logistics business?",
+        "a": "Mix inbound and outbound sources. Build strong map listings, service pages and reviews so buyers find you in search and AI answers, then add tenders, partner networks and targeted outreach to firms that ship on your lanes."
+      },
+      {
+        "q": "Where can I find logistics leads for free?",
+        "a": "Free sources include your Google Business Profile and Bing Places listing, public tender portals such as Find a Tender and Contracts Finder, referrals from past clients and useful LinkedIn posts about your lanes and services."
+      },
+      {
+        "q": "Should I buy logistics leads?",
+        "a": "Bought lead lists are rarely a good fit, because the contacts have not shown interest in your service. Gartner found 73% of B2B buyers actively avoid suppliers who send irrelevant outreach, so a short, well-researched list usually performs better."
+      },
+      {
+        "q": "How long does it take to get logistics leads from SEO?",
+        "a": "Map listings and reviews can bring calls within weeks. Ranking service and lane pages usually takes several months, and tenders often take longer again because of fixed bidding cycles."
+      },
+      {
+        "q": "What is a qualified logistics lead?",
+        "a": "A qualified logistics lead has a real need you can serve: a lane you run, goods you can handle, a volume that makes sense and a timeline for starting."
+      }
+    ]
+  },
+  {
     "slug": "local-seo-for-real-estate",
     "seoTitle": "Local SEO for Real Estate 2027: Rank in the Map Pack",
     "title": "Local SEO for Real Estate in 2027: How Agents Rank in the Map Pack and AI Answers",
