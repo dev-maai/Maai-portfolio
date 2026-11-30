@@ -27,6 +27,431 @@ export const AUTHORS = {
    To preview drafts locally, run the dev server with INSIGHTS_PREVIEW_DRAFTS=1. */
 const ALL_POSTS = [
   {
+    "slug": "local-seo-for-doctors",
+    "seoTitle": "Local SEO for Doctors 2027: Rank Your Clinic Locally",
+    "title": "Local SEO for Doctors in 2027: How Clinics Rank in the Map Pack and AI Answers",
+    "description": "Local SEO for doctors in 2027: how clinics rank in Google's map pack and AI answers, with profiles for each doctor, location pages, reviews and tracking.",
+    "date": "2026-11-30",
+    "author": "team",
+    "topics": [
+      "SEO - Begins",
+      "B2C"
+    ],
+    "industries": [],
+    "image": "/insights/local-seo-for-doctors-banner.jpg",
+    "intro": "When someone needs a private GP, a dermatologist or a physio this week, they rarely browse. They search \"private GP near me\", look at the three clinics on the map, check the stars and call one. More and more of them also ask ChatGPT which clinic to book. Local SEO for doctors is the work that puts your clinic in those three map spots and in those AI answers, for the area you actually serve. This guide covers the local side only: how Google ranks clinics nearby, how to set up profiles for a practice with several doctors, location pages, healthcare directories, reviews and how to track it all.",
+    "tldr": [
+      "Local SEO for doctors helps your clinic appear in Google's map pack, local results and AI answers when patients search for care near them.",
+      "Google lets each public-facing doctor have their own Business Profile, separate from the clinic's profile. Set these up carefully so they support each other.",
+      "In our Leeds check, Google's map pack and ChatGPT shared two of their top three private GP clinics. ChatGPT explained its picks with CQC ratings, review scores and published prices.",
+      "45% of consumers now use ChatGPT or other AI tools for local recommendations, up from 6% a year earlier (BrightLocal, 2026).",
+      "Track calls, direction requests and bookings per location, and ask AI tools the same local questions every month."
+    ],
+    "body": [
+      {
+        "type": "h2",
+        "text": "What is local SEO for doctors?"
+      },
+      {
+        "type": "callout",
+        "variant": "definition",
+        "title": "Definition",
+        "text": "Local SEO for doctors is the work that helps a clinic or practice appear when patients search for medical care in a specific place. It covers your Google Business Profile and the profiles of each doctor, location pages on your website, healthcare directories, patient reviews and local links, so you show in the Google map pack, local results and AI answers."
+      },
+      {
+        "type": "p",
+        "text": "In plain English, it is how a patient a few miles away finds your clinic before a competitor's. It sits inside wider [digital marketing for doctors](/insights/digital-marketing-for-doctors), which also covers your website, content, social media and ads. Local SEO is the part that decides whether you show up for \"near me\" and \"in [town]\" searches."
+      },
+      {
+        "type": "image",
+        "src": "/insights/local-seo-doctors-google-ai-overview.jpg",
+        "alt": "Google AI Overview for the search local seo for doctors, saying it helps nearby patients find your clinic in map results and local searches, with Google Business Profile listed as the first action",
+        "caption": "Google AI Overview for \"local seo for doctors\", Google UK, 30 November 2026."
+      },
+      {
+        "type": "p",
+        "text": "Google's own summary puts your Business Profile first, then consistent details across directories, location and service pages, and reviews. Those are the same building blocks we cover below, with the parts that are specific to clinics: several doctors at one address, regulated information and patient confidentiality."
+      },
+      {
+        "type": "h2",
+        "text": "Why does local SEO matter for doctors and clinics?"
+      },
+      {
+        "type": "p",
+        "text": "**Patients choose a clinic from a short list they see in search results, reviews and AI answers, often before they visit any website.** That short list is local. A patient in Roundhay will rarely travel across the city for a routine appointment, so you only need to win the searches in your own catchment."
+      },
+      {
+        "type": "p",
+        "text": "The way people get that short list is changing fast. The [BrightLocal Local Consumer Review Survey 2026](https://www.brightlocal.com/research/local-consumer-review-survey/) found that use of ChatGPT and other AI tools for local business recommendations jumped in a single year, making AI the third most used source after Google and Facebook."
+      },
+      {
+        "type": "chart",
+        "title": "Consumers using ChatGPT or other AI tools for local business recommendations (%)",
+        "series": [
+          {
+            "name": "Share of consumers",
+            "color": "#E62E6B"
+          }
+        ],
+        "rows": [
+          {
+            "label": "2025",
+            "values": [
+              6
+            ]
+          },
+          {
+            "label": "2026",
+            "values": [
+              45
+            ]
+          }
+        ],
+        "source": {
+          "label": "BrightLocal",
+          "href": "https://www.brightlocal.com/research/local-consumer-review-survey/",
+          "note": "Local Consumer Review Survey 2026, 1,002 US adults"
+        }
+      },
+      {
+        "type": "p",
+        "text": "The chart shows AI use for local recommendations rising from 6% to 45% of consumers. The same survey found Google is still the most used source, and that review sites such as Healthgrades and Apple Maps grew too. For a clinic, that means one Google profile is no longer enough: your details, reviews and services need to be right everywhere a patient or an AI tool looks."
+      },
+      {
+        "type": "h2",
+        "text": "How do patients find a local doctor in Google and AI answers?"
+      },
+      {
+        "type": "p",
+        "text": "**Patients find a local doctor through three surfaces: Google's map pack, Google's AI Overviews and AI Mode, and AI assistants such as ChatGPT.** Each one picks clinics in a slightly different way, so it helps to know what decides visibility in each."
+      },
+      {
+        "type": "h3",
+        "text": "How does Google choose clinics for the map pack?"
+      },
+      {
+        "type": "p",
+        "text": "Google ranks map results on relevance, distance and prominence. Relevance is how well your profile matches the search, distance is how close you are to the patient, and prominence is how well known and trusted you look, which includes reviews, links and mentions. We searched \"private GP Leeds\" on Google UK to see what that looks like for clinics."
+      },
+      {
+        "type": "image",
+        "src": "/insights/local-seo-doctors-map-pack-leeds.jpg",
+        "alt": "Google map pack for private GP Leeds showing Private GP Services Leeds, The Private Doctors and The Leeds Clinic, each rated 4.9 stars, with review snippets that name individual doctors",
+        "caption": "Google map pack for \"private GP Leeds\", Google UK, 30 November 2026."
+      },
+      {
+        "type": "p",
+        "text": "All three clinics have a 4.9 rating, and each review snippet Google chose names a doctor. Patients search for a service but often judge the clinic by the doctor they will see. That is a good reason to ask patients to mention who treated them, and to give each doctor a strong profile."
+      },
+      {
+        "type": "h3",
+        "text": "How do ChatGPT and AI Overviews choose clinics?"
+      },
+      {
+        "type": "p",
+        "text": "AI tools pull from your website, your listings, review sites and regulator pages, then explain their picks. We asked ChatGPT, with search switched on, for the best private GP clinics in Leeds."
+      },
+      {
+        "type": "image",
+        "src": "/insights/local-seo-doctors-chatgpt-leeds.jpg",
+        "alt": "ChatGPT answer listing the top private GP clinics in Leeds, saying it prioritises qualified GPs, CQC registration, appointment availability, consultation length and diagnostics, with The Leeds Clinic first, its CQC rating and its published prices",
+        "caption": "ChatGPT answer with web search for \"best private GP clinics in Leeds\", 30 November 2026."
+      },
+      {
+        "type": "table",
+        "head": [
+          "",
+          "Google map pack",
+          "ChatGPT"
+        ],
+        "rows": [
+          [
+            "Clinics named",
+            "Private GP Services Leeds, The Private Doctors, The Leeds Clinic",
+            "The Leeds Clinic, The Private Doctors, The Whitehall Clinic"
+          ],
+          [
+            "What decided the order",
+            "Category, distance, reviews and profile details",
+            "CQC registration and rating, consultation length, diagnostics, published prices and reviews"
+          ],
+          [
+            "What the clinic controls",
+            "Business Profile, reviews, website and local links",
+            "Website facts (prices, services, doctors), CQC page, reviews and listings"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Two clinics appear in both lists. ChatGPT added a clinic with 646 reviews that was not in the top three on the map, and it said it could not find a reliable published GP price for that clinic. The lesson for your practice: put the facts a patient would ask about on your website in plain text, including prices, consultation length, the services you offer and your CQC rating. Our guide on [how to rank in ChatGPT](/insights/how-to-rank-in-chatgpt) covers the wider steps."
+      },
+      {
+        "type": "h2",
+        "text": "How do you set up Google Business Profile for a clinic with several doctors?"
+      },
+      {
+        "type": "p",
+        "text": "**Create one Business Profile for the clinic at each address, and let each public-facing doctor have their own profile named with only their name.** Google treats doctors as \"individual practitioners\", and its guidelines set out exactly how clinics and doctors should be listed."
+      },
+      {
+        "type": "image",
+        "src": "/insights/local-seo-doctors-google-practitioner-guidelines.jpg",
+        "alt": "Google Business Profile guidelines for individual practitioners, saying doctors are individual practitioners, that the organisation should create a profile for the location separate from the practitioner, and that a solo practitioner should share a profile named brand: practitioner name",
+        "caption": "Google Business Profile guidelines, individual practitioners section, 30 November 2026."
+      },
+      {
+        "type": "p",
+        "text": "Getting this right avoids two common problems: duplicate profiles that split your reviews, and doctor profiles that outrank the clinic for its own name. Follow these steps for each location."
+      },
+      {
+        "type": "steps",
+        "title": "Set up clinic and doctor profiles the way Google expects",
+        "items": [
+          {
+            "title": "Create the clinic profile first",
+            "path": "Google Business Profile > Add business",
+            "text": "Use the clinic's real-world name exactly as it appears on your signage, with no added keywords or town names. Choose the most specific primary category, such as \"Medical clinic\", \"General practitioner\" or \"Dermatologist\"."
+          },
+          {
+            "title": "Decide which doctors need their own profile",
+            "text": "Only public-facing doctors who can be contacted at that address during stated hours qualify. Reception and support staff do not get profiles, and a doctor should not have several profiles for different specialisms."
+          },
+          {
+            "title": "Name doctor profiles with the doctor's name only",
+            "text": "Where several doctors work at one clinic, the doctor's profile title is their name and title, for example \"Dr Sarah Patel\", without the clinic's name."
+          },
+          {
+            "title": "Use one shared profile for a solo doctor",
+            "text": "If one doctor is the only public-facing practitioner at a branded clinic, use a single profile named in Google's format, for example \"Arnedale: Dr Joe Miller\"."
+          },
+          {
+            "title": "Link each profile to the right page",
+            "text": "Point the clinic profile to its location page and each doctor's profile to their own page on your site, so Google and patients see a clear match."
+          },
+          {
+            "title": "Handle doctors who leave",
+            "text": "When a doctor leaves, mark their profile as moved or ask Google to close it, so patients are not sent to someone who no longer works there."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Then complete every field on the clinic profile: services with short descriptions, opening hours including bank holidays, booking link, photos of the entrance, waiting area and consultation rooms, and regular updates. The [local SEO checklist](/insights/local-seo-checklist) lists the general profile fields in order, so we will not repeat them here."
+      },
+      {
+        "type": "h2",
+        "text": "How do you build location pages that help a clinic rank locally?"
+      },
+      {
+        "type": "p",
+        "text": "**Build one page for each clinic location and one page for each doctor, each with facts a patient and an AI tool can check.** A location page is what your Business Profile links to, so it should confirm everything the profile says and add detail the profile cannot hold."
+      },
+      {
+        "type": "checklist",
+        "title": "What to include on each clinic location page",
+        "items": [
+          "**Name, address and phone number** written exactly as on your Business Profile, with an embedded map and parking or transport notes.",
+          "**The services offered at that site**, since many groups offer different services at each clinic.",
+          "**Prices or price ranges** for common appointments, with the consultation length.",
+          "**The doctors who work there**, linking to each doctor's page with their qualifications and registration details.",
+          "**Your CQC rating for that location**, with a link to your CQC page. Rated providers in England must show their latest rating on their website under [Regulation 20A](https://www.legislation.gov.uk/uksi/2014/2936/regulation/20A).",
+          "**Opening hours and how to book**, including same-day or video appointments if you offer them.",
+          "**Recent reviews from patients at that site**, shown with their permission."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Write each page for its own area. A clinic in Roundhay and a clinic in the city centre serve different patients, with different travel and parking questions. Pages that only swap the town name rarely rank and give AI tools nothing new to quote."
+      },
+      {
+        "type": "h2",
+        "text": "Which directories and listings matter for doctors?"
+      },
+      {
+        "type": "p",
+        "text": "**The listings that matter most for doctors are the ones patients and AI tools actually read: Google, Apple Maps, Bing, the regulator and the healthcare review sites in your market.** Keep your clinic name, address, phone number and services the same on each one. The BrightLocal survey found Apple Maps use for local recommendations nearly doubled, from 14% to 27%, so do not skip it."
+      },
+      {
+        "type": "cards",
+        "title": "Listings worth claiming for a clinic",
+        "items": [
+          {
+            "title": "Google Business Profile",
+            "meta": "Every clinic",
+            "text": "Your main local listing for the map pack, AI Overviews and AI Mode."
+          },
+          {
+            "title": "Apple Business Connect and Bing Places",
+            "meta": "Every clinic",
+            "text": "Feed Apple Maps, Siri, Bing and the AI tools that draw on Bing's results."
+          },
+          {
+            "title": "CQC and NHS website listings",
+            "meta": "UK providers",
+            "text": "Regulator and NHS pages are trusted sources. Check your registered name, address and services match your website."
+          },
+          {
+            "title": "Doctor review sites",
+            "meta": "UK: Doctify, Top Doctors, iWantGreatCare. US: Healthgrades, Zocdoc",
+            "text": "Patients compare doctors here, and these pages often rank for doctor and specialism searches."
+          },
+          {
+            "title": "Insurer directories",
+            "meta": "Private clinics",
+            "text": "If you accept private medical insurance, make sure each doctor's listing with each insurer is current."
+          },
+          {
+            "title": "Local business directories",
+            "meta": "Every clinic",
+            "text": "Chamber of commerce and local council or community directories add local trust with little effort."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "How should doctors get and reply to patient reviews?"
+      },
+      {
+        "type": "p",
+        "text": "**Ask every patient for a review after their appointment, and reply to every review without confirming that the person is a patient.** Reviews are a prominence signal for the map pack and the main evidence AI tools use to recommend a clinic. Patients also judge you by how you reply."
+      },
+      {
+        "type": "stats",
+        "title": "What consumers expect from review replies",
+        "items": [
+          {
+            "value": "89%",
+            "label": "expect business owners to respond to reviews"
+          },
+          {
+            "value": "80%",
+            "label": "are likely to use a business that responds to all of its reviews"
+          },
+          {
+            "value": "50%",
+            "label": "are put off by templated or generic replies"
+          }
+        ],
+        "source": {
+          "label": "BrightLocal",
+          "href": "https://www.brightlocal.com/research/local-consumer-review-survey/",
+          "note": "Local Consumer Review Survey 2026, 1,002 US adults"
+        }
+      },
+      {
+        "type": "p",
+        "text": "These figures show that replying is expected, and that a copy-and-paste reply can do more harm than none. For doctors, confidentiality adds a rule other businesses do not have: your reply must not reveal anything about the person's care, or even confirm they were seen."
+      },
+      {
+        "type": "compare",
+        "title": "Replying to patient reviews",
+        "columns": [
+          {
+            "title": "Do",
+            "tone": "good",
+            "items": [
+              "Thank the reviewer and mention the clinic or service in general terms",
+              "Invite anyone with a concern to contact the practice manager directly",
+              "Ask patients to mention the doctor who treated them, if they are happy to",
+              "Send a review link by text or email after each appointment",
+              "Spread requests across Google and the doctor review sites you use"
+            ]
+          },
+          {
+            "title": "Avoid",
+            "tone": "bad",
+            "items": [
+              "Confirming the reviewer was a patient or mentioning their treatment",
+              "Arguing with a negative review in public",
+              "Offering discounts or gifts in return for reviews",
+              "Asking only happy patients, which Google's policies do not allow",
+              "Posting reviews written by staff or family"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "How do you build local links and mentions for a clinic?"
+      },
+      {
+        "type": "p",
+        "text": "**Local links and mentions come from being useful to your community: talks, partnerships and local news, not paid link lists.** They help both the map pack and AI answers, because AI tools trust a clinic that other local sources mention."
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Local health talks and events.** Run a free menopause, sports injury or health check evening and list it on community event pages and local Facebook groups.",
+          "**Referral partners.** Gyms, physios, pharmacies and care homes often link to clinics they work with. Ask for a mention on their partners page.",
+          "**Local news and expert comment.** Offer your doctors as local experts on seasonal topics such as flu season or hay fever.",
+          "**Sponsorships.** Sponsor a local sports club or charity run, which usually earns a link and a mention.",
+          "**Local social media.** Post in local Facebook groups and pages when you add services or open new appointment times, within advertising rules."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Keep every claim in these mentions within the rules for health advertising. Our guide to [healthcare advertising](/insights/healthcare-advertising) covers what UK and US rules allow."
+      },
+      {
+        "type": "h2",
+        "text": "How do you track local SEO for doctors?"
+      },
+      {
+        "type": "p",
+        "text": "**Track local SEO by location: calls, direction requests, website clicks and bookings from each Business Profile, plus your map position in the areas around each clinic.** Rankings alone do not tell you whether patients are booking."
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Business Profile performance.** Record calls, direction requests, website clicks and the searches that found each profile every month.",
+          "**Tagged profile links.** Add UTM tags to the website link on each profile so GA4 shows bookings from each location separately.",
+          "**Search Console.** Filter queries by town names and \"near me\" to see impressions and clicks for each location page.",
+          "**Geo-grid rank checks.** Use a local rank tracker that checks the map pack at points around each clinic. Our [rank tracker comparison](/insights/best-seo-rank-tracker) lists options.",
+          "**AI answers.** Ask ChatGPT and Google the same three local questions for each clinic every month and note whether you are named. Our guide on [tracking AI traffic](/insights/track-ai-traffic) shows how to see AI visits in GA4."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "How long does local SEO for doctors take?"
+      },
+      {
+        "type": "p",
+        "text": "**Most clinics see profile and map pack changes within one to three months, and steady local rankings in six to twelve months.** Fixing categories, duplicate doctor profiles and inconsistent details can move results within weeks. Reviews, location pages and local links build more slowly, and AI answers tend to follow once those are strong. A busy city with many established clinics takes longer than a market town."
+      },
+      {
+        "type": "p",
+        "text": "Start with the profile structure for your clinic and doctors, set up a review request after every appointment, and build one strong location page at a time."
+      }
+    ],
+    "faq": [
+      {
+        "q": "What is local SEO for doctors?",
+        "a": "Local SEO for doctors is the work that helps a clinic appear in Google's map pack, local results and AI answers when patients search for medical care nearby. It covers Business Profiles, location pages, directories, reviews and local links."
+      },
+      {
+        "q": "Should each doctor have their own Google Business Profile?",
+        "a": "Yes, if they are public-facing and can be contacted at the clinic during stated hours. Google says the clinic should have its own profile and each doctor's profile should use only the doctor's name. A solo doctor at a branded clinic should share one profile named brand: doctor name."
+      },
+      {
+        "q": "How do I get my clinic into the Google map pack?",
+        "a": "Choose the most specific primary category, complete every profile field, keep your details consistent across listings, collect steady recent reviews, and link your profile to a strong location page."
+      },
+      {
+        "q": "How do doctors respond to negative reviews?",
+        "a": "Reply politely and in general terms, without confirming the person was a patient or mentioning any treatment, and invite them to contact the practice manager directly."
+      },
+      {
+        "q": "Can I do local SEO for my clinic myself?",
+        "a": "Yes. Most of the work is setting up profiles correctly, asking for reviews and writing good location pages. Many clinics bring in help for location pages, local links and tracking once the basics are in place."
+      },
+      {
+        "q": "How much does local SEO cost for a clinic?",
+        "a": "It depends on the number of locations and the competition in your area. Our guide to SEO pricing in the UK sets out typical monthly costs and what they include."
+      }
+    ]
+  },
+  {
     "slug": "digital-marketing-for-dentists",
     "seoTitle": "Digital Marketing for Dentists 2027: Get More Patients",
     "title": "Digital Marketing for Dentists in 2027: How Dental Practices Get More Patients",
