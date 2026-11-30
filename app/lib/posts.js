@@ -27,6 +27,466 @@ export const AUTHORS = {
    To preview drafts locally, run the dev server with INSIGHTS_PREVIEW_DRAFTS=1. */
 const ALL_POSTS = [
   {
+    "slug": "healthcare-content-marketing",
+    "seoTitle": "Healthcare Content Marketing 2027: Rank in Google and AI",
+    "title": "Healthcare Content Marketing in 2027: Content That Ranks in Google and AI Search",
+    "description": "Healthcare content marketing in 2027: how clinics and health brands plan, write, review and measure content that ranks in Google and gets cited in AI answers.",
+    "date": "2026-11-30",
+    "author": "team",
+    "topics": [
+      "Everything Marketing",
+      "B2C"
+    ],
+    "industries": [],
+    "image": "/insights/healthcare-content-marketing-banner.jpg",
+    "intro": "Before a patient books a hip replacement, a skin check or a fertility consultation, they read. They search their symptoms, ask Google how long recovery takes and, more and more, put the same question to ChatGPT. The pages that answer those questions well become the names patients trust. Healthcare content marketing is the work of creating those pages: accurate, clinically reviewed content that answers real patient questions and leads them to the right care. This guide covers the content side only: what to write, how to get it reviewed, how to make it rank in Google and get cited in AI answers, and how to measure it.",
+    "tldr": [
+      "Healthcare content marketing means publishing accurate, clinically reviewed content that answers patient questions and guides them towards care.",
+      "About a third (32%) of US adults used AI tools for health information or advice in the past year, and 68% used a search engine (KFF, 2026).",
+      "Google holds health content to a higher standard because it can affect someone's health. Show who wrote it, who reviewed it and when.",
+      "In our checks, Google's AI Overview for a knee replacement recovery question cited the NHS alongside private hospital groups, while ChatGPT favoured official and specialist NHS sources.",
+      "Plan content around real patient questions at each stage, from symptoms to treatment to recovery, and measure enquiries and bookings, not only traffic."
+    ],
+    "body": [
+      {
+        "type": "h2",
+        "text": "What is healthcare content marketing?"
+      },
+      {
+        "type": "callout",
+        "variant": "definition",
+        "title": "Definition",
+        "text": "Healthcare content marketing is the planning, writing and sharing of useful health content, such as condition guides, treatment pages, recovery advice, FAQs and videos, that answers patient or clinician questions and guides people towards care. It puts clinical accuracy, clarity and trust ahead of promotion."
+      },
+      {
+        "type": "p",
+        "text": "In plain English, it is how a clinic, hospital group or health brand becomes the trusted answer before a patient is ready to book. It sits inside wider [digital marketing for doctors](/insights/digital-marketing-for-doctors), alongside your website, local listings and ads. Content is the part that answers questions, and it is the part AI tools quote."
+      },
+      {
+        "type": "image",
+        "src": "/insights/hcm-google-ai-overview.jpg",
+        "alt": "Google AI Overview for the search healthcare content marketing, saying it uses accurate, educational information to build trust and answer patient or clinician questions, with clinical accuracy and trust listed as the first core pillar",
+        "caption": "Google AI Overview for \"healthcare content marketing\", Google UK, 30 November 2026."
+      },
+      {
+        "type": "p",
+        "text": "Google's own summary puts clinical accuracy first: qualified professionals writing or reviewing content, reliable sources and clear author credentials. That is the thread running through everything below. In healthcare, trust is the strategy."
+      },
+      {
+        "type": "h2",
+        "text": "Why does healthcare content marketing matter in 2027?"
+      },
+      {
+        "type": "p",
+        "text": "**Patients now research health questions across search engines and AI tools before they speak to anyone, so the content they find shapes which provider they choose.** The [KFF](https://www.kff.org/public-opinion/kff-tracking-poll-on-health-information-and-trust-use-of-ai-for-health-information-and-advice/) Tracking Poll on Health Information and Trust, published in March 2026, asked US adults where they had looked for health information or advice in the past year."
+      },
+      {
+        "type": "chart",
+        "title": "Where adults sought health information or advice in the past year (%)",
+        "series": [
+          {
+            "name": "Share of US adults",
+            "color": "#E62E6B"
+          }
+        ],
+        "rows": [
+          {
+            "label": "Health care professional",
+            "values": [
+              80
+            ]
+          },
+          {
+            "label": "Internet search engine",
+            "values": [
+              68
+            ]
+          },
+          {
+            "label": "AI tools or chatbots",
+            "values": [
+              32
+            ]
+          }
+        ],
+        "source": {
+          "label": "KFF",
+          "href": "https://www.kff.org/public-opinion/kff-tracking-poll-on-health-information-and-trust-use-of-ai-for-health-information-and-advice/",
+          "note": "Tracking Poll on Health Information and Trust, 24 Feb to 2 Mar 2026, US adults"
+        }
+      },
+      {
+        "type": "p",
+        "text": "The chart shows that 80% spoke to a health professional, 68% used a search engine and 32% used AI tools. The same poll found that 41% of AI health users said looking up information before deciding whether to see a provider was a major reason for using AI. For your clinic, that means the decision often starts with content, and that content may be yours, a competitor's or a national health service's."
+      },
+      {
+        "type": "p",
+        "text": "There is a second shift. Google now shows AI Overviews on many health questions, and people click fewer links when one appears."
+      },
+      {
+        "type": "stats",
+        "title": "Clicks on Google results with and without an AI summary",
+        "items": [
+          {
+            "value": "8%",
+            "label": "of visits with an AI summary led to a click on a traditional result"
+          },
+          {
+            "value": "15%",
+            "label": "of visits without an AI summary led to a click on a traditional result"
+          }
+        ],
+        "source": {
+          "label": "Pew Research Center",
+          "href": "https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/",
+          "note": "Browsing data from 900 US adults, March 2025"
+        }
+      },
+      {
+        "type": "p",
+        "text": "[Pew Research Center](https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/) found that people clicked a normal search result nearly half as often when an AI summary appeared. Being the page the summary cites now matters as much as ranking below it."
+      },
+      {
+        "type": "h2",
+        "text": "How do patients search for health information?"
+      },
+      {
+        "type": "p",
+        "text": "**Patients search in questions, not in medical terms, and they move from symptoms to treatment options to recovery.** We searched \"how long does it take to recover from a knee replacement\" on Google UK to see who answers a typical patient question."
+      },
+      {
+        "type": "image",
+        "src": "/insights/hcm-ai-overview-knee-recovery.jpg",
+        "alt": "Google AI Overview answering how long it takes to recover from a knee replacement with a typical recovery timeline, citing nhs.uk, The Horder Centre, Circle Health Group, Bupa UK and Cleveland Clinic",
+        "caption": "Google AI Overview for \"how long does it take to recover from a knee replacement\", Google UK, 30 November 2026."
+      },
+      {
+        "type": "p",
+        "text": "The AI Overview built a week-by-week recovery timeline and cited the NHS alongside The Horder Centre, Circle Health Group, Bupa UK and Cleveland Clinic. Most of those are providers, not publishers. They earned the citation with clear, specific recovery content on their own websites. A well-written recovery guide from a private hospital or clinic can sit right next to the NHS."
+      },
+      {
+        "type": "image",
+        "src": "/insights/hcm-people-also-ask-knee.jpg",
+        "alt": "Google People also ask box for knee replacement recovery with the questions what is the hardest time after knee replacement, what can you never do after total knee replacement, how painful is a total knee replacement and what is the fastest way to recover",
+        "caption": "People Also Ask for the same search, Google UK, 30 November 2026."
+      },
+      {
+        "type": "p",
+        "text": "The People Also Ask questions are what patients worry about: pain, the hardest weeks, what they can never do again. Each one is a section or a page waiting to be written. Collect these questions for every treatment you offer, then add the questions your reception team hears every day."
+      },
+      {
+        "type": "h2",
+        "text": "How do you build a healthcare content marketing strategy?"
+      },
+      {
+        "type": "p",
+        "text": "**Start from patient questions, map them to each stage of care, agree a clinical review process, and then write.** Here are the steps we follow."
+      },
+      {
+        "type": "h3",
+        "text": "1. How do you find the questions patients ask?"
+      },
+      {
+        "type": "p",
+        "text": "The best topics come from real conversations, then search data confirms which ones people look for."
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "lead": "Ask your front desk and clinicians.",
+            "text": "List the ten questions patients ask most before and after each treatment."
+          },
+          {
+            "lead": "Check Google.",
+            "text": "Search each treatment and record People Also Ask, related searches and the AI Overview sources."
+          },
+          {
+            "lead": "Ask AI tools.",
+            "text": "Put the same questions to ChatGPT and Gemini and note which sources they name."
+          },
+          {
+            "lead": "Use Search Console.",
+            "text": "Filter your queries for question words such as how, what and can to see what already brings people to your site."
+          }
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "2. What content should you create at each stage of care?"
+      },
+      {
+        "type": "p",
+        "text": "Match each piece to where the patient is. Early questions need plain explanations. Later questions need detail, prices and a clear next step."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Stage",
+          "What the patient asks",
+          "Content that answers it"
+        ],
+        "rows": [
+          [
+            "Symptoms",
+            "\"Why does my knee ache when I climb stairs?\"",
+            "Condition guides that explain causes and when to see someone"
+          ],
+          [
+            "Options",
+            "\"Do I need surgery or physio?\"",
+            "Treatment pages comparing options, risks and outcomes"
+          ],
+          [
+            "Choosing a provider",
+            "\"How much is a private knee replacement?\"",
+            "Price pages, surgeon profiles, what happens at your clinic"
+          ],
+          [
+            "Recovery",
+            "\"When can I drive after a knee replacement?\"",
+            "Recovery timelines, exercise videos and aftercare FAQs"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Most clinics only publish the third row. The first and last rows are where patients first meet you and where loyal patients come back, and they are the questions AI Overviews answer most often."
+      },
+      {
+        "type": "h3",
+        "text": "3. How do you get healthcare content clinically reviewed?"
+      },
+      {
+        "type": "p",
+        "text": "Every health page needs a named clinician to check it before it goes live and again when guidance changes. Build the review into your process so it never becomes a bottleneck."
+      },
+      {
+        "type": "steps",
+        "title": "A simple clinical review workflow",
+        "items": [
+          {
+            "title": "Brief",
+            "text": "The writer lists the question, the sources (NICE, NHS, the relevant royal college or specialist society) and the key facts."
+          },
+          {
+            "title": "Draft",
+            "text": "Write in plain English, answer first, with the sources noted for the reviewer."
+          },
+          {
+            "title": "Clinical review",
+            "text": "A named doctor, nurse or specialist checks accuracy, risks and anything that sounds like a promise."
+          },
+          {
+            "title": "Compliance check",
+            "text": "Check claims against advertising rules and remove any patient detail that could identify someone."
+          },
+          {
+            "title": "Publish with credits",
+            "text": "Show the author, the reviewer with their role and registration, and the date reviewed."
+          },
+          {
+            "title": "Review date",
+            "text": "Set a date to recheck the page, usually every 12 months or when guidance changes."
+          }
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "4. Which formats work best in healthcare?"
+      },
+      {
+        "type": "p",
+        "text": "Use the format that answers the question fastest. Written guides suit search and AI answers. Short videos suit exercises and procedures. Checklists suit preparation and aftercare."
+      },
+      {
+        "type": "cards",
+        "title": "Healthcare content formats and where they help",
+        "items": [
+          {
+            "title": "Condition and treatment guides",
+            "meta": "Search and AI answers",
+            "text": "The core of your content. One clear page per condition or treatment."
+          },
+          {
+            "title": "Recovery timelines",
+            "meta": "Search and returning patients",
+            "text": "Week-by-week guides, often cited in AI Overviews."
+          },
+          {
+            "title": "Clinician Q&A videos",
+            "meta": "YouTube and your site",
+            "text": "Short answers from your own doctors build trust in the person patients will see."
+          },
+          {
+            "title": "Price and what-to-expect pages",
+            "meta": "Decision stage",
+            "text": "Plain facts that AI tools quote when patients compare providers."
+          },
+          {
+            "title": "Patient stories",
+            "meta": "Trust",
+            "text": "Only with written consent, and without any claim about results others can expect."
+          },
+          {
+            "title": "Downloadable checklists",
+            "meta": "Email and aftercare",
+            "text": "Preparation and aftercare lists patients keep and share."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "How do you make healthcare content rank in Google?"
+      },
+      {
+        "type": "p",
+        "text": "**Google treats health topics as \"Your Money or Your Life\" (YMYL) content, which means pages that could affect someone's health are held to a higher standard of trust.** In plain English, Google wants to see that a real expert stands behind the page. Its guidance on helpful content asks three questions: who created the content, how it was created and why."
+      },
+      {
+        "type": "checklist",
+        "title": "Trust signals every healthcare page should show",
+        "items": [
+          "**A named author** with a short bio and qualifications.",
+          "**A named clinical reviewer** with their role and registration, for example their GMC or NMC number in the UK.",
+          "**A \"last reviewed\" date** that changes only when the content really changes.",
+          "**Sources** from NICE, the NHS, royal colleges or peer-reviewed research, named in the text.",
+          "**Clear limits**, such as when to see a doctor or call emergency services.",
+          "**Accurate details about your practice**, matching your regulator listing and Google Business Profile."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Then cover the basics: the keyword in the title and first paragraph, question-led headings, one page per topic, and internal links between related guides. Pages that only repeat what the NHS says rarely outrank the NHS. Add what only you know: your clinicians' experience, your own recovery protocols and the questions your patients actually ask."
+      },
+      {
+        "type": "h2",
+        "text": "How do you get healthcare content cited in AI answers?"
+      },
+      {
+        "type": "p",
+        "text": "**AI tools cite health pages that are clear, specific and clearly trustworthy, and they lean heavily on official sources.** We asked ChatGPT, with web search on, which websites give the most trustworthy information on recovering from a hip replacement in the UK."
+      },
+      {
+        "type": "image",
+        "src": "/insights/hcm-chatgpt-hip-recovery.jpg",
+        "alt": "ChatGPT answer naming NHS, NHS inform and the Royal National Orthopaedic Hospital as the most trustworthy UK websites for hip replacement recovery, saying it prioritises official NHS guidance and specialist orthopaedic hospitals over commercial physiotherapy websites",
+        "caption": "ChatGPT answer with web search, 30 November 2026."
+      },
+      {
+        "type": "p",
+        "text": "ChatGPT said it prioritised official NHS guidance and specialist orthopaedic hospitals over commercial physiotherapy websites. Google's AI Overview, for a similar question, cited private providers too. The difference tells you what to do: make your content look and read like the specialist source."
+      },
+      {
+        "type": "compare",
+        "title": "What helps and what holds back health content in AI answers",
+        "columns": [
+          {
+            "title": "Helps",
+            "tone": "good",
+            "items": [
+              "A direct answer in the first two sentences of each section",
+              "Specific numbers, timelines and steps",
+              "Named clinicians and visible review dates",
+              "Mentions of your clinic on trusted sites, such as regulators, charities and local news",
+              "Content that agrees with NICE and NHS guidance"
+            ]
+          },
+          {
+            "title": "Holds back",
+            "tone": "bad",
+            "items": [
+              "Vague, sales-led copy with no facts",
+              "No author or reviewer named",
+              "Claims that go further than the evidence",
+              "Key facts hidden in PDFs or images",
+              "Pages that have not been updated for years"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Our guides on [how to rank in Google AI Overviews](/insights/how-to-rank-in-ai-overviews) and [how to rank in ChatGPT](/insights/how-to-rank-in-chatgpt) cover the technical steps in more detail."
+      },
+      {
+        "type": "h2",
+        "text": "What rules apply to healthcare content marketing?"
+      },
+      {
+        "type": "p",
+        "text": "**Health content must be accurate, must not overstate results and must protect patient privacy.** In the UK, the ASA's CAP Code covers health claims, and prescription-only medicines cannot be promoted to the public. In the US, the FTC expects health claims to be backed by competent and reliable scientific evidence. Patient stories need written consent in both markets, and health data is a special category under UK GDPR and protected under HIPAA in the US. Our guide to [healthcare advertising](/insights/healthcare-advertising) sets out the UK and US rules in detail, and the [medical spa marketing](/insights/medical-spa-marketing) guide covers aesthetics."
+      },
+      {
+        "type": "h2",
+        "text": "How do you measure healthcare content marketing?"
+      },
+      {
+        "type": "p",
+        "text": "**Measure whether content leads to enquiries and bookings, then track the visibility that drives them.** Traffic alone can mislead, because many health searches are answered on the results page."
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "lead": "Enquiries and bookings.",
+            "text": "Set up GA4 key events for booking forms, calls and enquiry clicks, and see which guides lead to them."
+          },
+          {
+            "lead": "Search Console.",
+            "text": "Track impressions, clicks and position for each guide, especially question queries."
+          },
+          {
+            "lead": "AI visibility.",
+            "text": "Ask ChatGPT and Google the same ten patient questions every month and record whether you are cited. Our guide on [tracking AI traffic](/insights/track-ai-traffic) shows how to see AI visits in GA4."
+          },
+          {
+            "lead": "Content freshness.",
+            "text": "Keep a list of every health page with its reviewer and next review date."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Give content six to twelve months. Health topics are competitive and trust builds slowly, but a strong recovery or treatment guide keeps bringing patients for years."
+      },
+      {
+        "type": "h2",
+        "text": "Where should you start with healthcare content marketing?"
+      },
+      {
+        "type": "p",
+        "text": "**Pick your three most valuable treatments and write the best patient guide for each, from symptoms to recovery, with a named clinical reviewer.** Then add the questions your patients ask most, check AI answers every month and update each page when guidance changes. If you work in dentistry, our guide to [digital marketing for dentists](/insights/digital-marketing-for-dentists) shows how this fits a practice's wider plan."
+      }
+    ],
+    "faq": [
+      {
+        "q": "What is healthcare content marketing?",
+        "a": "Healthcare content marketing is creating accurate, clinically reviewed content, such as condition guides, treatment pages and recovery advice, that answers patient questions and guides them towards care."
+      },
+      {
+        "q": "What type of content works best for healthcare?",
+        "a": "Condition and treatment guides, recovery timelines, price and what-to-expect pages, and short clinician videos. Choose the format that answers the patient's question fastest."
+      },
+      {
+        "q": "Who should write healthcare content?",
+        "a": "A skilled writer can draft it, but a named clinician should review every page before it goes live and show their role and registration on the page."
+      },
+      {
+        "q": "How often should healthcare content be updated?",
+        "a": "Review each page at least once a year and whenever clinical guidance changes. Update the review date only when the content really changes."
+      },
+      {
+        "q": "Can healthcare content appear in AI Overviews?",
+        "a": "Yes. Google's AI Overviews often cite private hospitals and clinics alongside the NHS when their pages give clear, specific, well-sourced answers."
+      },
+      {
+        "q": "How long does healthcare content marketing take to work?",
+        "a": "Most clinics see early rankings within three to six months and steady enquiries within six to twelve months, depending on competition and how much content they publish."
+      }
+    ]
+  },
+  {
     "slug": "local-seo-for-doctors",
     "seoTitle": "Local SEO for Doctors 2027: Rank Your Clinic Locally",
     "title": "Local SEO for Doctors in 2027: How Clinics Rank in the Map Pack and AI Answers",
