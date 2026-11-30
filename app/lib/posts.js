@@ -382,11 +382,26 @@ const ALL_POSTS = [
       {
         "type": "list",
         "items": [
-          "**Local health talks and events.** Run a free menopause, sports injury or health check evening and list it on community event pages and local Facebook groups.",
-          "**Referral partners.** Gyms, physios, pharmacies and care homes often link to clinics they work with. Ask for a mention on their partners page.",
-          "**Local news and expert comment.** Offer your doctors as local experts on seasonal topics such as flu season or hay fever.",
-          "**Sponsorships.** Sponsor a local sports club or charity run, which usually earns a link and a mention.",
-          "**Local social media.** Post in local Facebook groups and pages when you add services or open new appointment times, within advertising rules."
+          {
+            "lead": "Local health talks and events.",
+            "text": "Run a free menopause, sports injury or health check evening and list it on community event pages and local Facebook groups."
+          },
+          {
+            "lead": "Referral partners.",
+            "text": "Gyms, physios, pharmacies and care homes often link to clinics they work with. Ask for a mention on their partners page."
+          },
+          {
+            "lead": "Local news and expert comment.",
+            "text": "Offer your doctors as local experts on seasonal topics such as flu season or hay fever."
+          },
+          {
+            "lead": "Sponsorships.",
+            "text": "Sponsor a local sports club or charity run, which usually earns a link and a mention."
+          },
+          {
+            "lead": "Local social media.",
+            "text": "Post in local Facebook groups and pages when you add services or open new appointment times, within advertising rules."
+          }
         ]
       },
       {
@@ -404,11 +419,26 @@ const ALL_POSTS = [
       {
         "type": "list",
         "items": [
-          "**Business Profile performance.** Record calls, direction requests, website clicks and the searches that found each profile every month.",
-          "**Tagged profile links.** Add UTM tags to the website link on each profile so GA4 shows bookings from each location separately.",
-          "**Search Console.** Filter queries by town names and \"near me\" to see impressions and clicks for each location page.",
-          "**Geo-grid rank checks.** Use a local rank tracker that checks the map pack at points around each clinic. Our [rank tracker comparison](/insights/best-seo-rank-tracker) lists options.",
-          "**AI answers.** Ask ChatGPT and Google the same three local questions for each clinic every month and note whether you are named. Our guide on [tracking AI traffic](/insights/track-ai-traffic) shows how to see AI visits in GA4."
+          {
+            "lead": "Business Profile performance.",
+            "text": "Record calls, direction requests, website clicks and the searches that found each profile every month."
+          },
+          {
+            "lead": "Tagged profile links.",
+            "text": "Add UTM tags to the website link on each profile so GA4 shows bookings from each location separately."
+          },
+          {
+            "lead": "Search Console.",
+            "text": "Filter queries by town names and \"near me\" to see impressions and clicks for each location page."
+          },
+          {
+            "lead": "Geo-grid rank checks.",
+            "text": "Use a local rank tracker that checks the map pack at points around each clinic. Our [rank tracker comparison](/insights/best-seo-rank-tracker) lists options."
+          },
+          {
+            "lead": "AI answers.",
+            "text": "Ask ChatGPT and Google the same three local questions for each clinic every month and note whether you are named. Our guide on [tracking AI traffic](/insights/track-ai-traffic) shows how to see AI visits in GA4."
+          }
         ]
       },
       {
