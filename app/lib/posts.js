@@ -27,6 +27,407 @@ export const AUTHORS = {
    To preview drafts locally, run the dev server with INSIGHTS_PREVIEW_DRAFTS=1. */
 const ALL_POSTS = [
   {
+    "slug": "digital-marketing-for-dentists",
+    "seoTitle": "Digital Marketing for Dentists 2027: Get More Patients",
+    "title": "Digital Marketing for Dentists in 2027: How Dental Practices Get More Patients",
+    "description": "Digital marketing for dentists in 2027: how dental practices win patients from Google maps, AI answers and treatment pages, within the GDC advertising rules.",
+    "date": "2026-11-30",
+    "author": "team",
+    "topics": [
+      "B2C",
+      "Everything Marketing"
+    ],
+    "industries": [],
+    "image": "/insights/digital-marketing-for-dentists-banner.jpg",
+    "intro": "Someone with a chipped tooth on a Saturday morning, a parent looking for a family dentist after a move, an adult who has wanted straighter teeth for years: they all start on their phone. They search, scan the map, read a few reviews and, more and more often, ask ChatGPT which practice to book. Digital marketing for dentists in 2027 is about being the practice that shows up, looks trustworthy and is easy to book at each of those moments. This guide shows you how, step by step, within the rules the General Dental Council (GDC) sets for dental advertising.",
+    "tldr": [
+      "Digital marketing for dentists means winning patients online: the Google map pack, your website's treatment pages, reviews, AI answers and, where it pays, ads.",
+      "Only 40% of adults in England were seen by an NHS dentist in the 24 months to March 2026 (NHS Business Services Authority), so many people are actively searching for a practice.",
+      "In our Bristol check, Google's map pack, Google's AI Overview and ChatGPT each named a different set of practices. Only one practice appeared in both AI answers.",
+      "ChatGPT explained its picks with Google ratings, review counts, published Invisalign prices and provider status, so put those facts on your website.",
+      "The GDC requires your website to show each dentist's qualification and GDC number, your complaints procedure and whether you are NHS, mixed or private."
+    ],
+    "body": [
+      {
+        "type": "h2",
+        "text": "What is digital marketing for dentists?"
+      },
+      {
+        "type": "callout",
+        "variant": "definition",
+        "title": "Definition",
+        "text": "Digital marketing for dentists is everything a dental practice does online to attract and keep patients: its Google Business Profile, website and treatment pages, reviews, search engine optimisation (SEO), visibility in AI answers, email recalls, social media and paid ads."
+      },
+      {
+        "type": "p",
+        "text": "In plain English, it is how your practice gets chosen by someone who has never walked through your door. A family practice wants new NHS or plan patients nearby. A cosmetic or implant clinic wants people researching Invisalign, veneers or implants, which are high-value treatments with a long decision time. An emergency dentist needs to appear the moment someone searches with toothache."
+      },
+      {
+        "type": "p",
+        "text": "Google's own AI Overview for \"digital marketing for dentists\" sums it up the same way: attract local patients, build trust and turn searches into booked appointments for routine care, emergencies and high-value treatments. It then lists local SEO and Google Business Profile as the first channel."
+      },
+      {
+        "type": "image",
+        "src": "/insights/dentists-google-ai-overview.jpg",
+        "alt": "Google AI Overview for the search digital marketing for dentists, saying it focuses on attracting local patients, building trust and converting searches into booked appointments, with local SEO and Google Business Profile listed first",
+        "caption": "Google AI Overview for \"digital marketing for dentists\", Google UK, 30 November 2026."
+      },
+      {
+        "type": "p",
+        "text": "This guide is for dental practices only. If you run a GP, specialist or private medical clinic, our guide to [digital marketing for doctors](/insights/digital-marketing-for-doctors) covers the medical rules and channels, and our guide to [healthcare advertising](/insights/healthcare-advertising) covers paid campaigns across health services."
+      },
+      {
+        "type": "h2",
+        "text": "How do patients choose a dentist in 2027?"
+      },
+      {
+        "type": "p",
+        "text": "**Patients choose a dentist by searching nearby, comparing a short list on reviews, price and availability, and checking whether the practice takes NHS patients or offers the treatment they want.** For cosmetic treatments the research lasts longer, and AI assistants now often do the first round of comparison."
+      },
+      {
+        "type": "p",
+        "text": "Demand for a new practice is high. The [NHS Business Services Authority](https://nhsbsa-opendata.s3.eu-west-2.amazonaws.com/dental/dental_narrative_2025_26_v001.html) reports that 18.8 million adults in England were seen by an NHS dentist in the 24 months to 31 March 2026. That is 40% of the adult population, which leaves most adults either paying privately, on a plan or without a regular dentist."
+      },
+      {
+        "type": "donut",
+        "title": "Adults in England seen by an NHS dentist in the 24 months to March 2026",
+        "center": {
+          "value": "40%",
+          "label": "seen by an NHS dentist"
+        },
+        "parts": [
+          {
+            "label": "seen by an NHS dentist",
+            "value": 40,
+            "color": "#E62E6B",
+            "display": "40%"
+          },
+          {
+            "label": "not seen by an NHS dentist",
+            "value": 60,
+            "color": "#E6E8EC",
+            "display": "60%"
+          }
+        ],
+        "source": {
+          "label": "NHS Business Services Authority",
+          "href": "https://nhsbsa-opendata.s3.eu-west-2.amazonaws.com/dental/dental_narrative_2025_26_v001.html",
+          "note": "NHS Dental Statistics for England 2025/26, published 27 August 2026"
+        }
+      },
+      {
+        "type": "p",
+        "text": "The chart shows why so many people search for a dentist rather than return to one. For a private or mixed practice, that 60% includes the people you want to reach: adults who need a new practice, want a plan, or are ready to pay for a specific treatment."
+      },
+      {
+        "type": "p",
+        "text": "Treatment searches follow their own patterns. Google Trends for the UK over the past five years shows \"teeth whitening\" with the highest average search interest of three common cosmetic treatments, followed by \"invisalign\" and then \"dental implants\". Each of those deserves its own page on your website, because each draws a different patient with different questions."
+      },
+      {
+        "type": "image",
+        "src": "/insights/dentists-google-trends.jpg",
+        "alt": "Google Trends chart for the United Kingdom over the past five years comparing search interest for invisalign, dental implants and teeth whitening, with teeth whitening highest on average",
+        "caption": "Google Trends, United Kingdom, past five years, viewed 30 November 2026."
+      },
+      {
+        "type": "h2",
+        "text": "How do you get a dental practice into the Google map pack?"
+      },
+      {
+        "type": "p",
+        "text": "**A dental practice gets into the Google map pack by having a complete Google Business Profile with the right category, a steady flow of good reviews, and the same name, address and phone number everywhere online.** Distance from the searcher matters too, which you cannot change, so the other signals carry the weight."
+      },
+      {
+        "type": "p",
+        "text": "We searched \"dentist bristol\" on Google UK on 30 November 2026. The three practices in the map pack all had ratings of 4.7 or higher and between 386 and 798 Google reviews. Each listing also showed a short quote from a review, which Google picks from what patients write."
+      },
+      {
+        "type": "image",
+        "src": "/insights/dentists-google-map-pack.jpg",
+        "alt": "Google map pack for dentist bristol showing The Bristol Dental Practice rated 4.9 from 692 reviews, Night and Day Emergency Dentist Bristol rated 4.7 from 386 reviews and Bristol Dental Anaesthetic Clinic rated 4.9 from 798 reviews",
+        "caption": "Google local results for \"dentist bristol\", Google UK, 30 November 2026."
+      },
+      {
+        "type": "steps",
+        "title": "Set up your Google Business Profile for a dental practice",
+        "items": [
+          {
+            "title": "Choose the exact primary category",
+            "path": "Google Business Profile > Edit profile > Business category",
+            "text": "Use \"Dentist\" or \"Dental clinic\" as the primary category, then add secondary categories that match real services, such as \"Cosmetic dentist\", \"Emergency dental service\" or \"Orthodontist\" where a specialist works with you."
+          },
+          {
+            "title": "List every treatment as a service",
+            "path": "Edit profile > Services",
+            "text": "Add Invisalign, implants, whitening, hygiene, emergency appointments and NHS or plan options, each with a short description and a price where you can show one."
+          },
+          {
+            "title": "Keep hours and booking links accurate",
+            "path": "Edit profile > Hours and Booking",
+            "text": "Add special hours for bank holidays and a direct link to online booking. Emergency practices should make same-day availability clear."
+          },
+          {
+            "title": "Add real photos",
+            "path": "Edit profile > Photos",
+            "text": "Show the entrance, reception, surgeries and team. Patients who are nervous about the dentist look for a calm, clean space."
+          },
+          {
+            "title": "Ask every patient for a review",
+            "text": "Send a short link by text after each appointment. Reviews that mention the treatment and area (\"my Invisalign in Clifton\") help both the map pack and AI answers. Reply to every review, without confirming any clinical details."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Our [local SEO checklist](/insights/local-seo-checklist) covers citations, local links and the rest of the map work in more detail."
+      },
+      {
+        "type": "h2",
+        "text": "How do dental practices get recommended by ChatGPT and AI Overviews?"
+      },
+      {
+        "type": "p",
+        "text": "**Dental practices get recommended by AI assistants when trusted sources describe them clearly: strong reviews, detailed treatment pages with prices and credentials, and mentions on directories and local sites.** Google AI Overviews and ChatGPT read the same web, but they do not choose the same practices."
+      },
+      {
+        "type": "p",
+        "text": "To test this, we searched \"invisalign dentist bristol\" on Google UK and asked ChatGPT with web search \"Which 3 dental practices in Bristol should I book with for Invisalign?\" on 30 November 2026."
+      },
+      {
+        "type": "image",
+        "src": "/insights/dentists-ai-overview-bristol.jpg",
+        "alt": "Google AI Overview for invisalign dentist bristol naming practices including mydentist Bristol Orthodontics in Kingswood, Smmmile Bristol and The Bristol Dental Practice, with The Bristol Dental Practice shown as a top provider rated 4.9 from 692 reviews",
+        "caption": "Google AI Overview for \"invisalign dentist bristol\", Google UK, 30 November 2026."
+      },
+      {
+        "type": "p",
+        "text": "Google's AI Overview named several practices, including Smmmile Bristol, and highlighted The Bristol Dental Practice as a top provider, which also led the map pack for \"dentist bristol\". ChatGPT gave a different shortlist."
+      },
+      {
+        "type": "image",
+        "src": "/insights/dentists-chatgpt-invisalign.jpg",
+        "alt": "ChatGPT answer recommending Smmmile Bristol rated 4.7 from 266 Google reviews with Invisalign from about 995 pounds, and Queen Square Dental Clinic rated 4.7 from 339 reviews with Invisalign Elite Platinum provider status",
+        "caption": "ChatGPT answer with web search for \"Which 3 dental practices in Bristol should I book with for Invisalign?\", 30 November 2026."
+      },
+      {
+        "type": "callout",
+        "variant": "note",
+        "title": "Our Bristol check",
+        "text": "ChatGPT recommended Smmmile Bristol, Queen Square Dental Clinic and Bristol Dental Specialists. Only Smmmile Bristol also appeared in Google's AI Overview, and none of ChatGPT's three picks were in the top three of Google's map pack. ChatGPT explained each choice with the practice's Google rating and review count, its published Invisalign price and its Invisalign provider status."
+      },
+      {
+        "type": "p",
+        "text": "For your practice, that means the facts an AI assistant can quote are what get you onto its shortlist. A page that says \"Invisalign from £X\", names the dentist and their experience, and shows real reviews gives ChatGPT something to work with. A page that only says \"we offer clear aligners\" does not."
+      },
+      {
+        "type": "checklist",
+        "title": "Make your practice easy for AI assistants to recommend",
+        "items": [
+          "**Publish prices or price ranges** for your main private treatments, with what is included.",
+          "**Name the clinician on each treatment page**, with their qualifications, GDC number and experience with that treatment.",
+          "**State provider status where you hold it**, such as an Invisalign provider tier, in plain text rather than only in a logo.",
+          "**Keep your details identical** on your website, Google, Bing Places, NHS listings and dental directories.",
+          "**Earn mentions on local sites**, such as community news, school and sports club sponsorships and local business awards."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Our guides on [how to rank in ChatGPT](/insights/how-to-rank-in-chatgpt) and [how to rank in Google AI Overviews](/insights/how-to-rank-in-ai-overviews) explain how each system chooses its sources."
+      },
+      {
+        "type": "h2",
+        "text": "What pages should a dental practice website have?"
+      },
+      {
+        "type": "p",
+        "text": "**A dental practice website needs one page for each main treatment, a clear fees page, an emergency page and a page for each dentist, plus the details the GDC requires.** Each treatment page should answer the questions patients ask before they book."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Page",
+          "What patients want to know",
+          "What to include"
+        ],
+        "rows": [
+          [
+            "Invisalign or clear aligners",
+            "Price, how long it takes, whether they are suitable",
+            "Price from, typical treatment time, free consultation details, the clinician and before and after cases with consent"
+          ],
+          [
+            "Dental implants",
+            "Cost, pain, recovery, finance",
+            "Price range, steps of treatment, finance options, the implant dentist's training"
+          ],
+          [
+            "Teeth whitening",
+            "Safety, cost, how long it lasts",
+            "Who can provide it legally, home and in-practice options, price"
+          ],
+          [
+            "Emergency dentist",
+            "Can I be seen today?",
+            "Same-day slots, phone number at the top, out-of-hours advice"
+          ],
+          [
+            "NHS and private fees",
+            "Do you take NHS patients? What will it cost?",
+            "Whether you are NHS, mixed or private, current NHS bands, private price list, plans"
+          ],
+          [
+            "Meet the team",
+            "Who will treat me?",
+            "Each dentist's qualification, where it was gained, GDC number and special interests"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Write each page for a nervous patient, not for another dentist. Explain terms in plain English, answer the cost question early and make the booking button easy to find on a phone."
+      },
+      {
+        "type": "h2",
+        "text": "What are the GDC rules for dental marketing?"
+      },
+      {
+        "type": "p",
+        "text": "**The GDC requires all dental advertising to be accurate, backed by facts and not misleading, and it sets specific information that every practice website must show.** Breaking the rules is unprofessional, can lead to a fitness to practise investigation and can be a criminal offence, according to the GDC's guidance on advertising."
+      },
+      {
+        "type": "checklist",
+        "title": "GDC advertising checks for your website and ads",
+        "items": [
+          "**Show each dentist's professional qualification**, the country it comes from and their GDC registration number.",
+          "**Show the practice name, address, email and phone number.**",
+          "**Link to the GDC** or show its contact details.",
+          "**Explain your complaints procedure** and who patients can contact if they are not satisfied: the NHS body for NHS care and the Dental Complaints Service for private care.",
+          "**Say whether the practice is NHS, mixed or wholly private** in your ads and practice publicity.",
+          "**Show the date the website was last updated**, and keep team and service details current.",
+          "**Use \"Specialist\" only for dentists on a GDC specialist list**, and do not compare your team's skills with other dentists."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Advertising claims also fall under the CAP Code, enforced by the Advertising Standards Authority (ASA). Avoid promising results (\"perfect smile guaranteed\"), pressure tactics such as countdown offers, and naming prescription-only medicines in consumer ads."
+      },
+      {
+        "type": "h2",
+        "text": "Should dentists use Google Ads and social media?"
+      },
+      {
+        "type": "p",
+        "text": "**Dentists should use Google Ads for high-value treatments and emergency appointments once their profile, website and reviews are in good shape, and use social media to show the team, the practice and real results.** Ads bring patients only while you pay; search and AI visibility keep working."
+      },
+      {
+        "type": "compare",
+        "title": "Where paid ads and social help a dental practice",
+        "columns": [
+          {
+            "title": "Worth paying for",
+            "tone": "good",
+            "items": [
+              "Google Ads for Invisalign, implants and emergency appointments in your area",
+              "A new practice or new associate with spare chair time",
+              "Instagram and Facebook posts showing the team and patient stories, with written consent",
+              "Local Facebook groups and community pages where people ask for recommendations",
+              "Email and text recalls to existing patients for check-ups and hygiene"
+            ]
+          },
+          {
+            "title": "Usually wasted budget",
+            "tone": "bad",
+            "items": [
+              "Sending ad clicks to the home page instead of the treatment page",
+              "Broad targeting far beyond the distance patients will travel",
+              "Ads for treatments without a clear price or consultation offer",
+              "Boosting posts with no booking link",
+              "Running ads with no call or booking tracking in place"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "As an illustrative example of budget logic: if an Invisalign case is worth £3,000 to your practice and one in five consultations goes ahead, each consultation is worth up to £600. If Google Ads bring consultations for well under that, the channel pays. Track cost per started case, not cost per click."
+      },
+      {
+        "type": "h2",
+        "text": "How do you measure digital marketing for a dental practice?"
+      },
+      {
+        "type": "p",
+        "text": "**Measure digital marketing for a dental practice by new patients booked and treatments started for each channel, alongside calls and booking clicks from Google Business Profile.** Rankings and clicks matter only when they turn into appointments."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Metric",
+          "What it tells you",
+          "Where to find it"
+        ],
+        "rows": [
+          [
+            "New patients by source",
+            "Which channels bring patients",
+            "Practice management software source field, Google Analytics 4"
+          ],
+          [
+            "Calls, booking clicks and direction requests",
+            "How your map listing performs",
+            "Google Business Profile > Performance"
+          ],
+          [
+            "Clicks to treatment pages",
+            "Which treatments patients research",
+            "Google Search Console > Performance > Pages"
+          ],
+          [
+            "Consultations and cases started",
+            "Whether cosmetic marketing pays",
+            "Practice software and treatment plans"
+          ],
+          [
+            "AI mentions",
+            "Whether ChatGPT and AI Overviews name you",
+            "The same prompts checked each month"
+          ],
+          [
+            "Review count and rating",
+            "Trust signals for maps and AI",
+            "Google and Bing profiles"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "To see visits from ChatGPT and other AI tools in your analytics, follow our guide on [how to track AI traffic for free](/insights/track-ai-traffic). Check the numbers monthly and move effort towards the treatments and channels that bring booked patients."
+      }
+    ],
+    "faq": [
+      {
+        "q": "What is digital marketing for dentists?",
+        "a": "Digital marketing for dentists is how a dental practice attracts and keeps patients online, through its Google Business Profile, website treatment pages, reviews, SEO, AI answers, email recalls, social media and paid ads."
+      },
+      {
+        "q": "How do dentists get more patients online?",
+        "a": "Complete your Google Business Profile, ask every patient for a review, build one clear page per treatment with prices and the clinician's details, and keep your practice details identical across the web. Add Google Ads for high-value treatments once those basics are in place."
+      },
+      {
+        "q": "Can dentists advertise on social media in the UK?",
+        "a": "Yes. Dental practices can advertise on social media, but the GDC guidance and the CAP Code apply: claims must be accurate and backed by facts, results cannot be guaranteed, and patient photos need written consent."
+      },
+      {
+        "q": "What must a dental practice website show in the UK?",
+        "a": "The GDC requires the practice name, address and contact details, each dentist's qualification and GDC number, a link to the GDC, the complaints procedure, whether the practice is NHS, mixed or private, and the date the site was last updated."
+      },
+      {
+        "q": "How long does dental SEO take to work?",
+        "a": "Map pack improvements from a better profile and more reviews can show within a few weeks. Treatment pages usually take three to six months to rank well, depending on local competition."
+      }
+    ]
+  },
+  {
     "slug": "healthcare-advertising",
     "seoTitle": "Healthcare Advertising 2027: Get Patients from Search",
     "title": "Healthcare Advertising in 2027: How Clinics and Health Brands Get Patients from Search and AI",
