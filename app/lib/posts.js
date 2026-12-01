@@ -27,6 +27,503 @@ export const AUTHORS = {
    To preview drafts locally, run the dev server with INSIGHTS_PREVIEW_DRAFTS=1. */
 const ALL_POSTS = [
   {
+    "slug": "ahrefs-site-explorer",
+    "seoTitle": "Ahrefs Site Explorer 2027: Analyse Any Competitor",
+    "title": "Ahrefs Site Explorer Explained in 2027: How to Analyse Any Competitor Website",
+    "description": "Ahrefs Site Explorer explained for 2027: the reports that matter, the order to use them in and how to turn a competitor's keywords, pages and links into a plan.",
+    "date": "2026-12-01",
+    "author": "team",
+    "topics": [
+      "SEO - Begins"
+    ],
+    "industries": [],
+    "image": "/insights/ahrefs-site-explorer-banner.jpg",
+    "intro": "Your competitor seems to appear for every search you care about, and you are not sure why. Ahrefs Site Explorer answers that question. Type in any domain and it shows the keywords the site ranks for, the pages that bring in its traffic, the websites that link to it and, more recently, how often it is mentioned in AI answers. This guide explains what Site Explorer is, which reports matter for competitor analysis, the order we use them in, and how to turn what you find into a plan for your own website.",
+    "tldr": [
+      "Ahrefs Site Explorer is a research tool that shows any website's organic keywords, top pages, backlinks, paid ads and AI visibility.",
+      "For competitor analysis, five reports do most of the work: Overview, Organic keywords, Top pages, Backlinks (with Referring domains) and Organic competitors.",
+      "Use the reports in order: understand the site, find what earns its traffic, then find the gaps between that site and yours.",
+      "Site Explorer is part of the paid Ahrefs plans, which start at $129 a month for Lite. The free Ahrefs plan covers your own verified site only.",
+      "The traffic numbers are estimates. Compare competitors with each other and look for patterns, rather than treating any single figure as exact."
+    ],
+    "body": [
+      {
+        "type": "h2",
+        "text": "What is Ahrefs Site Explorer?"
+      },
+      {
+        "type": "callout",
+        "variant": "definition",
+        "title": "Definition",
+        "text": "Ahrefs Site Explorer is a competitive research tool. You enter any domain, subfolder or URL and it shows that site's estimated organic traffic, the keywords it ranks for, its best pages, its backlinks and referring domains, its paid search ads and its visibility in AI answers."
+      },
+      {
+        "type": "p",
+        "text": "In plain English, Site Explorer lets you look at a competitor's search performance from the outside. You do not need access to their Google Analytics or Search Console. Ahrefs builds the picture from its own crawl of the web and its keyword database, so you can study any website, including your own."
+      },
+      {
+        "type": "image",
+        "src": "/insights/site-explorer-google-ai-overview.jpg",
+        "alt": "Google AI Overview describing Ahrefs Site Explorer as a tool for analysing any website's search performance, backlink profile, traffic sources and AI visibility, with key capabilities for organic and AI search and backlink analysis",
+        "caption": "Google AI Overview for \"ahrefs site explorer\", Google UK, 1 December 2026."
+      },
+      {
+        "type": "p",
+        "text": "Google's own summary picks out the four things most people use Site Explorer for: search performance, backlinks, traffic sources and AI visibility. The size of the data behind it is what makes it useful for competitor work."
+      },
+      {
+        "type": "stats",
+        "title": "The data behind Ahrefs Site Explorer",
+        "items": [
+          {
+            "value": "23.3B",
+            "label": "pages in the Ahrefs index"
+          },
+          {
+            "value": "35T",
+            "label": "live backlinks tracked"
+          },
+          {
+            "value": "189",
+            "label": "locations with search data"
+          }
+        ],
+        "source": {
+          "label": "Ahrefs",
+          "note": "Site Explorer product page, checked 1 December 2026"
+        }
+      },
+      {
+        "type": "p",
+        "text": "The cards show the scale Ahrefs states for its index: 23.3 billion pages, 35 trillion live backlinks and search data for 189 locations. For you, that means even small local competitors usually have data, although the smaller the site, the rougher the estimates."
+      },
+      {
+        "type": "h2",
+        "text": "What can you learn about a competitor with Site Explorer?"
+      },
+      {
+        "type": "p",
+        "text": "**Site Explorer shows you where a competitor's search traffic comes from, which content earns it and which websites vouch for it with links.** Each answer points to a different action on your own site."
+      },
+      {
+        "type": "cards",
+        "title": "What each part of Site Explorer tells you",
+        "items": [
+          {
+            "title": "Overview",
+            "meta": "The big picture",
+            "text": "Domain Rating, estimated organic traffic, number of keywords, referring domains and the traffic trend over time."
+          },
+          {
+            "title": "Organic keywords",
+            "meta": "Keyword strategy",
+            "text": "Every keyword the site ranks for, its position, search volume and the page that ranks."
+          },
+          {
+            "title": "Top pages",
+            "meta": "Content that works",
+            "text": "The pages that bring in the most estimated organic traffic, and the main keyword for each."
+          },
+          {
+            "title": "Backlinks and Referring domains",
+            "meta": "Authority",
+            "text": "Which websites link to the competitor, which pages they link to and the anchor text they use."
+          },
+          {
+            "title": "Organic competitors",
+            "meta": "Who you really compete with",
+            "text": "Sites that rank in the top 10 for the same keywords as the site you entered."
+          },
+          {
+            "title": "Paid keywords and ads",
+            "meta": "Paid search",
+            "text": "The keywords a competitor bids on in Google Ads and the ad copy it uses."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Newer reports add the AI side: Ahrefs now shows whether a site is cited in AI answers and how its traffic splits across channels such as AI search. Some of these sit in paid add-ons, so check what your plan includes before you build a process around them."
+      },
+      {
+        "type": "h2",
+        "text": "How do you use Ahrefs Site Explorer for competitor analysis?"
+      },
+      {
+        "type": "p",
+        "text": "**Enter the competitor's domain, choose the right search mode, then work through the reports in a set order: Overview, Organic keywords, Top pages, Site structure, Backlinks and finally the gaps against your own site.** Google's AI Overview gives the same starting steps."
+      },
+      {
+        "type": "image",
+        "src": "/insights/site-explorer-ai-overview-steps.jpg",
+        "alt": "Google AI Overview explaining how to analyse competitors in Ahrefs Site Explorer: enter a competitor's domain, choose a search mode such as Domain or Subdomains, check the Overview report, then use Organic competitors and Top pages",
+        "caption": "Google AI Overview for \"how to use ahrefs site explorer for competitor analysis\", Google UK, 1 December 2026."
+      },
+      {
+        "type": "p",
+        "text": "Here is the process we follow, step by step, with where to click."
+      },
+      {
+        "type": "h3",
+        "text": "1. How do you set up a competitor in Site Explorer?"
+      },
+      {
+        "type": "p",
+        "text": "Start with the right scope. The search mode decides how much of the site Ahrefs looks at, and the wrong one can hide half the data."
+      },
+      {
+        "type": "steps",
+        "title": "Setting up the target",
+        "items": [
+          {
+            "title": "Enter the domain",
+            "path": "Site Explorer > search bar > competitor.com",
+            "text": "Paste the competitor's domain without https or www."
+          },
+          {
+            "title": "Choose the search mode",
+            "path": "Search bar > mode dropdown",
+            "text": "Use Subdomains for the whole business (including blog. or shop. subdomains), Domain for the main site only, Path for one section such as /blog/, and Exact URL for one page."
+          },
+          {
+            "title": "Set the country",
+            "path": "Any report > country filter",
+            "text": "Pick the market you compete in. A UK accountancy firm should look at UK rankings, not worldwide totals."
+          }
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "2. What should you check in the Overview report?"
+      },
+      {
+        "type": "p",
+        "text": "The Overview tells you how strong the competitor is and whether it is growing. Note four numbers for every competitor so you can compare them side by side."
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "lead": "Domain Rating (DR).",
+            "text": "Ahrefs' score from 0 to 100 for the strength of a site's backlink profile compared with other sites in its database. It is relative, so compare it with your own DR rather than reading it as good or bad on its own."
+          },
+          {
+            "lead": "Organic traffic.",
+            "text": "Ahrefs' estimate of monthly visits from Google. Use it to rank competitors against each other, not as their real visitor count."
+          },
+          {
+            "lead": "Organic keywords.",
+            "text": "How many keywords the site ranks for. A big jump usually means new content or a new section."
+          },
+          {
+            "lead": "Referring domains.",
+            "text": "How many separate websites link to the site. This often explains a gap in rankings better than DR alone."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Then look at the traffic chart over the last two years. A sudden rise or fall that lines up with a Google core update tells you something about how Google sees that site."
+      },
+      {
+        "type": "h3",
+        "text": "3. How do you find which keywords a competitor ranks for?"
+      },
+      {
+        "type": "p",
+        "text": "Open Organic keywords and filter it so you only see what matters to you."
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "lead": "Filter by position 1 to 10.",
+            "text": "These are the keywords actually bringing the competitor traffic."
+          },
+          {
+            "lead": "Filter by intent or include words.",
+            "text": "For example, include \"near me\", \"cost\" or \"best\" to see the commercial terms, or \"how\" and \"what\" for questions."
+          },
+          {
+            "lead": "Use the change view.",
+            "text": "Compare with three or six months ago to see which keywords the competitor has recently won or lost."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "If you need a full method for building your own keyword list from scratch, our guide to [B2B keyword research](/insights/b2b-keyword-research) covers that. Here the aim is narrower: understand which keywords pay off for this one competitor."
+      },
+      {
+        "type": "h3",
+        "text": "4. How do you find a competitor's best pages?"
+      },
+      {
+        "type": "p",
+        "text": "Top pages shows which URLs earn the most estimated traffic and the keyword each one ranks for best. This is usually the most useful report in Site Explorer, because it shows the content that works rather than a list of keywords."
+      },
+      {
+        "type": "p",
+        "text": "Look for patterns. Is most of the traffic coming from location pages, comparison pages, a price guide or a free tool? Then open Site structure to see the same picture by folder, for example how much traffic /services/ earns compared with /blog/. An online kitchen retailer might find a competitor earns more from its buying guides than its product pages. A SaaS company might find a rival's integration pages bring in a quarter of its traffic. These examples are illustrative, but this is the kind of finding that changes a content plan."
+      },
+      {
+        "type": "h3",
+        "text": "5. How do you analyse a competitor's backlinks?"
+      },
+      {
+        "type": "p",
+        "text": "Go to Referring domains first, then Backlinks. Referring domains lists each linking website once, which is easier to read than every individual link."
+      },
+      {
+        "type": "steps",
+        "title": "Reading a competitor's link profile",
+        "items": [
+          {
+            "title": "Sort by Domain Rating",
+            "path": "Backlink profile > Referring domains",
+            "text": "Start with the strongest sites linking to the competitor and note what type of site each is: press, directory, trade body, supplier or blog."
+          },
+          {
+            "title": "See which pages earn links",
+            "path": "Pages > Best by links",
+            "text": "Find the competitor pages that attract the most links. Data studies, free tools and guides usually top this list."
+          },
+          {
+            "title": "Check new and lost links",
+            "path": "Backlink profile > Referring domains > New / Lost",
+            "text": "See where the competitor is earning links right now, such as a recent PR campaign or award."
+          },
+          {
+            "title": "Read the anchor text",
+            "path": "Backlink profile > Anchors",
+            "text": "Brand-name anchors are normal. Lots of exact-match keyword anchors can mean paid or low-quality links you should not copy."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Our guide to [B2B link building](/insights/b2b-link-building) explains how to win links like the ones you find here once you know where to look."
+      },
+      {
+        "type": "h3",
+        "text": "6. How do you find the gaps between you and a competitor?"
+      },
+      {
+        "type": "p",
+        "text": "Enter your own domain and open Organic competitors to see who you actually compete with in search. They are often different from the businesses you compete with for sales. Then use the gap tools: Content gap shows keywords your competitors rank for that you do not, and Link intersect shows websites that link to several competitors but not to you. Those two lists are the most direct to-do list Site Explorer can give you."
+      },
+      {
+        "type": "h2",
+        "text": "Which Site Explorer reports matter most?"
+      },
+      {
+        "type": "p",
+        "text": "**If you only have half an hour, use Overview, Top pages, Organic keywords, Referring domains and Organic competitors.** We asked ChatGPT, with web search on, the same question to see how it ranks them."
+      },
+      {
+        "type": "image",
+        "src": "/insights/site-explorer-chatgpt-reports.jpg",
+        "alt": "ChatGPT answer listing the five most useful Ahrefs Site Explorer reports for competitor analysis: Organic Keywords, Top Pages, Backlinks, Site Structure and Organic Competitors or Content Gap, with a recommended order starting from Overview",
+        "caption": "ChatGPT answer with web search, 1 December 2026."
+      },
+      {
+        "type": "p",
+        "text": "ChatGPT's list matches ours closely, and so does its advice to read the numbers together. Traffic, keywords, referring domains and top pages only make sense side by side. A competitor with fewer links but far more traffic is probably winning on content. A competitor with more links and similar content is probably winning on authority."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Question you are asking",
+          "Report to open",
+          "What to do with the answer"
+        ],
+        "rows": [
+          [
+            "How strong is this competitor?",
+            "Overview",
+            "Compare DR, traffic and referring domains with your own site"
+          ],
+          [
+            "What content earns their traffic?",
+            "Top pages and Site structure",
+            "Plan pages that answer the same need better"
+          ],
+          [
+            "Which keywords do they win?",
+            "Organic keywords",
+            "Pick the keywords you can realistically compete for"
+          ],
+          [
+            "Who links to them?",
+            "Referring domains",
+            "Build a list of sites to approach"
+          ],
+          [
+            "What are we missing?",
+            "Content gap and Link intersect",
+            "Turn the gaps into your content and outreach plan"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "How accurate is Ahrefs Site Explorer data?"
+      },
+      {
+        "type": "p",
+        "text": "**Site Explorer data is a good estimate for comparing sites, but it will not match a competitor's real analytics.** Ahrefs estimates traffic from rankings, search volumes and expected click rates, so the figures depend on how well Ahrefs tracks each keyword."
+      },
+      {
+        "type": "compare",
+        "title": "Where Site Explorer is reliable and where to be careful",
+        "columns": [
+          {
+            "title": "Reliable for",
+            "tone": "good",
+            "items": [
+              "Comparing several competitors with each other",
+              "Spotting trends and sudden changes over time",
+              "Finding which pages and sections earn traffic",
+              "Listing the websites that link to a competitor"
+            ]
+          },
+          {
+            "title": "Be careful with",
+            "tone": "bad",
+            "items": [
+              "Treating a traffic figure as an exact visitor count",
+              "Very small or very local sites with little data",
+              "Keywords with low or seasonal search volume",
+              "Branded traffic, which estimates can understate or overstate"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Check your own site in Site Explorer and compare the estimate with your Google Search Console clicks. That tells you how far off Ahrefs is in your market, and you can mentally adjust the competitor figures in the same way."
+      },
+      {
+        "type": "h2",
+        "text": "How much does Ahrefs Site Explorer cost?"
+      },
+      {
+        "type": "p",
+        "text": "**Full Site Explorer access comes with the paid Ahrefs plans, which start at $129 a month for Lite.** The plans differ mainly in how much history you can see, how many projects you can run and how many users are included."
+      },
+      {
+        "type": "chart",
+        "title": "Ahrefs monthly plan prices (USD)",
+        "series": [
+          {
+            "name": "Price per month",
+            "color": "#E62E6B"
+          }
+        ],
+        "rows": [
+          {
+            "label": "Lite",
+            "values": [
+              129
+            ]
+          },
+          {
+            "label": "Standard",
+            "values": [
+              249
+            ]
+          },
+          {
+            "label": "Advanced",
+            "values": [
+              449
+            ]
+          }
+        ],
+        "source": {
+          "label": "Ahrefs",
+          "note": "Pricing page, checked 1 December 2026. Annual billing is cheaper. Enterprise is priced on request"
+        }
+      },
+      {
+        "type": "p",
+        "text": "The chart shows the three main plans. Lite includes 6 months of historical data, Standard 2 years and Advanced 5 years, according to the Ahrefs pricing page. For competitor analysis, history matters: two years lets you see how a rival responded to past Google updates. Ahrefs also lists a cheaper Starter plan and a free plan. The free plan gives you Ahrefs data on your own verified site, not on competitors. If budget is tight, our guide to [free Ahrefs alternatives](/insights/ahrefs-free-alternative) covers what you can do without a paid plan."
+      },
+      {
+        "type": "h2",
+        "text": "How do you turn Site Explorer findings into a plan?"
+      },
+      {
+        "type": "p",
+        "text": "**Pick three competitors, run the same checks on each, and turn the results into three lists: pages to create, pages to improve and websites to approach for links.** Without that last step, competitor research becomes an interesting afternoon and nothing more."
+      },
+      {
+        "type": "checklist",
+        "title": "A one-page competitor review",
+        "items": [
+          "**Three real search competitors,** taken from Organic competitors rather than guessed.",
+          "**Four numbers each:** DR, organic traffic, organic keywords and referring domains.",
+          "**Their five best pages** from Top pages, and whether you have a better page for each.",
+          "**Ten keywords to target,** chosen from Content gap and filtered to ones you can realistically win.",
+          "**Ten websites to approach,** taken from Link intersect.",
+          "**A date to repeat the review,** usually every quarter."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Then track the result. Add your target keywords to a rank tracker (our [rank tracker comparison](/insights/best-seo-rank-tracker) can help you choose), and report progress monthly with a simple [SEO report](/insights/seo-report-template)."
+      },
+      {
+        "type": "h2",
+        "text": "Can Site Explorer show a competitor's visibility in AI search?"
+      },
+      {
+        "type": "p",
+        "text": "**Partly. Ahrefs now tracks AI answers and citations across a large prompt database, so you can see whether a competitor is mentioned or cited in AI search, but some of this sits in paid add-ons such as Brand Radar.** Ahrefs states it holds more than 601 million prompts in its AI visibility data."
+      },
+      {
+        "type": "p",
+        "text": "Use it alongside your own checks. Ask ChatGPT, Gemini and Google's AI Overviews the questions your buyers ask and note which competitors appear and which pages they cite. Our guide on [how to rank in Google AI Overviews](/insights/how-to-rank-in-ai-overviews) explains what helps a page get cited."
+      },
+      {
+        "type": "image",
+        "src": "/insights/site-explorer-people-also-ask.jpg",
+        "alt": "Google People also ask box for Ahrefs competitor analysis with the questions how to analyse competitor analysis, how to use Ahrefs Keyword Explorer, how to analyze competitors' backlinks and how to do a competitor analysis for SEO",
+        "caption": "People Also Ask for \"how to use ahrefs site explorer for competitor analysis\", Google UK, 1 December 2026."
+      },
+      {
+        "type": "p",
+        "text": "The People Also Ask questions show what people want next: how to analyse backlinks and how to run a full SEO competitor analysis. The steps above cover both inside Site Explorer. Start with one competitor this week, fill in the one-page review, and you will have a clearer plan than most of your market."
+      }
+    ],
+    "faq": [
+      {
+        "q": "What is Ahrefs Site Explorer used for?",
+        "a": "Ahrefs Site Explorer is used to research any website's organic keywords, top pages, backlinks, paid ads and AI visibility. Most people use it to analyse competitors and find content and link opportunities."
+      },
+      {
+        "q": "Is Ahrefs Site Explorer free?",
+        "a": "Full Site Explorer access needs a paid Ahrefs plan, starting at $129 a month for Lite. The free Ahrefs plan only shows data for your own verified website."
+      },
+      {
+        "q": "What is the difference between Site Explorer and Keyword Explorer?",
+        "a": "Site Explorer starts from a website and shows what it ranks for and who links to it. Keyword Explorer starts from a keyword and shows its search volume, difficulty and the pages that rank for it."
+      },
+      {
+        "q": "Which search mode should I use in Site Explorer?",
+        "a": "Use Subdomains to see the whole business, Domain for the main site only, Path for one section such as a blog, and Exact URL for a single page."
+      },
+      {
+        "q": "How accurate is Ahrefs traffic data?",
+        "a": "It is an estimate based on rankings and search volumes. It is reliable for comparing sites and spotting trends, but it will not match a site's real analytics."
+      },
+      {
+        "q": "How often should I review competitors in Site Explorer?",
+        "a": "Every quarter is enough for most businesses, with a quick check after each Google core update."
+      }
+    ]
+  },
+  {
     "slug": "healthcare-content-marketing",
     "seoTitle": "Healthcare Content Marketing 2027: Rank in Google and AI",
     "title": "Healthcare Content Marketing in 2027: Content That Ranks in Google and AI Search",
