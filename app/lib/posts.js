@@ -27,6 +27,505 @@ export const AUTHORS = {
    To preview drafts locally, run the dev server with INSIGHTS_PREVIEW_DRAFTS=1. */
 const ALL_POSTS = [
   {
+    "slug": "aeo-for-self-storage",
+    "seoTitle": "AEO for Self Storage 2027: Get Recommended by AI",
+    "title": "AEO for Self Storage in 2027: How Facilities Get Recommended by ChatGPT and AI Overviews",
+    "description": "AEO for self storage explained: how ChatGPT and Google AI Overviews pick which storage facilities to recommend, and the steps that get your units named in 2027.",
+    "date": "2026-12-01",
+    "author": "team",
+    "topics": [
+      "AEO/GEO"
+    ],
+    "industries": [],
+    "image": "/insights/aeo-for-self-storage-banner.jpg",
+    "intro": "Someone clearing a flat in Leeds no longer scrolls through ten storage websites. They ask ChatGPT which facilities have 24 hour access, or they read the AI Overview at the top of Google, and they ring one of the names it gives them. AEO for self storage is the work that makes your facility one of those names. In this guide we show what renters ask AI tools, what we found when we tested eight real storage questions on Google, how AI Overviews and ChatGPT choose which facilities to recommend, and the steps that get your units into the answer.",
+    "tldr": [
+      "AEO (answer engine optimisation) for self storage means making your facility the one that ChatGPT, Google AI Overviews and other AI tools name when renters ask for storage.",
+      "In our test of eight common renter questions on Google UK, all eight showed an AI Overview, and one national operator's pages were cited first in six of them.",
+      "AI tools build their answers from facts they can find and trust: unit sizes, prices, access hours, security, reviews and mentions on other sites.",
+      "The work is practical: a clear answer block on every facility page, an FAQ for renter questions, SelfStorage schema, matching listings, local mentions and open access for AI crawlers.",
+      "Measure it with a monthly prompt test, AI referral traffic in Google Analytics 4 and question searches in Search Console."
+    ],
+    "body": [
+      {
+        "type": "h2",
+        "text": "What is AEO for self storage?"
+      },
+      {
+        "type": "callout",
+        "variant": "definition",
+        "title": "Definition",
+        "text": "AEO for self storage is answer engine optimisation for storage facilities: shaping your website, listings and reputation so that AI tools such as ChatGPT, Google AI Overviews, Gemini and Copilot recommend your facility when someone asks where to store their things."
+      },
+      {
+        "type": "p",
+        "text": "In plain English, normal SEO gets your page into the list of blue links. AEO gets your facility named inside the answer itself. A renter who asks \"which storage units near me have drive-up access?\" often gets a short list of facilities, with ratings and opening hours, before any website appears. If your facility is not in that list, the renter may never see you."
+      },
+      {
+        "type": "p",
+        "text": "The ideas behind AEO are the same for every business, and our guide to [answer engine optimisation](/insights/answer-engine-optimisation) covers them in full. This post focuses only on what decides AI answer visibility for storage facilities."
+      },
+      {
+        "type": "h2",
+        "text": "Why does AEO matter for self storage operators in 2027?"
+      },
+      {
+        "type": "p",
+        "text": "**AEO matters because renters are asking AI tools for local recommendations, and fewer of them click through to websites when an AI answer appears.** The [BrightLocal Local Consumer Review Survey 2026](https://www.brightlocal.com/research/local-consumer-review-survey/) found that 45% of consumers now use ChatGPT or other AI tools for local business recommendations, up from 6% a year earlier."
+      },
+      {
+        "type": "chart",
+        "title": "Consumers using AI tools for local business recommendations",
+        "series": [
+          {
+            "name": "Share of consumers",
+            "color": "#E62E6B"
+          }
+        ],
+        "rows": [
+          {
+            "label": "Previous year",
+            "values": [
+              6
+            ]
+          },
+          {
+            "label": "2026",
+            "values": [
+              45
+            ]
+          }
+        ],
+        "unit": "%",
+        "source": {
+          "label": "BrightLocal",
+          "href": "https://www.brightlocal.com/research/local-consumer-review-survey/",
+          "note": "Local Consumer Review Survey 2026"
+        }
+      },
+      {
+        "type": "p",
+        "text": "The chart shows how quickly the habit has grown: from 6% to 45% of consumers in a single year. Storage is a local, high-intent purchase, so it sits right in the middle of that shift."
+      },
+      {
+        "type": "p",
+        "text": "The click problem makes it sharper. [Pew Research Center](https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/) found that Google users clicked a normal search result in 8% of visits when an AI summary appeared, against 15% when it did not. For a storage operator, that means the facility named in the summary gets the call, and the facility ranked underneath gets fewer visits than it used to."
+      },
+      {
+        "type": "h2",
+        "text": "Which self storage questions trigger AI answers on Google?"
+      },
+      {
+        "type": "p",
+        "text": "**Almost every question a renter asks before booking now triggers an AI Overview.** On 1 December 2026 we searched eight common storage questions on Google UK and recorded whether an AI Overview appeared and which source it cited first. All eight showed one."
+      },
+      {
+        "type": "stats",
+        "title": "Our test: 8 renter questions on Google UK",
+        "items": [
+          {
+            "value": "8 of 8",
+            "label": "questions showed an AI Overview"
+          },
+          {
+            "value": "6 of 8",
+            "label": "cited the same national operator first"
+          },
+          {
+            "value": "2 of 8",
+            "label": "listed named local facilities with ratings"
+          }
+        ],
+        "source": {
+          "label": "MAAI",
+          "note": "Google UK searches, 1 December 2026. AI Overviews change between searches and users"
+        }
+      },
+      {
+        "type": "table",
+        "head": [
+          "Question searched",
+          "AI Overview?",
+          "First source cited"
+        ],
+        "rows": [
+          [
+            "how much does self storage cost per month uk",
+            "Yes",
+            "Safestore"
+          ],
+          [
+            "what size storage unit do i need",
+            "Yes",
+            "Safestore"
+          ],
+          [
+            "best self storage in manchester",
+            "Yes",
+            "Safestore, with named facilities"
+          ],
+          [
+            "is my stuff insured in self storage uk",
+            "Yes",
+            "Self Storage Association UK"
+          ],
+          [
+            "what can you not store in a storage unit uk",
+            "Yes",
+            "Safestore"
+          ],
+          [
+            "self storage vs container storage",
+            "Yes",
+            "Safestore"
+          ],
+          [
+            "how does self storage work",
+            "Yes",
+            "The Self Storage Centre"
+          ],
+          [
+            "self storage with 24 hour access leeds",
+            "Yes",
+            "Container Park Leeds, with named facilities"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "The pattern is clear. Google leans on whichever site answers each question most directly, and one large operator has written a clear page for almost every renter question. That is the opening for independent and regional operators: Google is choosing pages that answer the question, so a smaller facility with better answers can be cited too. Ahrefs research supports this. Across 146 million results pages, [Ahrefs](https://ahrefs.com/blog/ai-overview-triggers/) found AI Overviews on 57.9% of question searches, against 21% of all keywords."
+      },
+      {
+        "type": "image",
+        "src": "/insights/aeo-storage-1-ai-overview-insurance.jpg",
+        "alt": "Google AI Overview answering whether belongings are insured in UK self storage, citing the Self Storage Association UK, The Box Co, GoCompare and MoneySuperMarket",
+        "caption": "Google AI Overview for \"is my stuff insured in self storage uk\", Google UK, 1 December 2026."
+      },
+      {
+        "type": "p",
+        "text": "The insurance answer above shows the other half of the picture. Here the cited sources are the trade body and comparison sites, not storage operators. When no operator explains a topic clearly, Google takes the answer from someone else. Every renter question you leave unanswered on your own site is a citation you hand to another website."
+      },
+      {
+        "type": "h2",
+        "text": "How do Google AI Overviews choose which storage facilities to recommend?"
+      },
+      {
+        "type": "p",
+        "text": "**For local storage searches, Google AI Overviews combine your Google Business Profile data with pages that rank well, then add trusted directories.** When we searched \"best self storage in manchester\", the AI Overview named four operators and showed a facility card with its star rating, review count and opening status, while citing operator location pages on the right."
+      },
+      {
+        "type": "image",
+        "src": "/insights/aeo-storage-2-ai-overview-manchester.jpg",
+        "alt": "Google AI Overview for best self storage in Manchester naming Big Yellow, Shurgard, Safestore and Apex Self Storage, with a facility card showing a 4.9 star rating from 401 reviews, cited operator pages and a Find results on panel with Threebestrated and Yelp",
+        "caption": "Google AI Overview for \"best self storage in manchester\", Google UK, 1 December 2026."
+      },
+      {
+        "type": "p",
+        "text": "Three things decide who appears in an answer like this:"
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "lead": "Your Google Business Profile.",
+            "text": "The rating, review count, category and hours on the facility card come straight from the profile. Our guide to [Google My Business for self storage](/insights/google-my-business-self-storage) covers the set-up in detail."
+          },
+          {
+            "lead": "A location page that ranks.",
+            "text": "The cited pages are each operator's page for that city. [Ahrefs](https://ahrefs.com/blog/search-rankings-ai-citations/) studied 1.9 million AI Overview citations and found 76.1% came from pages in Google's top 10, so a facility page that does not rank is rarely cited."
+          },
+          {
+            "lead": "Trusted third-party listings.",
+            "text": "Below the answer, Google points to Threebestrated, Yelp and Facebook. These are the same kinds of sources AI tools use to check that your facility is real and well reviewed."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "For a deeper look at how Google builds these answers for any business, see our guide on [how to rank in Google AI Overviews](/insights/how-to-rank-in-ai-overviews)."
+      },
+      {
+        "type": "h2",
+        "text": "How does ChatGPT decide which self storage facility to recommend?"
+      },
+      {
+        "type": "p",
+        "text": "**ChatGPT searches the web, reads facility pages, listings and reviews, then recommends the facilities whose facts match the question best.** We asked ChatGPT, with web search on, which Leeds facilities have 24 hour access. Its top pick came with an address, a rating from a stated number of reviews, and a list of specific features."
+      },
+      {
+        "type": "image",
+        "src": "/insights/aeo-storage-4-chatgpt-leeds.jpg",
+        "alt": "ChatGPT answer recommending the top self storage facilities in Leeds with 24 hour access, listing Store First Leeds with its address, 24/7 access, a 4.5 out of 5 rating from 158 reviews, CCTV, fob entry, free parking, Wi-Fi, forklift use and free collection",
+        "caption": "ChatGPT answer with web search for \"Which self storage facilities in Leeds have 24 hour access? Recommend the top 3.\", 1 December 2026."
+      },
+      {
+        "type": "p",
+        "text": "Look at what ChatGPT pulled out: 24/7 access, the review score, CCTV, fob entry, free parking, forklift use and free collection. Every one of those is a plain fact the facility publishes somewhere ChatGPT can read. ChatGPT even added a caution that 24/7 unit access does not mean the office is staffed around the clock, which shows it reads the detail on your page."
+      },
+      {
+        "type": "p",
+        "text": "Reviews on other sites matter here as well. [Whitespark](https://whitespark.ca/blog/want-to-rank-in-chatgpt-focus-on-these-review-sites-new-research/) researched the review sites that influence ChatGPT's local recommendations and found Bing listings shape the web results it looks at. Our guide on [how to rank your business in ChatGPT](/insights/how-to-rank-in-chatgpt) explains the wider process."
+      },
+      {
+        "type": "h2",
+        "text": "How do you do AEO for a self storage facility, step by step?"
+      },
+      {
+        "type": "p",
+        "text": "**Give AI tools clear, consistent facts about each facility, answer the questions renters ask, and earn mentions on the sites AI tools trust.** These six steps cover it, in the order we would do them."
+      },
+      {
+        "type": "h3",
+        "text": "1. Add an answer block to every facility page"
+      },
+      {
+        "type": "p",
+        "text": "Put the facts an AI tool needs in the first screen of each facility page, written as plain sentences and a short list. Our ChatGPT test showed these are exactly the details that get quoted."
+      },
+      {
+        "type": "checklist",
+        "title": "What every facility page should state near the top",
+        "items": [
+          "**Unit sizes** in square feet, with what each size fits (\"a 50 sq ft unit fits the contents of a one-bedroom flat\").",
+          "**A from-price** per week or month, and whether it includes VAT.",
+          "**Access hours** and office hours, stated separately.",
+          "**Security**: CCTV, gated or fob entry, alarms, on-site staff.",
+          "**Loading**: drive-up units, parking, trolleys, forklift, lift access.",
+          "**Insurance and contract terms**: whether cover is required and the minimum let.",
+          "**Extras**: collection service, packing supplies, business storage, parcel acceptance."
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "2. Answer the renter questions AI tools are asked"
+      },
+      {
+        "type": "p",
+        "text": "Build one helpful page for each question renters ask before booking, and link each one from your facility pages. People Also Ask shows the questions Google sees most often."
+      },
+      {
+        "type": "image",
+        "src": "/insights/aeo-storage-3-people-also-ask.jpg",
+        "alt": "Google search result for a Safestore guide to choosing a self storage facility followed by People Also Ask questions: what is the best self-storage company, is self-storage a growing business, how much should self-storage cost and how can you identify a good storage facility",
+        "caption": "Search result and People Also Ask for \"how to choose a self storage company\", Google UK, 1 December 2026."
+      },
+      {
+        "type": "p",
+        "text": "Start with the questions from our test: cost, unit size, insurance, what you cannot store, how self storage works and how it compares with container storage. Answer each in the first two sentences, then add detail. Use your own prices and your own rules, because specific local facts are what an AI tool cannot find on a national site."
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "lead": "Use the question as the heading.",
+            "text": "\"How much does a 50 sq ft storage unit cost in Leeds?\" works better than \"Pricing\"."
+          },
+          {
+            "lead": "Answer first.",
+            "text": "Give the direct answer in 40 to 60 words, so it can be lifted into an AI answer without editing."
+          },
+          {
+            "lead": "Name the facility and the town.",
+            "text": "Write \"our Kirkstall facility\" rather than \"we\", so a quoted passage still makes sense on its own."
+          }
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "3. Mark up each facility with SelfStorage schema"
+      },
+      {
+        "type": "p",
+        "text": "Schema.org has a dedicated SelfStorage type, a kind of LocalBusiness. Add it to each facility page with the same name, address, phone number, hours and rating your page shows."
+      },
+      {
+        "type": "code",
+        "title": "SelfStorage schema for one facility page (replace the examples)",
+        "code": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"SelfStorage\",\n  \"name\": \"Example Self Storage Kirkstall\",\n  \"url\": \"https://www.example.co.uk/storage/leeds-kirkstall\",\n  \"telephone\": \"+44 113 000 0000\",\n  \"address\": {\n    \"@type\": \"PostalAddress\",\n    \"streetAddress\": \"1 Example Road\",\n    \"addressLocality\": \"Leeds\",\n    \"postalCode\": \"LS4 0AA\",\n    \"addressCountry\": \"GB\"\n  },\n  \"openingHoursSpecification\": [{\n    \"@type\": \"OpeningHoursSpecification\",\n    \"dayOfWeek\": [\"Monday\",\"Tuesday\",\"Wednesday\",\"Thursday\",\"Friday\",\"Saturday\",\"Sunday\"],\n    \"opens\": \"00:00\",\n    \"closes\": \"23:59\"\n  }]\n}"
+      },
+      {
+        "type": "p",
+        "text": "Treat schema as housekeeping. It helps search engines read your facts accurately, but it does not win citations on its own. Mark up only what is visible on the page, and check it with Google's Rich Results Test."
+      },
+      {
+        "type": "h3",
+        "text": "4. Keep your facts identical everywhere"
+      },
+      {
+        "type": "p",
+        "text": "AI tools cross-check your facility across Google Business Profile, Bing Places, Apple Business Connect, Facebook and storage directories. If one listing says the facility closes at 6pm and your website says 24 hour access, the AI tool has a reason to leave you out."
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "lead": "Pick one version of each fact.",
+            "text": "Use the same facility name, address format, phone number and hours on every listing."
+          },
+          {
+            "lead": "Update hours everywhere at once.",
+            "text": "Bank holiday and seasonal changes are the most common cause of mismatches."
+          },
+          {
+            "lead": "Claim the listings you do not control yet.",
+            "text": "Bing Places and Apple Business Connect are free and often left unclaimed."
+          }
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "5. Earn mentions on the pages AI tools cite"
+      },
+      {
+        "type": "p",
+        "text": "Brand mentions on trusted pages are one of the strongest signals for AI visibility. In its study of 75,000 brands, [Ahrefs](https://ahrefs.com/blog/ai-overview-brand-correlation/) found branded web mentions had a correlation of 0.664 with appearing in Google AI Overviews, stronger than backlinks at 0.218."
+      },
+      {
+        "type": "cards",
+        "title": "Where storage facilities can earn mentions",
+        "items": [
+          {
+            "title": "Best-of and directory lists",
+            "meta": "Cited in AI answers",
+            "text": "Local \"best storage\" lists, review directories and comparison sites, like the ones Google showed under our Manchester search."
+          },
+          {
+            "title": "Trade bodies",
+            "meta": "Trusted by Google",
+            "text": "Membership pages from your national self storage association, which Google cited for the insurance question."
+          },
+          {
+            "title": "Local partners",
+            "meta": "Real referrals",
+            "text": "Removal firms, letting agents, estate agents and universities that recommend storage to their customers."
+          },
+          {
+            "title": "Local press and community",
+            "meta": "Fresh mentions",
+            "text": "Stories about charity storage, student summer storage or a new facility opening."
+          }
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "6. Let AI crawlers read your site"
+      },
+      {
+        "type": "p",
+        "text": "If your robots.txt file or your CDN blocks AI search crawlers, ChatGPT and others cannot read your facility pages, however good they are. Check that these crawlers are allowed."
+      },
+      {
+        "type": "code",
+        "title": "robots.txt rules that allow AI search crawlers",
+        "code": "User-agent: OAI-SearchBot\nAllow: /\n\nUser-agent: ChatGPT-User\nAllow: /\n\nUser-agent: PerplexityBot\nAllow: /\n\nUser-agent: Claude-SearchBot\nAllow: /"
+      },
+      {
+        "type": "p",
+        "text": "Crawler names change, so check each company's current documentation before you edit the file, and ask your web host whether a firewall setting blocks AI bots by default."
+      },
+      {
+        "type": "h2",
+        "text": "How do you measure AEO for self storage?"
+      },
+      {
+        "type": "p",
+        "text": "**Measure AEO by testing the AI answers each month and tracking the visits and enquiries they send.** Rankings alone will not show it."
+      },
+      {
+        "type": "steps",
+        "title": "A monthly AEO check for storage operators",
+        "items": [
+          {
+            "title": "Run the same prompts",
+            "path": "ChatGPT, Gemini and Google > your 10 renter questions",
+            "text": "Ask the same ten questions for each town you serve, and record whether your facility is named and which sources are cited."
+          },
+          {
+            "title": "Check AI referral traffic",
+            "path": "GA4 > Reports > Acquisition > Traffic acquisition",
+            "text": "Filter session source for chatgpt.com, gemini.google.com and perplexity.ai. Our guide to [tracking AI traffic](/insights/track-ai-traffic) shows the set-up."
+          },
+          {
+            "title": "Watch question searches",
+            "path": "Search Console > Performance > Search results > Queries",
+            "text": "Filter for queries starting with how, what, is and can to see whether your answer pages are gaining impressions."
+          },
+          {
+            "title": "Count enquiries and bookings",
+            "path": "Your booking system or call tracking",
+            "text": "Ask new tenants how they found you and add \"AI assistant\" as an answer option."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "For tools that automate the prompt test, see our comparison of the [best ways to track brand mentions in AI search](/insights/best-ways-to-track-brand-mentions-in-ai-search)."
+      },
+      {
+        "type": "h2",
+        "text": "Is AEO for self storage different from self storage SEO?"
+      },
+      {
+        "type": "p",
+        "text": "**AEO and SEO for self storage share the same foundations, but AEO is judged on whether your facility is named in the answer, while SEO is judged on where your page ranks.** You need both, because AI Overviews mostly cite pages that already rank."
+      },
+      {
+        "type": "compare",
+        "title": "Self storage SEO and AEO side by side",
+        "columns": [
+          {
+            "title": "Self storage SEO",
+            "tone": "good",
+            "items": [
+              "Goal: rank facility pages on page one",
+              "Measured by rankings, clicks and map pack position",
+              "Main work: location pages, Google Business Profile, links"
+            ]
+          },
+          {
+            "title": "AEO for self storage",
+            "tone": "good",
+            "items": [
+              "Goal: be named in ChatGPT and AI Overview answers",
+              "Measured by prompt tests and AI referral traffic",
+              "Main work: answer blocks, renter FAQs, consistent facts, mentions"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Our [self storage marketing guide](/insights/self-storage-marketing) covers the wider mix of ways to fill units, and if you would rather hand the work to a specialist, our guide to the [best AI marketing agencies for self storage](/insights/best-ai-marketing-agency-self-storage) explains what to look for. You can also see how we work with [self storage businesses](/industries/self-storage)."
+      }
+    ],
+    "faq": [
+      {
+        "q": "What does AEO mean for a self storage business?",
+        "a": "AEO stands for answer engine optimisation. For a self storage business it means making your facility the one that ChatGPT, Google AI Overviews and other AI tools recommend when renters ask where to store their things."
+      },
+      {
+        "q": "How do I get my storage facility recommended by ChatGPT?",
+        "a": "Publish clear facts on each facility page (sizes, prices, access hours, security), keep your listings consistent, collect reviews and earn mentions on local and directory sites. Make sure your robots.txt allows OAI-SearchBot."
+      },
+      {
+        "q": "Do AI Overviews show for self storage searches?",
+        "a": "Yes. In our test of eight common renter questions on Google UK on 1 December 2026, all eight showed an AI Overview."
+      },
+      {
+        "q": "Is there schema markup for self storage?",
+        "a": "Yes. Schema.org has a SelfStorage type, which is a kind of LocalBusiness. Use it on each facility page with the same details the page shows."
+      },
+      {
+        "q": "How long does AEO take for a storage facility?",
+        "a": "Fixing facility pages and listings can change AI answers within weeks, once the pages are crawled again. Building mentions and reviews takes several months."
+      },
+      {
+        "q": "Can a small independent storage facility compete with national brands in AI answers?",
+        "a": "Yes, for local questions. AI tools favour pages that answer the exact question, so a local facility with specific prices, hours and features can be named alongside national operators."
+      }
+    ]
+  },
+  {
     "slug": "ahrefs-site-explorer",
     "seoTitle": "Ahrefs Site Explorer 2027: Analyse Any Competitor",
     "title": "Ahrefs Site Explorer Explained in 2027: How to Analyse Any Competitor Website",
