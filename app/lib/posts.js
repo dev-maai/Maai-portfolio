@@ -27,6 +27,341 @@ export const AUTHORS = {
    To preview drafts locally, run the dev server with INSIGHTS_PREVIEW_DRAFTS=1. */
 const ALL_POSTS = [
   {
+    "slug": "bing-webmaster-tools",
+    "seoTitle": "Bing Webmaster Tools: Setup Guide for 2027 | MAAI",
+    "title": "Bing Webmaster Tools in 2027: How to Set It Up and Why It Matters for ChatGPT Search",
+    "description": "Set up Bing Webmaster Tools in minutes: verify your site, submit your sitemap, switch on IndexNow and read the AI Performance report for Copilot citations.",
+    "date": "2026-12-02",
+    "author": "team",
+    "topics": [
+      "SEO - Begins",
+      "AEO/GEO"
+    ],
+    "industries": [],
+    "image": "/insights/bing-webmaster-tools-banner.jpg",
+    "intro": "Open Google and search for the tool that tells you how Bing sees your website, and you will find that a lot of businesses never set it up. That matters more than it used to, because ChatGPT search and Microsoft Copilot both lean on Bing. This guide shows you how to set up Bing Webmaster Tools, verify your site, submit your sitemap, switch on IndexNow and read the new AI Performance report.",
+    "tldr": [
+      "Bing Webmaster Tools is free, and setup takes about 20 minutes: sign in, add your site, verify it and submit your sitemap.",
+      "You can import your site from Google Search Console to skip verification.",
+      "ChatGPT search and Microsoft Copilot use Bing's results, so pages missing from Bing are harder for AI tools to find.",
+      "The AI Performance report, in public preview since 10 February 2026, shows which pages Copilot and Bing's AI summaries cite.",
+      "IndexNow tells Bing about new and changed pages straight away, instead of waiting for a crawl."
+    ],
+    "body": [
+      {
+        "type": "h2",
+        "text": "What is Bing Webmaster Tools and is it free?"
+      },
+      {
+        "type": "callout",
+        "variant": "definition",
+        "title": "Definition",
+        "text": "Bing Webmaster Tools is Microsoft's free service for website owners. It shows how Bing crawls, indexes and ranks your site, lets you submit pages and sitemaps, and reports when Microsoft Copilot and Bing's AI summaries cite your pages."
+      },
+      {
+        "type": "p",
+        "text": "It is free, and you can sign up with an existing Microsoft, Google or Facebook account. It does the same job for Bing that Google Search Console does for Google, so a webmaster tools site account is the first thing to set up if you want your pages to appear in Bing and in the AI tools that use Bing's results."
+      },
+      {
+        "type": "p",
+        "text": "Most business owners only ever check Google. That leaves a blind spot, because [ChatGPT search draws on Bing](/insights/how-to-rank-in-chatgpt) among its search sources, and Microsoft Copilot runs on Bing directly. A page that Bing has not indexed is much harder for those tools to find."
+      },
+      {
+        "type": "h2",
+        "text": "How do you set up Bing Webmaster Tools?"
+      },
+      {
+        "type": "p",
+        "text": "You set up Bing Webmaster Tools in four steps: open an account, add your site, verify that you own it, and submit your sitemap. Microsoft's own getting started checklist says steps one and two get you running, while the sitemap and optimisation steps are optional but highly recommended. Allow about 20 minutes."
+      },
+      {
+        "type": "image",
+        "src": "/insights/bing-webmaster-tools-getting-started-checklist.jpg",
+        "alt": "Microsoft's Bing Webmaster Tools help page titled Getting started checklist, showing step 1 open an account, step 2 add and verify your website and step 3 create and upload your sitemaps",
+        "caption": "Microsoft's getting started checklist for Bing Webmaster Tools. Steps 1 and 2 get you up and running."
+      },
+      {
+        "type": "steps",
+        "title": "How to add your site to Bing Webmaster Tools",
+        "items": [
+          {
+            "title": "Sign in",
+            "path": "bing.com/webmasters > Get started",
+            "text": "Choose Microsoft, Google or Facebook. A Google sign-in makes the next step quicker."
+          },
+          {
+            "title": "Add your site",
+            "path": "Add a site",
+            "text": "Either import your site from Google Search Console, which verifies it and pulls in your sitemaps, or type your website address in by hand."
+          },
+          {
+            "title": "Verify ownership",
+            "text": "If you added the site manually, pick one of the verification methods in the next section, then select Verify. A green tick means the site is added."
+          },
+          {
+            "title": "Submit your sitemap",
+            "path": "Sitemaps > Submit sitemap",
+            "text": "Paste the address of your sitemap, for example your domain followed by /sitemap.xml."
+          },
+          {
+            "title": "Check back",
+            "text": "Reports fill with data over the following days, so do not worry if the dashboards look empty on day one."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "If you already use Google Search Console, the import option is the fastest route. Google's AI Overview for the search \"how to set up Bing Webmaster Tools\" gives the same advice and cites Microsoft's own help pages as its source."
+      },
+      {
+        "type": "image",
+        "src": "/insights/bing-webmaster-tools-setup-ai-overview.jpg",
+        "alt": "Google UK AI Overview for how to set up Bing Webmaster Tools, listing sign in, add your site by importing from Google Search Console or manually, and citing Bing's Getting Started Checklist",
+        "caption": "Google UK's AI Overview for \"how to set up Bing Webmaster Tools\" cites Microsoft's getting started checklist."
+      },
+      {
+        "type": "h2",
+        "text": "How do you verify your site in Bing Webmaster Tools?"
+      },
+      {
+        "type": "p",
+        "text": "You verify your site by proving you control it, using an XML file, an HTML meta tag or a DNS record. Pick the one that matches how much access you have. A marketer without developer help will usually find the meta tag easiest, because most website platforms have a place to paste it."
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "lead": "Import from Google Search Console.",
+            "text": "If your site is already verified there, Bing accepts that and skips the rest."
+          },
+          {
+            "lead": "HTML meta tag.",
+            "text": "Bing gives you a line that starts with <meta name=\"msvalidate.01\". Paste it into the head section of your homepage, or into your SEO plugin's verification field."
+          },
+          {
+            "lead": "XML file.",
+            "text": "Download the file Bing gives you and upload it to the root folder of your website."
+          },
+          {
+            "lead": "DNS record.",
+            "text": "Add the CNAME record Bing gives you at your domain provider. If your provider supports Domain Connect, Bing can add it for you."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Once verified, you can add colleagues or your agency under User management, with the access level each person needs. That is better than sharing a login."
+      },
+      {
+        "type": "h2",
+        "text": "How do you submit a sitemap in Bing Webmaster Tools?"
+      },
+      {
+        "type": "p",
+        "text": "Open Sitemaps in the left menu, choose Submit sitemap and paste the full address of your sitemap file. Bing accepts XML sitemaps and sitemap index files, Atom, RSS and plain text files with one address per line. Most websites already have an XML sitemap at their domain followed by /sitemap.xml."
+      },
+      {
+        "type": "p",
+        "text": "A sitemap tells Bing which pages exist. It does not guarantee each page is indexed, so check the Sitemaps report a few days later and compare the pages Bing found with the pages you expected. A large gap usually points to blocked pages, duplicate content or thin pages."
+      },
+      {
+        "type": "h2",
+        "text": "What reports does Bing Webmaster Tools give you?"
+      },
+      {
+        "type": "p",
+        "text": "Bing Webmaster Tools gives you search performance, AI citations, URL inspection, backlinks, keyword research, site scans and crawl controls. Microsoft's help menu lists them as separate tools. This table shows what each one is for."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Report",
+          "What you use it for"
+        ],
+        "rows": [
+          [
+            "Search Performance",
+            "Clicks, impressions and average position in Bing, by query and page"
+          ],
+          [
+            "AI Performance",
+            "Which pages Microsoft Copilot and Bing's AI summaries cite, and the grounding queries behind them"
+          ],
+          [
+            "URL Inspection",
+            "Whether Bing has indexed a single page, and a way to request a crawl"
+          ],
+          [
+            "Sitemaps and URL Submission",
+            "Telling Bing about new and changed pages"
+          ],
+          [
+            "IndexNow",
+            "Automatic notification when you publish, update or delete a page"
+          ],
+          [
+            "Site Explorer and Backlinks",
+            "Seeing how Bing views your site structure and who links to you"
+          ],
+          [
+            "Keyword Research",
+            "Bing search volumes for terms you want to rank for"
+          ],
+          [
+            "Site Scan and Recommendations",
+            "Technical and SEO issues Bing finds on your pages"
+          ],
+          [
+            "Crawl Control, Block URLs and robots.txt tester",
+            "Setting how fast Bingbot crawls and checking what you block"
+          ]
+        ]
+      },
+      {
+        "type": "image",
+        "src": "/insights/bing-webmaster-tools-ai-performance-help.jpg",
+        "alt": "Microsoft's help page for AI Performance in Bing Webmaster Tools, listing the supported AI experiences Microsoft Copilot, AI-generated summaries in Bing and select partner AI integrations, with the Webmaster Tools feature menu on the left",
+        "caption": "Microsoft's help page for AI Performance. The left menu shows every tool inside Bing Webmaster Tools."
+      },
+      {
+        "type": "h2",
+        "text": "How do you use the AI Performance report in Bing Webmaster Tools?"
+      },
+      {
+        "type": "p",
+        "text": "The AI Performance report shows how often your pages are cited as a source in AI-generated answers. Microsoft launched it in public preview on 10 February 2026. It covers Microsoft Copilot, AI-generated summaries in Bing and select partner AI integrations, and it is free for any verified site."
+      },
+      {
+        "type": "p",
+        "text": "Google's AI Overview for this search describes the main pieces of the report, and they are worth knowing before you open it:"
+      },
+      {
+        "type": "image",
+        "src": "/insights/bing-ai-performance-ai-overview.jpg",
+        "alt": "Google UK AI Overview for the Bing Webmaster Tools AI Performance report, explaining total citations, average cited pages, grounding queries, citation share and page-level citation activity",
+        "caption": "Google UK's AI Overview summarising the AI Performance report, with sources from Bing and the Bing Webmaster blog."
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "lead": "Pages cited.",
+            "text": "The pages from your site that AI answers used as a source, with how often each was cited."
+          },
+          {
+            "lead": "Grounding queries.",
+            "text": "The searches the AI ran to find your content. They are a sample, and they are not always the exact words a person typed."
+          },
+          {
+            "lead": "Trends.",
+            "text": "Citation activity over time, so you can see whether a new page or a rewrite made a difference."
+          }
+        ]
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "How to act on it",
+        "text": "Sort cited pages by citations and look at what they share. They are usually clear, factual pages that answer one question directly. Rewrite your weakest important pages in the same style, then watch the trend for those pages over the next month. Small sites may see sparse data at first, because the report samples activity."
+      },
+      {
+        "type": "p",
+        "text": "The report counts citations, so it does not show clicks or visits. For traffic from AI tools, pair it with the GA4 steps in our guide on [how to track AI traffic for free](/insights/track-ai-traffic)."
+      },
+      {
+        "type": "h2",
+        "text": "How do you use IndexNow with Bing Webmaster Tools?"
+      },
+      {
+        "type": "p",
+        "text": "IndexNow is an open protocol that lets your site tell search engines the moment a page is added, changed or deleted, instead of waiting for them to crawl it. Bing supports it, and any engine that joins IndexNow shares submitted addresses with the other participating engines. Many website platforms and SEO plugins can switch it on with one setting."
+      },
+      {
+        "type": "steps",
+        "title": "How to set up IndexNow",
+        "items": [
+          {
+            "title": "Generate a key",
+            "text": "A key is 8 to 128 characters, using letters, numbers and dashes."
+          },
+          {
+            "title": "Host the key file",
+            "text": "Save a text file named after your key, for example your-key.txt, in the root folder of your website, with the key as its only content."
+          },
+          {
+            "title": "Send your addresses",
+            "text": "Submit changed addresses to the IndexNow endpoint. One request can carry up to 10,000 addresses."
+          },
+          {
+            "title": "Check the response",
+            "text": "A 200 response means the search engine received your addresses. It does not mean the pages are indexed yet."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "If your platform has no IndexNow option, use URL Submission or URL Inspection in Bing Webmaster Tools to send your most important new pages by hand."
+      },
+      {
+        "type": "h2",
+        "text": "Why does Bing Webmaster Tools matter for ChatGPT search?"
+      },
+      {
+        "type": "p",
+        "text": "Bing Webmaster Tools matters for ChatGPT search because ChatGPT retrieves live web results from search providers that include Bing, so being indexed in Bing is a precondition for being found. We cover the full ChatGPT process in [how to rank your business in ChatGPT](/insights/how-to-rank-in-chatgpt). This guide covers the Bing side: indexed pages, healthy crawling and visible citations."
+      },
+      {
+        "type": "p",
+        "text": "Take a B2B example. An industrial equipment supplier publishes a detailed buyer's guide. If Bing has not crawled it, a buyer asking Copilot or ChatGPT to compare suppliers cannot be shown it. A verified Bing Webmaster Tools account, a submitted sitemap and IndexNow remove that risk in an afternoon. This example is illustrative."
+      },
+      {
+        "type": "h2",
+        "text": "What should you check in Bing Webmaster Tools every month?"
+      },
+      {
+        "type": "p",
+        "text": "A 15 minute monthly check keeps Bing healthy and shows early warning signs."
+      },
+      {
+        "type": "checklist",
+        "items": [
+          "Sitemaps: submitted and found counts match your real page count.",
+          "URL Inspection: your five most important pages show as indexed.",
+          "Site Scan and Recommendations: fix any new high-priority issues.",
+          "Search Performance: note clicks and impressions for your top pages.",
+          "AI Performance: note which pages were cited and which grounding queries triggered them.",
+          "Crawl Control and robots.txt tester: confirm Bingbot is not blocked by mistake."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "What is Bing Webmaster Tools?",
+        "a": "Bing Webmaster Tools is Microsoft's free service that shows how Bing crawls, indexes and ranks your website, and lets you submit pages, sitemaps and fix issues. It also includes the AI Performance report for Copilot citations."
+      },
+      {
+        "q": "Is Bing Webmaster Tools free?",
+        "a": "Yes. It is free to use. You can sign up with a Microsoft, Google or Facebook account and add your sites."
+      },
+      {
+        "q": "Do I need Bing Webmaster Tools if I use Google Search Console?",
+        "a": "Yes, if you want to be found in Bing, Copilot and tools that draw on Bing's results, such as ChatGPT search. You can import your site from Google Search Console, so setup takes minutes."
+      },
+      {
+        "q": "How do I verify my site in Bing Webmaster Tools?",
+        "a": "Import it from Google Search Console, add the msvalidate.01 meta tag to your homepage, upload the XML file Bing gives you, or add the CNAME record at your domain provider."
+      },
+      {
+        "q": "What is the AI Performance report in Bing Webmaster Tools?",
+        "a": "It shows how often your pages are cited in AI-generated answers across Microsoft Copilot, AI summaries in Bing and select partner experiences, with the grounding queries and cited pages behind them. It launched in public preview in February 2026."
+      },
+      {
+        "q": "What is IndexNow?",
+        "a": "IndexNow is an open protocol that notifies search engines when you add, update or delete a page, so they can crawl the change sooner. Bing supports it."
+      }
+    ]
+  },
+  {
     "slug": "aeo-for-self-storage",
     "seoTitle": "AEO for Self Storage 2027: Get Recommended by AI",
     "title": "AEO for Self Storage in 2027: How Facilities Get Recommended by ChatGPT and AI Overviews",
