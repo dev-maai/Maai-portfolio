@@ -27,6 +27,451 @@ export const AUTHORS = {
    To preview drafts locally, run the dev server with INSIGHTS_PREVIEW_DRAFTS=1. */
 const ALL_POSTS = [
   {
+    "slug": "seo-for-letting-agents",
+    "seoTitle": "SEO for Letting Agents in 2027: Win More Landlords",
+    "title": "SEO for Letting Agents in 2027: How to Win More Landlord Instructions",
+    "description": "SEO for letting agents in 2027: the landlord searches to target, the pages to build, Google Business Profile steps and how to track valuation requests.",
+    "date": "2026-12-02",
+    "author": "team",
+    "topics": [
+      "SEO - Begins"
+    ],
+    "industries": [
+      "Real estate"
+    ],
+    "image": "/insights/seo-for-letting-agents-banner.jpg",
+    "intro": "Tenants start on Rightmove and Zoopla. Landlords start on Google. A landlord thinking of switching agent, or letting a property for the first time, types a search like \"letting agents in Leeds\" or \"free rental valuation\" and picks from the few agencies that show up. SEO for letting agents is the work of being one of them. This guide covers what landlords search for, the pages that win instructions, how to rank in the map pack and in AI answers, and how to track it.",
+    "tldr": [
+      "SEO for letting agents targets landlord searches (valuations, management, switching agent), because the portals already own tenant searches.",
+      "Build one page per service and one page per area, plus a rental valuation page that is easy to complete.",
+      "Your Google Business Profile, landlord reviews and consistent details decide your place in the map pack.",
+      "Landlord guides on the Renters' Rights Act, written plainly and kept fresh, earn trust and AI citations.",
+      "Track valuation requests and instructions, not just rankings, and expect results in months rather than weeks."
+    ],
+    "body": [
+      {
+        "type": "h2",
+        "text": "What is SEO for letting agents?"
+      },
+      {
+        "type": "callout",
+        "variant": "definition",
+        "title": "Definition",
+        "text": "SEO for letting agents is the practice of making your agency's website and Google Business Profile appear when landlords search for an agent to let or manage their property. The goal is landlord instructions and rental valuation requests, not tenant traffic."
+      },
+      {
+        "type": "p",
+        "text": "It differs from [SEO for estate agents](/insights/seo-for-estate-agents), which is built around sellers and sales valuations. Lettings has its own searcher, its own questions and its own trust signals. Google's AI Overview for the search \"seo for letting agents\" makes the same point: win the landlord and valuation searches, because the portals hold the tenant searches."
+      },
+      {
+        "type": "image",
+        "src": "/insights/seo-for-letting-agents-ai-overview.jpg",
+        "alt": "Google UK AI Overview for the search seo for letting agents, saying it focuses on local searches from landlords looking for property management or rental valuations rather than competing with portals",
+        "caption": "Google UK's AI Overview for \"seo for letting agents\" separates landlord searches from the portals' tenant searches."
+      },
+      {
+        "type": "p",
+        "text": "The same pages also help when a landlord asks an AI assistant who to hire. Everything below is written to work for Google, the map pack and AI answers together."
+      },
+      {
+        "type": "h2",
+        "text": "What do landlords search for before they choose a letting agent?"
+      },
+      {
+        "type": "p",
+        "text": "Landlords search in four stages: finding an agent, valuing the property, understanding the rules and comparing fees. Each stage needs its own page, because each search has a different answer."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Landlord search type",
+          "Example searches",
+          "Page that answers it"
+        ],
+        "rows": [
+          [
+            "Find an agent",
+            "letting agents in [town], property management [postcode]",
+            "Area page with services, reviews and contact"
+          ],
+          [
+            "Value the property",
+            "free rental valuation [town], how much rent can I charge",
+            "Rental valuation page with a short form"
+          ],
+          [
+            "Check the rules",
+            "Renters' Rights Act landlord guide, how to evict a tenant",
+            "Plain-English landlord guides"
+          ],
+          [
+            "Compare fees",
+            "letting agent fees [town], full management cost",
+            "Fees page with clear packages"
+          ],
+          [
+            "Switch agent",
+            "how to change letting agent, leave my agent",
+            "Switching guide with a step-by-step handover"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Google Trends shows why the generic term is not enough. Over five years in the UK, \"letting agents\" and \"landlord insurance\" sit at a steady level, while \"rental valuation\" is a much smaller but growing search. The big volume is competitive and mostly portal-led. The smaller valuation and switching searches are where an independent agency can win."
+      },
+      {
+        "type": "image",
+        "src": "/insights/letting-agents-google-trends.jpg",
+        "alt": "Google Trends chart for the UK over five years comparing rental valuation, letting agents and landlord insurance, with letting agents and landlord insurance far above rental valuation",
+        "caption": "Google Trends, UK, past five years: \"letting agents\" and \"landlord insurance\" against \"rental valuation\"."
+      },
+      {
+        "type": "h2",
+        "text": "What pages does a letting agency website need to rank?"
+      },
+      {
+        "type": "p",
+        "text": "A letting agency website needs a page for every service, a page for every area and a rental valuation page, all linked together. One generic \"Landlords\" page cannot rank for a dozen different searches, so split it."
+      },
+      {
+        "type": "h3",
+        "text": "How do you build service pages for landlords?"
+      },
+      {
+        "type": "p",
+        "text": "Write one page for each thing a landlord can buy from you. Each page should answer the first question a landlord has in its opening lines."
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "lead": "Tenant find only.",
+            "text": "Explain what is included, how you advertise, how you reference tenants and what it costs."
+          },
+          {
+            "lead": "Rent collection.",
+            "text": "Show how rent is collected, when the landlord is paid and what happens with arrears."
+          },
+          {
+            "lead": "Full management.",
+            "text": "Cover repairs, inspections, compliance and the out-of-hours line."
+          },
+          {
+            "lead": "Switching agent.",
+            "text": "Explain notice periods, how you take over the tenancy and how long the handover takes."
+          },
+          {
+            "lead": "Fees.",
+            "text": "Publish your fees. Landlords search for them, and a page that answers is more likely to be cited."
+          }
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "How do you build area pages without writing the same page ten times?"
+      },
+      {
+        "type": "p",
+        "text": "An area page works when it holds local facts a generic page cannot copy. Name the streets, postcodes and neighbourhoods you cover, the kinds of property you let, typical demand from tenants and the team members who look after the area. Link each area page to your service pages and back."
+      },
+      {
+        "type": "p",
+        "text": "The principles are the same ones that apply to [local SEO for real estate](/insights/local-seo-for-real-estate), and the 20-step [local SEO checklist](/insights/local-seo-checklist) covers the setup details. Do not duplicate text across area pages. If two pages could swap town names and read the same, merge them or add real local detail."
+      },
+      {
+        "type": "h3",
+        "text": "What should a rental valuation page include?"
+      },
+      {
+        "type": "p",
+        "text": "A rental valuation page should state the offer, ask for the minimum details and promise a reply time. It is the page most likely to turn a search into an instruction, so it gets the most attention."
+      },
+      {
+        "type": "steps",
+        "title": "How to build a rental valuation page",
+        "items": [
+          {
+            "title": "Name the area and the offer",
+            "text": "Use a heading that matches the search, such as \"Free rental valuation in [town]\", and say whether the valuation is instant online or an in-person visit."
+          },
+          {
+            "title": "Keep the form short",
+            "text": "Ask for postcode, property type, bedrooms and contact details. Every extra field loses landlords."
+          },
+          {
+            "title": "Show proof next to the form",
+            "text": "Add your redress scheme, client money protection, Propertymark membership if you hold it, and a few real landlord reviews."
+          },
+          {
+            "title": "Answer the follow-up questions",
+            "text": "Explain how you set the rent, how long a typical let takes and what happens after the valuation."
+          },
+          {
+            "title": "Link to the next step",
+            "text": "Point to your fees page and the full management page so the landlord can keep reading."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Google already answers these searches directly. For \"free rental valuation Leeds\", the AI Overview lists agents offering instant online estimates and in-person appraisals, and shows the pages it drew from. Pages that say clearly what the valuation involves are easier for Google to quote."
+      },
+      {
+        "type": "image",
+        "src": "/insights/letting-agents-rental-valuation-ai-overview.jpg",
+        "alt": "Google UK AI Overview for free rental valuation Leeds, listing letting agents that offer instant online rental estimates and in-person appraisals, with source pages on the right",
+        "caption": "Google UK's AI Overview for \"free rental valuation leeds\" names agents that state their valuation offer clearly."
+      },
+      {
+        "type": "h2",
+        "text": "How do letting agents rank in the Google map pack?"
+      },
+      {
+        "type": "p",
+        "text": "Letting agents rank in the map pack by choosing the right Google Business Profile categories, keeping details consistent, earning reviews from landlords and linking the profile to a strong page. Local results sit above the organic links, so this is often where a landlord first sees you."
+      },
+      {
+        "type": "checklist",
+        "items": [
+          "Primary category matches what you want to be found for, such as Letting agent, with Property management company added only if you offer it.",
+          "Name, address, phone number and opening hours match your website and every directory exactly.",
+          "Services are listed in full: tenant find, rent collection, full management and rental valuations.",
+          "Reviews come from landlords as well as tenants, and you reply to each one.",
+          "Photos and posts show your local team and the areas you cover.",
+          "The website link goes to the most relevant page, such as your area or valuation page, not just the homepage."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Landlord reviews matter most, because a landlord reading them is looking for proof that you collect rent and handle repairs well. Ask at a natural moment, such as the first rent payment or a resolved maintenance issue. For a deeper walk-through, see our guide to [local SEO for real estate](/insights/local-seo-for-real-estate)."
+      },
+      {
+        "type": "h2",
+        "text": "How does the Renters' Rights Act change SEO for letting agents?"
+      },
+      {
+        "type": "p",
+        "text": "The Renters' Rights Act 2025 changes tenancy rules in England, including the end of section 21 no-fault evictions, so landlords are searching for plain explanations of what it means for them. Agencies that publish accurate, current guides become the source landlords and AI tools quote."
+      },
+      {
+        "type": "p",
+        "text": "Write guides around the questions landlords ask: what changes for existing tenancies, how rent increases work, how to regain possession and what an agent does to keep them compliant. Date each guide, check it against the government's own guidance and update it when the rules or guidance change. Do not publish a guide you cannot keep current."
+      },
+      {
+        "type": "h2",
+        "text": "How do letting agents show up in Google AI Overviews and ChatGPT?"
+      },
+      {
+        "type": "p",
+        "text": "Letting agents show up in AI answers by ranking in normal search first, then making each page answer one question in its opening lines and keeping agency facts consistent everywhere. AI Overviews draw mostly from pages that already rank, so SEO comes before AI visibility, as we explain in our guide to [ranking in Google AI Overviews](/insights/how-to-rank-in-ai-overviews)."
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "lead": "Answer first.",
+            "text": "Open each section with the direct answer, then add detail."
+          },
+          {
+            "lead": "Name the facts.",
+            "text": "State your areas, services, fees and redress scheme in plain text, not only in images."
+          },
+          {
+            "lead": "Keep details identical.",
+            "text": "Use the same agency name, address and phone number on your site, Google Business Profile and directories."
+          },
+          {
+            "lead": "Set up Bing.",
+            "text": "ChatGPT search and Copilot lean on Bing, so follow our [Bing Webmaster Tools guide](/insights/bing-webmaster-tools)."
+          },
+          {
+            "lead": "Earn mentions.",
+            "text": "Local press, landlord associations and partner sites that name your agency help AI tools trust you."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Our guides on [Answer Engine Optimisation](/insights/answer-engine-optimisation) and [how to rank in ChatGPT](/insights/how-to-rank-in-chatgpt) cover the wider method."
+      },
+      {
+        "type": "h2",
+        "text": "How do you find landlord searches your site does not answer yet?"
+      },
+      {
+        "type": "p",
+        "text": "Search Console shows every query that put your site in front of someone, including ones you have no page for. Filter for a landlord term and see how many impressions you earn and where you sit. Our own data shows how this looks: the query \"seo for letting agents\" earned 117 impressions and no clicks in three months on maai.agency, at an average position of 76.8, because we had no matching page. That is the signal to write one."
+      },
+      {
+        "type": "stats",
+        "title": "One query with no matching page: Search Console, last 3 months",
+        "items": [
+          {
+            "value": "117",
+            "label": "impressions"
+          },
+          {
+            "value": "0",
+            "label": "clicks"
+          },
+          {
+            "value": "76.8",
+            "label": "average position"
+          }
+        ],
+        "source": {
+          "label": "MAAI",
+          "note": "Google Search Console, maai.agency, query \"seo for letting agents\", 3 months to 30 November 2026"
+        }
+      },
+      {
+        "type": "image",
+        "src": "/insights/letting-agents-search-console-query.jpg",
+        "alt": "Google Search Console performance chart for the query seo for letting agents showing 0 clicks, 117 impressions and an average position of 76.8 over three months",
+        "caption": "Search Console, query filter \"seo for letting agents\": impressions with no page to answer them."
+      },
+      {
+        "type": "steps",
+        "title": "How to find landlord queries without a page",
+        "items": [
+          {
+            "title": "Open Performance",
+            "path": "Search Console > Performance > Search results",
+            "text": "Set the date range to 3 months."
+          },
+          {
+            "title": "Filter by query",
+            "path": "Add filter > Query > Query containing",
+            "text": "Try landlord, rental valuation, property management and letting agent in turn."
+          },
+          {
+            "title": "Sort by impressions",
+            "text": "Queries with high impressions and an average position above 20 have no strong page behind them."
+          },
+          {
+            "title": "Match each to a page",
+            "text": "If a query has no relevant page, write one. If it has a weak page, improve it."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "How do you measure SEO for letting agents?"
+      },
+      {
+        "type": "p",
+        "text": "Measure SEO for letting agents by the business results it should produce: valuation requests, landlord enquiries and instructions, then rankings and impressions as supporting signals. Rankings on their own do not pay the rent."
+      },
+      {
+        "type": "table",
+        "head": [
+          "What to track",
+          "Where to find it",
+          "What it tells you"
+        ],
+        "rows": [
+          [
+            "Valuation requests",
+            "Your form or CRM, tagged by source",
+            "Whether search brings landlords"
+          ],
+          [
+            "Landlord enquiries by page",
+            "GA4, key events by landing page",
+            "Which pages convert"
+          ],
+          [
+            "Impressions and position for landlord queries",
+            "Search Console",
+            "Whether visibility is growing"
+          ],
+          [
+            "Map pack calls and direction requests",
+            "Google Business Profile performance",
+            "Local visibility"
+          ],
+          [
+            "Landlord instructions won",
+            "CRM, asked at onboarding",
+            "The result that counts"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Ask every new landlord how they found you and record the answer. It is the simplest way to connect search to instructions."
+      },
+      {
+        "type": "h2",
+        "text": "How long does SEO for letting agents take?"
+      },
+      {
+        "type": "p",
+        "text": "Expect changes to your Google Business Profile to help within weeks and new pages to take months to rank. Competitive towns take longer, and a new page with no links starts from a low position, as our own query above shows. Plan for a steady programme rather than a one-off project, and review results every month."
+      },
+      {
+        "type": "h2",
+        "text": "What mistakes hold letting agents back in search?"
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "lead": "One \"Landlords\" page for everything.",
+            "text": "Split it into service, area and valuation pages."
+          },
+          {
+            "lead": "Hidden fees.",
+            "text": "Landlords search for fees. Publish them."
+          },
+          {
+            "lead": "Tenant-first websites.",
+            "text": "A site that is all property listings gives Google no landlord content to rank."
+          },
+          {
+            "lead": "Expired listings left as errors.",
+            "text": "Redirect or archive let properties cleanly so crawlers do not hit dead pages."
+          },
+          {
+            "lead": "Software limits ignored.",
+            "text": "Many agency websites run on property software that restricts page titles and URLs. Check what you can edit before planning the work."
+          },
+          {
+            "lead": "Out-of-date legal guides.",
+            "text": "A guide that describes old rules damages trust. Date it and update it."
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "What is SEO for letting agents?",
+        "a": "SEO for letting agents is the work of making your agency appear in Google, the map pack and AI answers when landlords search for an agent to let or manage their property. It focuses on valuations, management services and switching agent rather than tenant listings."
+      },
+      {
+        "q": "How do letting agents get more landlords?",
+        "a": "Letting agents get more landlords by building service, area and rental valuation pages, ranking in the Google map pack, collecting landlord reviews and publishing accurate guides on current rules. Referrals and local partnerships add to that."
+      },
+      {
+        "q": "Should a letting agent compete with Rightmove and Zoopla?",
+        "a": "No. Portals hold the tenant searches. Focus your SEO on landlord searches such as rental valuation, property management and changing agent, where an independent agency can compete."
+      },
+      {
+        "q": "How long does SEO take for a letting agency?",
+        "a": "Google Business Profile changes can help within weeks. New pages usually take months to rank, and competitive towns take longer."
+      },
+      {
+        "q": "Do reviews help a letting agent rank?",
+        "a": "Yes. Reviews support your place in the map pack, and landlords read them before they call. Ask landlords as well as tenants, and reply to every review."
+      },
+      {
+        "q": "What is the difference between SEO for estate agents and letting agents?",
+        "a": "Estate agent SEO targets sellers and sales valuations. Letting agent SEO targets landlords, rental valuations and management services, and it has its own legal topics, such as tenancy reform."
+      }
+    ]
+  },
+  {
     "slug": "bing-webmaster-tools",
     "seoTitle": "Bing Webmaster Tools: Setup Guide for 2027 | MAAI",
     "title": "Bing Webmaster Tools in 2027: How to Set It Up and Why It Matters for ChatGPT Search",
