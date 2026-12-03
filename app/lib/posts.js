@@ -27,6 +27,331 @@ export const AUTHORS = {
    To preview drafts locally, run the dev server with INSIGHTS_PREVIEW_DRAFTS=1. */
 const ALL_POSTS = [
   {
+    "slug": "seo-for-freight-forwarders",
+    "seoTitle": "SEO for Freight Forwarders 2027: Rank for Shipping Enquiries",
+    "title": "SEO for Freight Forwarders in 2027: How to Rank for High-Value Shipping Enquiries",
+    "description": "SEO for freight forwarders in 2027: how to rank lane, service and commodity pages in Google and get named in ChatGPT and AI Overviews, step by step.",
+    "date": "2026-12-03",
+    "author": "team",
+    "topics": [
+      "B2B"
+    ],
+    "industries": [
+      "Logistics"
+    ],
+    "image": "/insights/seo-for-freight-forwarders-banner.jpg",
+    "intro": "An importer in Birmingham needs a pallet of electronics moved from Shenzhen. They do not search for \"logistics company\". They search for \"freight forwarder China to UK\", read an AI answer, and message the two or three firms it names. SEO for freight forwarders is the work of making your website the one that appears at that moment. This guide shows how forwarders win high-value shipping enquiries in 2027: which searches matter, how to build lane, service and commodity pages, what Google and ChatGPT reward, and how to measure quote requests by source.",
+    "tldr": [
+      "SEO for freight forwarders means ranking for the exact lane, mode and goods a shipper searches, such as \"freight forwarder China to UK\", not for broad terms like \"logistics\".",
+      "When we searched \"seo for freight forwarders\" on Google UK, the AI Overview said the approach works best when you target specific shipping routes, modes and commodities.",
+      "Google shows AI Overviews on 57.9% of question searches against 21% of all keywords (Ahrefs), and shippers ask plenty of questions about customs, Incoterms and transit times.",
+      "ChatGPT's shortlist of forwarders for a China to UK import leaned on specifics each firm states on its own site, such as in-house customs clearance and its own teams in China.",
+      "Track quote requests by lane and by source, not just visits, so you know which pages bring profitable freight."
+    ],
+    "body": [
+      {
+        "type": "h2",
+        "text": "What is SEO for freight forwarders?"
+      },
+      {
+        "type": "callout",
+        "variant": "definition",
+        "title": "Definition",
+        "text": "SEO for freight forwarders is the practice of improving your website so it appears in Google, Bing and AI answers when shippers search for the lanes, services and goods you handle. The aim is quote requests from importers and exporters who are ready to book, not general traffic."
+      },
+      {
+        "type": "p",
+        "text": "In plain English, it is about being the clear answer when a buyer types a real shipping question. A freight forwarder sells a service that is hard to compare at first glance, so buyers search in detail: the route, the mode (sea, air, rail or road), the goods and who handles customs. Your site needs a page that answers each of those."
+      },
+      {
+        "type": "p",
+        "text": "This guide covers forwarders only. If you run a wider logistics business, read our guides on [logistics marketing](/insights/logistics-marketing) and [logistics leads](/insights/logistics-leads), or [3PL marketing](/insights/third-party-logistics-marketing) if you run warehouses. For an agency view of the whole channel, see our page on [SEO for logistics companies](/seo-agency-for-logistics-companies)."
+      },
+      {
+        "type": "h2",
+        "text": "Why does SEO matter for freight forwarders in 2027?"
+      },
+      {
+        "type": "p",
+        "text": "SEO matters because shippers research alone before they contact anyone. [Gartner](https://www.gartner.com/en/newsroom/press-releases/2025-06-25-gartner-sales-survey-finds-61-percent-of-b2b-buyers-prefer-a-rep-free-buying-experience) found 61% of B2B buyers prefer a rep-free buying experience, which means your website and your AI answer presence do the first sales conversation for you."
+      },
+      {
+        "type": "p",
+        "text": "Search also now ends in an answer, not a list of links. [Ahrefs](https://ahrefs.com/blog/ai-overview-triggers/) found AI Overviews on 57.9% of question searches, against 21% of all keywords. Ranking in the top 10 still helps too: an [Ahrefs update](https://ahrefs.com/blog/ai-overview-citations-top-10/) found 38% of pages cited in Google AI Overviews also rank in the top 10 for the same query."
+      },
+      {
+        "type": "stats",
+        "title": "Why shippers find forwarders through search",
+        "items": [
+          {
+            "value": "61%",
+            "label": "of B2B buyers prefer a rep-free buying experience (Gartner, 2025)"
+          },
+          {
+            "value": "57.9%",
+            "label": "of question searches show an AI Overview, against 21% of all keywords (Ahrefs)"
+          },
+          {
+            "value": "38%",
+            "label": "of pages cited in AI Overviews also rank in the top 10 (Ahrefs, March 2026 update)"
+          }
+        ],
+        "source": {
+          "label": "Gartner and Ahrefs",
+          "href": "https://ahrefs.com/blog/ai-overview-triggers/",
+          "note": "Gartner sales survey, 25 June 2025; Ahrefs AI Overview studies"
+        }
+      },
+      {
+        "type": "p",
+        "text": "For your business, that means a forwarder with clear, specific pages can be recommended even when a much bigger name has more brand awareness. Google and AI assistants pick the page that answers the question best."
+      },
+      {
+        "type": "h2",
+        "text": "What do shippers search for before choosing a freight forwarder?"
+      },
+      {
+        "type": "p",
+        "text": "Shippers search by lane, mode, goods, customs task and comparison. Each type of search needs its own page, because one general \"services\" page cannot answer all of them. The examples below show one search of each type."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Search type",
+          "Example search",
+          "Page that answers it"
+        ],
+        "rows": [
+          [
+            "Lane",
+            "freight forwarder china to uk",
+            "One page per trade lane"
+          ],
+          [
+            "Mode",
+            "LCL shipping from China to UK",
+            "One page per mode, such as sea, air, rail and road"
+          ],
+          [
+            "Goods",
+            "how to ship batteries by sea",
+            "One page per commodity you handle well"
+          ],
+          [
+            "Customs and terms",
+            "DDP vs FOB for UK imports",
+            "A short guide per customs or Incoterms question"
+          ],
+          [
+            "Comparison and cost",
+            "how much do freight forwarders charge in the UK",
+            "A pricing explainer with ranges and what changes the price"
+          ],
+          [
+            "Place",
+            "freight forwarder Felixstowe",
+            "A page for each port, airport or depot you serve"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "How do you rank a freight forwarder website in Google?"
+      },
+      {
+        "type": "p",
+        "text": "You rank by publishing specific pages for the routes, modes and goods you really handle, and making each one the most useful answer for its search. Google's own AI Overview says so. When we searched \"seo for freight forwarders\" on Google UK on 3 December 2026, the AI Overview said the approach works best when you target specific shipping routes, modes and commodities rather than broad terms like \"logistics\" or \"freight forwarding\"."
+      },
+      {
+        "type": "image",
+        "src": "/insights/seo-for-freight-forwarders-ai-overview.jpg",
+        "alt": "Google UK AI Overview for the search seo for freight forwarders, saying it works best when you target specific shipping routes, modes and commodities, with core pillars including trade lane pages and service and mode pages",
+        "caption": "Google UK's AI Overview for \"seo for freight forwarders\", 3 December 2026."
+      },
+      {
+        "type": "h3",
+        "text": "Which pages should a freight forwarder build first?"
+      },
+      {
+        "type": "p",
+        "text": "Start with the lanes that already bring you work, then add modes and goods. Each page should be built the same way so a buyer finds the same answers every time."
+      },
+      {
+        "type": "steps",
+        "title": "Build a lane page that ranks",
+        "items": [
+          {
+            "title": "Name the lane in the title and H1",
+            "text": "Use the exact words a buyer types, for example \"Freight forwarder China to UK\", with the mode if the page is mode specific."
+          },
+          {
+            "title": "Answer the first questions in the opening paragraph",
+            "text": "Say which modes you run on the lane, typical transit times, and whether you handle UK customs clearance yourselves."
+          },
+          {
+            "title": "Show your own detail",
+            "text": "Add ports and airports you use, how often you consolidate, the Incoterms you quote on and your collection area. Specifics are what make a page citable."
+          },
+          {
+            "title": "Add proof",
+            "text": "Show trade body membership such as BIFA where you hold it, insurance, years on the lane and anonymous or approved customer quotes."
+          },
+          {
+            "title": "Finish with a short quote form",
+            "text": "Ask for origin, destination, goods, weight or volume and timing. Fewer fields mean more enquiries."
+          }
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "Do commodity and port pages help a freight forwarder rank?"
+      },
+      {
+        "type": "p",
+        "text": "Yes, because they match narrower searches with real buying intent. Someone searching \"how to ship batteries by sea\" or \"freight forwarder Felixstowe\" is closer to booking than someone reading about shipping in general. Build a commodity page only for goods you handle well and can explain properly, such as dangerous goods paperwork, temperature control or project cargo. Build a place page for each port or airport where you have a real operation."
+      },
+      {
+        "type": "h2",
+        "text": "How do AI assistants decide which freight forwarders to recommend?"
+      },
+      {
+        "type": "p",
+        "text": "AI assistants recommend forwarders whose pages state clear, checkable detail and who are mentioned on trusted sites. We tested this with a neutral prompt in ChatGPT with search on: \"What should I look for when choosing a freight forwarder for importing from China to the UK? Give me a short list of freight forwarders to consider.\""
+      },
+      {
+        "type": "image",
+        "src": "/insights/seo-for-freight-forwarders-chatgpt-criteria.jpg",
+        "alt": "ChatGPT answer listing seven criteria for choosing a freight forwarder: China network, shipping options, customs clearance, transparent pricing, tracking, insurance and credentials such as BIFA membership",
+        "caption": "ChatGPT's criteria for choosing a freight forwarder for China to UK imports, 3 December 2026."
+      },
+      {
+        "type": "p",
+        "text": "The answer first gave buyers seven checks: China network, shipping options, customs clearance, transparent pricing, tracking, insurance and credentials such as BIFA membership. It then named five forwarders, and the reasons given were specific details each firm publishes, such as having its own teams in 36 Chinese cities, in-house UK customs clearance, rail freight and bonded storage."
+      },
+      {
+        "type": "image",
+        "src": "/insights/seo-for-freight-forwarders-chatgpt-shortlist.jpg",
+        "alt": "ChatGPT shortlist of freight forwarders for China to UK imports, with CTS International and Mercator Cargo listed with the reasons each was chosen",
+        "caption": "The start of ChatGPT's shortlist, with the reason given for each forwarder, 3 December 2026."
+      },
+      {
+        "type": "p",
+        "text": "The takeaway for your site is simple. Each of the seven criteria is a section you can write. If your page says plainly whether you clear customs in-house, where your overseas partners are, how you price door to door and what insurance you arrange, an assistant has facts to quote. A page that only says \"global logistics solutions\" gives it nothing."
+      },
+      {
+        "type": "p",
+        "text": "Google's AI Overview for \"freight forwarder china to uk\" works the same way. It listed forwarders for commercial cargo, explained FCL and LCL, DDP, FOB and EXW, gave typical sea and air transit times, and listed the paperwork buyers need, including commercial invoice, packing list and HS codes. The sources it cited include pages from forwarders such as Mercator Cargo and KG Logistics."
+      },
+      {
+        "type": "image",
+        "src": "/insights/seo-for-freight-forwarders-china-uk-ai-overview.jpg",
+        "alt": "Google UK AI Overview for the search freight forwarder china to uk, listing UK freight forwarders, parcel brokers and consolidation agents with source panels on the right",
+        "caption": "Google UK's AI Overview for \"freight forwarder china to uk\", 3 December 2026."
+      },
+      {
+        "type": "p",
+        "text": "To see how to get named in these answers in more detail, read our guides on [how to rank in ChatGPT](/insights/how-to-rank-in-chatgpt) and [how to rank in Google AI Overviews and AI Mode](/insights/how-to-rank-in-ai-overviews)."
+      },
+      {
+        "type": "h2",
+        "text": "What should a freight forwarder put on every lane page?"
+      },
+      {
+        "type": "checklist",
+        "title": "Lane page checklist",
+        "items": [
+          "**Modes and transit times.** State sea (FCL and LCL), air, rail or road, with realistic ranges and what can change them.",
+          "**Customs.** Say whether you make declarations in-house, who pays duty and VAT, and which paperwork you need from the shipper.",
+          "**Incoterms.** Explain EXW, FOB, CIF and DDP in two lines each and say which you quote on most.",
+          "**Pricing.** Show what is included in a door to door quote and which destination charges can apply.",
+          "**Insurance and liability.** Say what cargo cover you arrange and where your trading conditions can be read.",
+          "**Tracking and contact.** Explain how updates reach the shipper and name a team or person to call.",
+          "**Proof.** Add accreditations, years on the lane and a short, approved customer quote."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "How do you get links and mentions for a freight forwarder website?"
+      },
+      {
+        "type": "p",
+        "text": "You earn mentions by being useful where freight buyers and trade media already look. Branded web mentions matter for AI visibility, and a forwarder can build them without large budgets."
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Publish a practical guide.** A paperwork checklist or a transit time explainer on your main lane is the kind of resource trade writers link to.",
+          "**Use trade body and directory listings.** Keep your name, address and details identical on listings such as your BIFA member profile, and your Google Business Profile and Bing Places entries.",
+          "**Give expert comment.** Offer short, factual comments to freight and import media on port delays, customs changes or seasonal peaks.",
+          "**Ask partners and customers.** Overseas agents, warehouse partners and customers can mention and link to you on their own sites.",
+          "**Be active on LinkedIn.** Share lane updates and customs notes from named people on your team, because buyers check there."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "How do you measure SEO for freight forwarders?"
+      },
+      {
+        "type": "p",
+        "text": "Measure quote requests by lane and source, then check which pages bring profitable freight. Visits alone hide this, because a hundred visits to a general page can bring less than five visits to a lane page."
+      },
+      {
+        "type": "steps",
+        "title": "Set up lane tracking",
+        "items": [
+          {
+            "title": "Track quote form submissions as a key event",
+            "path": "Google Analytics 4 > Admin > Events > Mark as key event",
+            "text": "Record each quote request and pass the lane or page path with it."
+          },
+          {
+            "title": "Group queries by lane in Search Console",
+            "path": "Search Console > Performance > Search results > New > Query > Custom (regex)",
+            "text": "Filter with a regex such as china|asia|shenzhen to see impressions and clicks for one lane at a time."
+          },
+          {
+            "title": "Check AI referrals",
+            "text": "Look for visits from ChatGPT and other assistants in your acquisition report. Our guide to [tracking AI traffic for free](/insights/track-ai-traffic) shows the exact steps."
+          },
+          {
+            "title": "Match enquiries to jobs won",
+            "text": "Ask every new customer how they found you and record the lane. Review monthly and build more pages for the lanes that bring repeat work."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "How long does SEO take for a freight forwarder?"
+      },
+      {
+        "type": "p",
+        "text": "It usually takes months, not weeks, and it depends on how competitive your lane is and how much of your site is already in place. Specific lane and commodity searches have fewer competitors, so a focused page can start to show earlier than a broad one. Our guide on [how long SEO takes](/insights/how-long-does-seo-take) sets out a realistic timeline."
+      }
+    ],
+    "faq": [
+      {
+        "q": "What is SEO for freight forwarders?",
+        "a": "It is the work of making a freight forwarder's website appear in Google, Bing and AI answers for the lanes, modes and goods shippers search for, so the site brings quote requests from ready-to-book buyers."
+      },
+      {
+        "q": "What keywords should a freight forwarder target?",
+        "a": "Target lane searches such as \"freight forwarder China to UK\", mode searches such as \"LCL shipping from China\", goods searches such as shipping batteries by sea, customs questions such as DDP vs FOB, and port searches such as \"freight forwarder Felixstowe\"."
+      },
+      {
+        "q": "Do freight forwarders need local SEO?",
+        "a": "Yes if you have an office, depot or collection area that buyers search by place. Keep your Google Business Profile and Bing Places details complete and consistent, and build a page for each port or airport where you have a real operation."
+      },
+      {
+        "q": "How do I get my freight forwarding company recommended by ChatGPT?",
+        "a": "Publish clear, checkable details on your site, such as customs handling, overseas partners, pricing and insurance, and earn mentions on trusted sites. Then test prompts your buyers would use and track visits from AI assistants."
+      },
+      {
+        "q": "Is SEO better than paid ads for a freight forwarder?",
+        "a": "They do different jobs. Ads give quick enquiries while you pay for them. SEO builds pages that keep bringing enquiries from lanes you serve, so many forwarders use both and track cost per won shipment."
+      }
+    ]
+  },
+  {
     "slug": "check-backlinks-of-a-website",
     "seoTitle": "Check Backlinks of a Website in 2027: Free Methods",
     "title": "How to Check the Backlinks of Any Website in 2027: Free Methods",
