@@ -27,6 +27,353 @@ export const AUTHORS = {
    To preview drafts locally, run the dev server with INSIGHTS_PREVIEW_DRAFTS=1. */
 const ALL_POSTS = [
   {
+    "slug": "check-backlinks-of-a-website",
+    "seoTitle": "Check Backlinks of a Website in 2027: Free Methods",
+    "title": "How to Check the Backlinks of Any Website in 2027: Free Methods",
+    "description": "Check backlinks of a website for free in 2027: Search Console for your own site, a free backlink checker for any competitor, and how to read the results.",
+    "date": "2026-12-03",
+    "author": "team",
+    "topics": [
+      "SEO - Begins"
+    ],
+    "industries": [],
+    "image": "/insights/check-backlinks-of-a-website-banner.jpg",
+    "intro": "Every few weeks someone asks us who is linking to their website, or why a competitor keeps outranking them. Both questions start in the same place: a backlink check. You can check the backlinks of a website for free in a few minutes. Use Google Search Console for your own site and a free backlink checker for any other site, then read four numbers: referring domains, anchor text, link relevance and new or lost links. This guide shows exactly where to click, which free tools to use, how to read what you find and how to spot links worth copying.",
+    "tldr": [
+      "To check the backlinks of your own website for free, open Google Search Console, go to Links and read the Top linking sites report.",
+      "To check the backlinks of any other website, paste the domain into a free backlink checker such as the Ahrefs, Semrush or Moz free tools. Free versions show a sample, usually the top 100 links.",
+      "Count referring domains (the sites that link to you), not total backlinks. Our own Search Console shows 22 external links from just 4 sites.",
+      "A good backlink comes from a relevant, trusted site, uses natural anchor text and sits on a page real people read.",
+      "Check monthly, note new and lost links, and use a competitor's link list to find sites worth approaching."
+    ],
+    "body": [
+      {
+        "type": "h2",
+        "text": "What does it mean to check the backlinks of a website?"
+      },
+      {
+        "type": "p",
+        "text": "Checking the backlinks of a website means finding every other site that links to it and reading what those links say. A backlink is a link from another website to yours. Search engines treat links as votes of trust, so the list of who links to a site tells you a lot about how well it can rank."
+      },
+      {
+        "type": "callout",
+        "variant": "definition",
+        "title": "Backlinks versus referring domains",
+        "text": "A backlink is one link. A referring domain is one website that links to you, however many times. Ten links from one blog are ten backlinks but one referring domain. Referring domains are the number to watch."
+      },
+      {
+        "type": "h2",
+        "text": "How do you check the backlinks of your own website for free?"
+      },
+      {
+        "type": "p",
+        "text": "Use Google Search Console. It is free, it shows links Google has actually found, and it is the most accurate source for your own site. You need to have verified your site first. Google's own AI Overview for this search names Search Console first for your own website, then Ahrefs Webmaster Tools."
+      },
+      {
+        "type": "image",
+        "src": "/insights/check-backlinks-1.jpg",
+        "alt": "Google AI Overview for the search check backlinks of a website, recommending Google Search Console for your own site and a free backlink checker tool for a competitor's",
+        "caption": "Google's AI Overview for \"check backlinks of a website\", searched on google.co.uk on 3 December 2026."
+      },
+      {
+        "type": "steps",
+        "title": "Check your backlinks in Google Search Console",
+        "items": [
+          {
+            "title": "Open the Links report",
+            "text": "Sign in to Search Console, choose your property and click Links in the left menu.",
+            "path": "Search Console > Links"
+          },
+          {
+            "title": "Read the external links panel",
+            "text": "External links shows your top linked pages, your top linking sites and your top linking text (the anchor text). Internal links, on the right, are links between your own pages.",
+            "path": "Links > External links"
+          },
+          {
+            "title": "Open the full list",
+            "text": "Click More under Top linking sites to see every site Google reports, with the number of links from each.",
+            "path": "Top linking sites > More"
+          },
+          {
+            "title": "Export it",
+            "text": "Use Export external links at the top right to save the data to Google Sheets or a CSV file, so you can compare it month by month.",
+            "path": "Links > Export external links"
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Here is our own report from 3 December 2026. It is a useful example because it shows why you should look past the headline number."
+      },
+      {
+        "type": "image",
+        "src": "/insights/check-backlinks-2.jpg",
+        "alt": "Google Search Console Links report for maai.agency showing 22 external links, top linking sites medium.com 12, tumgik.com 5, startupxplore.com 4 and curato.ai 1",
+        "caption": "The Links report in our own Search Console on 3 December 2026."
+      },
+      {
+        "type": "stats",
+        "title": "What our own Links report shows",
+        "items": [
+          {
+            "value": "22",
+            "label": "external links to maai.agency"
+          },
+          {
+            "value": "4",
+            "label": "sites those links come from"
+          },
+          {
+            "value": "12",
+            "label": "links from a single site, more than half of the total"
+          }
+        ],
+        "source": {
+          "label": "Google Search Console, maai.agency property",
+          "note": "Links report, read 3 December 2026"
+        }
+      },
+      {
+        "type": "p",
+        "text": "Twenty-two links sounds healthier than four sites. The second figure is the honest one. When more than half of your links come from one site, losing that site would change your profile overnight. That is why we always look at the top linking sites list before the total."
+      },
+      {
+        "type": "p",
+        "text": "Google shows the main sources it has found, which may not be every link on the web. For a fuller picture of your own site, add two more free sources. Bing Webmaster Tools has its own backlinks report (our guide to [Bing Webmaster Tools](/insights/bing-webmaster-tools) shows how to set it up), and Ahrefs Webmaster Tools gives verified site owners a broader breakdown, including follow and nofollow links."
+      },
+      {
+        "type": "h2",
+        "text": "How do you check the backlinks of any website or competitor?"
+      },
+      {
+        "type": "p",
+        "text": "Use a free backlink checker. Paste the competitor's domain into the tool and it returns a sample of that site's strongest links, its referring domains and a strength score. Search Console only works for sites you own, so a backlink checker is the only free way to see another site's links."
+      },
+      {
+        "type": "image",
+        "src": "/insights/check-backlinks-3.jpg",
+        "alt": "ChatGPT answer listing six free backlink checker tools: Ahrefs, Google Search Console, Semrush, Moz Link Explorer, Bing Webmaster Tools and Seobility, with what each gives for free",
+        "caption": "ChatGPT's answer to \"what are the best free ways to check the backlinks of a website?\", with web search on, on 3 December 2026."
+      },
+      {
+        "type": "p",
+        "text": "The free tools that appear in Google results and in AI answers all work the same way, but each shows something slightly different:"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Free tool",
+          "What you see for free",
+          "Best for"
+        ],
+        "rows": [
+          [
+            "Ahrefs free backlink checker",
+            "Top 100 backlinks, referring domains and Domain Rating",
+            "Quick competitor checks"
+          ],
+          [
+            "Semrush free backlink checker",
+            "Authority Score, total backlinks, referring domains and follow or nofollow split",
+            "Seeing link types"
+          ],
+          [
+            "Moz Link Explorer (free account)",
+            "Domain Authority, backlinks and Spam Score",
+            "Judging link quality"
+          ],
+          [
+            "Backlinko free checker",
+            "Authority Score, referring domains and top backlinks, powered by Semrush data, three free checks a day",
+            "A second opinion"
+          ],
+          [
+            "Bing Webmaster Tools",
+            "Backlinks to sites you verify, plus comparisons with other sites",
+            "Extra data on your own site"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "No two tools show the same numbers, because each one crawls the web separately. Pick one checker and stick with it, so that your month-to-month comparison is fair. Free versions cap the results, so use them to spot patterns, not to count every link. When a checker asks you to prove you are human, complete that check yourself in your own browser."
+      },
+      {
+        "type": "p",
+        "text": "People ask a lot of follow-up questions once they run their first check, and Google shows them in its People Also Ask box."
+      },
+      {
+        "type": "image",
+        "src": "/insights/check-backlinks-4.jpg",
+        "alt": "Google People Also Ask box for how to check backlinks of a website, with questions about checking backlinks for free, whether backlinks still matter, finding backlinks using Google and finding backlink sites",
+        "caption": "People Also Ask for \"how to check backlinks of a website\" on google.co.uk, 3 December 2026."
+      },
+      {
+        "type": "p",
+        "text": "Searching Google directly for your competitor's links is not a reliable method. The old link: search operator no longer returns backlinks, so use Search Console or a checker instead."
+      },
+      {
+        "type": "h2",
+        "text": "How do you read a backlink report?"
+      },
+      {
+        "type": "p",
+        "text": "Read a backlink report in four steps: count referring domains, check where the links point, read the anchor text and look at the trend. Total backlinks is the least useful number on the page."
+      },
+      {
+        "type": "checklist",
+        "title": "What to look at in any backlink report",
+        "items": [
+          "**Referring domains.** How many different sites link to the site. A profile with 40 referring domains beats one with 400 links from 3 sites.",
+          "**Top linked pages.** Which pages earn links. These are the pages your buyers and other sites find most useful.",
+          "**Anchor text.** The words used for the link. A mix of brand names, page titles and plain phrases looks natural. Hundreds of identical keyword-heavy anchors look forced.",
+          "**Relevance.** Whether the linking site covers the same topic or industry. One link from a respected trade site is worth more than twenty from unrelated blogs.",
+          "**Follow and nofollow.** Nofollow links tell search engines not to pass credit. They still send visitors and can still earn brand mentions.",
+          "**New and lost links.** Links appearing or disappearing over the last 30 to 90 days."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Authority scores such as Domain Rating, Authority Score and Domain Authority are each a tool's own estimate. Google does not use them. Treat them as a quick way to compare sites inside the same tool, and compare a competitor's number with yours in the same checker."
+      },
+      {
+        "type": "h2",
+        "text": "Which backlinks are good and which are risky?"
+      },
+      {
+        "type": "p",
+        "text": "A good backlink comes from a relevant, real site, sits in useful content and uses natural wording. A risky backlink comes from a site built only to sell links, from an unrelated foreign-language directory or from a page stuffed with hundreds of outbound links."
+      },
+      {
+        "type": "compare",
+        "title": "Quick test for a link",
+        "columns": [
+          {
+            "title": "Usually good",
+            "tone": "good",
+            "items": [
+              "A trade body, supplier or customer site in your industry",
+              "A local news site or business directory with real listings",
+              "An article that names you in a useful context",
+              "A page that real visitors could plausibly read"
+            ]
+          },
+          {
+            "title": "Usually worth ignoring or checking",
+            "tone": "bad",
+            "items": [
+              "Pages that exist only to list hundreds of links",
+              "Sudden spikes of links with identical anchor text",
+              "Sites in unrelated topics or languages with no real audience",
+              "Links you did not ask for that sit in comment spam"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Most odd-looking links are harmless. Google says its systems ignore most spammy links, so you do not need to disavow them. Consider the disavow tool only if you have a Manual Actions message in Search Console for unnatural links or you have paid for links in the past. For everything else, put your effort into earning better links."
+      },
+      {
+        "type": "h2",
+        "text": "How do you use a competitor's backlinks to find link opportunities?"
+      },
+      {
+        "type": "p",
+        "text": "Run your closest competitor through a free checker, list the sites that link to them and sort those sites by whether you could earn a link from them as well. This is often called a link gap check, and it turns a backlink report into a to-do list."
+      },
+      {
+        "type": "steps",
+        "title": "A simple competitor link check",
+        "items": [
+          {
+            "title": "Choose two or three competitors",
+            "text": "Pick businesses that rank above you for the searches you want. Local firms and direct rivals are better than the biggest brand in the market."
+          },
+          {
+            "title": "Export or note their top referring domains",
+            "text": "A free checker shows around the top 100 links. That is enough to see the pattern."
+          },
+          {
+            "title": "Sort the sites by type",
+            "text": "Group them into trade bodies, directories, press, partners, customers and supplier pages. Each group has a different way in."
+          },
+          {
+            "title": "Remove what you cannot copy",
+            "text": "Skip paid links and sponsored posts. Keep the sites that list members, publish industry news, run awards or accept expert comment."
+          },
+          {
+            "title": "Pitch the first five",
+            "text": "Offer something useful: a quote, a data point, a guest article or a correction. Then recheck in a month."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "If you would rather hand this over, our [link building services](/link-building-services) cover the research and outreach, and our guide to [B2B link building](/insights/b2b-link-building) explains the tactics that still work, from digital PR to original data. Both go further than a checker can on the question of how to win the link, which is the part a report will never tell you."
+      },
+      {
+        "type": "h2",
+        "text": "How often should you check your backlinks?"
+      },
+      {
+        "type": "p",
+        "text": "Check your backlinks once a month. A monthly check is frequent enough to catch a lost link or a spam spike early and infrequent enough to keep the numbers meaningful."
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "text": "Export the Search Console Links report on the same day each month and save it in a sheet."
+          },
+          {
+            "text": "Record referring domains, top linking sites and top linked pages."
+          },
+          {
+            "text": "Note new links, lost links and any link that points to a page that no longer exists, so you can redirect it."
+          },
+          {
+            "text": "Add the figures to your monthly SEO report. Our [SEO report template](/insights/seo-report-template) shows where link data sits among the other numbers."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Do backlinks still matter in 2027?"
+      },
+      {
+        "type": "p",
+        "text": "Yes. Backlinks still help pages rank in Google, and links and mentions from trusted sites also shape which businesses AI tools mention in their answers. A backlink check is the quickest way to see which of those signals you have today. Our [Ahrefs Site Explorer guide](/insights/ahrefs-site-explorer) shows how to go deeper on any competitor when a free checker is not enough, and our guide to a [free Ahrefs alternative](/insights/ahrefs-free-alternative) lists the other free tools worth setting up."
+      }
+    ],
+    "faq": [
+      {
+        "q": "How can I check my website's backlinks for free?",
+        "a": "Open Google Search Console, choose your site and click Links. The Top linking sites report lists the sites that link to you. You can also use Bing Webmaster Tools and Ahrefs Webmaster Tools, both free for sites you verify."
+      },
+      {
+        "q": "How do I check the backlinks of a competitor's website?",
+        "a": "Paste their domain into a free backlink checker from Ahrefs, Semrush or Moz. You will see a sample of their strongest links and referring domains. Search Console cannot show another site's links."
+      },
+      {
+        "q": "How to find backlinks of a website using Google?",
+        "a": "Google does not show a full list of backlinks in its search results, and the old link: search no longer works. Use Search Console for your own site or a backlink checker for any other site."
+      },
+      {
+        "q": "Why do two backlink checkers show different numbers?",
+        "a": "Each tool runs its own crawler and keeps its own index, so each finds a different set of links. Use one tool consistently and compare it with itself over time."
+      },
+      {
+        "q": "How many backlinks does a website need?",
+        "a": "There is no fixed number. Look at the sites ranking above you for your main searches and compare their referring domains with yours, then focus on relevant links rather than a target count."
+      },
+      {
+        "q": "Should I disavow bad backlinks?",
+        "a": "Rarely. Google says its systems ignore most spammy links. Use the disavow tool only if you have a manual action for unnatural links or you know you paid for links. Want a second opinion on your backlink profile? [Book a call with Team MAAI](/book)."
+      }
+    ]
+  },
+  {
     "slug": "seo-for-letting-agents",
     "seoTitle": "SEO for Letting Agents in 2027: Win More Landlords",
     "title": "SEO for Letting Agents in 2027: How to Win More Landlord Instructions",
