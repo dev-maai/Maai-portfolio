@@ -25617,6 +25617,264 @@ const ALL_POSTS = [
       }
     ]
   },
+  {
+      "slug": "self-storage-seo-agency",
+      "seoTitle": "Self Storage SEO Agency: How to Choose One in 2027",
+      "title": "Self Storage SEO Agency: What to Look For Before You Hire in 2027",
+      "description": "How to choose a self storage SEO agency in 2027: seven checks, first-call questions, costs, warning signs and what GEO adds for AI answers today.",
+      "date": "2026-12-04",
+      "author": "team",
+      "topics": [
+          "SEO - Begins"
+      ],
+      "industries": [],
+      "image": "/insights/self-storage-seo-agency-banner.jpg",
+      "intro": "Most storage owners do not choose an agency because of a great pitch. They choose one because their phone has gone quiet, a competitor is on top of Google Maps and nobody can explain why. A self storage SEO agency can fix that, but only if it understands how renters search and how a click turns into a reservation. This guide gives you seven checks to run before you sign, the questions to ask on the first call, what the work should cost and the warning signs to watch for. It also covers GEO, the work that decides whether AI tools name your facilities.",
+      "tldr": [
+          "A good self storage SEO agency is judged on calls, reservations and move-ins, not on rankings alone.",
+          "Run seven checks: storage results, local SEO per site, renter-intent pages, booking software, move-in reporting, account ownership and realistic terms.",
+          "GEO (AI answers) is part of the job in 2027. Ask how an agency tests and improves it.",
+          "Prices vary by market. Compare the work included, not only the monthly fee.",
+          "Never pay for guaranteed rankings."
+      ],
+      "body": [
+          {
+              "type": "h2",
+              "text": "What should a self storage SEO agency do for you?"
+          },
+          {
+              "type": "p",
+              "text": "A self storage SEO agency should get more people to call, reserve and move in. Rankings and traffic matter only because they lead to rentals. Google's AI Overview for \"how to choose a self storage SEO agency\" says the same: pick a team with proven storage experience that focuses on map results, unit-size pages and actual move-ins rather than vanity traffic."
+          },
+          {
+              "type": "image",
+              "src": "/insights/ssag-2.jpg",
+              "alt": "Google AI Overview for the search how to choose a self storage SEO agency, listing storage track record, map pack focus, booking integration, renter-intent content and rental-first reporting",
+              "caption": "What Google's AI Overview tells storage owners to look for in an agency (Google UK, December 2026)."
+          },
+          {
+              "type": "p",
+              "text": "Before you speak to anyone, write down your goal in one line, for example \"more reservations at our three weakest sites\". Every question below comes back to that line."
+          },
+          {
+              "type": "h2",
+              "text": "What is a self storage SEO agency, and how is it different from a general SEO agency?"
+          },
+          {
+              "type": "p",
+              "text": "A self storage SEO agency is a marketing team that specialises in getting storage facilities found in Google, Google Maps and AI answers. The difference from a general agency is the work itself. Renters search close to home, compare a handful of nearby sites and decide fast, so the job is local visibility and a smooth path from search to reservation."
+          },
+          {
+              "type": "p",
+              "text": "That also changes what \"SEO\" covers. For a storage operator it includes your Google Business Profile for each site, one strong page per facility, pages for unit sizes and renter triggers (moving, downsizing, renovating), and tracking that links back to rentals. Our guide to [self storage marketing](/insights/self-storage-marketing) shows how these fit with the rest of your marketing."
+          },
+          {
+              "type": "h2",
+              "text": "What is a self storage GEO agency, and do you need one?"
+          },
+          {
+              "type": "p",
+              "text": "A self storage GEO agency, also called an AEO agency, helps your facilities get named in AI answers from tools such as ChatGPT, Gemini and Google's AI Overviews. You do not need a separate company for this. You do need to know whether your SEO agency covers it, because renters now ask these tools who to rent from."
+          },
+          {
+              "type": "p",
+              "text": "We tested this with a neutral prompt in ChatGPT: what a storage operator should look for when hiring an SEO agency. The answer was a five-point checklist covering storage experience, local SEO, facility pages, tracking and clear deliverables. It tells you what the tool considers good practice, and it is a useful way to check an agency's answers against."
+          },
+          {
+              "type": "image",
+              "src": "/insights/ssag-3.jpg",
+              "alt": "ChatGPT answer listing the top five checks when hiring a self storage SEO agency",
+              "caption": "A free AI assistant's answer to a neutral hiring prompt (ChatGPT, December 2026)."
+          },
+          {
+              "type": "p",
+              "text": "Ask any agency how they would measure your presence in AI answers and what they would change if your facilities were missing. Our guide on [AEO for self storage](/insights/aeo-for-self-storage) explains what the work involves, so you can judge the reply."
+          },
+          {
+              "type": "h2",
+              "text": "How do you choose a self storage SEO agency? 7 checks before you sign"
+          },
+          {
+              "type": "h3",
+              "text": "1. Can they show storage results from a similar operator?"
+          },
+          {
+              "type": "p",
+              "text": "Ask for a case study or reference from an operator of your size, either a single site or a multi-site group. Ask what the starting position was, what work they did and how enquiries or reservations changed. A clear answer names the work and the outcome. A vague answer talks about traffic."
+          },
+          {
+              "type": "h3",
+              "text": "2. Do they run local SEO for every facility?"
+          },
+          {
+              "type": "p",
+              "text": "Most storage searches are local, so each site needs its own Google Business Profile, its own page and consistent business details across directories. Ask who manages categories, photos, posts, Q&A and review replies, and how they would handle several sites without copying the same text. Our [Google My Business for self storage](/insights/google-my-business-self-storage) guide lists what a strong profile includes."
+          },
+          {
+              "type": "h3",
+              "text": "3. Will they build pages that match what renters search?"
+          },
+          {
+              "type": "p",
+              "text": "Renters search for unit sizes, price, access hours, security and climate control, and for moments such as moving house. An agency should plan pages for these questions and for each location, with answers a renter can use in a few seconds. Ask to see a page they built for another storage client and check that it answers a real question."
+          },
+          {
+              "type": "h3",
+              "text": "4. Do they connect your booking or management software?"
+          },
+          {
+              "type": "p",
+              "text": "Traffic only pays off if the path to reservation works. Ask which storage management and booking tools they have worked with, and how they track a click through to a reservation. If your platform limits what can be changed on the site, the agency should tell you before the work starts."
+          },
+          {
+              "type": "h3",
+              "text": "5. Will they report on enquiries and move-ins, not only rankings?"
+          },
+          {
+              "type": "p",
+              "text": "Rankings help, but the number to watch is rentals. Ask for monthly reports showing calls, form fills, reservations and move-ins by site, next to organic clicks and map results. Our [SEO report template](/insights/seo-report-template) shows what a useful monthly report contains, and our guide to [tracking AI traffic](/insights/track-ai-traffic) covers visits from AI tools."
+          },
+          {
+              "type": "h3",
+              "text": "6. Who does the work, and who owns the accounts?"
+          },
+          {
+              "type": "p",
+              "text": "Ask whether the people on the call do the work or whether it is outsourced. Confirm in writing that you own your website, Google Business Profiles, Search Console and analytics, so you can take everything with you if you leave. ChatGPT's checklist raised the same point about keeping ownership."
+          },
+          {
+              "type": "h3",
+              "text": "7. Are the contract and the promises realistic?"
+          },
+          {
+              "type": "p",
+              "text": "Check whether the contract is monthly or annual, what the fee covers and what notice you need to give. Be careful with guaranteed rankings, since no agency controls Google. A fair agency explains what it will do each month and how you will see progress."
+          },
+          {
+              "type": "image",
+              "src": "/insights/ssag-1.jpg",
+              "alt": "Google AI Overview for the search self storage SEO agency naming agencies that specialise in storage",
+              "caption": "Google's AI Overview for \"self storage SEO agency\" cites agency pages and a guide to what to look for (Google UK, December 2026)."
+          },
+          {
+              "type": "checklist",
+              "title": "Questions to ask on the first call",
+              "items": [
+                  "**Which storage operators have you worked with?** Ask for a reference you can call.",
+                  "**How will you handle our Google Business Profiles?** Look for a clear plan per site.",
+                  "**What pages will you build first, and why?** Expect pages tied to location, unit size and renter triggers.",
+                  "**How do you track a reservation back to search?** Ask which tools and which reports.",
+                  "**What will month one, month three and month six look like?** Look for specific work, not general promises.",
+                  "**Who owns the accounts and content?** The answer should be you.",
+                  "**How do you check whether AI tools name our sites?** Ask for the prompts they test and how often."
+              ]
+          },
+          {
+              "type": "h2",
+              "text": "What should you prepare before you talk to a self storage SEO agency?"
+          },
+          {
+              "type": "p",
+              "text": "Gather four things first: your Google Business Profile access for each site, your Search Console and analytics logins, a list of the pages and unit types that matter most, and your recent occupancy or reservation numbers. Agencies that ask for these early are planning real work. Having them ready also lets you compare quotes on the same facts."
+          },
+          {
+              "type": "h2",
+              "text": "What does a self storage SEO agency cost?"
+          },
+          {
+              "type": "p",
+              "text": "Prices vary by market size and competition. One US storage SEO agency publishes plans from $999 a month for a small town or rural market to $2,449 a month for high competition, as shown in Google's results for \"how much does self storage SEO cost\". Treat that as one example, not a UK benchmark. For the wider picture, see our guide to [SEO pricing in the UK](/insights/seo-pricing-uk)."
+          },
+          {
+              "type": "image",
+              "src": "/insights/ssag-4.jpg",
+              "alt": "Google results for how much does self storage SEO cost, showing a published price range and People Also Ask questions",
+              "caption": "Google results for \"how much does self storage SEO cost\", with the People Also Ask box (Google UK, December 2026)."
+          },
+          {
+              "type": "p",
+              "text": "When you compare quotes, compare the work, not only the fee: how many sites are covered, how many pages are built, whether local SEO and AI visibility are included, and what reporting you receive."
+          },
+          {
+              "type": "h2",
+              "text": "What are the warning signs when hiring a self storage SEO agency?"
+          },
+          {
+              "type": "compare",
+              "title": "Green flags and warning signs",
+              "columns": [
+                  {
+                      "title": "Green flags",
+                      "tone": "good",
+                      "items": [
+                          "Storage case studies with start and end points",
+                          "A plan for each facility's profile and page",
+                          "Reporting on enquiries and move-ins",
+                          "You own every account",
+                          "Clear monthly deliverables"
+                      ]
+                  },
+                  {
+                      "title": "Warning signs",
+                      "tone": "bad",
+                      "items": [
+                          "Guaranteed rankings",
+                          "Reports that show only keywords and traffic",
+                          "The same copy reused across clients' sites",
+                          "Unclear ownership of your accounts",
+                          "No answer on AI visibility"
+                      ]
+                  }
+              ]
+          },
+          {
+              "type": "p",
+              "text": "One missing item is not a dealbreaker. A pattern is. If an agency cannot show results, explain its plan per site or say who owns your accounts, keep looking."
+          },
+          {
+              "type": "h2",
+              "text": "How do you compare agencies side by side?"
+          },
+          {
+              "type": "p",
+              "text": "Score each agency from 1 to 5 on the seven checks above and add up the totals. Include a short note on how well they answered your first call questions. If two agencies score close, pick the one whose plan for your weakest site is the most specific. For a general framework that applies to any industry, read [how to find a good SEO company](/insights/how-to-find-a-good-seo-company), and for a shortlist of agencies that work with storage owners see our guide to the [best AI marketing agency for self storage](/insights/best-ai-marketing-agency-self-storage)."
+          },
+          {
+              "type": "h2",
+              "text": "How long before a self storage SEO agency shows results?"
+          },
+          {
+              "type": "p",
+              "text": "Local profile improvements can show within weeks, while new pages and organic growth usually take several months. Ask each agency for a month-by-month plan, and agree which numbers you will review after 90 days: profile views, calls, reservations and organic clicks by site."
+          }
+      ],
+      "faq": [
+          {
+              "q": "What does a self storage SEO agency do?",
+              "a": "It improves how your facilities appear in Google, Google Maps and AI answers, then tracks whether that leads to calls, reservations and move-ins. The work usually covers local profiles, facility pages, unit-size content and reporting."
+          },
+          {
+              "q": "How do I choose a self storage SEO agency?",
+              "a": "Check for storage case studies, local SEO for every site, pages built around renter searches, booking software knowledge, reporting on move-ins, clear account ownership and realistic contract terms."
+          },
+          {
+              "q": "Is a self storage GEO agency different from an SEO agency?",
+              "a": "GEO, or AEO, focuses on being named in AI answers such as ChatGPT and Google's AI Overviews. Many SEO agencies now cover it. Ask any agency how they test and improve your presence in AI answers."
+          },
+          {
+              "q": "How much does self storage SEO cost?",
+              "a": "It depends on competition and the number of sites. One US agency publishes plans from $999 to $2,449 a month. Compare the work included, not only the fee."
+          },
+          {
+              "q": "How long does self storage SEO take to work?",
+              "a": "Profile improvements can show within weeks. New pages and organic growth usually take several months, so review calls and reservations by site after 90 days."
+          },
+          {
+              "q": "Should I pay for guaranteed rankings?",
+              "a": "No. Nobody controls Google's results, so a guarantee is a warning sign. Look for an agency that commits to specific monthly work and open reporting."
+          }
+      ]
+  }
 ];
 
 export const POSTS = ALL_POSTS.filter((p) => !p.draft || process.env.INSIGHTS_PREVIEW_DRAFTS === "1");
