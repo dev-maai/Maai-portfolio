@@ -25222,6 +25222,401 @@ const ALL_POSTS = [
       { q: "Which platforms count as search now?", a: "Google Search, AI Overviews and AI Mode, ChatGPT, Perplexity and Gemini, as well as community and video platforms such as Reddit and YouTube for many topics." },
     ],
   },
+  {
+    "slug": "domain-authority-meaning",
+    "seoTitle": "What Is Domain Authority? DA vs DR Explained (2027)",
+    "title": "What Is Domain Authority in 2027? DA vs DR and What Actually Moves Rankings",
+    "description": "What is domain authority? Learn what DA means, how it differs from Ahrefs DR, what a good score is and what actually moves rankings in Google and AI search.",
+    "date": "2026-12-04",
+    "author": "team",
+    "topics": [
+      "SEO - Begins"
+    ],
+    "industries": [],
+    "image": "/insights/domain-authority-meaning-banner.jpg",
+    "intro": "Someone tells you your domain authority is 14 and a competitor's is 52. It sounds like a verdict. It is a number from a third-party tool, and Google does not use it. Domain authority is a score from 1 to 100, created by Moz, that estimates how likely a website is to rank in search compared with others. Ahrefs has a similar score called Domain Rating (DR), and Semrush calls its version Authority Score. This guide explains what domain authority means, how DA and DR differ, what counts as a good score, and what really moves rankings in Google and AI search.",
+    "tldr": [
+      "Domain authority (DA) is a Moz score from 1 to 100 that predicts how likely a site is to rank compared with competitors. It is not a Google ranking factor.",
+      "DA and Ahrefs Domain Rating (DR) both lean on backlinks, but they use different link indexes and different maths, so the two numbers never match.",
+      "There is no universal good score. Compare yours with the sites that rank for your keywords, and judge the trend over months.",
+      "The scale is logarithmic, so moving from 20 to 30 is much easier than moving from 70 to 80.",
+      "To grow your score, earn links from relevant, trusted sites. To grow your rankings, fix content, intent and technical basics first."
+    ],
+    "body": [
+      {
+        "type": "h2",
+        "text": "What is domain authority?"
+      },
+      {
+        "type": "p",
+        "text": "Domain authority is a search engine ranking score developed by Moz. It runs from 1 to 100 and predicts how likely a website is to rank in search results compared with other sites. Higher scores suggest a stronger ability to rank. New websites start at 1 and rise as they earn links from trusted sites."
+      },
+      {
+        "type": "callout",
+        "variant": "definition",
+        "title": "Domain authority in plain English",
+        "text": "Domain authority is a report card for how strong a website's link profile looks next to other sites. Moz calculates it. Google does not use it."
+      },
+      {
+        "type": "p",
+        "text": "Moz says plainly that Domain Authority is not a Google ranking factor and has no effect on search results. Google's own AI Overview for this search says the same thing, calling it a third-party comparative score. That is why we treat it as a benchmarking tool and never as a goal on its own."
+      },
+      {
+        "type": "image",
+        "src": "/insights/domain-authority-1.jpg",
+        "alt": "Google AI Overview for the search what is domain authority, defining it as a Moz ranking metric on a 1 to 100 scale and noting it is a third-party score, not a Google ranking factor",
+        "caption": "Google's AI Overview for \"what is domain authority\", searched on google.co.uk on 4 December 2026."
+      },
+      {
+        "type": "h2",
+        "text": "What does domain authority mean for your business?"
+      },
+      {
+        "type": "p",
+        "text": "For your business, domain authority means one practical thing: a rough read on how your link profile compares with the competitors you want to outrank. If their score is far higher, they probably have more links from more trusted sites. It does not tell you how good their content is, how well they match search intent or how many customers they win."
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Use it to compare.** Check your score against the five or six sites that rank for your main keywords.",
+          "**Use it to qualify link targets.** A site with a very low score may be new or thin, which is worth knowing before you spend time on outreach.",
+          "**Use it to track progress.** A steady rise over six months suggests your link-building and PR work is landing.",
+          "**Do not use it to predict rankings.** A page can rank above a higher-scoring site if it answers the query better."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "How is domain authority calculated?"
+      },
+      {
+        "type": "p",
+        "text": "Moz calculates domain authority with a machine-learning model that is trained to predict rankings. It looks mainly at backlink data: how many unique sites link to you (referring domains), how trusted those sites are and how strong their own links are. Moz says it uses dozens of factors, but the quality and quantity of links heavily influence the result."
+      },
+      {
+        "type": "p",
+        "text": "Two details matter if you want to read the number properly:"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**It is relative.** If a giant site such as Facebook earned a billion new links, every other site's score would fall slightly, because the scale is shared.",
+          "**It is logarithmic.** Growing from 20 to 30 takes far fewer new links than growing from 70 to 80. Early gains are fast and later gains are slow."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "What is the difference between DA and DR?"
+      },
+      {
+        "type": "p",
+        "text": "DA is Moz's score and DR (Domain Rating) is Ahrefs' score. Both run from 0 or 1 to 100 and both are built mainly on backlinks, but each tool has its own web crawl and its own formula. A site can show DA 30 and DR 45 on the same day. Neither number is wrong. They measure the same idea with different data."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Metric",
+          "Who makes it",
+          "Scale",
+          "What it is based on",
+          "Used by Google?"
+        ],
+        "rows": [
+          [
+            "Domain Authority (DA)",
+            "Moz",
+            "1 to 100",
+            "Link data from the Moz Link Explorer index, with a model trained to predict rankings",
+            "No"
+          ],
+          [
+            "Domain Rating (DR)",
+            "Ahrefs",
+            "0 to 100",
+            "The quality and quantity of a site's external backlinks in the Ahrefs index",
+            "No"
+          ],
+          [
+            "Authority Score",
+            "Semrush",
+            "0 to 100",
+            "Backlink data plus other signals in the Semrush index",
+            "No"
+          ],
+          [
+            "Trust Flow",
+            "Majestic",
+            "0 to 100",
+            "How close a site is to a set of trusted seed sites in the Majestic index",
+            "No"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Pick one tool and stick with it. Comparing your DA this month with your DR next month tells you nothing. Compare the same metric, from the same tool, across your competitors and across time."
+      },
+      {
+        "type": "p",
+        "text": "In the UK, people still search for the Moz term far more than the alternatives. Google Trends shows \"domain authority\" well ahead of \"domain rating\" and \"authority score\" over the last five years, which is why many marketers use DA as shorthand for all of them."
+      },
+      {
+        "type": "image",
+        "src": "/insights/domain-authority-4.jpg",
+        "alt": "Google Trends chart for the United Kingdom over five years comparing the searches domain authority, domain rating and authority score, with domain authority far higher than the other two",
+        "caption": "Google Trends, United Kingdom, past five years, for \"domain authority\", \"domain rating\" and \"authority score\". Read on 4 December 2026."
+      },
+      {
+        "type": "h2",
+        "text": "What is a good domain authority score?"
+      },
+      {
+        "type": "p",
+        "text": "A good domain authority score is one that matches or beats the sites that rank for your keywords. There is no universal good number. Moz says a DA of 30 can be excellent in one industry and low in another, and that smaller or local businesses often score lower because they have fewer inbound links."
+      },
+      {
+        "type": "p",
+        "text": "ChatGPT, with web search switched on, gave the same broad guidance when we asked it for a good score and top tips. It offered rough bands, then said the real benchmark is how you compare with your direct organic competitors."
+      },
+      {
+        "type": "image",
+        "src": "/insights/domain-authority-3.jpg",
+        "alt": "ChatGPT answer to the question what is a good domain authority score, listing rough score bands, three ways to improve it and a note that DA is a Moz metric and not a Google ranking factor",
+        "caption": "ChatGPT's answer with web search on, 4 December 2026. The answer is cropped to remove the question and account details."
+      },
+      {
+        "type": "p",
+        "text": "Here is a simple way to set your own target:"
+      },
+      {
+        "type": "steps",
+        "title": "Work out a good score for your site",
+        "items": [
+          {
+            "title": "List your real competitors",
+            "text": "Search your five most important keywords on Google and note the sites ranking on page one. Skip big brands, directories and marketplaces, which you will not compete with on links."
+          },
+          {
+            "title": "Check their scores",
+            "text": "Enter each domain into the same free authority checker, for example the Moz or Ahrefs free checkers, and write down the numbers.",
+            "path": "Free authority checker > enter domain"
+          },
+          {
+            "title": "Find the middle",
+            "text": "Take the typical score of the sites you could realistically beat. That is your first target, not the top score on the page."
+          },
+          {
+            "title": "Re-check every quarter",
+            "text": "Note your score and theirs in a sheet. A rising gap closing over several months is a healthy sign."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Is domain authority still relevant in 2027?"
+      },
+      {
+        "type": "p",
+        "text": "Yes, but only as a comparison tool. Domain authority is still the most searched of these scores, and it still helps you judge link quality and spot weak link targets. It stopped being a useful goal long ago, because Google never used it and because AI search now cares about brand mentions and clear answers as much as links."
+      },
+      {
+        "type": "p",
+        "text": "Ahrefs studies on AI Overviews, which we cover in our guide to [AI Overviews](/insights/how-to-rank-in-ai-overviews), found that most AI Overview citations come from pages that already rank in the top ten. So the order of work is the same as ever. Rank first, and the AI citations follow. A strong link profile helps you rank, but a high DA on its own does not."
+      },
+      {
+        "type": "p",
+        "text": "Google's People Also Ask box for this search shows what readers still wonder about: whether 30 or 40 is good, how to find their score and whether the metric is still relevant. We answer each of those in this guide."
+      },
+      {
+        "type": "image",
+        "src": "/insights/domain-authority-2.jpg",
+        "alt": "Google People Also Ask box for the search what is domain authority, listing questions such as is 30 domain authority good and is domain authority still relevant",
+        "caption": "People Also Ask for \"what is domain authority\" on google.co.uk, 4 December 2026."
+      },
+      {
+        "type": "h2",
+        "text": "What actually moves rankings if domain authority does not?"
+      },
+      {
+        "type": "p",
+        "text": "Search intent, content quality, technical health, internal links, links from relevant sites and brand mentions move rankings. Domain authority only reflects the link part. If your DA is high and your page does not answer the question people typed, it will not rank."
+      },
+      {
+        "type": "cards",
+        "title": "What to work on, in order",
+        "items": [
+          {
+            "title": "1. Intent and content",
+            "text": "Give searchers the format and answer the top results reward, then add something they miss."
+          },
+          {
+            "title": "2. Technical basics",
+            "text": "Make sure the page is indexable, fast and works on mobile."
+          },
+          {
+            "title": "3. Internal links",
+            "text": "Link to your key pages from related posts with descriptive anchor text. Our guide to [search engine positioning examples](/insights/search-engine-positioning-examples) shows how pages win top spots."
+          },
+          {
+            "title": "4. Relevant external links",
+            "text": "Earn links from sites your customers read. Relevance beats raw score."
+          },
+          {
+            "title": "5. Brand mentions",
+            "text": "Be named on trusted pages and in industry roundups. This feeds both Google and AI answers."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "How do you increase your domain authority?"
+      },
+      {
+        "type": "p",
+        "text": "You increase domain authority by earning links from more unique, trusted, relevant websites. Moz lists the same main levers: high-quality backlinks, link-worthy content, a clean link profile and sensible internal linking. Buying links or swapping them in bulk may lift a score briefly, but it risks a manual action from Google."
+      },
+      {
+        "type": "h3",
+        "text": "Earn links with original data and useful guides"
+      },
+      {
+        "type": "p",
+        "text": "Publish something other sites want to cite: your own numbers, a free tool, a clear explainer or an industry survey. Pitch it to the trade sites and newsletters your buyers read."
+      },
+      {
+        "type": "h3",
+        "text": "Use digital PR and expert comments"
+      },
+      {
+        "type": "p",
+        "text": "Respond to journalist requests, offer commentary on news in your field and share your data with local and trade press. One link from a respected publication is worth more than dozens from weak directories."
+      },
+      {
+        "type": "h3",
+        "text": "Reclaim and fix links you already have"
+      },
+      {
+        "type": "p",
+        "text": "Find mentions of your brand without a link and ask for one. Fix broken pages that still receive links by redirecting them. Our guide on [how to check the backlinks of any website](/insights/check-backlinks-of-a-website) walks through the free tools for this."
+      },
+      {
+        "type": "h3",
+        "text": "Look at the spread, not just the total"
+      },
+      {
+        "type": "p",
+        "text": "A healthy profile has many sites, not many links from a few. Our own Google Search Console Links report shows why this matters."
+      },
+      {
+        "type": "stats",
+        "title": "Our own link profile, read on 3 December 2026",
+        "items": [
+          {
+            "value": "22",
+            "label": "external links to maai.agency"
+          },
+          {
+            "value": "4",
+            "label": "sites those links come from"
+          },
+          {
+            "value": "12",
+            "label": "links from a single site, more than half"
+          }
+        ],
+        "source": {
+          "label": "Google Search Console, maai.agency property",
+          "note": "Links report, read 3 December 2026"
+        }
+      },
+      {
+        "type": "p",
+        "text": "Twenty-two links looks like a respectable number. Four sites is the honest number, and it explains why a young domain scores low. Growing the number of different referring sites is what lifts a score like DA."
+      },
+      {
+        "type": "h2",
+        "text": "How long does it take to raise domain authority?"
+      },
+      {
+        "type": "p",
+        "text": "It usually takes months, not weeks, because authority tools only update after they discover and process new links. Moz states that scores are not static and shift as the web changes. Expect to see a clear change after a quarter or two of steady link-building, and judge it against your competitors, whose scores also move."
+      },
+      {
+        "type": "h2",
+        "text": "How do you check your domain authority for free?"
+      },
+      {
+        "type": "p",
+        "text": "Use a free checker. Moz offers a free Domain Authority checker and the MozBar browser toolbar, which shows DA, backlinks and linking domains as you browse. Ahrefs and Semrush also offer free authority checkers for any domain, though they sometimes ask you to confirm you are human before showing results."
+      },
+      {
+        "type": "steps",
+        "title": "Check DA and DR in under five minutes",
+        "items": [
+          {
+            "title": "Open a free checker",
+            "text": "Choose the Moz free Domain Authority checker or the Ahrefs Website Authority Checker.",
+            "path": "Free SEO tools > Authority checker"
+          },
+          {
+            "title": "Enter your domain and a competitor",
+            "text": "Type the domain without extras, such as example.com, and run the check."
+          },
+          {
+            "title": "Record the score and the referring domains",
+            "text": "Note the score, the number of referring domains and the top links shown. Save them in a sheet with the date."
+          },
+          {
+            "title": "Compare, then act",
+            "text": "If a rival has far more referring domains, plan outreach, PR and content to earn links from similar sites. Use our guide to [free backlink checks](/insights/check-backlinks-of-a-website) for the next step."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "How does domain authority fit with your SEO and AI visibility?"
+      },
+      {
+        "type": "p",
+        "text": "Domain authority sits alongside your other measures. It is one input to judge link strength, next to rankings, clicks, enquiries and whether AI answers name your brand. Our guide to [SEO visibility score](/insights/seo-visibility-score) explains how to read those wider numbers, and the same tracking habits apply here."
+      },
+      {
+        "type": "callout",
+        "variant": "takeaway",
+        "title": "The takeaway",
+        "text": "Check your domain authority, compare it with real competitors and track the trend. Then spend your effort on the work that moves rankings: answering search intent, fixing the basics and earning links from relevant, trusted sites."
+      }
+    ],
+    "faq": [
+      {
+        "q": "What is domain authority?",
+        "a": "Domain authority is a Moz score from 1 to 100 that predicts how likely a website is to rank in search results compared with other sites. It is based mainly on backlink data, and Google does not use it as a ranking factor."
+      },
+      {
+        "q": "Is 30 domain authority good?",
+        "a": "It depends on your industry. A DA of 30 can be strong for a local business and low for a national publisher. Compare your score with the sites that rank for your keywords instead of chasing a fixed number."
+      },
+      {
+        "q": "What is the difference between DA and DR?",
+        "a": "DA is Moz's score and DR is Ahrefs' Domain Rating. Both are backlink-based scores out of 100, but each uses its own link index and formula, so the numbers differ for the same site."
+      },
+      {
+        "q": "Is domain authority a Google ranking factor?",
+        "a": "No. Moz says Domain Authority has no effect on search results and is not used by Google. It is a third-party estimate of how strong a link profile looks."
+      },
+      {
+        "q": "How do I find my domain authority?",
+        "a": "Enter your domain into a free checker such as the Moz Domain Authority checker, the MozBar toolbar or the Ahrefs Website Authority Checker. Use the same tool every time so you can compare scores over time."
+      },
+      {
+        "q": "How can I increase my domain authority?",
+        "a": "Earn links from more unique, relevant and trusted websites using original data, digital PR, expert comments and link reclamation. Support that with strong content and sensible internal links."
+      },
+      {
+        "q": "Why is my domain authority low?",
+        "a": "Most often the site is new or has few referring domains. A site starts at 1 and rises as trusted sites link to it, so low scores are normal for young or local businesses."
+      }
+    ]
+  },
 ];
 
 export const POSTS = ALL_POSTS.filter((p) => !p.draft || process.env.INSIGHTS_PREVIEW_DRAFTS === "1");
