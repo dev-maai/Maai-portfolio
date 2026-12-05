@@ -27,6 +27,420 @@ export const AUTHORS = {
    To preview drafts locally, run the dev server with INSIGHTS_PREVIEW_DRAFTS=1. */
 const ALL_POSTS = [
   {
+    "slug": "search-intent",
+    "seoTitle": "Search Intent in SEO 2027: 4 Types and How to Match Them",
+    "title": "Search Intent in SEO: The 4 Types and How to Match Content to Each in 2027",
+    "description": "Search intent in SEO explained: the 4 types, how to read the results page, and how to match each page to what buyers want, with examples and a simple checklist.",
+    "date": "2026-12-05",
+    "author": "team",
+    "topics": [
+      "SEO - Begins",
+      "B2B"
+    ],
+    "industries": [],
+    "image": "/insights/search-intent-banner.jpg",
+    "intro": "A marketing manager types \"best accounting software for small business\" into Google. She does not want a feature list from one vendor, and she is not ready to sign up. She wants a short, fair comparison. Google knows this, so it fills the results with roundups and an AI Overview of top picks, and a single vendor's sales page struggles to rank. That gap between what a page says and what the searcher wants is the whole story of search intent. This guide explains the four types of search intent, how to read the intent of any keyword in a few minutes, and how to match each page you publish to it.",
+    "tldr": [
+      "Search intent is the goal behind a search. The four types are informational, commercial, transactional and navigational, and each one wants a different kind of page.",
+      "The fastest way to read intent is to search the keyword yourself and look at which page types Google ranks, as the AI Overview and the top results show the format searchers expect.",
+      "Ahrefs reports that 99.9% of the keywords that trigger an AI Overview are informational in intent, so answer-first guides are where AI answers and your content meet.",
+      "Ahrefs lifted traffic to one landing page by 516% in under six months by adding the free tool that searchers for \"backlink checker\" expected to find there.",
+      "Give every keyword one page with one job, and map each page to a stage of the buying journey so your informational posts lead naturally to commercial and transactional pages."
+    ],
+    "body": [
+      {
+        "type": "h2",
+        "text": "What is search intent in SEO?"
+      },
+      {
+        "type": "callout",
+        "variant": "definition",
+        "title": "Definition",
+        "text": "Search intent is the main goal a person has when they type a query into a search engine. It tells you whether they want to learn something, compare options, buy, or reach a particular website. Google and AI assistants rank and cite the pages that best match that goal, so search intent decides whether a page can rank at all."
+      },
+      {
+        "type": "p",
+        "text": "Search intent is also called user intent or audience intent. Google's own AI Overview for the search \"search intent in seo\" describes it as the main goal a person has when they type a query, and says getting it right is crucial because search engines rank the pages that best match what users want to accomplish."
+      },
+      {
+        "type": "image",
+        "src": "/insights/search-intent-ai-overview.jpg",
+        "alt": "Google UK AI Overview for the search search intent in seo, defining search intent as the main goal a person has when they type a query and listing the 4 main types of search intent",
+        "caption": "Google UK's AI Overview for \"search intent in seo\", 5 December 2026."
+      },
+      {
+        "type": "p",
+        "text": "For a B2B marketer the practical point is simple. Keywords are not the unit of SEO. Searcher goals are. Two keywords with the same words can need different pages, and two keywords with different words can need the same page. Our guide to [B2B keyword research](/insights/b2b-keyword-research) shows how to find the terms buyers use. This guide covers what to do once you have them: decide what each searcher wants and build the right page."
+      },
+      {
+        "type": "h2",
+        "text": "What are the 4 types of search intent?"
+      },
+      {
+        "type": "p",
+        "text": "The four types of search intent are informational, commercial, transactional and navigational. SEOs and tools such as Ahrefs and Semrush group keywords into these four buckets because each bucket points to a different page type and a different stage of the buying journey."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Intent type",
+          "What the searcher wants",
+          "Example search",
+          "Page that matches it"
+        ],
+        "rows": [
+          [
+            "Informational",
+            "To learn or get an answer",
+            "what is search intent",
+            "Guide, how-to post, FAQ, glossary page"
+          ],
+          [
+            "Commercial",
+            "To compare options before choosing",
+            "best accounting software for small business",
+            "Comparison, roundup, review, buyer's guide"
+          ],
+          [
+            "Transactional",
+            "To act: buy, book, sign up, get a quote",
+            "buy running shoes",
+            "Product, service, pricing or booking page"
+          ],
+          [
+            "Navigational",
+            "To reach a specific site or page",
+            "xero login",
+            "Brand homepage, login or account page"
+          ]
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "What is informational search intent?"
+      },
+      {
+        "type": "p",
+        "text": "Informational intent means the searcher wants to learn something or find an answer, such as \"what is a 301 redirect\" or \"how does payroll software work\". These searchers are early in the journey and are rarely ready to buy. Match them with clear, answer-first guides that explain the topic in the first 40 to 60 words, then add detail."
+      },
+      {
+        "type": "h3",
+        "text": "What is commercial search intent?"
+      },
+      {
+        "type": "p",
+        "text": "Commercial intent means the searcher is researching and comparing options before a decision, such as \"best accounting software for small business\" or \"CRM vs spreadsheet\". They want fair side-by-side information. Match them with comparisons, roundups and buyer's guides that state criteria, prices and who each option suits."
+      },
+      {
+        "type": "h3",
+        "text": "What is transactional search intent?"
+      },
+      {
+        "type": "p",
+        "text": "Transactional intent means the searcher is ready to act: buy, book, sign up or request a quote, as in \"buy running shoes\" or \"book a dentist appointment\". Match them with product, service, pricing and booking pages that remove friction, show the price or next step clearly and make the action one click away."
+      },
+      {
+        "type": "h3",
+        "text": "What is navigational search intent?"
+      },
+      {
+        "type": "p",
+        "text": "Navigational intent means the searcher wants a particular site or page, such as a brand name plus \"login\". You mainly meet it with your own brand searches. Make sure your homepage, login page and key product pages rank first for your brand name, and that your brand details are consistent across Google, Bing and your profiles."
+      },
+      {
+        "type": "h2",
+        "text": "How do you tell what search intent a keyword has?"
+      },
+      {
+        "type": "p",
+        "text": "You tell the search intent of a keyword by searching it and reading what Google already ranks. The results show the page type, the format and the angle that searchers reward, and that is a more reliable signal than guessing from the words in the query."
+      },
+      {
+        "type": "steps",
+        "title": "Read the intent of any keyword in five minutes",
+        "items": [
+          {
+            "title": "Search it on the right Google",
+            "text": "Use Google in the country you sell to, logged out or in a private window, so personalisation does not skew the results."
+          },
+          {
+            "title": "Note the page type",
+            "text": "Are the top results blog posts, product pages, category pages, tools or videos? A page type that dominates tells you what searchers expect."
+          },
+          {
+            "title": "Note the format",
+            "text": "Look for how-to guides, list posts, comparisons or reviews in the titles. Ahrefs calls page type, format and angle the three Cs of search intent."
+          },
+          {
+            "title": "Read the AI Overview",
+            "text": "The overview and the sources behind it show how Google summarises the topic and which pages it trusts to answer it."
+          },
+          {
+            "title": "Check the People Also Ask box",
+            "text": "These questions show the follow-up needs of the searcher and give you headings to cover."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Ahrefs gives a clear example. For the search \"best SUV\", the results are rankings and reviews, not any one manufacturer's product page, because Google knows the searcher wants to learn first and buy later."
+      },
+      {
+        "type": "image",
+        "src": "/insights/search-intent-commercial-ai-overview.jpg",
+        "alt": "Google UK AI Overview for the search best accounting software for small business, showing a list of top picks for UK small businesses with the sources it draws on",
+        "caption": "A commercial search on Google UK: \"best accounting software for small business\" returns an AI Overview of top picks, 5 December 2026."
+      },
+      {
+        "type": "p",
+        "text": "In that result Google answers a comparison with a comparison. A vendor page that only talks about its own product does not match the format, so it is unlikely to be among the pages Google chooses to show. If you sell accounting software, the right move for this keyword is a fair roundup, and the right move for your own product page is to target a transactional keyword instead."
+      },
+      {
+        "type": "h2",
+        "text": "What do you do when a keyword has mixed intent?"
+      },
+      {
+        "type": "p",
+        "text": "When a keyword has mixed intent, the results blend page types, and you should answer the core question first and then guide the reader to the next step. Ahrefs notes that a query such as \"best air fryer\" can be informational, commercial and transactional at the same time, because the results include reviews, recommendations, ads and basic explanations."
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Lead with the dominant format.** If most of the top results are list posts, publish a list post.",
+          "**Add the secondary need lower down.** A short \"how to choose\" section can serve the informational searcher inside a comparison.",
+          "**Offer one clear next step.** Link to the page that serves the next stage of the journey.",
+          "**Check volatility.** Ahrefs suggests that keywords whose rankings swing a lot over six months often have unclear intent, so treat them with caution."
+        ]
+      },
+      {
+        "type": "stats",
+        "title": "Why intent now decides what AI search shows",
+        "items": [
+          {
+            "value": "99.9%",
+            "label": "of keywords that trigger an AI Overview are informational in intent (Ahrefs)"
+          },
+          {
+            "value": "21%",
+            "label": "of all keywords in Ahrefs' data trigger an AI Overview"
+          },
+          {
+            "value": "516%",
+            "label": "more traffic in under six months for one Ahrefs landing page after it matched the intent for \"backlink checker\""
+          }
+        ],
+        "source": {
+          "label": "Ahrefs",
+          "href": "https://ahrefs.com/blog/search-intent/",
+          "note": "Ahrefs search intent guide (updated 11 October 2024) and Ahrefs study of 146 million SERPs on what triggers AI Overviews"
+        }
+      },
+      {
+        "type": "p",
+        "text": "The first two numbers show where AI answers sit. AI Overviews appear mostly on informational searches, so those are the searches where your pages compete with an answer written by Google. The third number shows the upside of matching intent: Ahrefs reports that its \"backlink checker\" landing page was not ranking well because searchers expected a free tool and the page did not have one. Adding the tool aligned the page with the query."
+      },
+      {
+        "type": "h2",
+        "text": "How do you match content to each type of search intent?"
+      },
+      {
+        "type": "p",
+        "text": "You match content to search intent by giving each keyword one page with one job, built in the format the results reward. The four steps below work for any business and any industry."
+      },
+      {
+        "type": "h3",
+        "text": "Step 1: Map keywords to intent"
+      },
+      {
+        "type": "p",
+        "text": "List your target keywords and label each one informational, commercial, transactional or navigational. Use the results page as evidence, not the wording. Where two keywords share the same intent and the same top results, plan one page for both, because splitting them creates pages that compete with each other."
+      },
+      {
+        "type": "h3",
+        "text": "Step 2: Choose the page type and format"
+      },
+      {
+        "type": "p",
+        "text": "Pick the page type from the table above, then copy the winning format and add what the top results miss. If the top pages are how-to guides, write a how-to guide with better steps, real screenshots and a clearer answer. This is how you earn information gain without fighting the format."
+      },
+      {
+        "type": "h3",
+        "text": "Step 3: Write the answer first"
+      },
+      {
+        "type": "p",
+        "text": "Put the direct answer in the first 40 to 60 words under each question-led heading. Answer-first sections serve the searcher and are easy for Google's AI features and assistants to quote. Our guide to [B2B SEO strategy](/insights/seo-for-b2b-companies) shows how this fits the wider B2B customer journey."
+      },
+      {
+        "type": "image",
+        "src": "/insights/search-intent-chatgpt-answer.jpg",
+        "alt": "ChatGPT answer to the question what is the difference between informational and transactional search intent, listing the intent type, an example and the best content for each",
+        "caption": "ChatGPT's answer to a question about informational and transactional intent, 5 December 2026. Assistants lift answer-first explanations like this one."
+      },
+      {
+        "type": "h3",
+        "text": "Step 4: Add the next step for the next stage"
+      },
+      {
+        "type": "p",
+        "text": "Every page should lead somewhere. An informational guide links to the comparison that helps the reader choose. A comparison links to the service or pricing page. A service page gives a clear way to book a call or request a quote. This internal linking turns separate pages into a journey, and it helps Google see which page is the main one for each topic."
+      },
+      {
+        "type": "checklist",
+        "title": "Search intent page checklist",
+        "items": [
+          "**One keyword group, one page.** No two pages chase the same intent.",
+          "**Format matches the results.** The page type and layout follow what already ranks.",
+          "**Answer in the first 40 to 60 words.** Under every question-led heading.",
+          "**Clear next step.** One link or button that suits the reader's stage.",
+          "**Brand and service pages for navigational searches.** Your name ranks first for your name."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "How does search intent change what you publish at each stage of the buying journey?"
+      },
+      {
+        "type": "p",
+        "text": "Search intent maps to the buying journey: informational pages attract people who are learning, commercial pages help people compare, and transactional pages convert people who are ready. A healthy B2B site has pages at all three stages and links them together."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Journey stage",
+          "Intent",
+          "Example B2B keyword",
+          "Page to publish",
+          "Measure"
+        ],
+        "rows": [
+          [
+            "Learning",
+            "Informational",
+            "what is payroll software",
+            "Plain-English guide",
+            "Impressions, clicks, time on page"
+          ],
+          [
+            "Comparing",
+            "Commercial",
+            "best payroll software for small business",
+            "Fair comparison with criteria",
+            "Clicks to service pages, assisted conversions"
+          ],
+          [
+            "Ready to buy",
+            "Transactional",
+            "payroll software demo",
+            "Service or pricing page with a clear enquiry route",
+            "Enquiries, booked calls"
+          ],
+          [
+            "Existing buyer",
+            "Navigational",
+            "brand login",
+            "Fast login and account page",
+            "Brand impressions and clicks"
+          ]
+        ]
+      },
+      {
+        "type": "image",
+        "src": "/insights/search-intent-transactional-serp.jpg",
+        "alt": "Google UK results for the search buy running shoes, showing an AI Overview listing UK retailers and product listings above retailer pages",
+        "caption": "A transactional search on Google UK: \"buy running shoes\" returns retailers and product listings, 5 December 2026."
+      },
+      {
+        "type": "p",
+        "text": "Compare this with the informational and commercial results above. Searchers who type \"buy running shoes\" see retailers and product listings, not a guide to choosing trainers. The right page for that keyword is a category or product page, and a long how-to post would be the wrong format."
+      },
+      {
+        "type": "h2",
+        "text": "How do you measure whether a page matches search intent?"
+      },
+      {
+        "type": "p",
+        "text": "You measure intent match by looking at whether the page earns the right kind of visit for its stage. A page that matches intent gets clicks for its target queries, keeps readers engaged and moves them to the next step."
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Search Console queries.** Check that the queries bringing impressions match the page's job. A guide appearing for buying queries, or a product page for \"what is\" queries, signals a mismatch.",
+          "**Click-through rate and average position.** A page that ranks but gets few clicks may have a title that promises the wrong thing.",
+          "**Engagement in GA4.** Short visits followed by a return to Google suggest the page did not answer the query.",
+          "**Next-step clicks.** Track clicks from guides to comparison and service pages to see whether the journey works.",
+          "**AI visibility.** Search your key questions in Google AI Overviews and AI assistants and note whether your pages are cited."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Review each page four to eight weeks after publishing. If it ranks for the wrong intent, change the format or split the content into two pages, one for each intent."
+      },
+      {
+        "type": "h2",
+        "text": "What are the most common search intent mistakes?"
+      },
+      {
+        "type": "compare",
+        "title": "Common mistakes and the fix",
+        "columns": [
+          {
+            "title": "Mistake",
+            "tone": "bad",
+            "items": [
+              "Writing a blog post for a keyword where Google shows product pages",
+              "Publishing two pages for the same intent",
+              "Selling hard on an informational guide",
+              "Ignoring the AI Overview and People Also Ask",
+              "Optimising for the keyword's wording, not the searcher's goal"
+            ]
+          },
+          {
+            "title": "Fix",
+            "tone": "good",
+            "items": [
+              "Build the page type that ranks, or pick a different keyword",
+              "Merge them into one stronger page",
+              "Answer the question first, then link to the next step",
+              "Use them to shape headings and answers",
+              "Read the results page before you write"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Avoiding these mistakes also protects you from keyword cannibalisation, where your own pages compete against each other and neither ranks well."
+      }
+    ],
+    "faq": [
+      {
+        "q": "What are the four types of search intent?",
+        "a": "The four types are informational (the searcher wants to learn), commercial (they want to compare options), transactional (they want to buy, book or sign up) and navigational (they want a specific site or page)."
+      },
+      {
+        "q": "How do you find the search intent of a keyword?",
+        "a": "Search the keyword on Google in your target country and look at the page types, formats and AI Overview that rank. If most results are guides, the intent is informational. If they are comparisons, it is commercial. If they are product or service pages, it is transactional."
+      },
+      {
+        "q": "Is search intent a ranking factor?",
+        "a": "Google does not list search intent as a single ranking factor, but it ranks the pages it judges most relevant to what the searcher wants. Ahrefs describes search intent as one of the most important ranking factors in practice, because a page that does not match it rarely ranks."
+      },
+      {
+        "q": "What is mixed search intent?",
+        "a": "Mixed intent means the results combine page types, for example reviews, recommendations and product pages for the same query. Lead with the dominant format, then add a clear next step for the secondary need."
+      },
+      {
+        "q": "Does search intent matter for AI search?",
+        "a": "Yes. AI Overviews and assistants answer the question behind the query. Ahrefs found that 99.9% of keywords that trigger an AI Overview are informational, so clear, answer-first content is the content most likely to meet AI answers."
+      },
+      {
+        "q": "Can one page target more than one search intent?",
+        "a": "Usually it should not. One page should have one main job. If two keywords have the same intent and the same top results, target them with one page. If the intents differ, publish separate pages and link them."
+      }
+    ]
+  },
+  {
     "slug": "seo-for-freight-forwarders",
     "seoTitle": "SEO for Freight Forwarders 2027: Rank for Shipping Enquiries",
     "title": "SEO for Freight Forwarders in 2027: How to Rank for High-Value Shipping Enquiries",
