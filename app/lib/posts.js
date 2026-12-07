@@ -27,6 +27,423 @@ export const AUTHORS = {
    To preview drafts locally, run the dev server with INSIGHTS_PREVIEW_DRAFTS=1. */
 const ALL_POSTS = [
   {
+    "slug": "seo-for-property-developers",
+    "seoTitle": "SEO for Property Developers 2027: Sell Off-Plan via Search",
+    "title": "SEO for Property Developers in 2027: How to Sell Off-Plan Through Search",
+    "description": "SEO for property developers in 2027: keywords, development pages, local search and AI answers that help UK developers sell off-plan homes through search.",
+    "date": "2026-12-07",
+    "author": "team",
+    "topics": [
+      "SEO - Begins"
+    ],
+    "industries": [
+      "Real estate"
+    ],
+    "image": "/insights/seo-for-property-developers-banner.jpg",
+    "intro": "A first-time buyer sees your hoarding on the way to work. That evening they search the development name, then the area, then \"is buying off-plan a good idea\". SEO for property developers makes sure your website answers all three. The short version: give every scheme its own detailed page, build location and buying guides around it, and keep the facts current from launch to sell-out.",
+    "tldr": [
+      "SEO for property developers is built around schemes, locations and buyer questions, with one detailed page for every development.",
+      "Hamptons found 33% of new homes in England and Wales were sold off-plan in 2025, down from 49% in 2016.",
+      "Put prices, completion dates, tenure and reservation steps in readable text, outside PDFs and plot maps.",
+      "Google Business Profiles are for staffed sales offices. Individual homes and show homes are not eligible.",
+      "Judge SEO by registrations, viewings and reservations per scheme."
+    ],
+    "body": [
+      {
+        "type": "h2",
+        "text": "What is SEO for property developers?"
+      },
+      {
+        "type": "callout",
+        "variant": "definition",
+        "title": "Definition",
+        "text": "SEO for property developers is the work of getting your developments, locations and company found in Google and AI answers by the people who buy new homes. It is built around schemes, places and buying questions, so that a buyer can find your site, understand the homes and register interest before they are finished."
+      },
+      {
+        "type": "p",
+        "text": "It differs from estate agency SEO in one important way. An agent has a steady stream of resale listings in the same patch. You have a handful of schemes, each with a start, a sales window and a sell-out date. Your website has to build visibility early, keep it through construction and hold on to it for the next phase."
+      },
+      {
+        "type": "image",
+        "src": "/insights/seo-dev-1.jpg",
+        "alt": "Google UK AI Overview for the search seo for property developers, saying it focuses on high-intent buyers and investors through project-led and location-led search",
+        "caption": "Google UK's AI Overview for \"seo for property developers\", 7 December 2026."
+      },
+      {
+        "type": "p",
+        "text": "Google's own summary of the topic points the same way: project-led and location-led search beats chasing broad property terms that the portals already dominate."
+      },
+      {
+        "type": "h2",
+        "text": "Why does SEO matter for selling off-plan homes in 2027?"
+      },
+      {
+        "type": "p",
+        "text": "SEO matters for off-plan sales because fewer new homes are now sold before they are built, so every early buyer is harder to win. [Hamptons](https://www.hamptons.co.uk/articles/off-plan-sales-2025) found that 33% of new homes in England and Wales were sold off-plan in 2025, down from 36% in 2024 and a peak of 49% in 2016."
+      },
+      {
+        "type": "chart",
+        "title": "Share of new homes sold off-plan in England and Wales",
+        "series": [
+          {
+            "name": "Sold off-plan (%)",
+            "color": "#E62E6B"
+          }
+        ],
+        "rows": [
+          {
+            "label": "2016",
+            "values": [
+              49
+            ]
+          },
+          {
+            "label": "2024",
+            "values": [
+              36
+            ]
+          },
+          {
+            "label": "2025",
+            "values": [
+              33
+            ]
+          }
+        ],
+        "unit": "%",
+        "source": {
+          "label": "Hamptons off-plan sales index, 2026",
+          "href": "https://www.hamptons.co.uk/articles/off-plan-sales-2025"
+        }
+      },
+      {
+        "type": "p",
+        "text": "Hamptons links part of the fall to buy-to-let investors leaving the market. Smaller builders report the demand problem directly. In the [Home Builders Federation](https://www.hbf.co.uk/news/industry-sentiment-august-2026/) survey for the third quarter of 2026, 74% of 114 SME home builders named low buyer confidence as a constraint."
+      },
+      {
+        "type": "stats",
+        "items": [
+          {
+            "value": "74%",
+            "label": "of SME home builders surveyed cited low buyer confidence as a constraint, Q3 2026"
+          }
+        ],
+        "source": {
+          "label": "Home Builders Federation SME survey, August 2026",
+          "href": "https://www.hbf.co.uk/news/industry-sentiment-august-2026/"
+        }
+      },
+      {
+        "type": "p",
+        "text": "For you, that means buyers are researching longer and checking more before they reserve. A site that answers their questions gives your sales team warmer enquiries, and it keeps working between paid campaigns."
+      },
+      {
+        "type": "h2",
+        "text": "How do off-plan buyers search before they reserve?"
+      },
+      {
+        "type": "p",
+        "text": "Off-plan buyers usually search in stages: the area first, then new homes in that area, then your scheme by name, then the risks of buying before completion. Each stage needs its own page, because the person asking about commute times wants something very different from the person asking about deposit protection."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Buyer stage",
+          "Example search",
+          "Page you need"
+        ],
+        "rows": [
+          [
+            "Choosing an area",
+            "living in Salford, schools near Ancoats",
+            "Area guide"
+          ],
+          [
+            "Looking for new homes",
+            "new build homes in Manchester, 2 bed new build flats Leeds",
+            "Location page listing your schemes"
+          ],
+          [
+            "Checking your scheme",
+            "[scheme name] floor plans, prices, completion date",
+            "Development page"
+          ],
+          [
+            "Checking the risks",
+            "buying off plan property, off plan deposit protection",
+            "Buying guide and FAQs"
+          ],
+          [
+            "Checking you",
+            "[developer name] reviews, past developments",
+            "About page and completed schemes"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "The risk searches are easy to skip, yet they sit close to the decision. Search \"buying off plan property\" and Google answers with the reservation process, deposit, mortgage timing and delay risks."
+      },
+      {
+        "type": "image",
+        "src": "/insights/seo-dev-3.jpg",
+        "alt": "Google UK AI Overview for buying off plan property, explaining reservation fees, exchange, deposits and completion",
+        "caption": "What a buyer sees for \"buying off plan property\" on Google UK, 7 December 2026."
+      },
+      {
+        "type": "p",
+        "text": "If you publish a clear, honest guide to your own reservation, exchange and completion process, you have a page that can answer these questions in your words. Our guide to [search intent](/insights/search-intent) shows how to match each page to the job the searcher is doing."
+      },
+      {
+        "type": "h2",
+        "text": "Which keywords should property developers target?"
+      },
+      {
+        "type": "p",
+        "text": "Property developers should target keywords that combine a place, a home type and the word \"new\", plus scheme names and buying questions. Broad phrases such as \"flats for sale\" are crowded with portals, while specific phrases describe a buyer who already knows what and where they want."
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Location and type.** \"New build 3 bedroom houses in Stockport\", \"new apartments near Leeds station\".",
+          "**Buying route.** \"Off plan flats Birmingham\", \"shared ownership new build Bristol\", \"part exchange new homes\".",
+          "**Features buyers filter on.** Parking, garden, energy rating, lift access, commuting links.",
+          "**Scheme and brand.** Your development name with \"prices\", \"floor plans\", \"completion\" and \"reviews\".",
+          "**Investor terms**, if you sell to investors: \"buy to let new build Liverpool\", \"service charges new build flats\"."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Look at what already ranks before you write. For \"new build homes in Manchester\", Google UK shows an AI Overview with a price range and named builders, then a portal and builder location pages."
+      },
+      {
+        "type": "image",
+        "src": "/insights/seo-dev-2.jpg",
+        "alt": "Google UK results for new build homes in Manchester with an AI Overview naming builders and a Rightmove listing below",
+        "caption": "\"New build homes in Manchester\" on Google UK, 7 December 2026: builders and a portal share the first screen."
+      },
+      {
+        "type": "p",
+        "text": "That result is good news. Developer location pages can appear beside the portals when they carry real information: live plots, starting prices and completion dates. For a wider list of property search terms, see our [real estate SEO keywords](/insights/real-estate-seo-keywords)."
+      },
+      {
+        "type": "h2",
+        "text": "What should a development page include to rank and convert?"
+      },
+      {
+        "type": "p",
+        "text": "A development page should answer, in plain text, where the homes are, what is available, what they cost, when they will be ready and how to reserve. Brochure sites often put this inside PDFs, image galleries or interactive plot maps, where search engines and AI tools can struggle to read it."
+      },
+      {
+        "type": "checklist",
+        "title": "Development page checklist",
+        "items": [
+          "Scheme name, full location and postcode in the heading and first paragraph",
+          "Home types, sizes and starting prices in a text table, updated as plots sell",
+          "Expected completion by phase, with the date you last updated it",
+          "Floor plans with a written summary of each, as well as the downloadable file",
+          "CGI images clearly labelled as computer-generated, plus real site progress photos",
+          "Tenure, expected service charge, ground rent and warranty provider",
+          "Reservation fee, deposit stages and what happens if completion is delayed",
+          "A short enquiry form and a phone number for the sales suite"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "The cost and tenure details matter for compliance as well as ranking. Consumer protection rules under the Digital Markets, Competition and Consumers Act apply to selling new homes, and the Competition and Markets Authority expects the information buyers need, including unavoidable charges, to be clear. Ask your solicitor what your pages must show."
+      },
+      {
+        "type": "h3",
+        "text": "What happens to the page when a development sells out?"
+      },
+      {
+        "type": "p",
+        "text": "Keep a sold-out development page live and turn it into a completed project page. Say clearly that the homes are sold, show the finished building, and link to your current and upcoming schemes. The page can keep earning links and brand searches, and it proves your track record to the next buyer."
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Keep the same URL.** Do not delete the page or move it for the sake of tidiness.",
+          "**Remove sales claims.** Take down prices and \"reserve now\" buttons so nobody is misled.",
+          "**Add the next step.** Link to the nearest live scheme and offer an early interest list."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "How should a developer structure the website?"
+      },
+      {
+        "type": "p",
+        "text": "Structure a developer website in three layers: location pages, development pages under them, and plot or home type details under each development. Launch the development page as soon as you can talk about the scheme publicly, with an interest list, so Google has time to find it before the first release."
+      },
+      {
+        "type": "flow",
+        "title": "SEO timeline for one off-plan scheme",
+        "steps": [
+          {
+            "label": "Before launch",
+            "text": "Publish a scheme page and area guide. Collect interest registrations."
+          },
+          {
+            "label": "Launch",
+            "text": "Add prices, floor plans and availability. Announce to local press."
+          },
+          {
+            "label": "Construction",
+            "text": "Post progress photos and dates. Answer buyer questions."
+          },
+          {
+            "label": "Sold out",
+            "text": "Convert to a completed project page and point to the next scheme."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Check the technical basics before each launch. Heavy CGI files slow pages down, so compress them. Make sure the staging site's noindex tag is removed, the new pages are in your sitemap and the key text loads without a visitor having to click a map."
+      },
+      {
+        "type": "h2",
+        "text": "How does local SEO work for new developments?"
+      },
+      {
+        "type": "p",
+        "text": "Local SEO for a development relies on your sales office, local pages and local mentions. Google's Business Profile guidelines say that for-sale properties such as model homes or vacant apartments are not eligible, while sales or leasing offices are. So create a profile for a staffed sales office, not for each home or empty plot."
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Sales office profile.** Real address, opening hours staff actually keep, site photos and the matching development page as the website link.",
+          "**Reviews.** Ask buyers at completion and again after they have settled in, and reply to every review.",
+          "**Local PR.** Ground breaking, affordable homes, community funding and completions are real stories for local news sites.",
+          "**Social proof.** Share progress on your own pages and answer questions in local community groups where the rules allow it.",
+          "**Consistent details.** Use the same scheme name and address on your site, portals, agents' listings and directories."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Our guide to [local SEO for real estate](/insights/local-seo-for-real-estate) covers map ranking in more depth."
+      },
+      {
+        "type": "h2",
+        "text": "How can property developers appear in AI answers?"
+      },
+      {
+        "type": "p",
+        "text": "Developers appear in AI answers when their facts are easy to find, specific and repeated by trusted sources. Buyers now ask assistants to compare areas and to list what to check before buying. Write pages that answer those exact questions, and keep prices, dates and tenure details current."
+      },
+      {
+        "type": "image",
+        "src": "/insights/seo-dev-4.jpg",
+        "alt": "ChatGPT answer listing checks before buying an off-plan flat in Manchester, starting with the developer's track record, planning permission and leasehold terms",
+        "caption": "ChatGPT with web search, asked what to check before buying an off-plan flat in Manchester, 7 December 2026."
+      },
+      {
+        "type": "p",
+        "text": "Notice what comes first in that answer: the developer's track record, planning permission and lease terms. Give each one a clear section on your site. List completed schemes with dates, link your planning reference and state the lease length and charges."
+      },
+      {
+        "type": "p",
+        "text": "Structured data such as Organization, BreadcrumbList and residence types from schema.org helps machines read your pages, though it does not guarantee a mention. Our guide to [ranking in Google AI Overviews](/insights/how-to-rank-in-ai-overviews) explains what to do next."
+      },
+      {
+        "type": "h2",
+        "text": "How do you measure SEO for property developers?"
+      },
+      {
+        "type": "p",
+        "text": "Measure SEO by enquiries, viewings and reservations for each development, with rankings and clicks as early signals. A scheme with little traffic and several reservations is doing better than a busy page that produces none, so connect your website forms to your sales records."
+      },
+      {
+        "type": "table",
+        "head": [
+          "What to track",
+          "Where to find it",
+          "What it tells you"
+        ],
+        "rows": [
+          [
+            "Searches and clicks per scheme page",
+            "Google Search Console",
+            "Whether buyers can find the development"
+          ],
+          [
+            "Registrations, calls and brochure requests",
+            "Google Analytics 4 key events and call tracking",
+            "Whether pages turn visits into interest"
+          ],
+          [
+            "Viewings and reservations by source",
+            "Your sales CRM",
+            "Whether search produces buyers"
+          ],
+          [
+            "Mentions in AI answers",
+            "A monthly set of the same buyer questions",
+            "Whether assistants name you or your scheme"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Our guide to [tracking AI traffic for free](/insights/track-ai-traffic) shows the Google Analytics 4 setup. If your portfolio includes offices or industrial units, read [commercial real estate marketing](/insights/commercial-real-estate-marketing). Comparing outside help? See our list of the [best real estate SEO companies](/insights/best-seo-company-for-real-estate)."
+      },
+      {
+        "type": "h2",
+        "text": "What can you do in the next 30 days?"
+      },
+      {
+        "type": "p",
+        "text": "In the next 30 days, fix the pages for the schemes you are selling now before you write anything new. Those pages sit closest to a reservation."
+      },
+      {
+        "type": "steps",
+        "title": "A 30-day starting plan",
+        "items": [
+          {
+            "title": "Week 1: check what Google can see",
+            "path": "Search Console > Indexing > Pages",
+            "text": "Confirm every live development page is indexed."
+          },
+          {
+            "title": "Week 2: complete the facts",
+            "text": "Add prices, dates, tenure and reservation steps as readable text."
+          },
+          {
+            "title": "Week 3: answer buyer questions",
+            "text": "Publish one off-plan buying guide and one area guide for your most important scheme."
+          },
+          {
+            "title": "Week 4: build local proof",
+            "text": "Tidy the sales office profile, request reviews and send one local news story."
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Is SEO worth it for a small property developer?",
+        "a": "Yes, if you have homes to sell over several months or plan further schemes. A small developer can compete on specific searches, such as new homes in one town, and every completed project page adds to the track record the next buyer checks."
+      },
+      {
+        "q": "How long does SEO take for a new development?",
+        "a": "Expect months. Google has to find, index and trust a new page, so publish the scheme page as early as you can announce it. Use paid advertising and portals to cover the launch while organic visibility builds."
+      },
+      {
+        "q": "Should each development have its own website?",
+        "a": "In most cases, keep developments on your main website. Each scheme then benefits from your company's links and reputation, and those gains stay with you after the homes sell. A separate site makes sense mainly for large, long-running places with their own brand."
+      },
+      {
+        "q": "Do property portals replace SEO for developers?",
+        "a": "No. Portals bring buyers who are comparing many homes. Your own site captures people searching your scheme, your name and their buying questions, and it gives you the enquiry directly."
+      },
+      {
+        "q": "Can CGI images help a development page rank?",
+        "a": "Images can appear in image search when they have descriptive file names and alt text. Label CGIs clearly as computer-generated, add real progress photos and compress the files so the page stays fast."
+      }
+    ]
+  },
+  {
     "slug": "search-intent",
     "seoTitle": "Search Intent in SEO 2027: 4 Types and How to Match Them",
     "title": "Search Intent in SEO: The 4 Types and How to Match Content to Each in 2027",
