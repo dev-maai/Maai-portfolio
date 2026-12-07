@@ -27,6 +27,432 @@ export const AUTHORS = {
    To preview drafts locally, run the dev server with INSIGHTS_PREVIEW_DRAFTS=1. */
 const ALL_POSTS = [
   {
+    "slug": "semrush-vs-moz-vs-ahrefs",
+    "seoTitle": "Semrush vs Moz vs Ahrefs 2027: Which SEO Tool Fits?",
+    "title": "Semrush vs Ahrefs vs Moz in 2027: Which SEO Tool Fits Your Team",
+    "description": "Semrush vs Moz vs Ahrefs compared for UK teams in 2027: current prices, tracking limits, data size, AI visibility features and how to choose the right one.",
+    "date": "2026-12-07",
+    "author": "team",
+    "topics": [
+      "SEO - Begins"
+    ],
+    "industries": [],
+    "image": "/insights/semrush-vs-moz-vs-ahrefs-banner.jpg",
+    "intro": "Your renewal is due, the finance team wants one SEO subscription instead of two, and every comparison you open crowns a different winner. The honest answer to Semrush vs Moz vs Ahrefs depends on your team. Pick Semrush if you want SEO, paid search research and daily rank tracking in one place. Pick Ahrefs if links, competitor research and content are the core of your work. Pick Moz Pro if you want a simpler, lower priced suite for one or a few websites.",
+    "tldr": [
+      "Semrush suits teams that need daily rank tracking and paid search research alongside SEO.",
+      "Ahrefs suits SEO led teams that spend their time on backlinks, competitors and content.",
+      "Moz Pro has the lowest entry price of the three and is the easiest to start with.",
+      "For three users and about 1,000 tracked keywords, our worked example comes to £295 a month on Ahrefs, $299 on Moz Pro and from $389 on Semrush, before tax.",
+      "Choose on seats, keyword limits and the reports you will open every week, then test with your own domain."
+    ],
+    "body": [
+      {
+        "type": "h2",
+        "text": "Semrush vs Moz vs Ahrefs: which should you choose?"
+      },
+      {
+        "type": "p",
+        "text": "Choose by the job your team does most. All three are paid all-in-one SEO suites with keyword research, site audits, rank tracking, backlink data and some form of AI visibility tracking. They differ in breadth, limits and price, and those differences matter more than any feature list."
+      },
+      {
+        "type": "table",
+        "head": [
+          "If your team mostly needs",
+          "Start with",
+          "Why"
+        ],
+        "rows": [
+          [
+            "SEO and paid search research together",
+            "Semrush",
+            "Covers organic and paid research, with keywords tracked daily"
+          ],
+          [
+            "Backlink, competitor and content research",
+            "Ahrefs",
+            "Strong link and page level data, with prices shown in pounds"
+          ],
+          [
+            "A straightforward suite on a tighter budget",
+            "Moz Pro",
+            "Lower entry price and a gentle learning curve"
+          ],
+          [
+            "Several people logging in",
+            "Compare seat costs first",
+            "Extra users change the monthly bill quickly"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Google's AI Overview for this search lands in a similar place, splitting the three by main use rather than naming one winner."
+      },
+      {
+        "type": "image",
+        "src": "/insights/semrush-moz-1.jpg",
+        "alt": "Google UK AI Overview for semrush vs moz vs ahrefs, suggesting Ahrefs for backlinks, Semrush for an all-in-one marketing suite and Moz Pro for beginners",
+        "caption": "Google UK's AI Overview for \"semrush vs moz vs ahrefs\", 7 December 2026."
+      },
+      {
+        "type": "h2",
+        "text": "How much do Semrush, Ahrefs and Moz cost in 2027?"
+      },
+      {
+        "type": "p",
+        "text": "Moz Pro starts lowest, at $49 a month for a single website, with its main Standard plan at $99. Ahrefs starts at £23 for a limited Starter plan, with the first full suite plan, Lite, at £99. Semrush's SEO plan starts at $139 a month. These are monthly billing prices we checked on 7 December 2026, before tax."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Plan level",
+          "Semrush (USD)",
+          "Ahrefs (GBP)",
+          "Moz Pro (USD)"
+        ],
+        "rows": [
+          [
+            "Entry",
+            "SEO: $139",
+            "Lite: £99",
+            "Standard: $99"
+          ],
+          [
+            "Middle",
+            "Starter: $199 / Pro+: $299",
+            "Standard: £199",
+            "Medium: $179"
+          ],
+          [
+            "Upper",
+            "Advanced: $549",
+            "Advanced: £359",
+            "Large: $299"
+          ],
+          [
+            "Annual billing",
+            "Saves up to 17%",
+            "Saves up to 17%",
+            "Saves 20%"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Ahrefs showed pounds to us as UK visitors, while the public Semrush and Moz pages listed US dollars. Check the currency and VAT at checkout, because your card exchange rate affects the real cost."
+      },
+      {
+        "type": "image",
+        "src": "/insights/semrush-moz-2.jpg",
+        "alt": "Ahrefs pricing page showing Lite at £99, Standard at £199 and Advanced at £359 a month, exclusive of tax",
+        "caption": "Ahrefs monthly plans as shown to a UK visitor, 7 December 2026."
+      },
+      {
+        "type": "image",
+        "src": "/insights/semrush-moz-3.jpg",
+        "alt": "Moz Pro pricing page showing Standard at 99 US dollars, Medium at 179 and Large at 299 a month",
+        "caption": "Moz Pro monthly plans, 7 December 2026."
+      },
+      {
+        "type": "h2",
+        "text": "What do you get for the money?"
+      },
+      {
+        "type": "p",
+        "text": "Compare limits before features. The number of keywords you can track, the number of websites you can add and the number of people who can log in are what usually push a team into a higher plan."
+      },
+      {
+        "type": "chart",
+        "title": "Tracked keywords on each tool's first full plan",
+        "series": [
+          {
+            "name": "Tracked keywords",
+            "color": "#E62E6B"
+          }
+        ],
+        "rows": [
+          {
+            "label": "Semrush SEO",
+            "values": [
+              500
+            ]
+          },
+          {
+            "label": "Ahrefs Lite",
+            "values": [
+              750
+            ]
+          },
+          {
+            "label": "Moz Standard",
+            "values": [
+              300
+            ]
+          }
+        ],
+        "unit": "",
+        "source": {
+          "label": "Semrush, Ahrefs and Moz pricing pages, 7 December 2026"
+        }
+      },
+      {
+        "type": "p",
+        "text": "The chart shows that Ahrefs Lite gives the most tracked keywords at entry level, but Ahrefs updates them weekly. Semrush tracks fewer and refreshes them daily, which helps if you report on movement often."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Entry plan limit",
+          "Semrush SEO",
+          "Ahrefs Lite",
+          "Moz Standard"
+        ],
+        "rows": [
+          [
+            "Websites or projects",
+            "5 websites",
+            "5 unverified, unlimited verified",
+            "3 tracked sites"
+          ],
+          [
+            "Tracked keywords",
+            "500, daily",
+            "750, weekly",
+            "300 a month"
+          ],
+          [
+            "Users included",
+            "Extra users from $45 a month",
+            "1, up to 2 more at £32",
+            "1"
+          ],
+          [
+            "AI prompt tracking",
+            "Not in the SEO plan",
+            "150 checks a month",
+            "150 prompts, weekly"
+          ]
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "What does a three person team really pay?"
+      },
+      {
+        "type": "p",
+        "text": "We priced the same illustrative brief on all three: three users, one main website and about 1,000 tracked keywords, billed monthly and before tax. The entry plans do not cover it on any of the three."
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Ahrefs:** Standard at £199 plus two extra users at £48 each comes to £295 a month.",
+          "**Moz Pro:** Large at $299 includes three users and 3,000 tracked keywords. Medium covers the keywords at $179 but includes two users.",
+          "**Semrush:** Pro+ at $299 plus two extra users from $45 each comes to at least $389 a month."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "The takeaway: write down your seats and keyword count before you compare anything else. A plan that looks cheapest for one person can look very different for three."
+      },
+      {
+        "type": "h2",
+        "text": "Which has the most data: Semrush, Ahrefs or Moz?"
+      },
+      {
+        "type": "p",
+        "text": "Semrush and Ahrefs publish far larger keyword databases than Moz, while all three report link indexes in the trillions. Semrush states 29.5 billion keywords, Ahrefs 29 billion filtered keywords and Moz more than 1.25 billion keyword suggestions."
+      },
+      {
+        "type": "chart",
+        "title": "Published keyword database size, billions",
+        "series": [
+          {
+            "name": "Keywords (billions)",
+            "color": "#E62E6B"
+          }
+        ],
+        "rows": [
+          {
+            "label": "Semrush",
+            "values": [
+              29.5
+            ]
+          },
+          {
+            "label": "Ahrefs",
+            "values": [
+              29
+            ]
+          },
+          {
+            "label": "Moz",
+            "values": [
+              1.25
+            ]
+          }
+        ],
+        "unit": "",
+        "source": {
+          "label": "Each company's own published figures, checked 7 December 2026"
+        }
+      },
+      {
+        "type": "p",
+        "text": "The chart compares each company's own count, and each counts in its own way, so read it as a sense of scale. For a UK business the useful test is smaller: search ten of your real keywords in each trial and see which one returns volumes and related terms for your niche."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Published figure",
+          "Semrush",
+          "Ahrefs",
+          "Moz"
+        ],
+        "rows": [
+          [
+            "Keywords",
+            "29.5 billion",
+            "29 billion filtered",
+            "1.25 billion+"
+          ],
+          [
+            "Backlinks",
+            "43 trillion",
+            "35 trillion in link history",
+            "44 trillion"
+          ],
+          [
+            "Locations",
+            "142 geographic databases",
+            "217 locations",
+            "Check for your market"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Ahrefs vs Semrush vs Moz for backlinks"
+      },
+      {
+        "type": "p",
+        "text": "Ahrefs is the one most SEO teams reach for when links are the main job, thanks to its detailed link reports and page level views. Semrush adds link building workflows and a backlink audit. Moz gives you Domain Authority, the score many UK businesses and publishers already quote."
+      },
+      {
+        "type": "p",
+        "text": "Remember that Domain Authority, Domain Rating and Authority Score are each a vendor's own estimate. Google does not use them to rank pages. Use one score consistently to compare sites, and read our guide to [what Domain Authority means](/insights/domain-authority-meaning) before you set targets around it."
+      },
+      {
+        "type": "list",
+        "items": [
+          "**For competitor research:** see our walkthrough of [Ahrefs Site Explorer](/insights/ahrefs-site-explorer).",
+          "**For a quick one off check:** try the [free ways to check a website's backlinks](/insights/check-backlinks-of-a-website)."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Which is best for keyword research and rank tracking?"
+      },
+      {
+        "type": "p",
+        "text": "Semrush is the strongest fit if you report rankings often or plan paid campaigns, because it tracks daily and shows paid search data. Ahrefs is excellent for judging which topics your pages can realistically win. Moz keeps keyword research simple, with a smaller monthly allowance of queries."
+      },
+      {
+        "type": "p",
+        "text": "Moz Standard includes 150 keyword queries a month, rising to 5,000 on Medium. A team that researches every week will feel that jump, so check your own usage before choosing Standard. If rank tracking is the only thing you need, a dedicated tool may serve you better, and our [comparison of SEO rank trackers](/insights/best-seo-rank-tracker) covers those."
+      },
+      {
+        "type": "h2",
+        "text": "Do Semrush, Ahrefs and Moz track AI search visibility?"
+      },
+      {
+        "type": "p",
+        "text": "All three now track how brands appear in AI answers, with different limits. Semrush includes daily prompt tracking from its Starter plan (50 prompts), rising to 100 on Pro+ and 200 on Advanced. Ahrefs includes 150 to 600 prompt checks a month across Lite to Advanced. Moz includes 150 to 600 tracked prompts, checked weekly on ChatGPT, Gemini and Google AI Mode."
+      },
+      {
+        "type": "p",
+        "text": "Read the unit carefully. An Ahrefs check is one prompt, on one platform, in one location, so 10 prompts on three platforms use 30 checks each time they run. If AI visibility is your main concern, compare these with the [specialist AI search monitoring tools](/insights/best-ai-search-monitoring-tools) too."
+      },
+      {
+        "type": "h2",
+        "text": "Which SEO tool is the most popular in the UK?"
+      },
+      {
+        "type": "p",
+        "text": "By search interest, Semrush and Ahrefs are far ahead of Moz Pro in the UK. Google Trends shows the two moving closely together for most of the past five years, with a sharp Semrush spike in 2026. The line for \"moz pro\" stays close to zero."
+      },
+      {
+        "type": "image",
+        "src": "/insights/semrush-moz-4.jpg",
+        "alt": "Google Trends chart for the United Kingdom over five years comparing searches for semrush, ahrefs and moz pro",
+        "caption": "Google Trends, United Kingdom, past five years, captured 7 December 2026."
+      },
+      {
+        "type": "p",
+        "text": "Popularity is a weak reason to buy. It does tell you that new hires are more likely to know Semrush or Ahrefs already, and that you will find more tutorials for both. Searching \"moz pro\" also undercounts people who simply type Moz."
+      },
+      {
+        "type": "h2",
+        "text": "How should you test an all-in-one SEO suite before paying?"
+      },
+      {
+        "type": "p",
+        "text": "Run the same five tasks on your own website in each tool, in the same week. A short, identical test shows you which data your team trusts and which screens people understand without training."
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Check ten real keywords",
+            "text": "Use terms your customers say on the phone. Note which tool has volumes for them in the UK."
+          },
+          {
+            "title": "Compare your rankings with Search Console",
+            "text": "Search Console shows your own clicks and positions. See which tool's picture sits closest to it."
+          },
+          {
+            "title": "Run a site audit",
+            "text": "Count the issues you would actually fix this month, and how clearly each one is explained."
+          },
+          {
+            "title": "Look up two competitors",
+            "text": "Check which tool surfaces pages and links you did not already know about."
+          },
+          {
+            "title": "Build the monthly report",
+            "text": "Recreate the report your manager reads. Time how long it takes."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Semrush offers a seven day free trial and a limited free account. Ahrefs gives website owners free limited access to Site Explorer and Site Audit for verified sites. Moz offers a free trial on Moz Pro. If free access is enough for now, start with our list of [free Ahrefs alternatives](/insights/ahrefs-free-alternative)."
+      },
+      {
+        "type": "p",
+        "text": "Whichever you pick, agree what you will report each month before you buy. Our [SEO report template](/insights/seo-report-template) shows what a useful report includes, so you pay only for data that appears in it."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Which is better, Moz or Semrush?",
+        "a": "Semrush is better for teams that want daily rank tracking, paid search research and a larger keyword database. Moz Pro is better for smaller teams that want core SEO features at a lower price with less to learn."
+      },
+      {
+        "q": "Is Ahrefs more accurate than Moz?",
+        "a": "No tool measures traffic or links perfectly, because each one estimates from its own crawl and data. Ahrefs publishes a much larger keyword database. Test both against your own Search Console figures before deciding."
+      },
+      {
+        "q": "Do I need more than one SEO suite?",
+        "a": "Most small and mid sized teams manage well with one suite plus Google Search Console and Google Analytics 4. Add a second tool only when a specific job is going undone."
+      },
+      {
+        "q": "Is Moz Pro still good for SEO in 2027?",
+        "a": "Yes, for core work on a few websites: keyword research, site crawls, rank tracking and link checks. Check the query and keyword limits against your usage first."
+      }
+    ]
+  },
+  {
     "slug": "seo-for-property-developers",
     "seoTitle": "SEO for Property Developers 2027: Sell Off-Plan via Search",
     "title": "SEO for Property Developers in 2027: How to Sell Off-Plan Through Search",
