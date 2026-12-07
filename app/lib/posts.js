@@ -27,6 +27,427 @@ export const AUTHORS = {
    To preview drafts locally, run the dev server with INSIGHTS_PREVIEW_DRAFTS=1. */
 const ALL_POSTS = [
   {
+    "slug": "warehouse-marketing",
+    "seoTitle": "Warehouse Marketing 2027: How to Win B2B Contracts",
+    "title": "Warehouse Marketing in 2027: How Warehousing Companies Win B2B Contracts",
+    "description": "Warehouse marketing in 2027 for UK operators: site pages, local search, AI answers, proof and follow-up that turn empty pallet space into B2B contracts.",
+    "date": "2026-12-07",
+    "author": "team",
+    "topics": [
+      "B2B"
+    ],
+    "industries": [
+      "Supply chain"
+    ],
+    "image": "/insights/warehouse-marketing-banner.jpg",
+    "intro": "You have 1,200 empty pallet positions in a good building near a motorway junction, and the phone is quiet. Somewhere an operations manager with exactly that overflow problem is searching for space, and finding someone else. Warehouse marketing closes that gap. It means making each site, its specification and its proof easy to find in Google and AI answers, then following up the right companies before they need you.",
+    "tldr": [
+      "Warehouse marketing sells specific capacity in specific places, so start with one detailed page for every site.",
+      "6sense found the winning supplier is on the buyer's first day shortlist 95% of the time.",
+      "Publish the facts buyers filter on: location, pallet positions, temperature, accreditations, systems and minimum term.",
+      "Set up a Google Business Profile for each staffed site and ask clients for reviews.",
+      "Measure enquiries, site visits and pallet positions sold, by site and by source."
+    ],
+    "body": [
+      {
+        "type": "h2",
+        "text": "What is warehouse marketing?"
+      },
+      {
+        "type": "callout",
+        "variant": "definition",
+        "title": "Definition",
+        "text": "Warehouse marketing is how a warehousing business gets found, trusted and chosen by companies that need storage, handling or fulfilment. It covers your website, local search, AI answers, trade visibility and sales follow-up, all aimed at filling specific space with suitable, profitable contracts."
+      },
+      {
+        "type": "p",
+        "text": "The phrase has a second meaning. In marketing technology, a data warehouse stores campaign data, and Google's AI Overview mentions both. This guide is for operators who sell warehouse space and services."
+      },
+      {
+        "type": "image",
+        "src": "/insights/warehouse-mkt-1.jpg",
+        "alt": "Google UK AI Overview for warehouse marketing explaining it as marketing 3PL and warehousing services or using a data warehouse for marketing",
+        "caption": "Google UK's AI Overview for \"warehouse marketing\", 7 December 2026."
+      },
+      {
+        "type": "p",
+        "text": "It is narrower than selling a full contract logistics service. If you also run transport or end to end contracts, our guides to [3PL marketing](/insights/third-party-logistics-marketing) and [logistics marketing](/insights/logistics-marketing) cover that wider offer. Here the product is your building, your people and your capacity."
+      },
+      {
+        "type": "h2",
+        "text": "Why does warehouse marketing matter in 2027?"
+      },
+      {
+        "type": "p",
+        "text": "Warehouse marketing matters because space is moving and buyers decide early. [CBRE](https://www.cbre.co.uk/insights/figures/uk-logistics-market-summary-q3-2026) reports 5.3 million sq ft of UK logistics take-up in the third quarter of 2026, with 3PL and distribution firms the largest occupier group at 27%. Vacancy fell to 6.56%."
+      },
+      {
+        "type": "stats",
+        "items": [
+          {
+            "value": "5.3m sq ft",
+            "label": "UK logistics take-up, Q3 2026"
+          },
+          {
+            "value": "27%",
+            "label": "of that take-up by 3PL and distribution occupiers"
+          },
+          {
+            "value": "6.56%",
+            "label": "UK vacancy rate, lowest since Q1 2025"
+          }
+        ],
+        "source": {
+          "label": "CBRE UK Logistics Market Summary Q3 2026",
+          "href": "https://www.cbre.co.uk/insights/figures/uk-logistics-market-summary-q3-2026"
+        }
+      },
+      {
+        "type": "p",
+        "text": "These figures cover larger logistics property, so your local picture may differ. They do show an active market where operators are taking space and need clients to fill it."
+      },
+      {
+        "type": "p",
+        "text": "Timing is the other reason. [6sense](https://6sense.com/report/buyer-experience/) surveyed nearly 4,000 B2B buyers and found that the winning supplier is on the Day One shortlist 95% of the time. Buyers first speak to sellers 61% of the way through their journey."
+      },
+      {
+        "type": "chart",
+        "title": "Where B2B buying decisions take shape",
+        "series": [
+          {
+            "name": "Per cent",
+            "color": "#E62E6B"
+          }
+        ],
+        "rows": [
+          {
+            "label": "Winner on the Day One shortlist",
+            "values": [
+              95
+            ]
+          },
+          {
+            "label": "Journey done before first sales contact",
+            "values": [
+              61
+            ]
+          }
+        ],
+        "unit": "%",
+        "source": {
+          "label": "6sense B2B Buyer Experience Report 2025",
+          "href": "https://6sense.com/report/buyer-experience/"
+        }
+      },
+      {
+        "type": "p",
+        "text": "The chart is about B2B buying in general. For a warehouse operator, the lesson is simple: be known and checkable before the tender or the overflow crisis starts."
+      },
+      {
+        "type": "h2",
+        "text": "Who buys warehouse space, and what do they search for?"
+      },
+      {
+        "type": "p",
+        "text": "Most warehousing buyers fall into a few groups, and each one searches with a different problem in mind. Build your pages around those problems rather than around your company history."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Buyer situation",
+          "What they might search",
+          "What your page must answer"
+        ],
+        "rows": [
+          [
+            "Seasonal overflow",
+            "short term pallet storage near me",
+            "Space available now, minimum term, handling charges"
+          ],
+          [
+            "Growing online retailer",
+            "ecommerce fulfilment warehouse Midlands",
+            "Pick and pack, integrations, cut off times, returns"
+          ],
+          [
+            "Importer",
+            "bonded warehouse near Felixstowe",
+            "Customs status, container unloading, port distance"
+          ],
+          [
+            "Food or drink producer",
+            "ambient food grade storage",
+            "Certification, pest control, traceability, temperature"
+          ],
+          [
+            "Procurement lead",
+            "shared user warehousing UK",
+            "Scale, systems, service levels, financial stability"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "These searches are specific and often local. A page that names the service and the place has a far better chance than a general \"our services\" page. The results for a pallet storage search show it: operators win with pages that state the town, the floor space and sometimes the rate."
+      },
+      {
+        "type": "image",
+        "src": "/insights/warehouse-mkt-3.jpg",
+        "alt": "Google UK results for pallet storage birmingham showing operator pages that state location, floor space and weekly pallet rates, with People Also Ask questions about cost",
+        "caption": "Google UK results for \"pallet storage birmingham\", 7 December 2026."
+      },
+      {
+        "type": "h2",
+        "text": "How do you market a warehousing company?"
+      },
+      {
+        "type": "p",
+        "text": "Market a warehousing company in five steps: decide which space you want to fill, publish a page for every site, win local search, show proof, then follow up named accounts. Work in that order, because outreach converts better when the buyer can check you."
+      },
+      {
+        "type": "h3",
+        "text": "1. Decide which capacity you are selling"
+      },
+      {
+        "type": "p",
+        "text": "Start with the operations plan. Marketing a half empty chilled chamber is a different job from filling bulk ambient racking."
+      },
+      {
+        "type": "list",
+        "items": [
+          "**List free capacity by site.** Pallet positions, floor area, doors and when each becomes available.",
+          "**Name your best fit client.** Product type, volume, handling needs and contract length.",
+          "**Say what you turn away.** Hazardous goods or very short stays, for example. It saves everyone time."
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "2. Publish a page for every site"
+      },
+      {
+        "type": "p",
+        "text": "A site page is your most useful sales document. Put the facts in readable text, because a downloadable brochure is easy to miss."
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Location:** address, nearest junctions, ports and rail terminals, with drive times.",
+          "**Specification:** pallet positions, racking type, eaves height, dock doors and temperature range.",
+          "**Assurance:** certifications you actually hold, such as ISO 9001, BRCGS Storage and Distribution or HMRC bonded approval.",
+          "**Systems:** your warehouse management system and the shop and ERP platforms it connects to.",
+          "**Terms:** minimum volume, notice period and how you charge for receiving, storage and picking."
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "3. Win local search"
+      },
+      {
+        "type": "p",
+        "text": "Buyers who need space often start with a town or a motorway. A Google Business Profile for each staffed warehouse puts you on the map for those searches. Choose the most accurate category, add real photos of the bays and racking, keep opening hours right and ask clients for honest reviews."
+      },
+      {
+        "type": "p",
+        "text": "Our [local SEO checklist](/insights/local-seo-checklist) walks through the profile settings step by step."
+      },
+      {
+        "type": "h3",
+        "text": "4. Show proof a buyer can check"
+      },
+      {
+        "type": "p",
+        "text": "Warehousing contracts carry risk: lost stock, missed cut offs and a painful move if it goes wrong. Reduce that worry with evidence."
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Service figures:** order accuracy and on time dispatch, with the period they cover.",
+          "**Onboarding plan:** what happens in weeks one to four of a stock transfer.",
+          "**Client stories:** published only with permission, with the problem and the result.",
+          "**People:** name the site manager a prospect will deal with."
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "5. Follow up named accounts"
+      },
+      {
+        "type": "p",
+        "text": "List the importers, manufacturers and retailers within sensible reach of each site. Contact the supply chain or operations lead with a short note about one relevant capability and the space you have. Our guide to [supply chain marketing](/insights/supply-chain-marketing) explains what procurement, operations and finance each want to see."
+      },
+      {
+        "type": "h2",
+        "text": "How do warehouses get found in Google and AI answers?"
+      },
+      {
+        "type": "p",
+        "text": "Warehouses get found when their pages and third party listings state clearly what they do and where. Google's map results lean on your profile, reviews and proximity. AI Overviews and assistants such as ChatGPT pull from web pages they can read, then name the firms that match the question."
+      },
+      {
+        "type": "image",
+        "src": "/insights/warehouse-mkt-2.jpg",
+        "alt": "Google UK AI Overview for warehousing company birmingham naming several local warehousing and 3PL providers with a star rating for the first",
+        "caption": "For \"warehousing company birmingham\", Google UK's AI Overview named specific operators. 7 December 2026."
+      },
+      {
+        "type": "p",
+        "text": "We also asked ChatGPT, with web search on, which Midlands warehousing companies offer shared user pallet storage. It said it prioritised companies that explicitly advertise shared user warehousing. If you offer that service and never write the words, an assistant has little to match."
+      },
+      {
+        "type": "image",
+        "src": "/insights/warehouse-mkt-4.jpg",
+        "alt": "ChatGPT answer to a question about shared user pallet storage in the Midlands, saying it prioritised companies that explicitly advertise the service",
+        "caption": "ChatGPT with web search, one test on 7 December 2026. Answers vary between users and days."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Surface",
+          "What helps most",
+          "Your next job"
+        ],
+        "rows": [
+          [
+            "Google map results",
+            "Accurate profile, reviews, distance",
+            "One profile per staffed site"
+          ],
+          [
+            "Google organic and AI Overviews",
+            "Service and location pages with clear facts",
+            "Write the site and service pages"
+          ],
+          [
+            "ChatGPT and other assistants",
+            "Plain wording and mentions on trusted sites",
+            "Keep directory and trade listings consistent"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Listings matter beyond your own site. Check that trade bodies you belong to, such as the United Kingdom Warehousing Association, carry the same name, address and services as your website. Local business press and landlord or port announcements add further mentions."
+      },
+      {
+        "type": "h2",
+        "text": "Which marketing channels work for warehousing companies?"
+      },
+      {
+        "type": "p",
+        "text": "Search and direct outreach usually deserve the first effort, because one reaches buyers who need space now and the other reaches those who will. Add other channels once your site pages can convert the visits."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Channel",
+          "Best for",
+          "Watch for"
+        ],
+        "rows": [
+          [
+            "SEO and site pages",
+            "Steady enquiries for specific services",
+            "Takes months to build"
+          ],
+          [
+            "Paid search",
+            "Filling space that is free now",
+            "Broad terms attract job seekers and domestic storage"
+          ],
+          [
+            "LinkedIn",
+            "Staying visible to operations and procurement leads",
+            "Post real site activity, not slogans"
+          ],
+          [
+            "Account outreach",
+            "Larger, longer contracts",
+            "Needs a researched list and patient follow-up"
+          ],
+          [
+            "Trade bodies and events",
+            "Referrals and credibility",
+            "Agree how you will follow up before you go"
+          ],
+          [
+            "Space marketplaces and brokers",
+            "Short term overflow",
+            "Fees and less control of the relationship"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "If you run paid search, add negative keywords such as jobs, forklift training and self storage. Otherwise part of your budget goes on people who will never book a pallet."
+      },
+      {
+        "type": "h2",
+        "text": "How do you measure warehouse marketing?"
+      },
+      {
+        "type": "p",
+        "text": "Measure warehouse marketing by capacity sold, working backwards through site visits and qualified enquiries. Website traffic is useful context, but a quiet page that brings two good contracts beats a busy one that brings none."
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Qualified enquiries** by site and by source, recorded in your CRM.",
+          "**Site visits** booked and completed.",
+          "**Quotes sent** and the share won.",
+          "**Pallet positions or square feet sold**, with contract length and margin.",
+          "**Search visibility** for your service and location terms, checked monthly."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Ask every caller how they found you and write it down. B2B buyers often research in several places, so the answer will fill gaps that analytics leaves. Our guide to [getting logistics leads](/insights/logistics-leads) covers how to qualify and convert what comes in."
+      },
+      {
+        "type": "h2",
+        "text": "What should a warehouse operator do in the first 90 days?"
+      },
+      {
+        "type": "p",
+        "text": "Spend the first month on facts, the second on being found and the third on outreach. That order gives sales something solid to send."
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Days 1 to 30",
+            "text": "List free capacity, agree your best fit client and rewrite one page for each site."
+          },
+          {
+            "title": "Days 31 to 60",
+            "text": "Complete each Google Business Profile, correct directory listings, add service pages and request reviews."
+          },
+          {
+            "title": "Days 61 to 90",
+            "text": "Contact a researched list of local accounts, test a small paid search campaign and review enquiries by source."
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "How do I find clients for my warehouse?",
+        "a": "Publish clear pages for each site and service, keep your Google Business Profile current, list with relevant trade bodies and contact nearby importers, manufacturers and online retailers directly."
+      },
+      {
+        "q": "Should I publish pallet storage prices?",
+        "a": "A starting price or a clear explanation of how you charge helps buyers shortlist you and filters out poor fits. Say what changes the rate, such as volume, term and handling."
+      },
+      {
+        "q": "How long does warehouse marketing take to work?",
+        "a": "Paid search and outreach can bring conversations within weeks. Organic visibility usually takes several months, and large contracts follow the buyer's own timetable."
+      },
+      {
+        "q": "Is warehouse marketing different from 3PL marketing?",
+        "a": "Yes, in focus. Warehouse marketing sells capacity and services at particular sites, while 3PL marketing sells a wider outsourced operation that may include transport and returns across a network."
+      }
+    ]
+  },
+  {
     "slug": "semrush-vs-moz-vs-ahrefs",
     "seoTitle": "Semrush vs Moz vs Ahrefs 2027: Which SEO Tool Fits?",
     "title": "Semrush vs Ahrefs vs Moz in 2027: Which SEO Tool Fits Your Team",
