@@ -27,6 +27,291 @@ export const AUTHORS = {
    To preview drafts locally, run the dev server with INSIGHTS_PREVIEW_DRAFTS=1. */
 const ALL_POSTS = [
   {
+    "slug": "seo-for-removal-companies",
+    "seoTitle": "SEO for Removal Companies: UK Local Checklist 2027",
+    "title": "SEO for Removal Companies in the UK: Local Rankings Checklist for 2027",
+    "description": "SEO for removal companies in the UK: a 2027 local rankings checklist covering your Google profile, town pages, reviews, trade listings and AI answers.",
+    "date": "2026-12-07",
+    "author": "team",
+    "topics": [
+      "SEO - Begins"
+    ],
+    "industries": [
+      "Removals & Relocation"
+    ],
+    "image": "/insights/seo-for-removal-companies-banner.jpg",
+    "intro": "A couple has just had a completion date confirmed. They search for removals in their town, glance at the map, check a few reviews and ring two or three firms, often the same evening. SEO for removal companies is about being one of those calls. Use this UK checklist to find what is missing: your Google profile, your town and service pages, your reviews, your trade listings and how clearly you are described across the web.",
+    "tldr": [
+      "Local rankings for UK removal firms rest on your Google Business Profile, useful local pages, reviews and consistent listings.",
+      "Check your visibility from the towns you serve, because results change with the searcher's location.",
+      "Give each real service and area its own page, and skip copied town pages.",
+      "Show proof UK movers look for: insurance, trade body membership and recent reviews.",
+      "Score your firm against the checklist, fix the gaps in order, then recheck each month."
+    ],
+    "body": [
+      {
+        "type": "h2",
+        "text": "What does SEO for removal companies involve?"
+      },
+      {
+        "type": "p",
+        "text": "SEO for removal companies means improving how your firm appears when people nearby search for a mover. In practice that covers Google's map results, the ordinary results underneath and the AI answers above them. The work is local, so each depot and service area needs attention."
+      },
+      {
+        "type": "image",
+        "src": "/insights/removal-seo-1.jpg",
+        "alt": "Google UK AI Overview for seo for removal companies saying it comes down to winning local map packs, service and area pages and booked surveys",
+        "caption": "Google UK's AI Overview for \"seo for removal companies\", 7 December 2026."
+      },
+      {
+        "type": "p",
+        "text": "This page is a checklist for auditing a UK firm. For the full explanation of each part, with website structure and keyword choices, read our guide to [SEO for moving companies](/insights/seo-for-moving-companies)."
+      },
+      {
+        "type": "h2",
+        "text": "How do removal companies rank in Google's local results?"
+      },
+      {
+        "type": "p",
+        "text": "Google says local results are mainly based on relevance, distance and prominence. Relevance is how well your profile matches the search, distance is how close you are to the searcher or the town named, and prominence is how well known and well reviewed you are."
+      },
+      {
+        "type": "image",
+        "src": "/insights/removal-seo-2.jpg",
+        "alt": "Google UK local results for removal companies in York showing three removal firms with address, phone, opening hours and a review snippet",
+        "caption": "The first three local listings we saw for \"removal companies in york\", 7 December 2026. Results vary by searcher."
+      },
+      {
+        "type": "p",
+        "text": "Look at what each listing shows before anyone visits a website: category, address or area, phone number, opening hours and a line from a review. Those are your first sales points. You cannot move your depot closer to every customer, but you control almost everything else."
+      },
+      {
+        "type": "h2",
+        "text": "The UK local rankings checklist for removal companies"
+      },
+      {
+        "type": "p",
+        "text": "Work through the five sections below and mark each line done or not done. Any line you cannot tick with evidence counts as not done."
+      },
+      {
+        "type": "h3",
+        "text": "1. Google Business Profile"
+      },
+      {
+        "type": "checklist",
+        "title": "Profile checks",
+        "items": [
+          "The profile is verified and owned by the business, not a former agency or employee",
+          "The business name matches your signage and website, with no added town names or keywords",
+          "The main category describes removals, with extra categories only for services you really offer",
+          "Service areas list the towns your crews actually cover",
+          "Hours are correct, including weekends and bank holidays",
+          "Photos show your real vans, crews and storage, added through the year",
+          "Services such as packing, storage and office moves are listed individually"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Keep one profile for each genuine, staffed location. A rented mailbox or a town where you only drive through does not qualify, and adding one risks suspension."
+      },
+      {
+        "type": "h3",
+        "text": "2. Town and service pages"
+      },
+      {
+        "type": "checklist",
+        "title": "Page checks",
+        "items": [
+          "Each main service has its own page: house, office, packing, storage and long distance",
+          "Each area page describes work you have done there, with access or parking details a local would recognise",
+          "Prices or a clear explanation of what changes a quote appear on the page",
+          "The phone number and quote form are visible on a mobile screen without hunting",
+          "Page titles name the service and the place in plain words"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Ten pages that differ only by town name add little. Three pages with real streets, access problems and photos from local jobs are far more useful to the person reading them."
+      },
+      {
+        "type": "h3",
+        "text": "3. Reviews"
+      },
+      {
+        "type": "checklist",
+        "title": "Review checks",
+        "items": [
+          "Every completed job gets a review request with a direct link",
+          "New reviews have arrived in the last 30 days",
+          "Every review has a reply, including the critical ones",
+          "No reviews are bought, written by staff or filtered so only happy customers are asked"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Ask while the relief is fresh, usually the day after the move. Reply to complaints calmly and move the detail offline, because future customers read your reply as closely as the complaint."
+      },
+      {
+        "type": "h3",
+        "text": "4. UK listings, trade bodies and trust signals"
+      },
+      {
+        "type": "p",
+        "text": "When we searched for removals in York, Google offered a box of directories before the map. Customers use those routes too, so your details there need to be right."
+      },
+      {
+        "type": "image",
+        "src": "/insights/removal-seo-3.jpg",
+        "alt": "Google UK Find results on box for removal companies in York listing Checkatrade, Getamover and Threebestrated",
+        "caption": "Google's \"Find results on\" box for the York search, 7 December 2026."
+      },
+      {
+        "type": "checklist",
+        "title": "Listing checks",
+        "items": [
+          "Name, address and phone number match on your website, profile and directories",
+          "Memberships you hold, such as the British Association of Removers, are shown on your site and appear in their member listing",
+          "Directory profiles you pay for are complete, current and link to your website",
+          "Insurance cover is explained in plain English, including goods in transit and public liability",
+          "Companies House details match what your website says about the business",
+          "Vehicles over 3.5 tonnes used for hire are covered by a goods vehicle operator licence"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Only display a badge or accreditation you currently hold. An expired logo damages trust the moment a customer checks it."
+      },
+      {
+        "type": "h3",
+        "text": "5. Website basics"
+      },
+      {
+        "type": "checklist",
+        "title": "Technical checks",
+        "items": [
+          "Important pages are indexed in Google Search Console",
+          "Pages load quickly on a phone using mobile data",
+          "Quote form submissions arrive and are tracked",
+          "Calls from the website are recorded as enquiries",
+          "Old town or service pages redirect to the right new page"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Our [Google Search Console guide](/insights/google-search-console-guide) shows where to check indexing and which searches bring people in."
+      },
+      {
+        "type": "h2",
+        "text": "How do removal companies show up in AI answers?"
+      },
+      {
+        "type": "p",
+        "text": "AI assistants recommend removal firms they can find clear, consistent information about. Write plainly what you move, where you work and what proof you have, and keep your listings in agreement with your website."
+      },
+      {
+        "type": "image",
+        "src": "/insights/removal-seo-4.jpg",
+        "alt": "ChatGPT answer recommending removal companies in York for a three bedroom house move, citing reviews, services and experience",
+        "caption": "ChatGPT with web search, one test on 7 December 2026. Answers vary between users and days."
+      },
+      {
+        "type": "p",
+        "text": "In our single York test, ChatGPT said it based its picks on local reviews, services and experience. Two of the three firms in the Google listings above were also among its first three. One test proves nothing about every town, but it suggests the same groundwork serves both."
+      },
+      {
+        "type": "p",
+        "text": "Run the same check yourself. Ask an assistant the question a customer would ask in your main town, note which firms it names and what it says about them, and repeat monthly."
+      },
+      {
+        "type": "h2",
+        "text": "How should you score the checklist?"
+      },
+      {
+        "type": "p",
+        "text": "Count your ticks in each section and fix the weakest section that affects the most customers first. The order below suits most small and mid sized firms."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Priority",
+          "Fix first if",
+          "Why it comes here"
+        ],
+        "rows": [
+          [
+            "Google Business Profile",
+            "Unverified, wrong category or old details",
+            "It drives what appears on the map"
+          ],
+          [
+            "Reviews",
+            "Nothing new for a month",
+            "Recent proof affects both clicks and prominence"
+          ],
+          [
+            "Listings and trust",
+            "Old phone numbers or addresses exist",
+            "Wrong details lose enquiries directly"
+          ],
+          [
+            "Town and service pages",
+            "One page tries to cover everything",
+            "Specific pages match specific searches"
+          ],
+          [
+            "Website basics",
+            "Pages not indexed or forms failing",
+            "Move this to the top if enquiries cannot reach you"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "For the 20 step version that applies to any local business, see our [local SEO checklist](/insights/local-seo-checklist)."
+      },
+      {
+        "type": "h2",
+        "text": "How do you track local rankings for a removals business?"
+      },
+      {
+        "type": "p",
+        "text": "Track enquiries and booked surveys first, then rankings. A position checked from your office says little about what someone sees across town."
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Calls, quote forms and surveys booked,** noted by source and town.",
+          "**Google Business Profile performance:** calls, direction requests and website clicks.",
+          "**Search Console:** clicks and searches for your town and service pages.",
+          "**Map visibility** checked from several postcodes you want work in.",
+          "**Seasonal comparison:** compare with the same month last year, since moving demand rises and falls."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Prepare ahead of your busy months. Refresh photos, hours and pages before demand rises, so the work has time to be picked up."
+      }
+    ],
+    "faq": [
+      {
+        "q": "How long does SEO take for a removal company?",
+        "a": "Profile corrections can show within weeks. New pages, reviews and local mentions usually take several months to build visible results, and competitive towns take longer."
+      },
+      {
+        "q": "Do I need a page for every town I cover?",
+        "a": "No. Create pages for towns where you have real work and something useful to say. A short, honest service area list covers the rest."
+      },
+      {
+        "q": "Are paid directories worth it for removal firms?",
+        "a": "Judge each by booked jobs. Track enquiries from every directory for three months, then keep the ones that pay for themselves."
+      },
+      {
+        "q": "Can a man and van business use this checklist?",
+        "a": "Yes. Skip the lines that do not apply, such as the operator licence for smaller vans, and focus on your profile, reviews and a clear list of what you move."
+      }
+    ]
+  },
+  {
     "slug": "google-search-console-guide",
     "seoTitle": "Google Search Console Guide 2027: Reports That Matter",
     "title": "Google Search Console for Beginners in 2027: The Reports That Actually Matter",
