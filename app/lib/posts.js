@@ -27,6 +27,345 @@ export const AUTHORS = {
    To preview drafts locally, run the dev server with INSIGHTS_PREVIEW_DRAFTS=1. */
 const ALL_POSTS = [
   {
+    "slug": "google-search-console-guide",
+    "seoTitle": "Google Search Console Guide 2027: Reports That Matter",
+    "title": "Google Search Console for Beginners in 2027: The Reports That Actually Matter",
+    "description": "A Google Search Console guide for UK small businesses in 2027: set up, read the Performance and indexing reports, fix problems and build a monthly routine.",
+    "date": "2026-12-07",
+    "author": "team",
+    "topics": [
+      "SEO - Begins"
+    ],
+    "industries": [],
+    "image": "/insights/google-search-console-guide-banner.jpg",
+    "intro": "You open Search Console for the first time and find a wall of charts, menus and warnings. Which of them deserve your time? This Google Search Console guide keeps it simple. Start with three reports: Performance shows what people search before they reach you, Page indexing shows which pages Google can serve, and URL Inspection tells you what is happening with any single page. The rest can wait until something changes.",
+    "tldr": [
+      "Google Search Console is free and shows how your website appears in Google Search.",
+      "The three reports to learn first are Performance, Page indexing and URL Inspection.",
+      "Read clicks and impressions together, then use average position and CTR to decide what to improve.",
+      "Not every unindexed page is a problem. Check whether it is a page you want people to find.",
+      "A 20 minute monthly check is enough for most small business websites."
+    ],
+    "body": [
+      {
+        "type": "h2",
+        "text": "What is Google Search Console?"
+      },
+      {
+        "type": "callout",
+        "variant": "definition",
+        "title": "Definition",
+        "text": "Google Search Console is a free tool from Google that shows how your website performs in Google Search. It reports the searches that show your pages, how often people click, which pages are indexed and what technical or security problems need fixing."
+      },
+      {
+        "type": "p",
+        "text": "It differs from Google Analytics. Search Console covers what happens on Google before the visit, while Analytics covers what people do after they arrive. You need Search Console to answer \"are we being found, and for what?\""
+      },
+      {
+        "type": "image",
+        "src": "/insights/gsc-guide-1.jpg",
+        "alt": "Google UK AI Overview for google search console guide describing it as a free tool showing how a website performs in Google Search",
+        "caption": "Google UK's AI Overview for \"google search console guide\", 7 December 2026."
+      },
+      {
+        "type": "h2",
+        "text": "How do you set up Google Search Console?"
+      },
+      {
+        "type": "p",
+        "text": "Set it up by adding your website as a property and proving you own it. Choose a Domain property if you can edit your domain's DNS records, because it covers every version of your site in one place. Otherwise use a URL prefix property."
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Sign in and add a property",
+            "text": "Use a Google account the business controls, so access does not leave with one person."
+          },
+          {
+            "title": "Choose Domain or URL prefix",
+            "text": "Domain needs a DNS record. URL prefix also allows an HTML file, an HTML tag, Google Analytics or Google Tag Manager."
+          },
+          {
+            "title": "Verify ownership",
+            "text": "Copy the record or tag Google gives you, add it, then press Verify. DNS changes can take a while to show."
+          },
+          {
+            "title": "Submit your sitemap",
+            "path": "Indexing > Sitemaps",
+            "text": "Enter your sitemap address, often ending in /sitemap.xml, and press Submit."
+          },
+          {
+            "title": "Add the right people",
+            "path": "Settings > Users and permissions",
+            "text": "Give your agency or developer their own access. Keep ownership with the business."
+          }
+        ]
+      },
+      {
+        "type": "image",
+        "src": "/insights/gsc-guide-3.jpg",
+        "alt": "Search Console Sitemaps report for maai.agency showing a submitted sitemap with status Success and 89 discovered pages",
+        "caption": "The Sitemaps report for our own site: status \"Success\" and 89 discovered pages, 7 December 2026."
+      },
+      {
+        "type": "p",
+        "text": "\"Success\" means Google could read the sitemap. It does not promise that every page in it will be indexed, which is why the next two reports matter."
+      },
+      {
+        "type": "h2",
+        "text": "How do you read the Performance report?"
+      },
+      {
+        "type": "p",
+        "text": "The Performance report answers what people searched, which pages appeared and whether anyone clicked. Open Performance, choose the last three months, and switch on all four numbers: total clicks, total impressions, average CTR and average position."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Metric",
+          "What it means",
+          "What to do with it"
+        ],
+        "rows": [
+          [
+            "Clicks",
+            "Visits from Google Search results",
+            "Your headline measure. Compare with the same period last year"
+          ],
+          [
+            "Impressions",
+            "How often your pages were shown",
+            "Rising impressions often come before rising clicks"
+          ],
+          [
+            "CTR",
+            "Clicks divided by impressions",
+            "Low CTR on a high ranking page suggests a weak title or a crowded result page"
+          ],
+          [
+            "Average position",
+            "The average of your highest position for each search",
+            "Use it for direction, because one average hides many different searches"
+          ]
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "Which tabs under the chart should you use?"
+      },
+      {
+        "type": "p",
+        "text": "Use Queries and Pages first. Queries shows the words people typed. Pages shows which parts of your site earn that attention. Click a page and then switch to Queries to see exactly what that page is found for."
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Find quick wins.** Sort queries by impressions and look for positions between 5 and 20. Improving those pages is usually easier than ranking something new.",
+          "**Separate your brand.** Filter out your business name to see how many people find you who did not already know you.",
+          "**Compare periods.** Use the date filter to compare, then sort by the difference in clicks to see what fell.",
+          "**Check devices and countries.** A UK business should know whether impressions are really coming from the UK."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Search Console keeps up to 16 months of Performance data. Export it if you want a longer history. Recent days can still change, so avoid judging yesterday."
+      },
+      {
+        "type": "p",
+        "text": "Google also offers a report on how your site performs in its generative AI features. Our guide to [tracking AI traffic for free](/insights/track-ai-traffic) covers that side, so we keep to the core reports here."
+      },
+      {
+        "type": "h2",
+        "text": "What does the Page indexing report tell you?"
+      },
+      {
+        "type": "p",
+        "text": "The Page indexing report shows how many of your pages Google has indexed, how many it has not, and why. A page that is not indexed cannot appear in Google Search, so check that your important pages are in the indexed group."
+      },
+      {
+        "type": "image",
+        "src": "/insights/gsc-guide-2.jpg",
+        "alt": "Search Console Page indexing report for maai.agency showing 85 indexed pages and 9 pages not indexed for 4 reasons",
+        "caption": "Our own Page indexing report: 85 indexed and 9 not indexed, last updated 4 December 2026."
+      },
+      {
+        "type": "p",
+        "text": "Our own site has pages in both groups, and that is normal. Scroll to \"Why pages aren't indexed\" and read each reason before you react."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Reason you might see",
+          "Usually fine when",
+          "Act when"
+        ],
+        "rows": [
+          [
+            "Page with redirect",
+            "You moved the page on purpose",
+            "The redirect points to the wrong place"
+          ],
+          [
+            "Excluded by 'noindex' tag",
+            "It is a thank you or internal page",
+            "A service or product page carries the tag"
+          ],
+          [
+            "Not found (404)",
+            "The page was removed and has no replacement",
+            "People or links still use the old address"
+          ],
+          [
+            "Alternative page with proper canonical tag",
+            "A duplicate points to the main version",
+            "The wrong version is treated as the main one"
+          ],
+          [
+            "Crawled, currently not indexed",
+            "It is a thin utility page",
+            "It is a page you want to rank. Improve it and link to it"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "After you fix a real problem, open the reason and use Validate fix so Google rechecks the affected pages."
+      },
+      {
+        "type": "h2",
+        "text": "How do you use the URL Inspection tool?"
+      },
+      {
+        "type": "p",
+        "text": "Use URL Inspection to check one page. Paste the full address into the bar at the top of Search Console. It tells you whether the page is on Google, and lets you test the live version or request indexing."
+      },
+      {
+        "type": "image",
+        "src": "/insights/gsc-guide-4.jpg",
+        "alt": "Search Console URL Inspection result showing URL is on Google, page is indexed and served over HTTPS",
+        "caption": "URL Inspection on one of our published guides, 7 December 2026."
+      },
+      {
+        "type": "list",
+        "items": [
+          "**New page:** inspect it and press Request indexing. There is a daily limit, and a request does not guarantee indexing.",
+          "**Updated page:** request indexing once after a meaningful change.",
+          "**Missing page:** read the Page indexing section for the reason, then press Test live URL to check what Google can access now."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Which other Search Console reports are worth checking?"
+      },
+      {
+        "type": "p",
+        "text": "Check Manual actions and Security issues whenever Google emails you, and Core Web Vitals, HTTPS and Links a few times a year. They matter most when something is wrong."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Report",
+          "What it shows",
+          "How often"
+        ],
+        "rows": [
+          [
+            "Manual actions",
+            "Penalties applied by a Google reviewer",
+            "Monthly glance, immediately if alerted"
+          ],
+          [
+            "Security issues",
+            "Hacked content or malware",
+            "Monthly glance, immediately if alerted"
+          ],
+          [
+            "Core Web Vitals",
+            "Loading, responsiveness and layout stability from real visitors",
+            "Quarterly. Small sites may have too little data"
+          ],
+          [
+            "HTTPS",
+            "Pages served securely",
+            "After any site move"
+          ],
+          [
+            "Links",
+            "Sites and pages linking to you",
+            "Quarterly"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "If Core Web Vitals shows no data, your site may simply not have enough traffic for the report. That is not an error."
+      },
+      {
+        "type": "p",
+        "text": "Search Console only covers Google. Add [Bing Webmaster Tools](/insights/bing-webmaster-tools) for the same view of Bing. It is free too."
+      },
+      {
+        "type": "h2",
+        "text": "What should a monthly Search Console routine look like?"
+      },
+      {
+        "type": "p",
+        "text": "Spend about 20 minutes on the same checks in the same order. A routine beats a long session once a year, because you notice changes while they are still easy to explain."
+      },
+      {
+        "type": "checklist",
+        "items": [
+          "Compare clicks and impressions with the previous month and the same month last year",
+          "List the five pages that gained and the five that lost the most clicks",
+          "Pick three queries ranking between 5 and 20 and improve the pages behind them",
+          "Check Page indexing for new reasons or a sudden rise in unindexed pages",
+          "Confirm there are no manual actions or security issues",
+          "Write one sentence on what changed and one on what you will do next"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Add the date of any site change, such as a redesign or new service page, to your notes. It saves guessing later. If you need to present these numbers to a director or client, our [SEO report template](/insights/seo-report-template) shows how to lay them out."
+      },
+      {
+        "type": "h2",
+        "text": "What mistakes do beginners make in Search Console?"
+      },
+      {
+        "type": "p",
+        "text": "The most common mistake is reacting to a single number. Search Console data makes sense in comparison: this period against another, one page against another, branded searches against everything else."
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Chasing average position.** Showing for many new searches can lower the average while your visibility improves.",
+          "**Fixing every unindexed page.** Some pages should stay out of Google.",
+          "**Reading totals as exact.** Some rare queries are hidden for privacy, so rows may not add up to the total.",
+          "**Using one shared login.** Give each person their own access and remove it when they leave."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Is Google Search Console free?",
+        "a": "Yes. Any website owner can use it at no cost after verifying ownership of the site."
+      },
+      {
+        "q": "How long does Search Console take to show data?",
+        "a": "Some data can appear within a few days of verification. Allow a few weeks before drawing conclusions, especially on a small or new website."
+      },
+      {
+        "q": "What is the difference between Search Console and Google Analytics?",
+        "a": "Search Console shows how you appear in Google Search before someone visits. Google Analytics shows what visitors do on your website after they arrive, from any source."
+      },
+      {
+        "q": "Do I need a developer to use Search Console?",
+        "a": "Usually only for verification or technical fixes. Reading the Performance and Page indexing reports needs no technical skill."
+      }
+    ]
+  },
+  {
     "slug": "warehouse-marketing",
     "seoTitle": "Warehouse Marketing 2027: How to Win B2B Contracts",
     "title": "Warehouse Marketing in 2027: How Warehousing Companies Win B2B Contracts",
