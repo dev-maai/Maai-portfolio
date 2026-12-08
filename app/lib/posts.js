@@ -27,6 +27,361 @@ export const AUTHORS = {
    To preview drafts locally, run the dev server with INSIGHTS_PREVIEW_DRAFTS=1. */
 const ALL_POSTS = [
   {
+    "slug": "self-storage-website-design",
+    "seoTitle": "Self Storage Website Design 2027: What Converts",
+    "title": "Self Storage Website Design in 2027: What Converts Visitors into Bookings",
+    "description": "Self storage website design for 2027: the pages you need, how to show unit prices and sizes, a shorter booking flow and the numbers to track each month.",
+    "date": "2026-12-08",
+    "author": "team",
+    "topics": [
+      "Everything Marketing",
+      "B2C"
+    ],
+    "industries": [],
+    "image": "/insights/self-storage-website-design-banner.jpg",
+    "intro": "Someone has a sofa, a moving date and nowhere to put it. They open three storage websites on their phone, and the one that shows a size, a price and a way to book usually gets further than the one that says \"call for a quote\". Self storage website design is the work of making that decision easy. This guide covers the pages you need, how to lay out unit and pricing pages, how to shorten the booking flow and how to tell whether it is working.",
+    "tldr": [
+      "A self storage website converts when a visitor can see location, unit size, price and availability, then reserve, without ringing you.",
+      "Give each facility its own page, and make every unit card show size, example contents, full price and a button.",
+      "State the total cost early: VAT, insurance, deposits and what happens when an offer ends.",
+      "Ask for as little as possible to reserve, and collect the rest at move-in.",
+      "Measure visits to reservation to move-in, by facility and by device."
+    ],
+    "body": [
+      {
+        "type": "h2",
+        "text": "What should a self storage website include?"
+      },
+      {
+        "type": "p",
+        "text": "A self storage website should include unit sizes, clear prices, live availability, online reservation or booking, a page for each facility, and plain answers on access, security and terms. A visitor should be able to choose a unit on a phone in a few minutes."
+      },
+      {
+        "type": "image",
+        "src": "/insights/ssw-1.jpg",
+        "alt": "Google AI Overview for what should a self storage website include, naming live unit sizes, pricing and availability, online booking and easy to find location, security and access details",
+        "caption": "Google's AI Overview puts sizes, prices, availability and online booking first (Google UK, December 2026)."
+      },
+      {
+        "type": "p",
+        "text": "Online booking is now the norm in the UK. The [Self Storage Association UK](https://ssauk.com/publications/uk-annual-industry-report-2026.html) reports that 94.2% of stores offer it. If your site still ends in a contact form, most of the market gives renters a faster route."
+      },
+      {
+        "type": "stats",
+        "items": [
+          {
+            "value": "94.2%",
+            "label": "of UK self storage stores offer online booking"
+          },
+          {
+            "value": "3,143",
+            "label": "stores counted nationwide"
+          }
+        ],
+        "source": {
+          "label": "SSA UK Annual Industry Report 2026",
+          "href": "https://ssauk.com/publications/uk-annual-industry-report-2026.html"
+        }
+      },
+      {
+        "type": "p",
+        "text": "The website is one part of the plan. For traffic, offers and local promotion, see our [self storage marketing ideas](/insights/self-storage-marketing). This guide stays on the site itself and what happens after someone lands on it."
+      },
+      {
+        "type": "h2",
+        "text": "Which pages does self storage website design need?"
+      },
+      {
+        "type": "p",
+        "text": "You need a homepage, one page per facility, unit and pricing pages, a size guide, a booking flow and a short set of help pages. Each page has one job, and each should lead to the next step."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Page",
+          "Its job",
+          "Must show"
+        ],
+        "rows": [
+          [
+            "Homepage",
+            "Send visitors to the right site",
+            "Location search, main services, phone number"
+          ],
+          [
+            "Facility page",
+            "Prove this site suits them",
+            "Address, map, access hours, real photos, units and prices"
+          ],
+          [
+            "Unit and pricing page",
+            "Help them choose and commit",
+            "Size, example contents, price, availability, button"
+          ],
+          [
+            "Size guide",
+            "Remove doubt about space",
+            "Plain comparisons and photos of filled units"
+          ],
+          [
+            "Booking flow",
+            "Take the reservation",
+            "Chosen unit, total cost, few fields, confirmation"
+          ],
+          [
+            "Help and terms",
+            "Answer worries",
+            "Security, insurance, notice period, prohibited items"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "If you run several sites, resist one combined \"locations\" page. A renter in Reading wants the Reading opening hours, the Reading prices and photos of the Reading building. Separate pages also give Google something specific to rank for each town."
+      },
+      {
+        "type": "h2",
+        "text": "How should you design self storage unit and pricing pages?"
+      },
+      {
+        "type": "p",
+        "text": "Show each unit as a card with the size, what fits inside, the price, availability and one button. Put the cards high on the page, order them from small to large and let visitors compare without opening each one."
+      },
+      {
+        "type": "h3",
+        "text": "What goes on a unit card?"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Size in square feet and square metres.** Many renters cannot picture either, so add a comparison such as \"about the size of a single garage\".",
+          "**What fits.** \"The contents of a studio flat\" helps more than dimensions alone.",
+          "**Price and period.** Say clearly whether it is weekly, four-weekly or monthly, and whether VAT is included.",
+          "**Offer terms.** Show how long the discount lasts and the price afterwards.",
+          "**Availability.** Mark what is free now, and offer a waiting list for sizes that are full.",
+          "**One button.** \"Reserve this unit\" beats a row of competing links."
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "Should you show prices online?"
+      },
+      {
+        "type": "p",
+        "text": "Yes, wherever your pricing allows it. If rates change with occupancy, show a \"from\" price per size and the exact figure once the visitor picks a store and date. Safestore, a large UK operator, opens its pricing page with a starting weekly price, the unit it applies to and a statement that VAT is included."
+      },
+      {
+        "type": "image",
+        "src": "/insights/ssw-2.jpg",
+        "alt": "Safestore self storage prices page stating a weekly starting price including VAT for a 10 square foot unit and explaining what the price depends on",
+        "caption": "A pricing page that answers the question in its first sentence (Safestore, December 2026)."
+      },
+      {
+        "type": "h3",
+        "text": "How do you help people pick a size?"
+      },
+      {
+        "type": "p",
+        "text": "Give them a size guide written in everyday objects, and link to it from every unit card. Tell them what happens if they choose wrongly. Reassurance such as \"you can switch size when you see the space\" removes a common reason to delay."
+      },
+      {
+        "type": "image",
+        "src": "/insights/ssw-3.jpg",
+        "alt": "Safestore storage sizes guide comparing 10 square feet to a large car boot and 100 square feet to a single garage, with a note that sizes can be switched on arrival",
+        "caption": "Everyday comparisons and a promise that switching size is possible (Safestore, December 2026)."
+      },
+      {
+        "type": "h2",
+        "text": "What does a self storage booking flow that converts look like?"
+      },
+      {
+        "type": "p",
+        "text": "A good booking flow takes a renter from chosen unit to confirmed reservation in three short steps: pick a move-in date, give contact details, then confirm. Keep the unit and total price visible all the way through."
+      },
+      {
+        "type": "flow",
+        "title": "A three-step reservation",
+        "steps": [
+          {
+            "label": "Choose",
+            "text": "Unit and move-in date",
+            "lever": "Show what is free"
+          },
+          {
+            "label": "Details",
+            "text": "Name, email, phone",
+            "lever": "Ask nothing extra"
+          },
+          {
+            "label": "Confirm",
+            "text": "Total cost and next steps",
+            "lever": "No surprises"
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Research on online shopping shows where people give up. Storage is a different purchase, so treat these as warnings to test rather than storage benchmarks. The [Baymard Institute](https://baymard.com/lists/cart-abandonment-rate) found that, setting aside shoppers who were only browsing, extra costs were the most common reason for abandoning a checkout, well ahead of being forced to create an account or a long process."
+      },
+      {
+        "type": "chart",
+        "title": "Why online shoppers abandon a checkout",
+        "series": [
+          {
+            "name": "Per cent",
+            "color": "#E62E6B"
+          }
+        ],
+        "rows": [
+          {
+            "label": "Extra costs too high",
+            "values": [
+              40
+            ]
+          },
+          {
+            "label": "Forced to create an account",
+            "values": [
+              18
+            ]
+          },
+          {
+            "label": "Process too long or complicated",
+            "values": [
+              17
+            ]
+          }
+        ],
+        "unit": "%",
+        "source": {
+          "label": "Baymard Institute, cart abandonment research, updated October 2026 (online retail)",
+          "href": "https://baymard.com/lists/cart-abandonment-rate"
+        }
+      },
+      {
+        "type": "p",
+        "text": "For your booking flow, that means:"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Show the full cost early.** List VAT, insurance, deposit, padlock and any admin fee before the final step.",
+          "**Do not demand an account.** Let people reserve as a guest and set up a login at move-in.",
+          "**Cut fields.** Identity documents and payment cards can often follow in a secure second step. Check your legal and software requirements first.",
+          "**Offer a softer option.** Some renters want to hold a price or book a viewing before they commit.",
+          "**Confirm at once.** Send the unit, price, date, address, what to bring and a way to change plans."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Check your booking software too. A facility management system should feed prices and availability to the website, so the unit someone reserves is really there."
+      },
+      {
+        "type": "h2",
+        "text": "How do you design a self storage website for mobile?"
+      },
+      {
+        "type": "p",
+        "text": "Design the phone screen first: a location search, unit cards that stack in one column, buttons big enough for a thumb and a tap-to-call number that stays in reach. Test the whole booking on your own phone, using mobile data."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Keep the first screen about the visitor's task, with no large slideshow in front of it.",
+          "Use form fields that open the right keyboard for email and phone numbers.",
+          "Compress photos so pages appear quickly on a weak signal.",
+          "Make sure cookie banners and chat bubbles do not cover the booking button."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Speed, crawling and indexing are covered check by check in our [technical SEO audit checklist](/insights/technical-seo-audit)."
+      },
+      {
+        "type": "h2",
+        "text": "How does website design build trust with storage customers?"
+      },
+      {
+        "type": "p",
+        "text": "People are leaving their belongings with you, so show the building, the security and the people. Real photos and specific facts do more than slogans."
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Real photos** of the entrance, corridors, units, loading area and car park.",
+          "**Specific security details**, such as CCTV, individual alarms or coded gates, listed only where that site has them.",
+          "**Access hours** shown separately from office hours.",
+          "**Recent reviews** for the facility on the page, with a link to your Google profile.",
+          "**Plain terms** on minimum stay, notice, price changes and insurance."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "The same facts help search engines and AI assistants describe you accurately. Our guide to [AEO for self storage](/insights/aeo-for-self-storage) explains how to be named in AI answers, and our [Google My Business guide for self storage](/insights/google-my-business-self-storage) covers the map listing that sends many renters to your site."
+      },
+      {
+        "type": "h2",
+        "text": "How do you measure whether your self storage website converts?"
+      },
+      {
+        "type": "p",
+        "text": "Track the path from visit to unit selected, reservation started, reservation completed and move-in. A single conversion rate hides where people leave, while each step shows you what to fix."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Measure",
+          "What a weak number suggests",
+          "First thing to test"
+        ],
+        "rows": [
+          [
+            "Facility page to unit selected",
+            "Prices or sizes are unclear",
+            "Unit cards higher up, clearer comparisons"
+          ],
+          [
+            "Unit selected to reservation started",
+            "The price or terms put people off",
+            "Total cost shown earlier"
+          ],
+          [
+            "Reservation started to completed",
+            "The form asks too much",
+            "Fewer fields, guest booking"
+          ],
+          [
+            "Reservation to move-in",
+            "Follow-up is slow or vague",
+            "Instant confirmation and a reminder"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Count phone calls alongside online reservations, because many renters read the website and then ring. Compare facilities and devices, change one thing at a time and give each test enough bookings before you judge it. If you would rather have help, read [what to look for in a self storage SEO agency](/insights/self-storage-seo-agency)."
+      }
+    ],
+    "faq": [
+      {
+        "q": "How much does self storage website design cost?",
+        "a": "It depends on the number of sites, whether you need live booking and which management software you use. Ask for a quote that separates design, booking integration, content and monthly support."
+      },
+      {
+        "q": "Can I use a website template for a self storage business?",
+        "a": "Yes, if it supports a page per facility, unit cards with prices and a booking link to your software. Check these before you choose the look."
+      },
+      {
+        "q": "Do I need online booking on a self storage website?",
+        "a": "It is strongly advisable. SSA UK reports that 94.2% of UK stores offer it, so renters can easily book elsewhere if you only offer a form."
+      },
+      {
+        "q": "Should I redesign my whole site or improve parts of it?",
+        "a": "Start with unit pages and the booking flow, which sit closest to the booking. Rebuild the whole site only if the platform cannot support the changes."
+      }
+    ]
+  },
+  {
     "slug": "technical-seo-audit",
     "seoTitle": "Technical SEO Audit Checklist 2027: 25 Checks",
     "title": "Technical SEO Audit Checklist for 2027: 25 Checks for Google and AI Crawlers",
