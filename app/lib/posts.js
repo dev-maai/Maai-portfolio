@@ -27,6 +27,487 @@ export const AUTHORS = {
    To preview drafts locally, run the dev server with INSIGHTS_PREVIEW_DRAFTS=1. */
 const ALL_POSTS = [
   {
+    "slug": "technical-seo-audit",
+    "seoTitle": "Technical SEO Audit Checklist 2027: 25 Checks",
+    "title": "Technical SEO Audit Checklist for 2027: 25 Checks for Google and AI Crawlers",
+    "description": "Run a technical SEO audit in 2027 with 25 site-wide checks covering crawling, indexing, Core Web Vitals, schema and access for Google and AI crawlers.",
+    "date": "2026-12-08",
+    "author": "team",
+    "topics": [
+      "SEO - Begins",
+      "AEO/GEO"
+    ],
+    "industries": [],
+    "image": "/insights/technical-seo-audit-banner.jpg",
+    "intro": "You can publish excellent pages and still see nothing happen, because a single line in a settings file is keeping crawlers out. A technical SEO audit finds that kind of problem. It checks whether Google and AI crawlers can reach your site, read it, index the right pages and load them quickly. This checklist gives you 25 site-wide checks in the order we would run them, the free tools to use and what to fix first.",
+    "tldr": [
+      "A technical SEO audit checks crawling, indexing, speed, structure, schema and AI crawler access across your whole site.",
+      "Start with crawling and indexing. A fast page that is blocked or set to noindex cannot rank.",
+      "Core Web Vitals targets are LCP within 2.5 seconds, INP at 200 milliseconds or less and CLS at 0.1 or less.",
+      "Many AI crawlers do not run JavaScript, so your key text should be in the HTML your server sends.",
+      "Run a full audit twice a year and after any redesign, migration or platform change."
+    ],
+    "body": [
+      {
+        "type": "h2",
+        "text": "What is a technical SEO audit?"
+      },
+      {
+        "type": "callout",
+        "variant": "definition",
+        "title": "Definition",
+        "text": "A technical SEO audit is a health check of how your website is built. It tests whether search engines and AI crawlers can crawl, render, understand and index your pages, and whether those pages load well for the people who visit."
+      },
+      {
+        "type": "p",
+        "text": "It is separate from content and keyword work. You are checking the plumbing: files such as robots.txt and your sitemap, status codes, redirects, canonical tags, page speed, mobile layout, security and structured data. In plain English, can a machine get in, find the right pages and read them?"
+      },
+      {
+        "type": "image",
+        "src": "/insights/tsa-1.jpg",
+        "alt": "Google AI Overview for what is a technical SEO audit, listing crawlability and indexation, site speed and Core Web Vitals, site structure and mobile friendliness",
+        "caption": "How Google's AI Overview describes a technical SEO audit (Google UK, December 2026)."
+      },
+      {
+        "type": "p",
+        "text": "If your concern is local visibility, such as your map listing, reviews and citations, use our [local SEO checklist](/insights/local-seo-checklist) alongside this one. The 25 checks below apply to any website, whether you run a software firm, a recruitment agency, a manufacturer or an online shop."
+      },
+      {
+        "type": "h2",
+        "text": "What do you need before you start a technical SEO audit?"
+      },
+      {
+        "type": "p",
+        "text": "You need access to Google Search Console, a crawling tool and a speed test. All three have free options, so you can finish a first audit without buying software."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Tool",
+          "What it tells you",
+          "Cost"
+        ],
+        "rows": [
+          [
+            "Google Search Console",
+            "What Google has indexed, and why other pages are left out",
+            "Free"
+          ],
+          [
+            "Bing Webmaster Tools",
+            "The same view for Bing, plus its own site scan",
+            "Free"
+          ],
+          [
+            "PageSpeed Insights",
+            "Core Web Vitals and loading problems, page by page",
+            "Free"
+          ],
+          [
+            "Screaming Frog SEO Spider",
+            "A crawl of your links, titles, status codes and redirects",
+            "Free up to 500 URLs"
+          ],
+          [
+            "Schema Markup Validator",
+            "Whether your structured data can be read without errors",
+            "Free"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "New to the first tool? Our [Google Search Console guide for beginners](/insights/google-search-console-guide) shows how to set it up, and our [Bing Webmaster Tools guide](/insights/bing-webmaster-tools) covers the second."
+      },
+      {
+        "type": "h2",
+        "text": "How do you check that Google can crawl your site?"
+      },
+      {
+        "type": "p",
+        "text": "Open your robots.txt file, your XML sitemap and a full crawl of the site. You are looking for anything that stops a crawler reaching a page you want found, and anything that wastes its visits on pages you do not."
+      },
+      {
+        "type": "checklist",
+        "title": "Crawl checks 1 to 6",
+        "items": [
+          "**1. robots.txt loads.** Visit yourdomain.com/robots.txt. It should return a normal page, with no server error.",
+          "**2. Nothing important is blocked.** Look for broad rules such as Disallow: / left over from a staging site.",
+          "**3. The XML sitemap is complete and clean.** It should list live, indexable pages only. Each file can hold up to 50,000 URLs.",
+          "**4. Internal links are not broken.** Fix every link that leads to a 404 page.",
+          "**5. Redirects go in one step.** Replace chains (A to B to C) and loops with a single redirect to the final page.",
+          "**6. The server responds reliably.** Look for 5xx errors in your crawl and in the Crawl stats report under Settings in Search Console."
+        ]
+      },
+      {
+        "type": "code",
+        "title": "A simple robots.txt (replace the example paths and domain)",
+        "code": "User-agent: *\nDisallow: /cart/\nDisallow: /internal-search/\n\nSitemap: https://www.example.co.uk/sitemap.xml"
+      },
+      {
+        "type": "p",
+        "text": "According to the [HTTP Archive Web Almanac](https://almanac.httparchive.org/en/2025/seo), 85% of robots.txt requests in 2025 returned a successful response and 13% returned a 404. A missing file lets crawlers fetch everything, so decide whether that is really what you want."
+      },
+      {
+        "type": "h2",
+        "text": "How do you check which pages are indexed?"
+      },
+      {
+        "type": "p",
+        "text": "Open the Pages report in Search Console. It shows how many pages Google has indexed, how many it has left out and the reason for each group. Every important page should be on the indexed side."
+      },
+      {
+        "type": "p",
+        "text": "Here is our own report for maai.agency. On 4 December 2026 it showed 85 indexed pages and 9 that were not: 4 redirects, 1 not found, 2 discovered and 2 crawled but not yet indexed."
+      },
+      {
+        "type": "image",
+        "src": "/insights/tsa-2.jpg",
+        "alt": "Google Search Console page indexing report for maai.agency showing a rising count of indexed pages and four reasons why nine pages are not indexed",
+        "caption": "The Pages report for maai.agency. Each reason opens a list of the affected URLs."
+      },
+      {
+        "type": "p",
+        "text": "Not every exclusion is a fault. A redirect should stay out of the index. A service page marked \"Crawled, currently not indexed\" deserves a closer look: is it thin, duplicated or barely linked from the rest of the site?"
+      },
+      {
+        "type": "checklist",
+        "title": "Index checks 7 to 12",
+        "items": [
+          "**7. No accidental noindex.** Check page source and response headers on key templates, especially after a launch.",
+          "**8. Canonical tags point to the right URL.** Each indexable page should usually name itself as the canonical version.",
+          "**9. One version of the site.** http, https, www and non-www should all redirect to a single address.",
+          "**10. Duplicate URLs are controlled.** Filters, tracking parameters and print pages should not compete with the main page.",
+          "**11. Deleted pages behave properly.** Redirect to a close replacement, or return a 404 or 410. Avoid empty pages that return a success code.",
+          "**12. Important URLs pass URL Inspection.** Test your top pages and confirm Google's chosen canonical matches yours."
+        ]
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "Watch out",
+        "text": "Blocking a page in robots.txt does not reliably remove it from Google. To keep a page out of results, let it be crawled and add a noindex tag."
+      },
+      {
+        "type": "h2",
+        "text": "How do you audit site speed and Core Web Vitals?"
+      },
+      {
+        "type": "p",
+        "text": "Test your main page types in PageSpeed Insights and check the Core Web Vitals report in Search Console. Google's targets are measured at the 75th percentile of real visits, which means three visits in four need to meet them."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Metric",
+          "What it measures",
+          "Good score"
+        ],
+        "rows": [
+          [
+            "Largest Contentful Paint (LCP)",
+            "How fast the main content appears",
+            "2.5 seconds or less"
+          ],
+          [
+            "Interaction to Next Paint (INP)",
+            "How fast the page reacts to a tap or click",
+            "200 milliseconds or less"
+          ],
+          [
+            "Cumulative Layout Shift (CLS)",
+            "How much the layout jumps while loading",
+            "0.1 or less"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Plenty of sites still miss these targets. The [HTTP Archive Web Almanac](https://almanac.httparchive.org/en/2025/performance) found that 48% of mobile websites and 56% of desktop websites had good Core Web Vitals in 2025. Passing on mobile puts you ahead of about half the web."
+      },
+      {
+        "type": "chart",
+        "title": "Websites with good Core Web Vitals, 2025",
+        "series": [
+          {
+            "name": "Per cent of websites",
+            "color": "#E62E6B"
+          }
+        ],
+        "rows": [
+          {
+            "label": "Mobile",
+            "values": [
+              48
+            ]
+          },
+          {
+            "label": "Desktop",
+            "values": [
+              56
+            ]
+          }
+        ],
+        "unit": "%",
+        "source": {
+          "label": "HTTP Archive Web Almanac 2025 (July 2025 data)",
+          "href": "https://almanac.httparchive.org/en/2025/performance"
+        }
+      },
+      {
+        "type": "checklist",
+        "title": "Speed checks 13 to 17",
+        "items": [
+          "**13. LCP is within target.** Compress the main image, serve it in a modern format and do not lazy-load it.",
+          "**14. INP is within target.** Remove unused scripts and delay third-party tags that do not need to run first.",
+          "**15. CLS is within target.** Set width and height on images, and reserve space for banners and embeds.",
+          "**16. The server is quick.** Use caching and a content delivery network if visitors are spread across regions.",
+          "**17. Templates are tested, not only the homepage.** Test a service page, an article, a category page and a form."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "How do you check structure, mobile and security?"
+      },
+      {
+        "type": "p",
+        "text": "Check that your key pages are a few clicks from the homepage, that the mobile version holds the same content as the desktop one, and that every page loads over HTTPS. Google indexes the mobile version of your site first."
+      },
+      {
+        "type": "checklist",
+        "title": "Structure checks 18 to 20",
+        "items": [
+          "**18. Key pages are easy to reach.** Link to them from menus, hubs and related articles, and fix pages with no internal links.",
+          "**19. Mobile matches desktop.** Headings, body text, links and structured data should all be present on a phone.",
+          "**20. HTTPS everywhere.** The certificate is valid, and no images or scripts load over plain http."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Structure also decides whether a page matches what the searcher came for. Our guide to [search intent](/insights/search-intent) helps you decide which page should answer which query."
+      },
+      {
+        "type": "h2",
+        "text": "How do you audit schema markup?"
+      },
+      {
+        "type": "p",
+        "text": "Run your main page types through the Schema Markup Validator or Google's Rich Results Test. Schema is code that labels what a page contains, such as an article, a product or an organisation, so machines do not have to guess."
+      },
+      {
+        "type": "image",
+        "src": "/insights/tsa-3.jpg",
+        "alt": "Schema Markup Validator result for a MAAI Insights article showing BlogPosting and FAQPage with zero errors and zero warnings",
+        "caption": "One of our own articles in the Schema Markup Validator: two items, no errors, no warnings."
+      },
+      {
+        "type": "checklist",
+        "title": "Schema checks 21 and 22",
+        "items": [
+          "**21. The right types are on the right pages.** For example Organization on the homepage, Article on posts and Product on product pages.",
+          "**22. Markup matches the visible page.** Prices, ratings, authors and answers in the code must appear on screen too."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Treat schema as a way to be understood and to qualify for rich results. It is no guarantee of a rich result or an AI citation."
+      },
+      {
+        "type": "h2",
+        "text": "Can AI crawlers access your website?"
+      },
+      {
+        "type": "p",
+        "text": "Check your robots.txt, firewall and bot protection settings for the crawlers behind AI search. A site can be perfectly visible in Google while a security rule turns AI crawlers away."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Crawler",
+          "Company",
+          "What it is for"
+        ],
+        "rows": [
+          [
+            "Googlebot",
+            "Google",
+            "Search, including AI Overviews and AI Mode"
+          ],
+          [
+            "Bingbot",
+            "Microsoft",
+            "Bing search"
+          ],
+          [
+            "OAI-SearchBot",
+            "OpenAI",
+            "Showing sites in ChatGPT search"
+          ],
+          [
+            "GPTBot",
+            "OpenAI",
+            "Model training"
+          ],
+          [
+            "Claude-SearchBot",
+            "Anthropic",
+            "Search results in Claude"
+          ],
+          [
+            "ClaudeBot",
+            "Anthropic",
+            "Model training"
+          ],
+          [
+            "PerplexityBot",
+            "Perplexity",
+            "Perplexity search results"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Search and training crawlers are controlled separately. You can allow OAI-SearchBot and disallow GPTBot, for instance. That is a business decision, so agree it with whoever owns your content."
+      },
+      {
+        "type": "p",
+        "text": "Then check what those crawlers receive. Research by [Vercel](https://vercel.com/blog/the-rise-of-the-ai-crawler) found that the major AI crawlers it studied did not run JavaScript. It also found they hit missing pages far more often than Googlebot did, which is a good reason to redirect old URLs."
+      },
+      {
+        "type": "chart",
+        "title": "Share of crawler fetches that hit a 404 page",
+        "series": [
+          {
+            "name": "Per cent of fetches",
+            "color": "#E62E6B"
+          }
+        ],
+        "rows": [
+          {
+            "label": "ChatGPT",
+            "values": [
+              34.82
+            ]
+          },
+          {
+            "label": "Claude",
+            "values": [
+              34.16
+            ]
+          },
+          {
+            "label": "Googlebot",
+            "values": [
+              8.22
+            ]
+          }
+        ],
+        "unit": "%",
+        "source": {
+          "label": "Vercel, The rise of the AI crawler, December 2024",
+          "href": "https://vercel.com/blog/the-rise-of-the-ai-crawler"
+        }
+      },
+      {
+        "type": "checklist",
+        "title": "AI access checks 23 to 25",
+        "items": [
+          "**23. Search crawlers are allowed.** Check robots.txt, your firewall and any bot-blocking setting at your host or content delivery network.",
+          "**24. Key content is in the HTML.** View the page source and search for your headline, product details and prices.",
+          "**25. Server logs show real visits.** Look for the crawlers above, the status codes they receive and the pages they request."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Access is the first step to being cited. For what to do next, read our guides to [LLM SEO](/insights/llm-seo) and [how to rank your business in ChatGPT](/insights/how-to-rank-in-chatgpt)."
+      },
+      {
+        "type": "h2",
+        "text": "Which technical SEO problems should you fix first?"
+      },
+      {
+        "type": "p",
+        "text": "Fix anything that blocks crawling or indexing first, then problems on pages that bring in enquiries or sales, then speed and tidying. A long audit export can hold hundreds of warnings, and only some of them change results."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Priority",
+          "Examples",
+          "When to fix"
+        ],
+        "rows": [
+          [
+            "Urgent",
+            "Site-wide noindex, blocked robots.txt, server errors, expired certificate",
+            "Today"
+          ],
+          [
+            "High",
+            "Broken key pages, wrong canonicals, blocked AI search crawlers, content missing from HTML",
+            "This week"
+          ],
+          [
+            "Medium",
+            "Failing Core Web Vitals, redirect chains, schema errors",
+            "This month"
+          ],
+          [
+            "Low",
+            "Small sitemap tidy-ups, minor warnings on rarely visited pages",
+            "When convenient"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Give each issue an owner and a date. Developers act faster on a short list that says which URLs are affected, what is wrong and what a fixed page looks like."
+      },
+      {
+        "type": "h2",
+        "text": "How often should you run a technical SEO audit?"
+      },
+      {
+        "type": "p",
+        "text": "Run a full technical SEO audit twice a year, a light check every month and an extra one before and after any redesign, migration or platform change. Releases are when a stray noindex or blocked folder tends to slip through."
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Monthly:** the Pages report, Core Web Vitals, server errors and your most important URLs.",
+          "**After every release:** robots.txt, noindex tags, canonicals and redirects on changed templates.",
+          "**Twice a year:** all 25 checks, with a fresh crawl and a speed test of each template."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Add the results to your regular reporting so changes are visible over time. Our [SEO report template](/insights/seo-report-template) shows where they fit."
+      }
+    ],
+    "faq": [
+      {
+        "q": "How long does a technical SEO audit take?",
+        "a": "A small site can often be checked in a day. Large shops, multi-language sites and sites mid-migration take longer, because there are more templates, URLs and redirects to test."
+      },
+      {
+        "q": "Can I do a technical SEO audit for free?",
+        "a": "Yes. Search Console, Bing Webmaster Tools, PageSpeed Insights, the Schema Markup Validator and the free version of Screaming Frog cover a small site well."
+      },
+      {
+        "q": "What is the difference between a technical SEO audit and an SEO audit?",
+        "a": "A full SEO audit also reviews content, keywords, links and competitors. A technical audit looks only at how the site is built, crawled, indexed and loaded."
+      },
+      {
+        "q": "Does a technical SEO audit help with AI search?",
+        "a": "Yes. AI search tools need to reach and read your pages before they can cite them, so crawler access, working URLs and text in the HTML all matter."
+      },
+      {
+        "q": "Will fixing technical issues increase my rankings?",
+        "a": "It removes barriers. Pages that were blocked or missing from the index can start to appear, while rankings still depend on useful content and authority."
+      }
+    ]
+  },
+  {
     "slug": "seo-for-removal-companies",
     "seoTitle": "SEO for Removal Companies: UK Local Checklist 2027",
     "title": "SEO for Removal Companies in the UK: Local Rankings Checklist for 2027",
