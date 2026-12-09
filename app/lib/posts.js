@@ -27,6 +27,436 @@ export const AUTHORS = {
    To preview drafts locally, run the dev server with INSIGHTS_PREVIEW_DRAFTS=1. */
 const ALL_POSTS = [
   {
+    "slug": "property-management-marketing",
+    "seoTitle": "Property Management Marketing in 2027: Win Blocks and Units",
+    "title": "Property Management Marketing in 2027: How Managers Win More Landlords and Units",
+    "description": "Property management marketing in 2027 for block and portfolio managers: who signs contracts, what they search for, the proof they need and how to measure wins.",
+    "date": "2026-12-09",
+    "author": "team",
+    "topics": [
+      "Everything Marketing",
+      "B2B"
+    ],
+    "industries": [
+      "Real estate"
+    ],
+    "image": "/insights/property-management-marketing-banner.jpg",
+    "intro": "A letting agent can win a tenant with a good photo. A block or portfolio manager has to win a freeholder, a room of resident directors or a developer, and each of them is taking a risk on you. This guide covers property management marketing for block and portfolio managers in 2027: who signs the contract, what they search for, what proof they need and how to measure the result in contracts won, not clicks.",
+    "tldr": [
+      "Property management marketing wins management contracts from freeholders, RMC and RTM directors, developers and portfolio landlords, not tenants.",
+      "There are an estimated 4.90 million leasehold homes in England, 20% of the stock, and 1.91 million of them are privately let.",
+      "RMC and RTM directors search with a problem, such as how to change managing agent, so publish guides that walk them through it.",
+      "Give each buyer type its own page, then back it with reviews, a named team and sample reports.",
+      "Measure win rate, units and fees won and retention, not clicks."
+    ],
+    "body": [
+      {
+        "type": "h2",
+        "text": "What is property management marketing for block and portfolio managers?"
+      },
+      {
+        "type": "callout",
+        "variant": "definition",
+        "title": "Definition",
+        "text": "Property management marketing is the work that wins you management contracts: the instruction to look after a block, an estate or a portfolio of rented homes. It is aimed at the people who sign the contract (freeholders, residents' management company and right to manage directors, developers and landlords with many units), not at tenants looking for a home."
+      },
+      {
+        "type": "p",
+        "text": "That difference changes everything. A letting agent markets to the public. A block or portfolio manager markets to a small number of decision makers, many of whom are volunteers or investors with a lot at stake. One contract can bring in hundreds of units and several years of fees, so the sales cycle is slow and every proof point counts."
+      },
+      {
+        "type": "p",
+        "text": "This guide covers block and portfolio management firms only. If you mostly manage lettings for individual landlords, our guides to [SEO for letting agents](/insights/seo-for-letting-agents) and [real estate lead generation ideas](/insights/real-estate-lead-generation-ideas) fit better."
+      },
+      {
+        "type": "h2",
+        "text": "Who decides which property manager wins the contract?"
+      },
+      {
+        "type": "p",
+        "text": "Five types of buyer sign management contracts, and each searches, judges and decides differently. Writing one message for all of them is the most common reason property management marketing falls flat."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Buyer",
+          "What they own or run",
+          "What they want to know",
+          "Where they look"
+        ],
+        "rows": [
+          [
+            "Freeholder or investor landlord",
+            "The building, with leaseholders paying service charges",
+            "Will you protect the asset, collect charges and stay compliant?",
+            "Referrals, Google, trade bodies"
+          ],
+          [
+            "Residents' management company (RMC) director",
+            "A company run by neighbours, often volunteers",
+            "Will you answer residents, explain costs and keep us out of trouble?",
+            "Google, neighbours, recommendations"
+          ],
+          [
+            "Right to manage (RTM) director",
+            "A company formed by leaseholders to take over management",
+            "How do we change agent, and what will it cost?",
+            "Google, leaseholder advice sites"
+          ],
+          [
+            "Developer or housebuilder",
+            "New blocks that need a manager at handover",
+            "Can you set up budgets and agreements before residents move in?",
+            "Referrals, tenders, direct approach"
+          ],
+          [
+            "Portfolio landlord or build-to-rent operator",
+            "Many units across several buildings",
+            "Can one team cover every building with clear reporting?",
+            "Referrals, LinkedIn, tenders"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Write down which of these five you want more of before you spend anything. A firm that wants more RTM directors needs a very different website and referral plan from one chasing developer handovers."
+      },
+      {
+        "type": "h2",
+        "text": "How big is the market for block and portfolio management?"
+      },
+      {
+        "type": "p",
+        "text": "It is large and steady. The government estimates that there were 4.90 million leasehold dwellings in England in 2024-25, which is 20% of all homes, and the number has not changed significantly in five years. Most of them are flats, and every block of flats needs someone to manage it."
+      },
+      {
+        "type": "image",
+        "src": "/insights/pm-3.jpg",
+        "alt": "GOV.UK Leasehold dwellings 2024 to 2025 main findings: 4.90 million leasehold dwellings in England, 20% of housing stock, London 39% and North West 30%, with 1.91 million privately let",
+        "caption": "GOV.UK's leasehold dwellings release, published 21 May 2026, puts leasehold at 20% of English homes."
+      },
+      {
+        "type": "stats",
+        "items": [
+          {
+            "value": "4.90m",
+            "label": "leasehold dwellings in England in 2024-25, 20% of the housing stock"
+          },
+          {
+            "value": "39%",
+            "label": "of homes in London are leasehold, the highest of any region"
+          },
+          {
+            "value": "30%",
+            "label": "of homes in the North West are leasehold, the next highest"
+          }
+        ],
+        "source": {
+          "label": "Ministry of Housing, Communities and Local Government",
+          "href": "https://www.gov.uk/government/statistics/leasehold-dwellings-2024-to-2025/leasehold-dwellings-2024-to-2025",
+          "note": "Leasehold dwellings, 2024 to 2025, published 21 May 2026"
+        }
+      },
+      {
+        "type": "donut",
+        "title": "Who lives in leasehold homes in England",
+        "center": {
+          "value": "4.90m",
+          "label": "leasehold dwellings"
+        },
+        "parts": [
+          {
+            "label": "Owner occupied",
+            "value": 56,
+            "color": "#E6E8EC",
+            "display": "56%"
+          },
+          {
+            "label": "Private rented",
+            "value": 39,
+            "color": "#E62E6B",
+            "display": "39%"
+          },
+          {
+            "label": "Social rented",
+            "value": 5,
+            "color": "#9AA0AA",
+            "display": "5%"
+          }
+        ],
+        "source": {
+          "label": "Ministry of Housing, Communities and Local Government",
+          "href": "https://www.gov.uk/government/statistics/leasehold-dwellings-2024-to-2025/leasehold-dwellings-2024-to-2025",
+          "note": "Leasehold dwellings, 2024 to 2025. Tenure split of 4.90 million leasehold dwellings."
+        }
+      },
+      {
+        "type": "p",
+        "text": "The pink slice is the one that matters for portfolio managers. About 1.91 million leasehold homes are privately let, so the same block often holds owner-occupiers and landlords' units side by side. Winning one block can bring a management contract and a stream of landlords who need their flats let and looked after."
+      },
+      {
+        "type": "h2",
+        "text": "How do RMC and RTM directors search for a new managing agent?"
+      },
+      {
+        "type": "p",
+        "text": "They search with a problem, not a company name. A typical search is \"how to change managing agent for block of flats\", and the answers Google shows tell you exactly what these buyers need to read before they ever contact a firm."
+      },
+      {
+        "type": "image",
+        "src": "/insights/pm-2.jpg",
+        "alt": "Google AI Overview for how to change managing agent for block of flats, listing the steps for RMC and RTM directors: check the agreement, gather quotes, check Section 20 rules, with sources from Pembroke Property Management, Brady Solicitors and The Property Institute",
+        "caption": "Google's AI Overview for how to change managing agent for block of flats (Google UK, December 2026)."
+      },
+      {
+        "type": "p",
+        "text": "The overview walks a director through the job: check the existing agreement and notice period, gather quotes and compare service as well as cost, check whether Section 20 consultation applies, minute the decision, and manage the handover. Its sources are managing agents, a solicitor and a professional body. The buyer is being taught by firms that published a guide."
+      },
+      {
+        "type": "p",
+        "text": "That is your opening. Build the pages a director needs at each of those steps, then make the next step an easy conversation with you."
+      },
+      {
+        "type": "checklist",
+        "title": "Pages that win RMC and RTM directors",
+        "items": [
+          "**A guide to changing managing agent.** Notice periods, tender steps and a timeline, written in plain English.",
+          "**A handover checklist.** What the outgoing agent passes over and what you take on, step by step.",
+          "**A Section 20 explainer.** When consultation applies and how you support the directors through it.",
+          "**A fee page.** What the management fee covers and what costs extra, so directors can compare like with like.",
+          "**A tender pack on request.** A short document with your service levels, team, accreditations and references."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "How do you win more blocks from freeholders and developers?"
+      },
+      {
+        "type": "p",
+        "text": "Give each of them a page written for them alone. Search for block management for freeholders and developers and the firms near the top each have a page with that exact audience in the title."
+      },
+      {
+        "type": "image",
+        "src": "/insights/pm-4.jpg",
+        "alt": "Google results for block management company for freeholders and developers, showing three managing agents with pages titled for freeholders and developers, and a guide on how to choose a block management company",
+        "caption": "Firms that rank for freeholders and developers have a page built for that buyer (Google UK, December 2026)."
+      },
+      {
+        "type": "h3",
+        "text": "What should a page for developers cover?"
+      },
+      {
+        "type": "p",
+        "text": "A developer wants to know that handover will not become a problem. Cover pre-handover setup, how you build the first-year budget, how service agreements are arranged before residents move in, and how you communicate with new owners. Name a contact, because a developer wants one person to ring."
+      },
+      {
+        "type": "h3",
+        "text": "What should a page for freeholders cover?"
+      },
+      {
+        "type": "p",
+        "text": "A freeholder is protecting an asset. Show how you collect service charges, how you handle arrears, how you keep safety and insurance records up to date and how you report. Include a sample report, because freeholders buy what they can see."
+      },
+      {
+        "type": "h2",
+        "text": "How do you win more portfolio landlords as a property manager?"
+      },
+      {
+        "type": "p",
+        "text": "Sell the outcome landlords care about: fewer voids, steady rent and no surprises. Google's AI Overview for property management marketing lists four landlord groups most likely to switch: accidental and remote landlords, compliance-stressed self-managers, growing portfolio owners and landlords unhappy with their current agent."
+      },
+      {
+        "type": "image",
+        "src": "/insights/pm-1.jpg",
+        "alt": "Google AI Overview for property management marketing, describing how effective marketing separates winning landlords who pay recurring management fees from filling vacant units, and listing high-value landlord segments",
+        "caption": "Google's AI Overview for property management marketing separates winning landlords from filling vacant units (Google UK, December 2026)."
+      },
+      {
+        "type": "p",
+        "text": "For a firm that manages many units, the fourth group and the third are the best fit. A landlord with a growing portfolio has outgrown self-management and wants one team to cover every building. A landlord who is unhappy with an agent needs a clear, low-risk switch."
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "lead": "Offer one point of contact.",
+            "text": "Name the person who will answer for the whole portfolio, and say how fast they reply."
+          },
+          {
+            "lead": "Show a sample owner report.",
+            "text": "Rent collected, arrears, repairs and compliance dates on one page."
+          },
+          {
+            "lead": "Explain the switch.",
+            "text": "A short page on how you take over from the current agent, step by step, removes the fear of moving."
+          },
+          {
+            "lead": "Publish your numbers.",
+            "text": "Average days to let, rent collected on time and how long landlords stay with you are all things a portfolio landlord asks for."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "What proof do block and portfolio buyers want to see?"
+      },
+      {
+        "type": "p",
+        "text": "They want evidence that you are competent, regulated and easy to reach. A volunteer director who has been burned by a poor agent reads your website looking for reasons to trust you, so put each proof point where a worried reader will find it."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Proof point",
+          "What it shows",
+          "Where to show it"
+        ],
+        "rows": [
+          [
+            "Trade body and ombudsman membership",
+            "You follow a code and can be held to account",
+            "Footer, About page and every tender pack"
+          ],
+          [
+            "Adherence to the RICS Service Charge Residential Management Code",
+            "You follow a recognised standard for service charges",
+            "Fee page and tender pack"
+          ],
+          [
+            "Client money protection",
+            "Money held on behalf of clients is protected",
+            "Footer and proposals"
+          ],
+          [
+            "Reviews from directors and landlords",
+            "Real clients are satisfied",
+            "Google Business Profile and homepage"
+          ],
+          [
+            "Named team and response times",
+            "Someone will pick up the phone",
+            "Contact page and proposals"
+          ],
+          [
+            "Sample reports and handover checklist",
+            "You are organised and transparent",
+            "Dedicated download pages"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Which property management marketing channels bring in contracts?"
+      },
+      {
+        "type": "p",
+        "text": "Referrals and search bring in most management contracts, and the rest support them. Because buyers are few and well defined, a focused plan beats a broad one."
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "lead": "Referral partners.",
+            "text": "Leasehold solicitors, surveyors, insurance brokers and accountants speak to freeholders and directors before they speak to you. Meet them, send them useful guides and thank them."
+          },
+          {
+            "lead": "Search.",
+            "text": "The pages above rank for the questions directors ask. One page per buyer and per question beats one general services page."
+          },
+          {
+            "lead": "Reviews.",
+            "text": "Ask directors and portfolio landlords for a Google review after a successful handover or a good year-end."
+          },
+          {
+            "lead": "Direct outreach.",
+            "text": "Write to freeholders and developers with a short, specific note. Check UK GDPR and the Privacy and Electronic Communications Regulations rules on contacting people before you send anything."
+          },
+          {
+            "lead": "LinkedIn.",
+            "text": "Share handover lessons and compliance updates under a named person's profile, which is where developers and portfolio owners look."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "How do property managers show up in AI answers?"
+      },
+      {
+        "type": "p",
+        "text": "By publishing the answers AI tools already draw on. The Google overview for changing a managing agent cites managing agents, a solicitor and a professional body, so a clear guide from your firm can sit among those sources. Our guide to [ranking in Google AI Overviews](/insights/how-to-rank-in-ai-overviews) explains how those answers pick their sources."
+      },
+      {
+        "type": "p",
+        "text": "If you also work with developers, our post on [SEO for property developers](/insights/seo-for-property-developers) covers the sales side of new blocks from the developer's point of view."
+      },
+      {
+        "type": "h2",
+        "text": "How do you measure property management marketing?"
+      },
+      {
+        "type": "p",
+        "text": "Count contracts, not clicks. Marketing for a slow, high-value sale has few conversions, so each one needs to be tracked from the first contact to the signed agreement."
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "lead": "Enquiries and tender invitations.",
+            "text": "Log each one with its source: search, referral, outreach or review."
+          },
+          {
+            "lead": "Win rate.",
+            "text": "Contracts won divided by proposals sent, split by buyer type."
+          },
+          {
+            "lead": "Units and fees won.",
+            "text": "Units under management and the annual fee income each contract adds."
+          },
+          {
+            "lead": "Retention.",
+            "text": "How long contracts last. A cheaper win that leaves after a year is worth less than a steady one."
+          },
+          {
+            "lead": "Cost per contract won.",
+            "text": "Marketing spend and time divided by contracts signed."
+          }
+        ]
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Illustrative example, replace with your own figures",
+        "text": "Suppose you send 12 proposals a year and win 3, a 25% win rate. If each block has 80 units and the fee is £300 per unit per year, those wins add 240 units and £72,000 a year in fees. Raising the win rate to 33%, or 4 wins, adds a further £24,000 a year. Small gains in proposal quality are worth more than a bigger advertising budget."
+      }
+    ],
+    "faq": [
+      {
+        "q": "What is property management marketing?",
+        "a": "Property management marketing is the work that wins management contracts from freeholders, residents' management company and right to manage directors, developers and portfolio landlords, rather than marketing homes to tenants."
+      },
+      {
+        "q": "How do you market a property management company?",
+        "a": "Choose the buyer you want, build a page for that buyer, collect reviews and proof, and build referral relationships with solicitors, surveyors and insurance brokers. Track each enquiry to a signed contract."
+      },
+      {
+        "q": "How do residents' management and right to manage directors choose a managing agent?",
+        "a": "They typically review the current agreement, gather quotes, compare service levels as well as fees, check whether Section 20 consultation applies, then agree the change and plan the handover."
+      },
+      {
+        "q": "How do block management companies find new clients?",
+        "a": "Mainly through referrals from solicitors and surveyors, search for the questions directors ask, reviews and direct approaches to freeholders and developers."
+      },
+      {
+        "q": "How big is the leasehold market in England?",
+        "a": "The government estimates 4.90 million leasehold dwellings in England in 2024-25, which is 20% of the housing stock, with 69% of them flats."
+      },
+      {
+        "q": "How long does it take to win a management contract?",
+        "a": "It varies by buyer. Directors may take several months to compare quotes and consult residents, and developers may decide around a handover date, so track the pipeline rather than expecting quick wins."
+      }
+    ]
+  },
+  {
     "slug": "schema-markup-for-seo",
     "seoTitle": "Schema Markup for SEO in 2027: Types, Examples, Testing",
     "title": "Schema Markup for SEO in 2027: Which Types Help You Get Cited in AI Search",
