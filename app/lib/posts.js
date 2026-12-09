@@ -27,6 +27,412 @@ export const AUTHORS = {
    To preview drafts locally, run the dev server with INSIGHTS_PREVIEW_DRAFTS=1. */
 const ALL_POSTS = [
   {
+    "slug": "schema-markup-for-seo",
+    "seoTitle": "Schema Markup for SEO in 2027: Types, Examples, Testing",
+    "title": "Schema Markup for SEO in 2027: Which Types Help You Get Cited in AI Search",
+    "description": "Schema markup for SEO in 2027: which types are worth adding, copy-ready JSON-LD examples, how to test them, and what the evidence says about AI search.",
+    "date": "2026-12-09",
+    "author": "team",
+    "topics": [
+      "SEO - Begins",
+      "AEO/GEO"
+    ],
+    "industries": [],
+    "image": "/insights/schema-markup-for-seo-banner.jpg",
+    "intro": "Add schema markup and your listing can show prices, dates and breadcrumbs instead of plain blue text. Add it hoping ChatGPT will then name your business, and the evidence says you will probably be disappointed. This guide covers schema markup for SEO in 2027: what it is, which types are worth adding, examples you can copy, how to test them and what to expect from AI search.",
+    "tldr": [
+      "Schema markup is code that labels what a page is, so search engines read it directly instead of guessing.",
+      "It helps pages qualify for rich results. Google says it enables a feature but does not guarantee one.",
+      "Google says structured data is not required for generative AI search, and an Ahrefs study of 1,885 pages found no meaningful citation uplift.",
+      "Most sites need only Organization, Article, BreadcrumbList and one page-specific type such as Product, LocalBusiness or Event.",
+      "Use JSON-LD, make it match the visible page and test it with the Rich Results Test and the Schema Markup Validator."
+    ],
+    "body": [
+      {
+        "type": "h2",
+        "text": "What is schema markup for SEO?"
+      },
+      {
+        "type": "callout",
+        "variant": "definition",
+        "title": "Definition",
+        "text": "Schema markup is a block of code, written in the shared vocabulary at schema.org, that labels what a page is about: an article, a product, a business, an event, a person. Search engines and AI systems read the labels directly instead of guessing from the words on the page. The format Google recommends is JSON-LD, which sits in one script block and does not touch your visible text."
+      },
+      {
+        "type": "p",
+        "text": "Think of it as a luggage label on a suitcase. The suitcase (your page) is the same with or without it. The label just tells the handler what is inside and where it belongs. Schema markup for SEO works the same way: it adds no words for your reader, but it removes guesswork for the machines that read your page."
+      },
+      {
+        "type": "image",
+        "src": "/insights/schema-1.jpg",
+        "alt": "Google AI Overview for the search schema markup for seo, defining schema markup as structured data code that helps search engines understand what content means, with Semrush and Umbraco shown as sources",
+        "caption": "Google's AI Overview describes schema markup as structured data that helps search engines understand what your content means (Google UK, December 2026)."
+      },
+      {
+        "type": "h2",
+        "text": "Does schema markup help SEO in 2027?"
+      },
+      {
+        "type": "p",
+        "text": "Yes, but in a narrower way than most guides promise. Schema markup helps your page qualify for rich results, the enhanced listings with extra details such as prices, ratings, event dates or breadcrumb trails. It also gives search engines a clear, unambiguous description of the page. It is not a switch that lifts a page up the rankings by itself."
+      },
+      {
+        "type": "p",
+        "text": "Google is careful on this point. Its structured data guidelines say that using markup enables a feature to be present but does not guarantee that it will be. Google decides case by case whether a rich result, or a plain text result, serves the searcher better. So treat schema as eligibility and clarity, then judge it on what you can measure."
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "lead": "Rich results.",
+            "text": "Product, Event, LocalBusiness, Organization, Article and Breadcrumb markup can all feed richer listings when the page qualifies."
+          },
+          {
+            "lead": "Clearer entities.",
+            "text": "Markup states who published the page, which organisation it belongs to and what the page is about, in one consistent format."
+          },
+          {
+            "lead": "Cleaner reporting.",
+            "text": "Search Console reports errors in markup that Google finds, so you can fix them before they cost you a feature."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Does schema markup help you get cited in AI search?"
+      },
+      {
+        "type": "p",
+        "text": "Not on the evidence so far. Google's own guidance for generative AI features says structured data is not required for generative AI search and that there is no special schema.org markup you need to add. Independent testing points the same way: adding schema did not raise how often pages were cited in Google AI Overviews, Google AI Mode or ChatGPT."
+      },
+      {
+        "type": "image",
+        "src": "/insights/schema-4.jpg",
+        "alt": "Google Search Central guide to optimising for generative AI features, highlighting the line that structured data is not required for generative AI search and there is no special schema.org markup to add",
+        "caption": "Google Search Central's guide lists overfocusing on structured data as a common mistake for generative AI search."
+      },
+      {
+        "type": "p",
+        "text": "The most useful test we have found is the [Ahrefs](https://ahrefs.com/blog/schema-ai-citations/) study published in May 2026. It followed 1,885 pages that added JSON-LD between August 2025 and March 2026 and compared them with about 4,000 similar pages that did not. Ahrefs measured citations in the 30 days before and after the change."
+      },
+      {
+        "type": "stats",
+        "items": [
+          {
+            "value": "+2.2%",
+            "label": "change in ChatGPT citations after adding schema, statistically indistinguishable from zero"
+          },
+          {
+            "value": "+2.4%",
+            "label": "change in Google AI Mode citations, statistically indistinguishable from zero"
+          },
+          {
+            "value": "-4.6%",
+            "label": "change in Google AI Overview citations, a small but statistically significant dip"
+          }
+        ],
+        "source": {
+          "label": "Ahrefs",
+          "href": "https://ahrefs.com/blog/schema-ai-citations/",
+          "note": "1,885 pages that added JSON-LD, matched against about 4,000 control pages, published 11 May 2026"
+        }
+      },
+      {
+        "type": "p",
+        "text": "Two points keep this in proportion. Ahrefs found that pages cited by AI were almost three times more likely to carry JSON-LD, so schema and citations do travel together. The likely reason is that well-run sites do both, not that the code causes the citation. And every page in the test was already well cited, so the study cannot say what schema does for a page nobody cites yet."
+      },
+      {
+        "type": "callout",
+        "variant": "takeaway",
+        "title": "Our view",
+        "text": "Add schema for rich results and clarity. Do not sell it, or buy it, as a way to get named by ChatGPT or Google AI Mode. Citations follow strong pages that rank, answer the question first and are talked about elsewhere. Our guides to [LLM SEO](/insights/llm-seo) and [answer engine optimisation](/insights/answer-engine-optimisation) cover those levers."
+      },
+      {
+        "type": "h2",
+        "text": "Which schema markup types are worth adding?"
+      },
+      {
+        "type": "p",
+        "text": "Add the types that match what a page really is, and stop there. For most business sites that means a short list: Organization, Article, BreadcrumbList, and one page-specific type such as Product, LocalBusiness or Event. Google's list of supported markup is long, but most businesses need only four or five of them."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Schema type",
+          "Use it on",
+          "What it tells machines",
+          "Google feature"
+        ],
+        "rows": [
+          [
+            "Organization",
+            "Homepage or About page",
+            "Legal name, logo, official profiles, contact details",
+            "Knowledge panel details and logo"
+          ],
+          [
+            "Article or BlogPosting",
+            "Blog posts and guides",
+            "Headline, author, publish and update dates, image",
+            "Article rich results"
+          ],
+          [
+            "BreadcrumbList",
+            "Any page with a trail",
+            "Where the page sits in the site",
+            "Breadcrumb trail in the listing"
+          ],
+          [
+            "Product with Offer",
+            "Product pages",
+            "Price, currency, stock status, rating",
+            "Price, availability and review stars"
+          ],
+          [
+            "LocalBusiness",
+            "Location pages",
+            "Address, opening hours, phone number, area served",
+            "Business details in the knowledge panel"
+          ],
+          [
+            "Event",
+            "Event and webinar pages",
+            "Name, date, venue or online link, ticket price",
+            "Event listings"
+          ],
+          [
+            "Person or ProfilePage",
+            "Author and team pages",
+            "Who wrote or runs the content, with official profiles",
+            "Profile information"
+          ],
+          [
+            "FAQPage",
+            "Pages with a real FAQ",
+            "Questions and answers shown on the page",
+            "Not in Google's current gallery of supported markup"
+          ]
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "Which schema markup should a B2B software company add?"
+      },
+      {
+        "type": "p",
+        "text": "Start with Organization on the homepage, then Article on every guide and BreadcrumbList across the site. If you sell a downloadable or web product, SoftwareApplication describes it. The Organization block matters most, because it ties your name, logo and official profiles together in one place."
+      },
+      {
+        "type": "code",
+        "title": "Organization markup for a B2B software company (illustrative, replace the example details)",
+        "code": "<script type=\"application/ld+json\">\n{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"Organization\",\n  \"name\": \"Northfield Software\",\n  \"url\": \"https://www.example.com\",\n  \"logo\": \"https://www.example.com/logo.png\",\n  \"sameAs\": [\n    \"https://www.linkedin.com/company/example\"\n  ]\n}\n</script>"
+      },
+      {
+        "type": "h3",
+        "text": "Which schema markup should an online shop add?"
+      },
+      {
+        "type": "p",
+        "text": "Product with an Offer is the one that pays back, because price and stock status are the details shoppers compare in the results. The values must match the price and availability on the page, including after a sale ends. Add review markup only for genuine customer reviews that are visible on the page."
+      },
+      {
+        "type": "code",
+        "title": "Product markup for an online furniture shop (illustrative, replace the example details)",
+        "code": "<script type=\"application/ld+json\">\n{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"Product\",\n  \"name\": \"Oak bookcase, 180 cm\",\n  \"image\": \"https://www.example.com/images/oak-bookcase.jpg\",\n  \"description\": \"Solid oak bookcase with five adjustable shelves.\",\n  \"offers\": {\n    \"@type\": \"Offer\",\n    \"price\": \"349.00\",\n    \"priceCurrency\": \"GBP\",\n    \"availability\": \"https://schema.org/InStock\"\n  }\n}\n</script>"
+      },
+      {
+        "type": "h3",
+        "text": "Which schema markup should a local service business add?"
+      },
+      {
+        "type": "p",
+        "text": "Use LocalBusiness, or a more specific type such as Plumber or Electrician, on the page for each location. Give the exact address, opening hours and phone number that appear on that page and in your Google Business Profile. Matching details across all three places is the point, so update them together."
+      },
+      {
+        "type": "h3",
+        "text": "Which schema markup should a training provider or event organiser add?"
+      },
+      {
+        "type": "p",
+        "text": "Event markup suits webinars, workshops and conferences. It carries the name, start date, location or online link and ticket price. Remove or update the markup once the event has passed, because Google will not show a rich result for time-sensitive content that is no longer relevant."
+      },
+      {
+        "type": "h2",
+        "text": "What about FAQPage and HowTo schema?"
+      },
+      {
+        "type": "p",
+        "text": "FAQPage and HowTo markup used to be the quickest route to extra space in the results, and many guides still recommend them. Neither appears in Google's current gallery of supported structured data, so do not expect a rich result from them. FAQPage markup is still valid schema.org code. We keep it on pages that carry a real, visible FAQ because it describes the page accurately, but we do not count on it for clicks."
+      },
+      {
+        "type": "h2",
+        "text": "How do you add schema markup to your website?"
+      },
+      {
+        "type": "p",
+        "text": "Add schema markup as JSON-LD, written to match what the page says, then test it before it goes live. Most content management systems and SEO plugins can generate it, and a developer can add it to page templates so every post or product gets it automatically."
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "List your page types",
+            "text": "Write down the five or six kinds of page on your site, such as homepage, guide, product, location and event. Each kind gets one markup type."
+          },
+          {
+            "title": "Write the JSON-LD",
+            "text": "Use a plugin, your CMS or a hand-written block like the examples above. Fill every required property for the type, and add recommended ones where you have real data."
+          },
+          {
+            "title": "Match the visible page",
+            "text": "Every fact in the markup must also be visible to a reader. Never mark up a price, review or author that the page does not show."
+          },
+          {
+            "title": "Place it in the page code",
+            "text": "Put the script block in the page head or body. Delivering it in the page's HTML, rather than only through JavaScript, is the safest route for crawlers that do not run scripts.",
+            "path": "Page template > head"
+          },
+          {
+            "title": "Test, publish, then monitor",
+            "text": "Run the page through the two free tests in the next section, publish, and check the matching report in Search Console a few days later."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "How do you test schema markup?"
+      },
+      {
+        "type": "p",
+        "text": "Use two free tools: Google's Rich Results Test and the Schema Markup Validator. Paste a live address or a code snippet into either, and it lists the markup it found, plus any errors or warnings. They answer different questions, so use both."
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "lead": "Rich Results Test.",
+            "text": "Run by Google. It shows which Google features your markup is eligible for and flags problems that would stop a rich result."
+          },
+          {
+            "lead": "Schema Markup Validator.",
+            "text": "Run by the schema.org community. It checks the code against the full schema.org vocabulary, including types Google does not use for rich results."
+          },
+          {
+            "lead": "Search Console.",
+            "text": "After launch, the Search appearance reports and URL Inspection show what Google actually found on your live pages. Our [Search Console guide](/insights/google-search-console-guide) shows where each one sits."
+          }
+        ]
+      },
+      {
+        "type": "image",
+        "src": "/insights/schema-2.jpg",
+        "alt": "Google Rich Results Test for a maai.agency guide showing one valid BlogPosting item with two non-critical issues about the datePublished value missing a time zone",
+        "caption": "The Rich Results Test on one of our own guides: a valid item, with two optional notes about a date missing its time zone."
+      },
+      {
+        "type": "image",
+        "src": "/insights/schema-3.jpg",
+        "alt": "Schema Markup validator results for the same maai.agency guide, detecting a BlogPosting item and a FAQPage item with zero errors and zero warnings",
+        "caption": "The Schema Markup Validator on the same page: BlogPosting and FAQPage detected, with no errors or warnings."
+      },
+      {
+        "type": "p",
+        "text": "Read the two results side by side. The Rich Results Test calls the page valid and adds two optional notes, because the publish date has no time zone. The validator shows zero errors and zero warnings. A page can be valid and still have tidy-ups to do. Fix the notes when you next edit the template, and treat red errors as the ones to fix first."
+      },
+      {
+        "type": "h2",
+        "text": "What schema markup mistakes should you avoid?"
+      },
+      {
+        "type": "compare",
+        "title": "Schema markup mistakes and the fix",
+        "columns": [
+          {
+            "title": "Mistake",
+            "tone": "bad",
+            "items": [
+              "Marking up content that readers cannot see on the page",
+              "Adding fake or copied review ratings",
+              "Using one type everywhere because a plugin did",
+              "Leaving old prices, dates or events in the markup",
+              "Blocking the page from Googlebot with robots.txt or noindex"
+            ]
+          },
+          {
+            "title": "Fix",
+            "tone": "good",
+            "items": [
+              "Make the markup describe only what the page shows",
+              "Mark up real customer reviews that appear on the page",
+              "Choose the most specific type that fits each page",
+              "Update markup whenever the page changes, and retire expired events",
+              "Keep marked-up pages open to crawling and indexing"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Google treats misleading markup as a quality problem. A structured data manual action removes a page's eligibility for rich results, although Google says it does not change how the page ranks in web search. Our [technical SEO audit checklist](/insights/technical-seo-audit) puts a markup check next to the other crawl and indexing checks."
+      },
+      {
+        "type": "h2",
+        "text": "How do you measure whether schema markup is working?"
+      },
+      {
+        "type": "p",
+        "text": "Measure rich result eligibility and clicks, not AI citations. Schema has a clear job in Google's listings, so check whether that job is being done."
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "lead": "Errors.",
+            "text": "Open the Search Console reports for each markup type you use and aim for zero errors."
+          },
+          {
+            "lead": "Appearance.",
+            "text": "Search your own pages in Google and check whether the listing shows the price, dates or breadcrumb you marked up."
+          },
+          {
+            "lead": "Clicks.",
+            "text": "In Search Console, compare click-through rate for the marked-up pages before and after launch, over at least four weeks."
+          },
+          {
+            "lead": "AI visibility.",
+            "text": "Track whether your brand is named for your key questions with an AI visibility tool, and treat any change as the result of your content and mentions. Our guide to [ranking in Google AI Overviews](/insights/how-to-rank-in-ai-overviews) lists what moves those results."
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Does schema markup help SEO?",
+        "a": "It helps pages qualify for rich results and gives search engines a clear description of the page. Google says markup enables a rich result to be shown but does not guarantee it, and it is not a shortcut up the rankings."
+      },
+      {
+        "q": "What is schema markup in SEO with an example?",
+        "a": "Schema markup is code that labels the content of a page. A product page, for example, can carry Product markup with a name, price, currency and stock status, so Google can show the price and availability in the listing."
+      },
+      {
+        "q": "Is schema markup still relevant?",
+        "a": "Yes, for rich results and clarity. Google still lists Article, Product, LocalBusiness, Organization, Event and other types as supported. Some older types, such as FAQPage and HowTo, no longer appear in its supported gallery."
+      },
+      {
+        "q": "Does AI use schema markup?",
+        "a": "Google says structured data is not required for generative AI search. An Ahrefs study of 1,885 pages found no meaningful rise in citations in Google AI Mode or ChatGPT after pages added JSON-LD, and a small dip in Google AI Overviews."
+      },
+      {
+        "q": "Which schema format should I use?",
+        "a": "Use JSON-LD. Google supports JSON-LD, Microdata and RDFa, and recommends JSON-LD because it sits in one block and is easier to maintain."
+      },
+      {
+        "q": "How do I check my schema markup?",
+        "a": "Paste the page address into Google's Rich Results Test and the Schema Markup Validator. Fix errors first, then warnings, and monitor the Search Console reports after launch."
+      }
+    ]
+  },
+  {
     "slug": "self-storage-website-design",
     "seoTitle": "Self Storage Website Design 2027: What Converts",
     "title": "Self Storage Website Design in 2027: What Converts Visitors into Bookings",
