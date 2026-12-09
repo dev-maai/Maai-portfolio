@@ -27,6 +27,11214 @@ export const AUTHORS = {
    To preview drafts locally, run the dev server with INSIGHTS_PREVIEW_DRAFTS=1. */
 const ALL_POSTS = [
   {
+    "slug": "property-management-marketing",
+    "seoTitle": "Property Management Marketing in 2027: Win Blocks and Units",
+    "title": "Property Management Marketing in 2027: How Managers Win More Landlords and Units",
+    "description": "Property management marketing in 2027 for block and portfolio managers: who signs contracts, what they search for, the proof they need and how to measure wins.",
+    "date": "2026-12-09",
+    "author": "team",
+    "topics": [
+      "Everything Marketing",
+      "B2B"
+    ],
+    "industries": [
+      "Real estate"
+    ],
+    "image": "/insights/property-management-marketing-banner.jpg",
+    "intro": "A letting agent can win a tenant with a good photo. A block or portfolio manager has to win a freeholder, a room of resident directors or a developer, and each of them is taking a risk on you. This guide covers property management marketing for block and portfolio managers in 2027: who signs the contract, what they search for, what proof they need and how to measure the result in contracts won, not clicks.",
+    "tldr": [
+      "Property management marketing wins management contracts from freeholders, RMC and RTM directors, developers and portfolio landlords, not tenants.",
+      "There are an estimated 4.90 million leasehold homes in England, 20% of the stock, and 1.91 million of them are privately let.",
+      "RMC and RTM directors search with a problem, such as how to change managing agent, so publish guides that walk them through it.",
+      "Give each buyer type its own page, then back it with reviews, a named team and sample reports.",
+      "Measure win rate, units and fees won and retention, not clicks."
+    ],
+    "body": [
+      {
+        "type": "h2",
+        "text": "What is property management marketing for block and portfolio managers?"
+      },
+      {
+        "type": "callout",
+        "variant": "definition",
+        "title": "Definition",
+        "text": "Property management marketing is the work that wins you management contracts: the instruction to look after a block, an estate or a portfolio of rented homes. It is aimed at the people who sign the contract (freeholders, residents' management company and right to manage directors, developers and landlords with many units), not at tenants looking for a home."
+      },
+      {
+        "type": "p",
+        "text": "That difference changes everything. A letting agent markets to the public. A block or portfolio manager markets to a small number of decision makers, many of whom are volunteers or investors with a lot at stake. One contract can bring in hundreds of units and several years of fees, so the sales cycle is slow and every proof point counts."
+      },
+      {
+        "type": "p",
+        "text": "This guide covers block and portfolio management firms only. If you mostly manage lettings for individual landlords, our guides to [SEO for letting agents](/insights/seo-for-letting-agents) and [real estate lead generation ideas](/insights/real-estate-lead-generation-ideas) fit better."
+      },
+      {
+        "type": "h2",
+        "text": "Who decides which property manager wins the contract?"
+      },
+      {
+        "type": "p",
+        "text": "Five types of buyer sign management contracts, and each searches, judges and decides differently. Writing one message for all of them is the most common reason property management marketing falls flat."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Buyer",
+          "What they own or run",
+          "What they want to know",
+          "Where they look"
+        ],
+        "rows": [
+          [
+            "Freeholder or investor landlord",
+            "The building, with leaseholders paying service charges",
+            "Will you protect the asset, collect charges and stay compliant?",
+            "Referrals, Google, trade bodies"
+          ],
+          [
+            "Residents' management company (RMC) director",
+            "A company run by neighbours, often volunteers",
+            "Will you answer residents, explain costs and keep us out of trouble?",
+            "Google, neighbours, recommendations"
+          ],
+          [
+            "Right to manage (RTM) director",
+            "A company formed by leaseholders to take over management",
+            "How do we change agent, and what will it cost?",
+            "Google, leaseholder advice sites"
+          ],
+          [
+            "Developer or housebuilder",
+            "New blocks that need a manager at handover",
+            "Can you set up budgets and agreements before residents move in?",
+            "Referrals, tenders, direct approach"
+          ],
+          [
+            "Portfolio landlord or build-to-rent operator",
+            "Many units across several buildings",
+            "Can one team cover every building with clear reporting?",
+            "Referrals, LinkedIn, tenders"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Write down which of these five you want more of before you spend anything. A firm that wants more RTM directors needs a very different website and referral plan from one chasing developer handovers."
+      },
+      {
+        "type": "h2",
+        "text": "How big is the market for block and portfolio management?"
+      },
+      {
+        "type": "p",
+        "text": "It is large and steady. The government estimates that there were 4.90 million leasehold dwellings in England in 2024-25, which is 20% of all homes, and the number has not changed significantly in five years. Most of them are flats, and every block of flats needs someone to manage it."
+      },
+      {
+        "type": "image",
+        "src": "/insights/pm-3.jpg",
+        "alt": "GOV.UK Leasehold dwellings 2024 to 2025 main findings: 4.90 million leasehold dwellings in England, 20% of housing stock, London 39% and North West 30%, with 1.91 million privately let",
+        "caption": "GOV.UK's leasehold dwellings release, published 21 May 2026, puts leasehold at 20% of English homes."
+      },
+      {
+        "type": "stats",
+        "items": [
+          {
+            "value": "4.90m",
+            "label": "leasehold dwellings in England in 2024-25, 20% of the housing stock"
+          },
+          {
+            "value": "39%",
+            "label": "of homes in London are leasehold, the highest of any region"
+          },
+          {
+            "value": "30%",
+            "label": "of homes in the North West are leasehold, the next highest"
+          }
+        ],
+        "source": {
+          "label": "Ministry of Housing, Communities and Local Government",
+          "href": "https://www.gov.uk/government/statistics/leasehold-dwellings-2024-to-2025/leasehold-dwellings-2024-to-2025",
+          "note": "Leasehold dwellings, 2024 to 2025, published 21 May 2026"
+        }
+      },
+      {
+        "type": "donut",
+        "title": "Who lives in leasehold homes in England",
+        "center": {
+          "value": "4.90m",
+          "label": "leasehold dwellings"
+        },
+        "parts": [
+          {
+            "label": "Owner occupied",
+            "value": 56,
+            "color": "#E6E8EC",
+            "display": "56%"
+          },
+          {
+            "label": "Private rented",
+            "value": 39,
+            "color": "#E62E6B",
+            "display": "39%"
+          },
+          {
+            "label": "Social rented",
+            "value": 5,
+            "color": "#9AA0AA",
+            "display": "5%"
+          }
+        ],
+        "source": {
+          "label": "Ministry of Housing, Communities and Local Government",
+          "href": "https://www.gov.uk/government/statistics/leasehold-dwellings-2024-to-2025/leasehold-dwellings-2024-to-2025",
+          "note": "Leasehold dwellings, 2024 to 2025. Tenure split of 4.90 million leasehold dwellings."
+        }
+      },
+      {
+        "type": "p",
+        "text": "The pink slice is the one that matters for portfolio managers. About 1.91 million leasehold homes are privately let, so the same block often holds owner-occupiers and landlords' units side by side. Winning one block can bring a management contract and a stream of landlords who need their flats let and looked after."
+      },
+      {
+        "type": "h2",
+        "text": "How do RMC and RTM directors search for a new managing agent?"
+      },
+      {
+        "type": "p",
+        "text": "They search with a problem, not a company name. A typical search is \"how to change managing agent for block of flats\", and the answers Google shows tell you exactly what these buyers need to read before they ever contact a firm."
+      },
+      {
+        "type": "image",
+        "src": "/insights/pm-2.jpg",
+        "alt": "Google AI Overview for how to change managing agent for block of flats, listing the steps for RMC and RTM directors: check the agreement, gather quotes, check Section 20 rules, with sources from Pembroke Property Management, Brady Solicitors and The Property Institute",
+        "caption": "Google's AI Overview for how to change managing agent for block of flats (Google UK, December 2026)."
+      },
+      {
+        "type": "p",
+        "text": "The overview walks a director through the job: check the existing agreement and notice period, gather quotes and compare service as well as cost, check whether Section 20 consultation applies, minute the decision, and manage the handover. Its sources are managing agents, a solicitor and a professional body. The buyer is being taught by firms that published a guide."
+      },
+      {
+        "type": "p",
+        "text": "That is your opening. Build the pages a director needs at each of those steps, then make the next step an easy conversation with you."
+      },
+      {
+        "type": "checklist",
+        "title": "Pages that win RMC and RTM directors",
+        "items": [
+          "**A guide to changing managing agent.** Notice periods, tender steps and a timeline, written in plain English.",
+          "**A handover checklist.** What the outgoing agent passes over and what you take on, step by step.",
+          "**A Section 20 explainer.** When consultation applies and how you support the directors through it.",
+          "**A fee page.** What the management fee covers and what costs extra, so directors can compare like with like.",
+          "**A tender pack on request.** A short document with your service levels, team, accreditations and references."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "How do you win more blocks from freeholders and developers?"
+      },
+      {
+        "type": "p",
+        "text": "Give each of them a page written for them alone. Search for block management for freeholders and developers and the firms near the top each have a page with that exact audience in the title."
+      },
+      {
+        "type": "image",
+        "src": "/insights/pm-4.jpg",
+        "alt": "Google results for block management company for freeholders and developers, showing three managing agents with pages titled for freeholders and developers, and a guide on how to choose a block management company",
+        "caption": "Firms that rank for freeholders and developers have a page built for that buyer (Google UK, December 2026)."
+      },
+      {
+        "type": "h3",
+        "text": "What should a page for developers cover?"
+      },
+      {
+        "type": "p",
+        "text": "A developer wants to know that handover will not become a problem. Cover pre-handover setup, how you build the first-year budget, how service agreements are arranged before residents move in, and how you communicate with new owners. Name a contact, because a developer wants one person to ring."
+      },
+      {
+        "type": "h3",
+        "text": "What should a page for freeholders cover?"
+      },
+      {
+        "type": "p",
+        "text": "A freeholder is protecting an asset. Show how you collect service charges, how you handle arrears, how you keep safety and insurance records up to date and how you report. Include a sample report, because freeholders buy what they can see."
+      },
+      {
+        "type": "h2",
+        "text": "How do you win more portfolio landlords as a property manager?"
+      },
+      {
+        "type": "p",
+        "text": "Sell the outcome landlords care about: fewer voids, steady rent and no surprises. Google's AI Overview for property management marketing lists four landlord groups most likely to switch: accidental and remote landlords, compliance-stressed self-managers, growing portfolio owners and landlords unhappy with their current agent."
+      },
+      {
+        "type": "image",
+        "src": "/insights/pm-1.jpg",
+        "alt": "Google AI Overview for property management marketing, describing how effective marketing separates winning landlords who pay recurring management fees from filling vacant units, and listing high-value landlord segments",
+        "caption": "Google's AI Overview for property management marketing separates winning landlords from filling vacant units (Google UK, December 2026)."
+      },
+      {
+        "type": "p",
+        "text": "For a firm that manages many units, the fourth group and the third are the best fit. A landlord with a growing portfolio has outgrown self-management and wants one team to cover every building. A landlord who is unhappy with an agent needs a clear, low-risk switch."
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "lead": "Offer one point of contact.",
+            "text": "Name the person who will answer for the whole portfolio, and say how fast they reply."
+          },
+          {
+            "lead": "Show a sample owner report.",
+            "text": "Rent collected, arrears, repairs and compliance dates on one page."
+          },
+          {
+            "lead": "Explain the switch.",
+            "text": "A short page on how you take over from the current agent, step by step, removes the fear of moving."
+          },
+          {
+            "lead": "Publish your numbers.",
+            "text": "Average days to let, rent collected on time and how long landlords stay with you are all things a portfolio landlord asks for."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "What proof do block and portfolio buyers want to see?"
+      },
+      {
+        "type": "p",
+        "text": "They want evidence that you are competent, regulated and easy to reach. A volunteer director who has been burned by a poor agent reads your website looking for reasons to trust you, so put each proof point where a worried reader will find it."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Proof point",
+          "What it shows",
+          "Where to show it"
+        ],
+        "rows": [
+          [
+            "Trade body and ombudsman membership",
+            "You follow a code and can be held to account",
+            "Footer, About page and every tender pack"
+          ],
+          [
+            "Adherence to the RICS Service Charge Residential Management Code",
+            "You follow a recognised standard for service charges",
+            "Fee page and tender pack"
+          ],
+          [
+            "Client money protection",
+            "Money held on behalf of clients is protected",
+            "Footer and proposals"
+          ],
+          [
+            "Reviews from directors and landlords",
+            "Real clients are satisfied",
+            "Google Business Profile and homepage"
+          ],
+          [
+            "Named team and response times",
+            "Someone will pick up the phone",
+            "Contact page and proposals"
+          ],
+          [
+            "Sample reports and handover checklist",
+            "You are organised and transparent",
+            "Dedicated download pages"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Which property management marketing channels bring in contracts?"
+      },
+      {
+        "type": "p",
+        "text": "Referrals and search bring in most management contracts, and the rest support them. Because buyers are few and well defined, a focused plan beats a broad one."
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "lead": "Referral partners.",
+            "text": "Leasehold solicitors, surveyors, insurance brokers and accountants speak to freeholders and directors before they speak to you. Meet them, send them useful guides and thank them."
+          },
+          {
+            "lead": "Search.",
+            "text": "The pages above rank for the questions directors ask. One page per buyer and per question beats one general services page."
+          },
+          {
+            "lead": "Reviews.",
+            "text": "Ask directors and portfolio landlords for a Google review after a successful handover or a good year-end."
+          },
+          {
+            "lead": "Direct outreach.",
+            "text": "Write to freeholders and developers with a short, specific note. Check UK GDPR and the Privacy and Electronic Communications Regulations rules on contacting people before you send anything."
+          },
+          {
+            "lead": "LinkedIn.",
+            "text": "Share handover lessons and compliance updates under a named person's profile, which is where developers and portfolio owners look."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "How do property managers show up in AI answers?"
+      },
+      {
+        "type": "p",
+        "text": "By publishing the answers AI tools already draw on. The Google overview for changing a managing agent cites managing agents, a solicitor and a professional body, so a clear guide from your firm can sit among those sources. Our guide to [ranking in Google AI Overviews](/insights/how-to-rank-in-ai-overviews) explains how those answers pick their sources."
+      },
+      {
+        "type": "p",
+        "text": "If you also work with developers, our post on [SEO for property developers](/insights/seo-for-property-developers) covers the sales side of new blocks from the developer's point of view."
+      },
+      {
+        "type": "h2",
+        "text": "How do you measure property management marketing?"
+      },
+      {
+        "type": "p",
+        "text": "Count contracts, not clicks. Marketing for a slow, high-value sale has few conversions, so each one needs to be tracked from the first contact to the signed agreement."
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "lead": "Enquiries and tender invitations.",
+            "text": "Log each one with its source: search, referral, outreach or review."
+          },
+          {
+            "lead": "Win rate.",
+            "text": "Contracts won divided by proposals sent, split by buyer type."
+          },
+          {
+            "lead": "Units and fees won.",
+            "text": "Units under management and the annual fee income each contract adds."
+          },
+          {
+            "lead": "Retention.",
+            "text": "How long contracts last. A cheaper win that leaves after a year is worth less than a steady one."
+          },
+          {
+            "lead": "Cost per contract won.",
+            "text": "Marketing spend and time divided by contracts signed."
+          }
+        ]
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Illustrative example, replace with your own figures",
+        "text": "Suppose you send 12 proposals a year and win 3, a 25% win rate. If each block has 80 units and the fee is £300 per unit per year, those wins add 240 units and £72,000 a year in fees. Raising the win rate to 33%, or 4 wins, adds a further £24,000 a year. Small gains in proposal quality are worth more than a bigger advertising budget."
+      }
+    ],
+    "faq": [
+      {
+        "q": "What is property management marketing?",
+        "a": "Property management marketing is the work that wins management contracts from freeholders, residents' management company and right to manage directors, developers and portfolio landlords, rather than marketing homes to tenants."
+      },
+      {
+        "q": "How do you market a property management company?",
+        "a": "Choose the buyer you want, build a page for that buyer, collect reviews and proof, and build referral relationships with solicitors, surveyors and insurance brokers. Track each enquiry to a signed contract."
+      },
+      {
+        "q": "How do residents' management and right to manage directors choose a managing agent?",
+        "a": "They typically review the current agreement, gather quotes, compare service levels as well as fees, check whether Section 20 consultation applies, then agree the change and plan the handover."
+      },
+      {
+        "q": "How do block management companies find new clients?",
+        "a": "Mainly through referrals from solicitors and surveyors, search for the questions directors ask, reviews and direct approaches to freeholders and developers."
+      },
+      {
+        "q": "How big is the leasehold market in England?",
+        "a": "The government estimates 4.90 million leasehold dwellings in England in 2024-25, which is 20% of the housing stock, with 69% of them flats."
+      },
+      {
+        "q": "How long does it take to win a management contract?",
+        "a": "It varies by buyer. Directors may take several months to compare quotes and consult residents, and developers may decide around a handover date, so track the pipeline rather than expecting quick wins."
+      }
+    ]
+  },
+  {
+    "slug": "schema-markup-for-seo",
+    "seoTitle": "Schema Markup for SEO in 2027: Types, Examples, Testing",
+    "title": "Schema Markup for SEO in 2027: Which Types Help You Get Cited in AI Search",
+    "description": "Schema markup for SEO in 2027: which types are worth adding, copy-ready JSON-LD examples, how to test them, and what the evidence says about AI search.",
+    "date": "2026-12-09",
+    "author": "team",
+    "topics": [
+      "SEO - Begins",
+      "AEO/GEO"
+    ],
+    "industries": [],
+    "image": "/insights/schema-markup-for-seo-banner.jpg",
+    "intro": "Add schema markup and your listing can show prices, dates and breadcrumbs instead of plain blue text. Add it hoping ChatGPT will then name your business, and the evidence says you will probably be disappointed. This guide covers schema markup for SEO in 2027: what it is, which types are worth adding, examples you can copy, how to test them and what to expect from AI search.",
+    "tldr": [
+      "Schema markup is code that labels what a page is, so search engines read it directly instead of guessing.",
+      "It helps pages qualify for rich results. Google says it enables a feature but does not guarantee one.",
+      "Google says structured data is not required for generative AI search, and an Ahrefs study of 1,885 pages found no meaningful citation uplift.",
+      "Most sites need only Organization, Article, BreadcrumbList and one page-specific type such as Product, LocalBusiness or Event.",
+      "Use JSON-LD, make it match the visible page and test it with the Rich Results Test and the Schema Markup Validator."
+    ],
+    "body": [
+      {
+        "type": "h2",
+        "text": "What is schema markup for SEO?"
+      },
+      {
+        "type": "callout",
+        "variant": "definition",
+        "title": "Definition",
+        "text": "Schema markup is a block of code, written in the shared vocabulary at schema.org, that labels what a page is about: an article, a product, a business, an event, a person. Search engines and AI systems read the labels directly instead of guessing from the words on the page. The format Google recommends is JSON-LD, which sits in one script block and does not touch your visible text."
+      },
+      {
+        "type": "p",
+        "text": "Think of it as a luggage label on a suitcase. The suitcase (your page) is the same with or without it. The label just tells the handler what is inside and where it belongs. Schema markup for SEO works the same way: it adds no words for your reader, but it removes guesswork for the machines that read your page."
+      },
+      {
+        "type": "image",
+        "src": "/insights/schema-1.jpg",
+        "alt": "Google AI Overview for the search schema markup for seo, defining schema markup as structured data code that helps search engines understand what content means, with Semrush and Umbraco shown as sources",
+        "caption": "Google's AI Overview describes schema markup as structured data that helps search engines understand what your content means (Google UK, December 2026)."
+      },
+      {
+        "type": "h2",
+        "text": "Does schema markup help SEO in 2027?"
+      },
+      {
+        "type": "p",
+        "text": "Yes, but in a narrower way than most guides promise. Schema markup helps your page qualify for rich results, the enhanced listings with extra details such as prices, ratings, event dates or breadcrumb trails. It also gives search engines a clear, unambiguous description of the page. It is not a switch that lifts a page up the rankings by itself."
+      },
+      {
+        "type": "p",
+        "text": "Google is careful on this point. Its structured data guidelines say that using markup enables a feature to be present but does not guarantee that it will be. Google decides case by case whether a rich result, or a plain text result, serves the searcher better. So treat schema as eligibility and clarity, then judge it on what you can measure."
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "lead": "Rich results.",
+            "text": "Product, Event, LocalBusiness, Organization, Article and Breadcrumb markup can all feed richer listings when the page qualifies."
+          },
+          {
+            "lead": "Clearer entities.",
+            "text": "Markup states who published the page, which organisation it belongs to and what the page is about, in one consistent format."
+          },
+          {
+            "lead": "Cleaner reporting.",
+            "text": "Search Console reports errors in markup that Google finds, so you can fix them before they cost you a feature."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Does schema markup help you get cited in AI search?"
+      },
+      {
+        "type": "p",
+        "text": "Not on the evidence so far. Google's own guidance for generative AI features says structured data is not required for generative AI search and that there is no special schema.org markup you need to add. Independent testing points the same way: adding schema did not raise how often pages were cited in Google AI Overviews, Google AI Mode or ChatGPT."
+      },
+      {
+        "type": "image",
+        "src": "/insights/schema-4.jpg",
+        "alt": "Google Search Central guide to optimising for generative AI features, highlighting the line that structured data is not required for generative AI search and there is no special schema.org markup to add",
+        "caption": "Google Search Central's guide lists overfocusing on structured data as a common mistake for generative AI search."
+      },
+      {
+        "type": "p",
+        "text": "The most useful test we have found is the [Ahrefs](https://ahrefs.com/blog/schema-ai-citations/) study published in May 2026. It followed 1,885 pages that added JSON-LD between August 2025 and March 2026 and compared them with about 4,000 similar pages that did not. Ahrefs measured citations in the 30 days before and after the change."
+      },
+      {
+        "type": "stats",
+        "items": [
+          {
+            "value": "+2.2%",
+            "label": "change in ChatGPT citations after adding schema, statistically indistinguishable from zero"
+          },
+          {
+            "value": "+2.4%",
+            "label": "change in Google AI Mode citations, statistically indistinguishable from zero"
+          },
+          {
+            "value": "-4.6%",
+            "label": "change in Google AI Overview citations, a small but statistically significant dip"
+          }
+        ],
+        "source": {
+          "label": "Ahrefs",
+          "href": "https://ahrefs.com/blog/schema-ai-citations/",
+          "note": "1,885 pages that added JSON-LD, matched against about 4,000 control pages, published 11 May 2026"
+        }
+      },
+      {
+        "type": "p",
+        "text": "Two points keep this in proportion. Ahrefs found that pages cited by AI were almost three times more likely to carry JSON-LD, so schema and citations do travel together. The likely reason is that well-run sites do both, not that the code causes the citation. And every page in the test was already well cited, so the study cannot say what schema does for a page nobody cites yet."
+      },
+      {
+        "type": "callout",
+        "variant": "takeaway",
+        "title": "Our view",
+        "text": "Add schema for rich results and clarity. Do not sell it, or buy it, as a way to get named by ChatGPT or Google AI Mode. Citations follow strong pages that rank, answer the question first and are talked about elsewhere. Our guides to [LLM SEO](/insights/llm-seo) and [answer engine optimisation](/insights/answer-engine-optimisation) cover those levers."
+      },
+      {
+        "type": "h2",
+        "text": "Which schema markup types are worth adding?"
+      },
+      {
+        "type": "p",
+        "text": "Add the types that match what a page really is, and stop there. For most business sites that means a short list: Organization, Article, BreadcrumbList, and one page-specific type such as Product, LocalBusiness or Event. Google's list of supported markup is long, but most businesses need only four or five of them."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Schema type",
+          "Use it on",
+          "What it tells machines",
+          "Google feature"
+        ],
+        "rows": [
+          [
+            "Organization",
+            "Homepage or About page",
+            "Legal name, logo, official profiles, contact details",
+            "Knowledge panel details and logo"
+          ],
+          [
+            "Article or BlogPosting",
+            "Blog posts and guides",
+            "Headline, author, publish and update dates, image",
+            "Article rich results"
+          ],
+          [
+            "BreadcrumbList",
+            "Any page with a trail",
+            "Where the page sits in the site",
+            "Breadcrumb trail in the listing"
+          ],
+          [
+            "Product with Offer",
+            "Product pages",
+            "Price, currency, stock status, rating",
+            "Price, availability and review stars"
+          ],
+          [
+            "LocalBusiness",
+            "Location pages",
+            "Address, opening hours, phone number, area served",
+            "Business details in the knowledge panel"
+          ],
+          [
+            "Event",
+            "Event and webinar pages",
+            "Name, date, venue or online link, ticket price",
+            "Event listings"
+          ],
+          [
+            "Person or ProfilePage",
+            "Author and team pages",
+            "Who wrote or runs the content, with official profiles",
+            "Profile information"
+          ],
+          [
+            "FAQPage",
+            "Pages with a real FAQ",
+            "Questions and answers shown on the page",
+            "Not in Google's current gallery of supported markup"
+          ]
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "Which schema markup should a B2B software company add?"
+      },
+      {
+        "type": "p",
+        "text": "Start with Organization on the homepage, then Article on every guide and BreadcrumbList across the site. If you sell a downloadable or web product, SoftwareApplication describes it. The Organization block matters most, because it ties your name, logo and official profiles together in one place."
+      },
+      {
+        "type": "code",
+        "title": "Organization markup for a B2B software company (illustrative, replace the example details)",
+        "code": "<script type=\"application/ld+json\">\n{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"Organization\",\n  \"name\": \"Northfield Software\",\n  \"url\": \"https://www.example.com\",\n  \"logo\": \"https://www.example.com/logo.png\",\n  \"sameAs\": [\n    \"https://www.linkedin.com/company/example\"\n  ]\n}\n</script>"
+      },
+      {
+        "type": "h3",
+        "text": "Which schema markup should an online shop add?"
+      },
+      {
+        "type": "p",
+        "text": "Product with an Offer is the one that pays back, because price and stock status are the details shoppers compare in the results. The values must match the price and availability on the page, including after a sale ends. Add review markup only for genuine customer reviews that are visible on the page."
+      },
+      {
+        "type": "code",
+        "title": "Product markup for an online furniture shop (illustrative, replace the example details)",
+        "code": "<script type=\"application/ld+json\">\n{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"Product\",\n  \"name\": \"Oak bookcase, 180 cm\",\n  \"image\": \"https://www.example.com/images/oak-bookcase.jpg\",\n  \"description\": \"Solid oak bookcase with five adjustable shelves.\",\n  \"offers\": {\n    \"@type\": \"Offer\",\n    \"price\": \"349.00\",\n    \"priceCurrency\": \"GBP\",\n    \"availability\": \"https://schema.org/InStock\"\n  }\n}\n</script>"
+      },
+      {
+        "type": "h3",
+        "text": "Which schema markup should a local service business add?"
+      },
+      {
+        "type": "p",
+        "text": "Use LocalBusiness, or a more specific type such as Plumber or Electrician, on the page for each location. Give the exact address, opening hours and phone number that appear on that page and in your Google Business Profile. Matching details across all three places is the point, so update them together."
+      },
+      {
+        "type": "h3",
+        "text": "Which schema markup should a training provider or event organiser add?"
+      },
+      {
+        "type": "p",
+        "text": "Event markup suits webinars, workshops and conferences. It carries the name, start date, location or online link and ticket price. Remove or update the markup once the event has passed, because Google will not show a rich result for time-sensitive content that is no longer relevant."
+      },
+      {
+        "type": "h2",
+        "text": "What about FAQPage and HowTo schema?"
+      },
+      {
+        "type": "p",
+        "text": "FAQPage and HowTo markup used to be the quickest route to extra space in the results, and many guides still recommend them. Neither appears in Google's current gallery of supported structured data, so do not expect a rich result from them. FAQPage markup is still valid schema.org code. We keep it on pages that carry a real, visible FAQ because it describes the page accurately, but we do not count on it for clicks."
+      },
+      {
+        "type": "h2",
+        "text": "How do you add schema markup to your website?"
+      },
+      {
+        "type": "p",
+        "text": "Add schema markup as JSON-LD, written to match what the page says, then test it before it goes live. Most content management systems and SEO plugins can generate it, and a developer can add it to page templates so every post or product gets it automatically."
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "List your page types",
+            "text": "Write down the five or six kinds of page on your site, such as homepage, guide, product, location and event. Each kind gets one markup type."
+          },
+          {
+            "title": "Write the JSON-LD",
+            "text": "Use a plugin, your CMS or a hand-written block like the examples above. Fill every required property for the type, and add recommended ones where you have real data."
+          },
+          {
+            "title": "Match the visible page",
+            "text": "Every fact in the markup must also be visible to a reader. Never mark up a price, review or author that the page does not show."
+          },
+          {
+            "title": "Place it in the page code",
+            "text": "Put the script block in the page head or body. Delivering it in the page's HTML, rather than only through JavaScript, is the safest route for crawlers that do not run scripts.",
+            "path": "Page template > head"
+          },
+          {
+            "title": "Test, publish, then monitor",
+            "text": "Run the page through the two free tests in the next section, publish, and check the matching report in Search Console a few days later."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "How do you test schema markup?"
+      },
+      {
+        "type": "p",
+        "text": "Use two free tools: Google's Rich Results Test and the Schema Markup Validator. Paste a live address or a code snippet into either, and it lists the markup it found, plus any errors or warnings. They answer different questions, so use both."
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "lead": "Rich Results Test.",
+            "text": "Run by Google. It shows which Google features your markup is eligible for and flags problems that would stop a rich result."
+          },
+          {
+            "lead": "Schema Markup Validator.",
+            "text": "Run by the schema.org community. It checks the code against the full schema.org vocabulary, including types Google does not use for rich results."
+          },
+          {
+            "lead": "Search Console.",
+            "text": "After launch, the Search appearance reports and URL Inspection show what Google actually found on your live pages. Our [Search Console guide](/insights/google-search-console-guide) shows where each one sits."
+          }
+        ]
+      },
+      {
+        "type": "image",
+        "src": "/insights/schema-2.jpg",
+        "alt": "Google Rich Results Test for a maai.agency guide showing one valid BlogPosting item with two non-critical issues about the datePublished value missing a time zone",
+        "caption": "The Rich Results Test on one of our own guides: a valid item, with two optional notes about a date missing its time zone."
+      },
+      {
+        "type": "image",
+        "src": "/insights/schema-3.jpg",
+        "alt": "Schema Markup validator results for the same maai.agency guide, detecting a BlogPosting item and a FAQPage item with zero errors and zero warnings",
+        "caption": "The Schema Markup Validator on the same page: BlogPosting and FAQPage detected, with no errors or warnings."
+      },
+      {
+        "type": "p",
+        "text": "Read the two results side by side. The Rich Results Test calls the page valid and adds two optional notes, because the publish date has no time zone. The validator shows zero errors and zero warnings. A page can be valid and still have tidy-ups to do. Fix the notes when you next edit the template, and treat red errors as the ones to fix first."
+      },
+      {
+        "type": "h2",
+        "text": "What schema markup mistakes should you avoid?"
+      },
+      {
+        "type": "compare",
+        "title": "Schema markup mistakes and the fix",
+        "columns": [
+          {
+            "title": "Mistake",
+            "tone": "bad",
+            "items": [
+              "Marking up content that readers cannot see on the page",
+              "Adding fake or copied review ratings",
+              "Using one type everywhere because a plugin did",
+              "Leaving old prices, dates or events in the markup",
+              "Blocking the page from Googlebot with robots.txt or noindex"
+            ]
+          },
+          {
+            "title": "Fix",
+            "tone": "good",
+            "items": [
+              "Make the markup describe only what the page shows",
+              "Mark up real customer reviews that appear on the page",
+              "Choose the most specific type that fits each page",
+              "Update markup whenever the page changes, and retire expired events",
+              "Keep marked-up pages open to crawling and indexing"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Google treats misleading markup as a quality problem. A structured data manual action removes a page's eligibility for rich results, although Google says it does not change how the page ranks in web search. Our [technical SEO audit checklist](/insights/technical-seo-audit) puts a markup check next to the other crawl and indexing checks."
+      },
+      {
+        "type": "h2",
+        "text": "How do you measure whether schema markup is working?"
+      },
+      {
+        "type": "p",
+        "text": "Measure rich result eligibility and clicks, not AI citations. Schema has a clear job in Google's listings, so check whether that job is being done."
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "lead": "Errors.",
+            "text": "Open the Search Console reports for each markup type you use and aim for zero errors."
+          },
+          {
+            "lead": "Appearance.",
+            "text": "Search your own pages in Google and check whether the listing shows the price, dates or breadcrumb you marked up."
+          },
+          {
+            "lead": "Clicks.",
+            "text": "In Search Console, compare click-through rate for the marked-up pages before and after launch, over at least four weeks."
+          },
+          {
+            "lead": "AI visibility.",
+            "text": "Track whether your brand is named for your key questions with an AI visibility tool, and treat any change as the result of your content and mentions. Our guide to [ranking in Google AI Overviews](/insights/how-to-rank-in-ai-overviews) lists what moves those results."
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Does schema markup help SEO?",
+        "a": "It helps pages qualify for rich results and gives search engines a clear description of the page. Google says markup enables a rich result to be shown but does not guarantee it, and it is not a shortcut up the rankings."
+      },
+      {
+        "q": "What is schema markup in SEO with an example?",
+        "a": "Schema markup is code that labels the content of a page. A product page, for example, can carry Product markup with a name, price, currency and stock status, so Google can show the price and availability in the listing."
+      },
+      {
+        "q": "Is schema markup still relevant?",
+        "a": "Yes, for rich results and clarity. Google still lists Article, Product, LocalBusiness, Organization, Event and other types as supported. Some older types, such as FAQPage and HowTo, no longer appear in its supported gallery."
+      },
+      {
+        "q": "Does AI use schema markup?",
+        "a": "Google says structured data is not required for generative AI search. An Ahrefs study of 1,885 pages found no meaningful rise in citations in Google AI Mode or ChatGPT after pages added JSON-LD, and a small dip in Google AI Overviews."
+      },
+      {
+        "q": "Which schema format should I use?",
+        "a": "Use JSON-LD. Google supports JSON-LD, Microdata and RDFa, and recommends JSON-LD because it sits in one block and is easier to maintain."
+      },
+      {
+        "q": "How do I check my schema markup?",
+        "a": "Paste the page address into Google's Rich Results Test and the Schema Markup Validator. Fix errors first, then warnings, and monitor the Search Console reports after launch."
+      }
+    ]
+  },
+  {
+    "slug": "self-storage-website-design",
+    "seoTitle": "Self Storage Website Design 2027: What Converts",
+    "title": "Self Storage Website Design in 2027: What Converts Visitors into Bookings",
+    "description": "Self storage website design for 2027: the pages you need, how to show unit prices and sizes, a shorter booking flow and the numbers to track each month.",
+    "date": "2026-12-08",
+    "author": "team",
+    "topics": [
+      "Everything Marketing",
+      "B2C"
+    ],
+    "industries": [],
+    "image": "/insights/self-storage-website-design-banner.jpg",
+    "intro": "Someone has a sofa, a moving date and nowhere to put it. They open three storage websites on their phone, and the one that shows a size, a price and a way to book usually gets further than the one that says \"call for a quote\". Self storage website design is the work of making that decision easy. This guide covers the pages you need, how to lay out unit and pricing pages, how to shorten the booking flow and how to tell whether it is working.",
+    "tldr": [
+      "A self storage website converts when a visitor can see location, unit size, price and availability, then reserve, without ringing you.",
+      "Give each facility its own page, and make every unit card show size, example contents, full price and a button.",
+      "State the total cost early: VAT, insurance, deposits and what happens when an offer ends.",
+      "Ask for as little as possible to reserve, and collect the rest at move-in.",
+      "Measure visits to reservation to move-in, by facility and by device."
+    ],
+    "body": [
+      {
+        "type": "h2",
+        "text": "What should a self storage website include?"
+      },
+      {
+        "type": "p",
+        "text": "A self storage website should include unit sizes, clear prices, live availability, online reservation or booking, a page for each facility, and plain answers on access, security and terms. A visitor should be able to choose a unit on a phone in a few minutes."
+      },
+      {
+        "type": "image",
+        "src": "/insights/ssw-1.jpg",
+        "alt": "Google AI Overview for what should a self storage website include, naming live unit sizes, pricing and availability, online booking and easy to find location, security and access details",
+        "caption": "Google's AI Overview puts sizes, prices, availability and online booking first (Google UK, December 2026)."
+      },
+      {
+        "type": "p",
+        "text": "Online booking is now the norm in the UK. The [Self Storage Association UK](https://ssauk.com/publications/uk-annual-industry-report-2026.html) reports that 94.2% of stores offer it. If your site still ends in a contact form, most of the market gives renters a faster route."
+      },
+      {
+        "type": "stats",
+        "items": [
+          {
+            "value": "94.2%",
+            "label": "of UK self storage stores offer online booking"
+          },
+          {
+            "value": "3,143",
+            "label": "stores counted nationwide"
+          }
+        ],
+        "source": {
+          "label": "SSA UK Annual Industry Report 2026",
+          "href": "https://ssauk.com/publications/uk-annual-industry-report-2026.html"
+        }
+      },
+      {
+        "type": "p",
+        "text": "The website is one part of the plan. For traffic, offers and local promotion, see our [self storage marketing ideas](/insights/self-storage-marketing). This guide stays on the site itself and what happens after someone lands on it."
+      },
+      {
+        "type": "h2",
+        "text": "Which pages does self storage website design need?"
+      },
+      {
+        "type": "p",
+        "text": "You need a homepage, one page per facility, unit and pricing pages, a size guide, a booking flow and a short set of help pages. Each page has one job, and each should lead to the next step."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Page",
+          "Its job",
+          "Must show"
+        ],
+        "rows": [
+          [
+            "Homepage",
+            "Send visitors to the right site",
+            "Location search, main services, phone number"
+          ],
+          [
+            "Facility page",
+            "Prove this site suits them",
+            "Address, map, access hours, real photos, units and prices"
+          ],
+          [
+            "Unit and pricing page",
+            "Help them choose and commit",
+            "Size, example contents, price, availability, button"
+          ],
+          [
+            "Size guide",
+            "Remove doubt about space",
+            "Plain comparisons and photos of filled units"
+          ],
+          [
+            "Booking flow",
+            "Take the reservation",
+            "Chosen unit, total cost, few fields, confirmation"
+          ],
+          [
+            "Help and terms",
+            "Answer worries",
+            "Security, insurance, notice period, prohibited items"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "If you run several sites, resist one combined \"locations\" page. A renter in Reading wants the Reading opening hours, the Reading prices and photos of the Reading building. Separate pages also give Google something specific to rank for each town."
+      },
+      {
+        "type": "h2",
+        "text": "How should you design self storage unit and pricing pages?"
+      },
+      {
+        "type": "p",
+        "text": "Show each unit as a card with the size, what fits inside, the price, availability and one button. Put the cards high on the page, order them from small to large and let visitors compare without opening each one."
+      },
+      {
+        "type": "h3",
+        "text": "What goes on a unit card?"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Size in square feet and square metres.** Many renters cannot picture either, so add a comparison such as \"about the size of a single garage\".",
+          "**What fits.** \"The contents of a studio flat\" helps more than dimensions alone.",
+          "**Price and period.** Say clearly whether it is weekly, four-weekly or monthly, and whether VAT is included.",
+          "**Offer terms.** Show how long the discount lasts and the price afterwards.",
+          "**Availability.** Mark what is free now, and offer a waiting list for sizes that are full.",
+          "**One button.** \"Reserve this unit\" beats a row of competing links."
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "Should you show prices online?"
+      },
+      {
+        "type": "p",
+        "text": "Yes, wherever your pricing allows it. If rates change with occupancy, show a \"from\" price per size and the exact figure once the visitor picks a store and date. Safestore, a large UK operator, opens its pricing page with a starting weekly price, the unit it applies to and a statement that VAT is included."
+      },
+      {
+        "type": "image",
+        "src": "/insights/ssw-2.jpg",
+        "alt": "Safestore self storage prices page stating a weekly starting price including VAT for a 10 square foot unit and explaining what the price depends on",
+        "caption": "A pricing page that answers the question in its first sentence (Safestore, December 2026)."
+      },
+      {
+        "type": "h3",
+        "text": "How do you help people pick a size?"
+      },
+      {
+        "type": "p",
+        "text": "Give them a size guide written in everyday objects, and link to it from every unit card. Tell them what happens if they choose wrongly. Reassurance such as \"you can switch size when you see the space\" removes a common reason to delay."
+      },
+      {
+        "type": "image",
+        "src": "/insights/ssw-3.jpg",
+        "alt": "Safestore storage sizes guide comparing 10 square feet to a large car boot and 100 square feet to a single garage, with a note that sizes can be switched on arrival",
+        "caption": "Everyday comparisons and a promise that switching size is possible (Safestore, December 2026)."
+      },
+      {
+        "type": "h2",
+        "text": "What does a self storage booking flow that converts look like?"
+      },
+      {
+        "type": "p",
+        "text": "A good booking flow takes a renter from chosen unit to confirmed reservation in three short steps: pick a move-in date, give contact details, then confirm. Keep the unit and total price visible all the way through."
+      },
+      {
+        "type": "flow",
+        "title": "A three-step reservation",
+        "steps": [
+          {
+            "label": "Choose",
+            "text": "Unit and move-in date",
+            "lever": "Show what is free"
+          },
+          {
+            "label": "Details",
+            "text": "Name, email, phone",
+            "lever": "Ask nothing extra"
+          },
+          {
+            "label": "Confirm",
+            "text": "Total cost and next steps",
+            "lever": "No surprises"
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Research on online shopping shows where people give up. Storage is a different purchase, so treat these as warnings to test rather than storage benchmarks. The [Baymard Institute](https://baymard.com/lists/cart-abandonment-rate) found that, setting aside shoppers who were only browsing, extra costs were the most common reason for abandoning a checkout, well ahead of being forced to create an account or a long process."
+      },
+      {
+        "type": "chart",
+        "title": "Why online shoppers abandon a checkout",
+        "series": [
+          {
+            "name": "Per cent",
+            "color": "#E62E6B"
+          }
+        ],
+        "rows": [
+          {
+            "label": "Extra costs too high",
+            "values": [
+              40
+            ]
+          },
+          {
+            "label": "Forced to create an account",
+            "values": [
+              18
+            ]
+          },
+          {
+            "label": "Process too long or complicated",
+            "values": [
+              17
+            ]
+          }
+        ],
+        "unit": "%",
+        "source": {
+          "label": "Baymard Institute, cart abandonment research, updated October 2026 (online retail)",
+          "href": "https://baymard.com/lists/cart-abandonment-rate"
+        }
+      },
+      {
+        "type": "p",
+        "text": "For your booking flow, that means:"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Show the full cost early.** List VAT, insurance, deposit, padlock and any admin fee before the final step.",
+          "**Do not demand an account.** Let people reserve as a guest and set up a login at move-in.",
+          "**Cut fields.** Identity documents and payment cards can often follow in a secure second step. Check your legal and software requirements first.",
+          "**Offer a softer option.** Some renters want to hold a price or book a viewing before they commit.",
+          "**Confirm at once.** Send the unit, price, date, address, what to bring and a way to change plans."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Check your booking software too. A facility management system should feed prices and availability to the website, so the unit someone reserves is really there."
+      },
+      {
+        "type": "h2",
+        "text": "How do you design a self storage website for mobile?"
+      },
+      {
+        "type": "p",
+        "text": "Design the phone screen first: a location search, unit cards that stack in one column, buttons big enough for a thumb and a tap-to-call number that stays in reach. Test the whole booking on your own phone, using mobile data."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Keep the first screen about the visitor's task, with no large slideshow in front of it.",
+          "Use form fields that open the right keyboard for email and phone numbers.",
+          "Compress photos so pages appear quickly on a weak signal.",
+          "Make sure cookie banners and chat bubbles do not cover the booking button."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Speed, crawling and indexing are covered check by check in our [technical SEO audit checklist](/insights/technical-seo-audit)."
+      },
+      {
+        "type": "h2",
+        "text": "How does website design build trust with storage customers?"
+      },
+      {
+        "type": "p",
+        "text": "People are leaving their belongings with you, so show the building, the security and the people. Real photos and specific facts do more than slogans."
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Real photos** of the entrance, corridors, units, loading area and car park.",
+          "**Specific security details**, such as CCTV, individual alarms or coded gates, listed only where that site has them.",
+          "**Access hours** shown separately from office hours.",
+          "**Recent reviews** for the facility on the page, with a link to your Google profile.",
+          "**Plain terms** on minimum stay, notice, price changes and insurance."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "The same facts help search engines and AI assistants describe you accurately. Our guide to [AEO for self storage](/insights/aeo-for-self-storage) explains how to be named in AI answers, and our [Google My Business guide for self storage](/insights/google-my-business-self-storage) covers the map listing that sends many renters to your site."
+      },
+      {
+        "type": "h2",
+        "text": "How do you measure whether your self storage website converts?"
+      },
+      {
+        "type": "p",
+        "text": "Track the path from visit to unit selected, reservation started, reservation completed and move-in. A single conversion rate hides where people leave, while each step shows you what to fix."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Measure",
+          "What a weak number suggests",
+          "First thing to test"
+        ],
+        "rows": [
+          [
+            "Facility page to unit selected",
+            "Prices or sizes are unclear",
+            "Unit cards higher up, clearer comparisons"
+          ],
+          [
+            "Unit selected to reservation started",
+            "The price or terms put people off",
+            "Total cost shown earlier"
+          ],
+          [
+            "Reservation started to completed",
+            "The form asks too much",
+            "Fewer fields, guest booking"
+          ],
+          [
+            "Reservation to move-in",
+            "Follow-up is slow or vague",
+            "Instant confirmation and a reminder"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Count phone calls alongside online reservations, because many renters read the website and then ring. Compare facilities and devices, change one thing at a time and give each test enough bookings before you judge it. If you would rather have help, read [what to look for in a self storage SEO agency](/insights/self-storage-seo-agency)."
+      }
+    ],
+    "faq": [
+      {
+        "q": "How much does self storage website design cost?",
+        "a": "It depends on the number of sites, whether you need live booking and which management software you use. Ask for a quote that separates design, booking integration, content and monthly support."
+      },
+      {
+        "q": "Can I use a website template for a self storage business?",
+        "a": "Yes, if it supports a page per facility, unit cards with prices and a booking link to your software. Check these before you choose the look."
+      },
+      {
+        "q": "Do I need online booking on a self storage website?",
+        "a": "It is strongly advisable. SSA UK reports that 94.2% of UK stores offer it, so renters can easily book elsewhere if you only offer a form."
+      },
+      {
+        "q": "Should I redesign my whole site or improve parts of it?",
+        "a": "Start with unit pages and the booking flow, which sit closest to the booking. Rebuild the whole site only if the platform cannot support the changes."
+      }
+    ]
+  },
+  {
+    "slug": "technical-seo-audit",
+    "seoTitle": "Technical SEO Audit Checklist 2027: 25 Checks",
+    "title": "Technical SEO Audit Checklist for 2027: 25 Checks for Google and AI Crawlers",
+    "description": "Run a technical SEO audit in 2027 with 25 site-wide checks covering crawling, indexing, Core Web Vitals, schema and access for Google and AI crawlers.",
+    "date": "2026-12-08",
+    "author": "team",
+    "topics": [
+      "SEO - Begins",
+      "AEO/GEO"
+    ],
+    "industries": [],
+    "image": "/insights/technical-seo-audit-banner.jpg",
+    "intro": "You can publish excellent pages and still see nothing happen, because a single line in a settings file is keeping crawlers out. A technical SEO audit finds that kind of problem. It checks whether Google and AI crawlers can reach your site, read it, index the right pages and load them quickly. This checklist gives you 25 site-wide checks in the order we would run them, the free tools to use and what to fix first.",
+    "tldr": [
+      "A technical SEO audit checks crawling, indexing, speed, structure, schema and AI crawler access across your whole site.",
+      "Start with crawling and indexing. A fast page that is blocked or set to noindex cannot rank.",
+      "Core Web Vitals targets are LCP within 2.5 seconds, INP at 200 milliseconds or less and CLS at 0.1 or less.",
+      "Many AI crawlers do not run JavaScript, so your key text should be in the HTML your server sends.",
+      "Run a full audit twice a year and after any redesign, migration or platform change."
+    ],
+    "body": [
+      {
+        "type": "h2",
+        "text": "What is a technical SEO audit?"
+      },
+      {
+        "type": "callout",
+        "variant": "definition",
+        "title": "Definition",
+        "text": "A technical SEO audit is a health check of how your website is built. It tests whether search engines and AI crawlers can crawl, render, understand and index your pages, and whether those pages load well for the people who visit."
+      },
+      {
+        "type": "p",
+        "text": "It is separate from content and keyword work. You are checking the plumbing: files such as robots.txt and your sitemap, status codes, redirects, canonical tags, page speed, mobile layout, security and structured data. In plain English, can a machine get in, find the right pages and read them?"
+      },
+      {
+        "type": "image",
+        "src": "/insights/tsa-1.jpg",
+        "alt": "Google AI Overview for what is a technical SEO audit, listing crawlability and indexation, site speed and Core Web Vitals, site structure and mobile friendliness",
+        "caption": "How Google's AI Overview describes a technical SEO audit (Google UK, December 2026)."
+      },
+      {
+        "type": "p",
+        "text": "If your concern is local visibility, such as your map listing, reviews and citations, use our [local SEO checklist](/insights/local-seo-checklist) alongside this one. The 25 checks below apply to any website, whether you run a software firm, a recruitment agency, a manufacturer or an online shop."
+      },
+      {
+        "type": "h2",
+        "text": "What do you need before you start a technical SEO audit?"
+      },
+      {
+        "type": "p",
+        "text": "You need access to Google Search Console, a crawling tool and a speed test. All three have free options, so you can finish a first audit without buying software."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Tool",
+          "What it tells you",
+          "Cost"
+        ],
+        "rows": [
+          [
+            "Google Search Console",
+            "What Google has indexed, and why other pages are left out",
+            "Free"
+          ],
+          [
+            "Bing Webmaster Tools",
+            "The same view for Bing, plus its own site scan",
+            "Free"
+          ],
+          [
+            "PageSpeed Insights",
+            "Core Web Vitals and loading problems, page by page",
+            "Free"
+          ],
+          [
+            "Screaming Frog SEO Spider",
+            "A crawl of your links, titles, status codes and redirects",
+            "Free up to 500 URLs"
+          ],
+          [
+            "Schema Markup Validator",
+            "Whether your structured data can be read without errors",
+            "Free"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "New to the first tool? Our [Google Search Console guide for beginners](/insights/google-search-console-guide) shows how to set it up, and our [Bing Webmaster Tools guide](/insights/bing-webmaster-tools) covers the second."
+      },
+      {
+        "type": "h2",
+        "text": "How do you check that Google can crawl your site?"
+      },
+      {
+        "type": "p",
+        "text": "Open your robots.txt file, your XML sitemap and a full crawl of the site. You are looking for anything that stops a crawler reaching a page you want found, and anything that wastes its visits on pages you do not."
+      },
+      {
+        "type": "checklist",
+        "title": "Crawl checks 1 to 6",
+        "items": [
+          "**1. robots.txt loads.** Visit yourdomain.com/robots.txt. It should return a normal page, with no server error.",
+          "**2. Nothing important is blocked.** Look for broad rules such as Disallow: / left over from a staging site.",
+          "**3. The XML sitemap is complete and clean.** It should list live, indexable pages only. Each file can hold up to 50,000 URLs.",
+          "**4. Internal links are not broken.** Fix every link that leads to a 404 page.",
+          "**5. Redirects go in one step.** Replace chains (A to B to C) and loops with a single redirect to the final page.",
+          "**6. The server responds reliably.** Look for 5xx errors in your crawl and in the Crawl stats report under Settings in Search Console."
+        ]
+      },
+      {
+        "type": "code",
+        "title": "A simple robots.txt (replace the example paths and domain)",
+        "code": "User-agent: *\nDisallow: /cart/\nDisallow: /internal-search/\n\nSitemap: https://www.example.co.uk/sitemap.xml"
+      },
+      {
+        "type": "p",
+        "text": "According to the [HTTP Archive Web Almanac](https://almanac.httparchive.org/en/2025/seo), 85% of robots.txt requests in 2025 returned a successful response and 13% returned a 404. A missing file lets crawlers fetch everything, so decide whether that is really what you want."
+      },
+      {
+        "type": "h2",
+        "text": "How do you check which pages are indexed?"
+      },
+      {
+        "type": "p",
+        "text": "Open the Pages report in Search Console. It shows how many pages Google has indexed, how many it has left out and the reason for each group. Every important page should be on the indexed side."
+      },
+      {
+        "type": "p",
+        "text": "Here is our own report for maai.agency. On 4 December 2026 it showed 85 indexed pages and 9 that were not: 4 redirects, 1 not found, 2 discovered and 2 crawled but not yet indexed."
+      },
+      {
+        "type": "image",
+        "src": "/insights/tsa-2.jpg",
+        "alt": "Google Search Console page indexing report for maai.agency showing a rising count of indexed pages and four reasons why nine pages are not indexed",
+        "caption": "The Pages report for maai.agency. Each reason opens a list of the affected URLs."
+      },
+      {
+        "type": "p",
+        "text": "Not every exclusion is a fault. A redirect should stay out of the index. A service page marked \"Crawled, currently not indexed\" deserves a closer look: is it thin, duplicated or barely linked from the rest of the site?"
+      },
+      {
+        "type": "checklist",
+        "title": "Index checks 7 to 12",
+        "items": [
+          "**7. No accidental noindex.** Check page source and response headers on key templates, especially after a launch.",
+          "**8. Canonical tags point to the right URL.** Each indexable page should usually name itself as the canonical version.",
+          "**9. One version of the site.** http, https, www and non-www should all redirect to a single address.",
+          "**10. Duplicate URLs are controlled.** Filters, tracking parameters and print pages should not compete with the main page.",
+          "**11. Deleted pages behave properly.** Redirect to a close replacement, or return a 404 or 410. Avoid empty pages that return a success code.",
+          "**12. Important URLs pass URL Inspection.** Test your top pages and confirm Google's chosen canonical matches yours."
+        ]
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "Watch out",
+        "text": "Blocking a page in robots.txt does not reliably remove it from Google. To keep a page out of results, let it be crawled and add a noindex tag."
+      },
+      {
+        "type": "h2",
+        "text": "How do you audit site speed and Core Web Vitals?"
+      },
+      {
+        "type": "p",
+        "text": "Test your main page types in PageSpeed Insights and check the Core Web Vitals report in Search Console. Google's targets are measured at the 75th percentile of real visits, which means three visits in four need to meet them."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Metric",
+          "What it measures",
+          "Good score"
+        ],
+        "rows": [
+          [
+            "Largest Contentful Paint (LCP)",
+            "How fast the main content appears",
+            "2.5 seconds or less"
+          ],
+          [
+            "Interaction to Next Paint (INP)",
+            "How fast the page reacts to a tap or click",
+            "200 milliseconds or less"
+          ],
+          [
+            "Cumulative Layout Shift (CLS)",
+            "How much the layout jumps while loading",
+            "0.1 or less"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Plenty of sites still miss these targets. The [HTTP Archive Web Almanac](https://almanac.httparchive.org/en/2025/performance) found that 48% of mobile websites and 56% of desktop websites had good Core Web Vitals in 2025. Passing on mobile puts you ahead of about half the web."
+      },
+      {
+        "type": "chart",
+        "title": "Websites with good Core Web Vitals, 2025",
+        "series": [
+          {
+            "name": "Per cent of websites",
+            "color": "#E62E6B"
+          }
+        ],
+        "rows": [
+          {
+            "label": "Mobile",
+            "values": [
+              48
+            ]
+          },
+          {
+            "label": "Desktop",
+            "values": [
+              56
+            ]
+          }
+        ],
+        "unit": "%",
+        "source": {
+          "label": "HTTP Archive Web Almanac 2025 (July 2025 data)",
+          "href": "https://almanac.httparchive.org/en/2025/performance"
+        }
+      },
+      {
+        "type": "checklist",
+        "title": "Speed checks 13 to 17",
+        "items": [
+          "**13. LCP is within target.** Compress the main image, serve it in a modern format and do not lazy-load it.",
+          "**14. INP is within target.** Remove unused scripts and delay third-party tags that do not need to run first.",
+          "**15. CLS is within target.** Set width and height on images, and reserve space for banners and embeds.",
+          "**16. The server is quick.** Use caching and a content delivery network if visitors are spread across regions.",
+          "**17. Templates are tested, not only the homepage.** Test a service page, an article, a category page and a form."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "How do you check structure, mobile and security?"
+      },
+      {
+        "type": "p",
+        "text": "Check that your key pages are a few clicks from the homepage, that the mobile version holds the same content as the desktop one, and that every page loads over HTTPS. Google indexes the mobile version of your site first."
+      },
+      {
+        "type": "checklist",
+        "title": "Structure checks 18 to 20",
+        "items": [
+          "**18. Key pages are easy to reach.** Link to them from menus, hubs and related articles, and fix pages with no internal links.",
+          "**19. Mobile matches desktop.** Headings, body text, links and structured data should all be present on a phone.",
+          "**20. HTTPS everywhere.** The certificate is valid, and no images or scripts load over plain http."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Structure also decides whether a page matches what the searcher came for. Our guide to [search intent](/insights/search-intent) helps you decide which page should answer which query."
+      },
+      {
+        "type": "h2",
+        "text": "How do you audit schema markup?"
+      },
+      {
+        "type": "p",
+        "text": "Run your main page types through the Schema Markup Validator or Google's Rich Results Test. Schema is code that labels what a page contains, such as an article, a product or an organisation, so machines do not have to guess."
+      },
+      {
+        "type": "image",
+        "src": "/insights/tsa-3.jpg",
+        "alt": "Schema Markup Validator result for a MAAI Insights article showing BlogPosting and FAQPage with zero errors and zero warnings",
+        "caption": "One of our own articles in the Schema Markup Validator: two items, no errors, no warnings."
+      },
+      {
+        "type": "checklist",
+        "title": "Schema checks 21 and 22",
+        "items": [
+          "**21. The right types are on the right pages.** For example Organization on the homepage, Article on posts and Product on product pages.",
+          "**22. Markup matches the visible page.** Prices, ratings, authors and answers in the code must appear on screen too."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Treat schema as a way to be understood and to qualify for rich results. It is no guarantee of a rich result or an AI citation."
+      },
+      {
+        "type": "h2",
+        "text": "Can AI crawlers access your website?"
+      },
+      {
+        "type": "p",
+        "text": "Check your robots.txt, firewall and bot protection settings for the crawlers behind AI search. A site can be perfectly visible in Google while a security rule turns AI crawlers away."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Crawler",
+          "Company",
+          "What it is for"
+        ],
+        "rows": [
+          [
+            "Googlebot",
+            "Google",
+            "Search, including AI Overviews and AI Mode"
+          ],
+          [
+            "Bingbot",
+            "Microsoft",
+            "Bing search"
+          ],
+          [
+            "OAI-SearchBot",
+            "OpenAI",
+            "Showing sites in ChatGPT search"
+          ],
+          [
+            "GPTBot",
+            "OpenAI",
+            "Model training"
+          ],
+          [
+            "Claude-SearchBot",
+            "Anthropic",
+            "Search results in Claude"
+          ],
+          [
+            "ClaudeBot",
+            "Anthropic",
+            "Model training"
+          ],
+          [
+            "PerplexityBot",
+            "Perplexity",
+            "Perplexity search results"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Search and training crawlers are controlled separately. You can allow OAI-SearchBot and disallow GPTBot, for instance. That is a business decision, so agree it with whoever owns your content."
+      },
+      {
+        "type": "p",
+        "text": "Then check what those crawlers receive. Research by [Vercel](https://vercel.com/blog/the-rise-of-the-ai-crawler) found that the major AI crawlers it studied did not run JavaScript. It also found they hit missing pages far more often than Googlebot did, which is a good reason to redirect old URLs."
+      },
+      {
+        "type": "chart",
+        "title": "Share of crawler fetches that hit a 404 page",
+        "series": [
+          {
+            "name": "Per cent of fetches",
+            "color": "#E62E6B"
+          }
+        ],
+        "rows": [
+          {
+            "label": "ChatGPT",
+            "values": [
+              34.82
+            ]
+          },
+          {
+            "label": "Claude",
+            "values": [
+              34.16
+            ]
+          },
+          {
+            "label": "Googlebot",
+            "values": [
+              8.22
+            ]
+          }
+        ],
+        "unit": "%",
+        "source": {
+          "label": "Vercel, The rise of the AI crawler, December 2024",
+          "href": "https://vercel.com/blog/the-rise-of-the-ai-crawler"
+        }
+      },
+      {
+        "type": "checklist",
+        "title": "AI access checks 23 to 25",
+        "items": [
+          "**23. Search crawlers are allowed.** Check robots.txt, your firewall and any bot-blocking setting at your host or content delivery network.",
+          "**24. Key content is in the HTML.** View the page source and search for your headline, product details and prices.",
+          "**25. Server logs show real visits.** Look for the crawlers above, the status codes they receive and the pages they request."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Access is the first step to being cited. For what to do next, read our guides to [LLM SEO](/insights/llm-seo) and [how to rank your business in ChatGPT](/insights/how-to-rank-in-chatgpt)."
+      },
+      {
+        "type": "h2",
+        "text": "Which technical SEO problems should you fix first?"
+      },
+      {
+        "type": "p",
+        "text": "Fix anything that blocks crawling or indexing first, then problems on pages that bring in enquiries or sales, then speed and tidying. A long audit export can hold hundreds of warnings, and only some of them change results."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Priority",
+          "Examples",
+          "When to fix"
+        ],
+        "rows": [
+          [
+            "Urgent",
+            "Site-wide noindex, blocked robots.txt, server errors, expired certificate",
+            "Today"
+          ],
+          [
+            "High",
+            "Broken key pages, wrong canonicals, blocked AI search crawlers, content missing from HTML",
+            "This week"
+          ],
+          [
+            "Medium",
+            "Failing Core Web Vitals, redirect chains, schema errors",
+            "This month"
+          ],
+          [
+            "Low",
+            "Small sitemap tidy-ups, minor warnings on rarely visited pages",
+            "When convenient"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Give each issue an owner and a date. Developers act faster on a short list that says which URLs are affected, what is wrong and what a fixed page looks like."
+      },
+      {
+        "type": "h2",
+        "text": "How often should you run a technical SEO audit?"
+      },
+      {
+        "type": "p",
+        "text": "Run a full technical SEO audit twice a year, a light check every month and an extra one before and after any redesign, migration or platform change. Releases are when a stray noindex or blocked folder tends to slip through."
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Monthly:** the Pages report, Core Web Vitals, server errors and your most important URLs.",
+          "**After every release:** robots.txt, noindex tags, canonicals and redirects on changed templates.",
+          "**Twice a year:** all 25 checks, with a fresh crawl and a speed test of each template."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Add the results to your regular reporting so changes are visible over time. Our [SEO report template](/insights/seo-report-template) shows where they fit."
+      }
+    ],
+    "faq": [
+      {
+        "q": "How long does a technical SEO audit take?",
+        "a": "A small site can often be checked in a day. Large shops, multi-language sites and sites mid-migration take longer, because there are more templates, URLs and redirects to test."
+      },
+      {
+        "q": "Can I do a technical SEO audit for free?",
+        "a": "Yes. Search Console, Bing Webmaster Tools, PageSpeed Insights, the Schema Markup Validator and the free version of Screaming Frog cover a small site well."
+      },
+      {
+        "q": "What is the difference between a technical SEO audit and an SEO audit?",
+        "a": "A full SEO audit also reviews content, keywords, links and competitors. A technical audit looks only at how the site is built, crawled, indexed and loaded."
+      },
+      {
+        "q": "Does a technical SEO audit help with AI search?",
+        "a": "Yes. AI search tools need to reach and read your pages before they can cite them, so crawler access, working URLs and text in the HTML all matter."
+      },
+      {
+        "q": "Will fixing technical issues increase my rankings?",
+        "a": "It removes barriers. Pages that were blocked or missing from the index can start to appear, while rankings still depend on useful content and authority."
+      }
+    ]
+  },
+  {
+    "slug": "seo-for-removal-companies",
+    "seoTitle": "SEO for Removal Companies: UK Local Checklist 2027",
+    "title": "SEO for Removal Companies in the UK: Local Rankings Checklist for 2027",
+    "description": "SEO for removal companies in the UK: a 2027 local rankings checklist covering your Google profile, town pages, reviews, trade listings and AI answers.",
+    "date": "2026-12-07",
+    "author": "team",
+    "topics": [
+      "SEO - Begins"
+    ],
+    "industries": [
+      "Removals & Relocation"
+    ],
+    "image": "/insights/seo-for-removal-companies-banner.jpg",
+    "intro": "A couple has just had a completion date confirmed. They search for removals in their town, glance at the map, check a few reviews and ring two or three firms, often the same evening. SEO for removal companies is about being one of those calls. Use this UK checklist to find what is missing: your Google profile, your town and service pages, your reviews, your trade listings and how clearly you are described across the web.",
+    "tldr": [
+      "Local rankings for UK removal firms rest on your Google Business Profile, useful local pages, reviews and consistent listings.",
+      "Check your visibility from the towns you serve, because results change with the searcher's location.",
+      "Give each real service and area its own page, and skip copied town pages.",
+      "Show proof UK movers look for: insurance, trade body membership and recent reviews.",
+      "Score your firm against the checklist, fix the gaps in order, then recheck each month."
+    ],
+    "body": [
+      {
+        "type": "h2",
+        "text": "What does SEO for removal companies involve?"
+      },
+      {
+        "type": "p",
+        "text": "SEO for removal companies means improving how your firm appears when people nearby search for a mover. In practice that covers Google's map results, the ordinary results underneath and the AI answers above them. The work is local, so each depot and service area needs attention."
+      },
+      {
+        "type": "image",
+        "src": "/insights/removal-seo-1.jpg",
+        "alt": "Google UK AI Overview for seo for removal companies saying it comes down to winning local map packs, service and area pages and booked surveys",
+        "caption": "Google UK's AI Overview for \"seo for removal companies\", 7 December 2026."
+      },
+      {
+        "type": "p",
+        "text": "This page is a checklist for auditing a UK firm. For the full explanation of each part, with website structure and keyword choices, read our guide to [SEO for moving companies](/insights/seo-for-moving-companies)."
+      },
+      {
+        "type": "h2",
+        "text": "How do removal companies rank in Google's local results?"
+      },
+      {
+        "type": "p",
+        "text": "Google says local results are mainly based on relevance, distance and prominence. Relevance is how well your profile matches the search, distance is how close you are to the searcher or the town named, and prominence is how well known and well reviewed you are."
+      },
+      {
+        "type": "image",
+        "src": "/insights/removal-seo-2.jpg",
+        "alt": "Google UK local results for removal companies in York showing three removal firms with address, phone, opening hours and a review snippet",
+        "caption": "The first three local listings we saw for \"removal companies in york\", 7 December 2026. Results vary by searcher."
+      },
+      {
+        "type": "p",
+        "text": "Look at what each listing shows before anyone visits a website: category, address or area, phone number, opening hours and a line from a review. Those are your first sales points. You cannot move your depot closer to every customer, but you control almost everything else."
+      },
+      {
+        "type": "h2",
+        "text": "The UK local rankings checklist for removal companies"
+      },
+      {
+        "type": "p",
+        "text": "Work through the five sections below and mark each line done or not done. Any line you cannot tick with evidence counts as not done."
+      },
+      {
+        "type": "h3",
+        "text": "1. Google Business Profile"
+      },
+      {
+        "type": "checklist",
+        "title": "Profile checks",
+        "items": [
+          "The profile is verified and owned by the business, not a former agency or employee",
+          "The business name matches your signage and website, with no added town names or keywords",
+          "The main category describes removals, with extra categories only for services you really offer",
+          "Service areas list the towns your crews actually cover",
+          "Hours are correct, including weekends and bank holidays",
+          "Photos show your real vans, crews and storage, added through the year",
+          "Services such as packing, storage and office moves are listed individually"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Keep one profile for each genuine, staffed location. A rented mailbox or a town where you only drive through does not qualify, and adding one risks suspension."
+      },
+      {
+        "type": "h3",
+        "text": "2. Town and service pages"
+      },
+      {
+        "type": "checklist",
+        "title": "Page checks",
+        "items": [
+          "Each main service has its own page: house, office, packing, storage and long distance",
+          "Each area page describes work you have done there, with access or parking details a local would recognise",
+          "Prices or a clear explanation of what changes a quote appear on the page",
+          "The phone number and quote form are visible on a mobile screen without hunting",
+          "Page titles name the service and the place in plain words"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Ten pages that differ only by town name add little. Three pages with real streets, access problems and photos from local jobs are far more useful to the person reading them."
+      },
+      {
+        "type": "h3",
+        "text": "3. Reviews"
+      },
+      {
+        "type": "checklist",
+        "title": "Review checks",
+        "items": [
+          "Every completed job gets a review request with a direct link",
+          "New reviews have arrived in the last 30 days",
+          "Every review has a reply, including the critical ones",
+          "No reviews are bought, written by staff or filtered so only happy customers are asked"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Ask while the relief is fresh, usually the day after the move. Reply to complaints calmly and move the detail offline, because future customers read your reply as closely as the complaint."
+      },
+      {
+        "type": "h3",
+        "text": "4. UK listings, trade bodies and trust signals"
+      },
+      {
+        "type": "p",
+        "text": "When we searched for removals in York, Google offered a box of directories before the map. Customers use those routes too, so your details there need to be right."
+      },
+      {
+        "type": "image",
+        "src": "/insights/removal-seo-3.jpg",
+        "alt": "Google UK Find results on box for removal companies in York listing Checkatrade, Getamover and Threebestrated",
+        "caption": "Google's \"Find results on\" box for the York search, 7 December 2026."
+      },
+      {
+        "type": "checklist",
+        "title": "Listing checks",
+        "items": [
+          "Name, address and phone number match on your website, profile and directories",
+          "Memberships you hold, such as the British Association of Removers, are shown on your site and appear in their member listing",
+          "Directory profiles you pay for are complete, current and link to your website",
+          "Insurance cover is explained in plain English, including goods in transit and public liability",
+          "Companies House details match what your website says about the business",
+          "Vehicles over 3.5 tonnes used for hire are covered by a goods vehicle operator licence"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Only display a badge or accreditation you currently hold. An expired logo damages trust the moment a customer checks it."
+      },
+      {
+        "type": "h3",
+        "text": "5. Website basics"
+      },
+      {
+        "type": "checklist",
+        "title": "Technical checks",
+        "items": [
+          "Important pages are indexed in Google Search Console",
+          "Pages load quickly on a phone using mobile data",
+          "Quote form submissions arrive and are tracked",
+          "Calls from the website are recorded as enquiries",
+          "Old town or service pages redirect to the right new page"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Our [Google Search Console guide](/insights/google-search-console-guide) shows where to check indexing and which searches bring people in."
+      },
+      {
+        "type": "h2",
+        "text": "How do removal companies show up in AI answers?"
+      },
+      {
+        "type": "p",
+        "text": "AI assistants recommend removal firms they can find clear, consistent information about. Write plainly what you move, where you work and what proof you have, and keep your listings in agreement with your website."
+      },
+      {
+        "type": "image",
+        "src": "/insights/removal-seo-4.jpg",
+        "alt": "ChatGPT answer recommending removal companies in York for a three bedroom house move, citing reviews, services and experience",
+        "caption": "ChatGPT with web search, one test on 7 December 2026. Answers vary between users and days."
+      },
+      {
+        "type": "p",
+        "text": "In our single York test, ChatGPT said it based its picks on local reviews, services and experience. Two of the three firms in the Google listings above were also among its first three. One test proves nothing about every town, but it suggests the same groundwork serves both."
+      },
+      {
+        "type": "p",
+        "text": "Run the same check yourself. Ask an assistant the question a customer would ask in your main town, note which firms it names and what it says about them, and repeat monthly."
+      },
+      {
+        "type": "h2",
+        "text": "How should you score the checklist?"
+      },
+      {
+        "type": "p",
+        "text": "Count your ticks in each section and fix the weakest section that affects the most customers first. The order below suits most small and mid sized firms."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Priority",
+          "Fix first if",
+          "Why it comes here"
+        ],
+        "rows": [
+          [
+            "Google Business Profile",
+            "Unverified, wrong category or old details",
+            "It drives what appears on the map"
+          ],
+          [
+            "Reviews",
+            "Nothing new for a month",
+            "Recent proof affects both clicks and prominence"
+          ],
+          [
+            "Listings and trust",
+            "Old phone numbers or addresses exist",
+            "Wrong details lose enquiries directly"
+          ],
+          [
+            "Town and service pages",
+            "One page tries to cover everything",
+            "Specific pages match specific searches"
+          ],
+          [
+            "Website basics",
+            "Pages not indexed or forms failing",
+            "Move this to the top if enquiries cannot reach you"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "For the 20 step version that applies to any local business, see our [local SEO checklist](/insights/local-seo-checklist)."
+      },
+      {
+        "type": "h2",
+        "text": "How do you track local rankings for a removals business?"
+      },
+      {
+        "type": "p",
+        "text": "Track enquiries and booked surveys first, then rankings. A position checked from your office says little about what someone sees across town."
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Calls, quote forms and surveys booked,** noted by source and town.",
+          "**Google Business Profile performance:** calls, direction requests and website clicks.",
+          "**Search Console:** clicks and searches for your town and service pages.",
+          "**Map visibility** checked from several postcodes you want work in.",
+          "**Seasonal comparison:** compare with the same month last year, since moving demand rises and falls."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Prepare ahead of your busy months. Refresh photos, hours and pages before demand rises, so the work has time to be picked up."
+      }
+    ],
+    "faq": [
+      {
+        "q": "How long does SEO take for a removal company?",
+        "a": "Profile corrections can show within weeks. New pages, reviews and local mentions usually take several months to build visible results, and competitive towns take longer."
+      },
+      {
+        "q": "Do I need a page for every town I cover?",
+        "a": "No. Create pages for towns where you have real work and something useful to say. A short, honest service area list covers the rest."
+      },
+      {
+        "q": "Are paid directories worth it for removal firms?",
+        "a": "Judge each by booked jobs. Track enquiries from every directory for three months, then keep the ones that pay for themselves."
+      },
+      {
+        "q": "Can a man and van business use this checklist?",
+        "a": "Yes. Skip the lines that do not apply, such as the operator licence for smaller vans, and focus on your profile, reviews and a clear list of what you move."
+      }
+    ]
+  },
+  {
+    "slug": "google-search-console-guide",
+    "seoTitle": "Google Search Console Guide 2027: Reports That Matter",
+    "title": "Google Search Console for Beginners in 2027: The Reports That Actually Matter",
+    "description": "A Google Search Console guide for UK small businesses in 2027: set up, read the Performance and indexing reports, fix problems and build a monthly routine.",
+    "date": "2026-12-07",
+    "author": "team",
+    "topics": [
+      "SEO - Begins"
+    ],
+    "industries": [],
+    "image": "/insights/google-search-console-guide-banner.jpg",
+    "intro": "You open Search Console for the first time and find a wall of charts, menus and warnings. Which of them deserve your time? This Google Search Console guide keeps it simple. Start with three reports: Performance shows what people search before they reach you, Page indexing shows which pages Google can serve, and URL Inspection tells you what is happening with any single page. The rest can wait until something changes.",
+    "tldr": [
+      "Google Search Console is free and shows how your website appears in Google Search.",
+      "The three reports to learn first are Performance, Page indexing and URL Inspection.",
+      "Read clicks and impressions together, then use average position and CTR to decide what to improve.",
+      "Not every unindexed page is a problem. Check whether it is a page you want people to find.",
+      "A 20 minute monthly check is enough for most small business websites."
+    ],
+    "body": [
+      {
+        "type": "h2",
+        "text": "What is Google Search Console?"
+      },
+      {
+        "type": "callout",
+        "variant": "definition",
+        "title": "Definition",
+        "text": "Google Search Console is a free tool from Google that shows how your website performs in Google Search. It reports the searches that show your pages, how often people click, which pages are indexed and what technical or security problems need fixing."
+      },
+      {
+        "type": "p",
+        "text": "It differs from Google Analytics. Search Console covers what happens on Google before the visit, while Analytics covers what people do after they arrive. You need Search Console to answer \"are we being found, and for what?\""
+      },
+      {
+        "type": "image",
+        "src": "/insights/gsc-guide-1.jpg",
+        "alt": "Google UK AI Overview for google search console guide describing it as a free tool showing how a website performs in Google Search",
+        "caption": "Google UK's AI Overview for \"google search console guide\", 7 December 2026."
+      },
+      {
+        "type": "h2",
+        "text": "How do you set up Google Search Console?"
+      },
+      {
+        "type": "p",
+        "text": "Set it up by adding your website as a property and proving you own it. Choose a Domain property if you can edit your domain's DNS records, because it covers every version of your site in one place. Otherwise use a URL prefix property."
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Sign in and add a property",
+            "text": "Use a Google account the business controls, so access does not leave with one person."
+          },
+          {
+            "title": "Choose Domain or URL prefix",
+            "text": "Domain needs a DNS record. URL prefix also allows an HTML file, an HTML tag, Google Analytics or Google Tag Manager."
+          },
+          {
+            "title": "Verify ownership",
+            "text": "Copy the record or tag Google gives you, add it, then press Verify. DNS changes can take a while to show."
+          },
+          {
+            "title": "Submit your sitemap",
+            "path": "Indexing > Sitemaps",
+            "text": "Enter your sitemap address, often ending in /sitemap.xml, and press Submit."
+          },
+          {
+            "title": "Add the right people",
+            "path": "Settings > Users and permissions",
+            "text": "Give your agency or developer their own access. Keep ownership with the business."
+          }
+        ]
+      },
+      {
+        "type": "image",
+        "src": "/insights/gsc-guide-3.jpg",
+        "alt": "Search Console Sitemaps report for maai.agency showing a submitted sitemap with status Success and 89 discovered pages",
+        "caption": "The Sitemaps report for our own site: status \"Success\" and 89 discovered pages, 7 December 2026."
+      },
+      {
+        "type": "p",
+        "text": "\"Success\" means Google could read the sitemap. It does not promise that every page in it will be indexed, which is why the next two reports matter."
+      },
+      {
+        "type": "h2",
+        "text": "How do you read the Performance report?"
+      },
+      {
+        "type": "p",
+        "text": "The Performance report answers what people searched, which pages appeared and whether anyone clicked. Open Performance, choose the last three months, and switch on all four numbers: total clicks, total impressions, average CTR and average position."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Metric",
+          "What it means",
+          "What to do with it"
+        ],
+        "rows": [
+          [
+            "Clicks",
+            "Visits from Google Search results",
+            "Your headline measure. Compare with the same period last year"
+          ],
+          [
+            "Impressions",
+            "How often your pages were shown",
+            "Rising impressions often come before rising clicks"
+          ],
+          [
+            "CTR",
+            "Clicks divided by impressions",
+            "Low CTR on a high ranking page suggests a weak title or a crowded result page"
+          ],
+          [
+            "Average position",
+            "The average of your highest position for each search",
+            "Use it for direction, because one average hides many different searches"
+          ]
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "Which tabs under the chart should you use?"
+      },
+      {
+        "type": "p",
+        "text": "Use Queries and Pages first. Queries shows the words people typed. Pages shows which parts of your site earn that attention. Click a page and then switch to Queries to see exactly what that page is found for."
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Find quick wins.** Sort queries by impressions and look for positions between 5 and 20. Improving those pages is usually easier than ranking something new.",
+          "**Separate your brand.** Filter out your business name to see how many people find you who did not already know you.",
+          "**Compare periods.** Use the date filter to compare, then sort by the difference in clicks to see what fell.",
+          "**Check devices and countries.** A UK business should know whether impressions are really coming from the UK."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Search Console keeps up to 16 months of Performance data. Export it if you want a longer history. Recent days can still change, so avoid judging yesterday."
+      },
+      {
+        "type": "p",
+        "text": "Google also offers a report on how your site performs in its generative AI features. Our guide to [tracking AI traffic for free](/insights/track-ai-traffic) covers that side, so we keep to the core reports here."
+      },
+      {
+        "type": "h2",
+        "text": "What does the Page indexing report tell you?"
+      },
+      {
+        "type": "p",
+        "text": "The Page indexing report shows how many of your pages Google has indexed, how many it has not, and why. A page that is not indexed cannot appear in Google Search, so check that your important pages are in the indexed group."
+      },
+      {
+        "type": "image",
+        "src": "/insights/gsc-guide-2.jpg",
+        "alt": "Search Console Page indexing report for maai.agency showing 85 indexed pages and 9 pages not indexed for 4 reasons",
+        "caption": "Our own Page indexing report: 85 indexed and 9 not indexed, last updated 4 December 2026."
+      },
+      {
+        "type": "p",
+        "text": "Our own site has pages in both groups, and that is normal. Scroll to \"Why pages aren't indexed\" and read each reason before you react."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Reason you might see",
+          "Usually fine when",
+          "Act when"
+        ],
+        "rows": [
+          [
+            "Page with redirect",
+            "You moved the page on purpose",
+            "The redirect points to the wrong place"
+          ],
+          [
+            "Excluded by 'noindex' tag",
+            "It is a thank you or internal page",
+            "A service or product page carries the tag"
+          ],
+          [
+            "Not found (404)",
+            "The page was removed and has no replacement",
+            "People or links still use the old address"
+          ],
+          [
+            "Alternative page with proper canonical tag",
+            "A duplicate points to the main version",
+            "The wrong version is treated as the main one"
+          ],
+          [
+            "Crawled, currently not indexed",
+            "It is a thin utility page",
+            "It is a page you want to rank. Improve it and link to it"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "After you fix a real problem, open the reason and use Validate fix so Google rechecks the affected pages."
+      },
+      {
+        "type": "h2",
+        "text": "How do you use the URL Inspection tool?"
+      },
+      {
+        "type": "p",
+        "text": "Use URL Inspection to check one page. Paste the full address into the bar at the top of Search Console. It tells you whether the page is on Google, and lets you test the live version or request indexing."
+      },
+      {
+        "type": "image",
+        "src": "/insights/gsc-guide-4.jpg",
+        "alt": "Search Console URL Inspection result showing URL is on Google, page is indexed and served over HTTPS",
+        "caption": "URL Inspection on one of our published guides, 7 December 2026."
+      },
+      {
+        "type": "list",
+        "items": [
+          "**New page:** inspect it and press Request indexing. There is a daily limit, and a request does not guarantee indexing.",
+          "**Updated page:** request indexing once after a meaningful change.",
+          "**Missing page:** read the Page indexing section for the reason, then press Test live URL to check what Google can access now."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Which other Search Console reports are worth checking?"
+      },
+      {
+        "type": "p",
+        "text": "Check Manual actions and Security issues whenever Google emails you, and Core Web Vitals, HTTPS and Links a few times a year. They matter most when something is wrong."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Report",
+          "What it shows",
+          "How often"
+        ],
+        "rows": [
+          [
+            "Manual actions",
+            "Penalties applied by a Google reviewer",
+            "Monthly glance, immediately if alerted"
+          ],
+          [
+            "Security issues",
+            "Hacked content or malware",
+            "Monthly glance, immediately if alerted"
+          ],
+          [
+            "Core Web Vitals",
+            "Loading, responsiveness and layout stability from real visitors",
+            "Quarterly. Small sites may have too little data"
+          ],
+          [
+            "HTTPS",
+            "Pages served securely",
+            "After any site move"
+          ],
+          [
+            "Links",
+            "Sites and pages linking to you",
+            "Quarterly"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "If Core Web Vitals shows no data, your site may simply not have enough traffic for the report. That is not an error."
+      },
+      {
+        "type": "p",
+        "text": "Search Console only covers Google. Add [Bing Webmaster Tools](/insights/bing-webmaster-tools) for the same view of Bing. It is free too."
+      },
+      {
+        "type": "h2",
+        "text": "What should a monthly Search Console routine look like?"
+      },
+      {
+        "type": "p",
+        "text": "Spend about 20 minutes on the same checks in the same order. A routine beats a long session once a year, because you notice changes while they are still easy to explain."
+      },
+      {
+        "type": "checklist",
+        "items": [
+          "Compare clicks and impressions with the previous month and the same month last year",
+          "List the five pages that gained and the five that lost the most clicks",
+          "Pick three queries ranking between 5 and 20 and improve the pages behind them",
+          "Check Page indexing for new reasons or a sudden rise in unindexed pages",
+          "Confirm there are no manual actions or security issues",
+          "Write one sentence on what changed and one on what you will do next"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Add the date of any site change, such as a redesign or new service page, to your notes. It saves guessing later. If you need to present these numbers to a director or client, our [SEO report template](/insights/seo-report-template) shows how to lay them out."
+      },
+      {
+        "type": "h2",
+        "text": "What mistakes do beginners make in Search Console?"
+      },
+      {
+        "type": "p",
+        "text": "The most common mistake is reacting to a single number. Search Console data makes sense in comparison: this period against another, one page against another, branded searches against everything else."
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Chasing average position.** Showing for many new searches can lower the average while your visibility improves.",
+          "**Fixing every unindexed page.** Some pages should stay out of Google.",
+          "**Reading totals as exact.** Some rare queries are hidden for privacy, so rows may not add up to the total.",
+          "**Using one shared login.** Give each person their own access and remove it when they leave."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Is Google Search Console free?",
+        "a": "Yes. Any website owner can use it at no cost after verifying ownership of the site."
+      },
+      {
+        "q": "How long does Search Console take to show data?",
+        "a": "Some data can appear within a few days of verification. Allow a few weeks before drawing conclusions, especially on a small or new website."
+      },
+      {
+        "q": "What is the difference between Search Console and Google Analytics?",
+        "a": "Search Console shows how you appear in Google Search before someone visits. Google Analytics shows what visitors do on your website after they arrive, from any source."
+      },
+      {
+        "q": "Do I need a developer to use Search Console?",
+        "a": "Usually only for verification or technical fixes. Reading the Performance and Page indexing reports needs no technical skill."
+      }
+    ]
+  },
+  {
+    "slug": "warehouse-marketing",
+    "seoTitle": "Warehouse Marketing 2027: How to Win B2B Contracts",
+    "title": "Warehouse Marketing in 2027: How Warehousing Companies Win B2B Contracts",
+    "description": "Warehouse marketing in 2027 for UK operators: site pages, local search, AI answers, proof and follow-up that turn empty pallet space into B2B contracts.",
+    "date": "2026-12-07",
+    "author": "team",
+    "topics": [
+      "B2B"
+    ],
+    "industries": [
+      "Supply chain"
+    ],
+    "image": "/insights/warehouse-marketing-banner.jpg",
+    "intro": "You have 1,200 empty pallet positions in a good building near a motorway junction, and the phone is quiet. Somewhere an operations manager with exactly that overflow problem is searching for space, and finding someone else. Warehouse marketing closes that gap. It means making each site, its specification and its proof easy to find in Google and AI answers, then following up the right companies before they need you.",
+    "tldr": [
+      "Warehouse marketing sells specific capacity in specific places, so start with one detailed page for every site.",
+      "6sense found the winning supplier is on the buyer's first day shortlist 95% of the time.",
+      "Publish the facts buyers filter on: location, pallet positions, temperature, accreditations, systems and minimum term.",
+      "Set up a Google Business Profile for each staffed site and ask clients for reviews.",
+      "Measure enquiries, site visits and pallet positions sold, by site and by source."
+    ],
+    "body": [
+      {
+        "type": "h2",
+        "text": "What is warehouse marketing?"
+      },
+      {
+        "type": "callout",
+        "variant": "definition",
+        "title": "Definition",
+        "text": "Warehouse marketing is how a warehousing business gets found, trusted and chosen by companies that need storage, handling or fulfilment. It covers your website, local search, AI answers, trade visibility and sales follow-up, all aimed at filling specific space with suitable, profitable contracts."
+      },
+      {
+        "type": "p",
+        "text": "The phrase has a second meaning. In marketing technology, a data warehouse stores campaign data, and Google's AI Overview mentions both. This guide is for operators who sell warehouse space and services."
+      },
+      {
+        "type": "image",
+        "src": "/insights/warehouse-mkt-1.jpg",
+        "alt": "Google UK AI Overview for warehouse marketing explaining it as marketing 3PL and warehousing services or using a data warehouse for marketing",
+        "caption": "Google UK's AI Overview for \"warehouse marketing\", 7 December 2026."
+      },
+      {
+        "type": "p",
+        "text": "It is narrower than selling a full contract logistics service. If you also run transport or end to end contracts, our guides to [3PL marketing](/insights/third-party-logistics-marketing) and [logistics marketing](/insights/logistics-marketing) cover that wider offer. Here the product is your building, your people and your capacity."
+      },
+      {
+        "type": "h2",
+        "text": "Why does warehouse marketing matter in 2027?"
+      },
+      {
+        "type": "p",
+        "text": "Warehouse marketing matters because space is moving and buyers decide early. [CBRE](https://www.cbre.co.uk/insights/figures/uk-logistics-market-summary-q3-2026) reports 5.3 million sq ft of UK logistics take-up in the third quarter of 2026, with 3PL and distribution firms the largest occupier group at 27%. Vacancy fell to 6.56%."
+      },
+      {
+        "type": "stats",
+        "items": [
+          {
+            "value": "5.3m sq ft",
+            "label": "UK logistics take-up, Q3 2026"
+          },
+          {
+            "value": "27%",
+            "label": "of that take-up by 3PL and distribution occupiers"
+          },
+          {
+            "value": "6.56%",
+            "label": "UK vacancy rate, lowest since Q1 2025"
+          }
+        ],
+        "source": {
+          "label": "CBRE UK Logistics Market Summary Q3 2026",
+          "href": "https://www.cbre.co.uk/insights/figures/uk-logistics-market-summary-q3-2026"
+        }
+      },
+      {
+        "type": "p",
+        "text": "These figures cover larger logistics property, so your local picture may differ. They do show an active market where operators are taking space and need clients to fill it."
+      },
+      {
+        "type": "p",
+        "text": "Timing is the other reason. [6sense](https://6sense.com/report/buyer-experience/) surveyed nearly 4,000 B2B buyers and found that the winning supplier is on the Day One shortlist 95% of the time. Buyers first speak to sellers 61% of the way through their journey."
+      },
+      {
+        "type": "chart",
+        "title": "Where B2B buying decisions take shape",
+        "series": [
+          {
+            "name": "Per cent",
+            "color": "#E62E6B"
+          }
+        ],
+        "rows": [
+          {
+            "label": "Winner on the Day One shortlist",
+            "values": [
+              95
+            ]
+          },
+          {
+            "label": "Journey done before first sales contact",
+            "values": [
+              61
+            ]
+          }
+        ],
+        "unit": "%",
+        "source": {
+          "label": "6sense B2B Buyer Experience Report 2025",
+          "href": "https://6sense.com/report/buyer-experience/"
+        }
+      },
+      {
+        "type": "p",
+        "text": "The chart is about B2B buying in general. For a warehouse operator, the lesson is simple: be known and checkable before the tender or the overflow crisis starts."
+      },
+      {
+        "type": "h2",
+        "text": "Who buys warehouse space, and what do they search for?"
+      },
+      {
+        "type": "p",
+        "text": "Most warehousing buyers fall into a few groups, and each one searches with a different problem in mind. Build your pages around those problems rather than around your company history."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Buyer situation",
+          "What they might search",
+          "What your page must answer"
+        ],
+        "rows": [
+          [
+            "Seasonal overflow",
+            "short term pallet storage near me",
+            "Space available now, minimum term, handling charges"
+          ],
+          [
+            "Growing online retailer",
+            "ecommerce fulfilment warehouse Midlands",
+            "Pick and pack, integrations, cut off times, returns"
+          ],
+          [
+            "Importer",
+            "bonded warehouse near Felixstowe",
+            "Customs status, container unloading, port distance"
+          ],
+          [
+            "Food or drink producer",
+            "ambient food grade storage",
+            "Certification, pest control, traceability, temperature"
+          ],
+          [
+            "Procurement lead",
+            "shared user warehousing UK",
+            "Scale, systems, service levels, financial stability"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "These searches are specific and often local. A page that names the service and the place has a far better chance than a general \"our services\" page. The results for a pallet storage search show it: operators win with pages that state the town, the floor space and sometimes the rate."
+      },
+      {
+        "type": "image",
+        "src": "/insights/warehouse-mkt-3.jpg",
+        "alt": "Google UK results for pallet storage birmingham showing operator pages that state location, floor space and weekly pallet rates, with People Also Ask questions about cost",
+        "caption": "Google UK results for \"pallet storage birmingham\", 7 December 2026."
+      },
+      {
+        "type": "h2",
+        "text": "How do you market a warehousing company?"
+      },
+      {
+        "type": "p",
+        "text": "Market a warehousing company in five steps: decide which space you want to fill, publish a page for every site, win local search, show proof, then follow up named accounts. Work in that order, because outreach converts better when the buyer can check you."
+      },
+      {
+        "type": "h3",
+        "text": "1. Decide which capacity you are selling"
+      },
+      {
+        "type": "p",
+        "text": "Start with the operations plan. Marketing a half empty chilled chamber is a different job from filling bulk ambient racking."
+      },
+      {
+        "type": "list",
+        "items": [
+          "**List free capacity by site.** Pallet positions, floor area, doors and when each becomes available.",
+          "**Name your best fit client.** Product type, volume, handling needs and contract length.",
+          "**Say what you turn away.** Hazardous goods or very short stays, for example. It saves everyone time."
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "2. Publish a page for every site"
+      },
+      {
+        "type": "p",
+        "text": "A site page is your most useful sales document. Put the facts in readable text, because a downloadable brochure is easy to miss."
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Location:** address, nearest junctions, ports and rail terminals, with drive times.",
+          "**Specification:** pallet positions, racking type, eaves height, dock doors and temperature range.",
+          "**Assurance:** certifications you actually hold, such as ISO 9001, BRCGS Storage and Distribution or HMRC bonded approval.",
+          "**Systems:** your warehouse management system and the shop and ERP platforms it connects to.",
+          "**Terms:** minimum volume, notice period and how you charge for receiving, storage and picking."
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "3. Win local search"
+      },
+      {
+        "type": "p",
+        "text": "Buyers who need space often start with a town or a motorway. A Google Business Profile for each staffed warehouse puts you on the map for those searches. Choose the most accurate category, add real photos of the bays and racking, keep opening hours right and ask clients for honest reviews."
+      },
+      {
+        "type": "p",
+        "text": "Our [local SEO checklist](/insights/local-seo-checklist) walks through the profile settings step by step."
+      },
+      {
+        "type": "h3",
+        "text": "4. Show proof a buyer can check"
+      },
+      {
+        "type": "p",
+        "text": "Warehousing contracts carry risk: lost stock, missed cut offs and a painful move if it goes wrong. Reduce that worry with evidence."
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Service figures:** order accuracy and on time dispatch, with the period they cover.",
+          "**Onboarding plan:** what happens in weeks one to four of a stock transfer.",
+          "**Client stories:** published only with permission, with the problem and the result.",
+          "**People:** name the site manager a prospect will deal with."
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "5. Follow up named accounts"
+      },
+      {
+        "type": "p",
+        "text": "List the importers, manufacturers and retailers within sensible reach of each site. Contact the supply chain or operations lead with a short note about one relevant capability and the space you have. Our guide to [supply chain marketing](/insights/supply-chain-marketing) explains what procurement, operations and finance each want to see."
+      },
+      {
+        "type": "h2",
+        "text": "How do warehouses get found in Google and AI answers?"
+      },
+      {
+        "type": "p",
+        "text": "Warehouses get found when their pages and third party listings state clearly what they do and where. Google's map results lean on your profile, reviews and proximity. AI Overviews and assistants such as ChatGPT pull from web pages they can read, then name the firms that match the question."
+      },
+      {
+        "type": "image",
+        "src": "/insights/warehouse-mkt-2.jpg",
+        "alt": "Google UK AI Overview for warehousing company birmingham naming several local warehousing and 3PL providers with a star rating for the first",
+        "caption": "For \"warehousing company birmingham\", Google UK's AI Overview named specific operators. 7 December 2026."
+      },
+      {
+        "type": "p",
+        "text": "We also asked ChatGPT, with web search on, which Midlands warehousing companies offer shared user pallet storage. It said it prioritised companies that explicitly advertise shared user warehousing. If you offer that service and never write the words, an assistant has little to match."
+      },
+      {
+        "type": "image",
+        "src": "/insights/warehouse-mkt-4.jpg",
+        "alt": "ChatGPT answer to a question about shared user pallet storage in the Midlands, saying it prioritised companies that explicitly advertise the service",
+        "caption": "ChatGPT with web search, one test on 7 December 2026. Answers vary between users and days."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Surface",
+          "What helps most",
+          "Your next job"
+        ],
+        "rows": [
+          [
+            "Google map results",
+            "Accurate profile, reviews, distance",
+            "One profile per staffed site"
+          ],
+          [
+            "Google organic and AI Overviews",
+            "Service and location pages with clear facts",
+            "Write the site and service pages"
+          ],
+          [
+            "ChatGPT and other assistants",
+            "Plain wording and mentions on trusted sites",
+            "Keep directory and trade listings consistent"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Listings matter beyond your own site. Check that trade bodies you belong to, such as the United Kingdom Warehousing Association, carry the same name, address and services as your website. Local business press and landlord or port announcements add further mentions."
+      },
+      {
+        "type": "h2",
+        "text": "Which marketing channels work for warehousing companies?"
+      },
+      {
+        "type": "p",
+        "text": "Search and direct outreach usually deserve the first effort, because one reaches buyers who need space now and the other reaches those who will. Add other channels once your site pages can convert the visits."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Channel",
+          "Best for",
+          "Watch for"
+        ],
+        "rows": [
+          [
+            "SEO and site pages",
+            "Steady enquiries for specific services",
+            "Takes months to build"
+          ],
+          [
+            "Paid search",
+            "Filling space that is free now",
+            "Broad terms attract job seekers and domestic storage"
+          ],
+          [
+            "LinkedIn",
+            "Staying visible to operations and procurement leads",
+            "Post real site activity, not slogans"
+          ],
+          [
+            "Account outreach",
+            "Larger, longer contracts",
+            "Needs a researched list and patient follow-up"
+          ],
+          [
+            "Trade bodies and events",
+            "Referrals and credibility",
+            "Agree how you will follow up before you go"
+          ],
+          [
+            "Space marketplaces and brokers",
+            "Short term overflow",
+            "Fees and less control of the relationship"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "If you run paid search, add negative keywords such as jobs, forklift training and self storage. Otherwise part of your budget goes on people who will never book a pallet."
+      },
+      {
+        "type": "h2",
+        "text": "How do you measure warehouse marketing?"
+      },
+      {
+        "type": "p",
+        "text": "Measure warehouse marketing by capacity sold, working backwards through site visits and qualified enquiries. Website traffic is useful context, but a quiet page that brings two good contracts beats a busy one that brings none."
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Qualified enquiries** by site and by source, recorded in your CRM.",
+          "**Site visits** booked and completed.",
+          "**Quotes sent** and the share won.",
+          "**Pallet positions or square feet sold**, with contract length and margin.",
+          "**Search visibility** for your service and location terms, checked monthly."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Ask every caller how they found you and write it down. B2B buyers often research in several places, so the answer will fill gaps that analytics leaves. Our guide to [getting logistics leads](/insights/logistics-leads) covers how to qualify and convert what comes in."
+      },
+      {
+        "type": "h2",
+        "text": "What should a warehouse operator do in the first 90 days?"
+      },
+      {
+        "type": "p",
+        "text": "Spend the first month on facts, the second on being found and the third on outreach. That order gives sales something solid to send."
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Days 1 to 30",
+            "text": "List free capacity, agree your best fit client and rewrite one page for each site."
+          },
+          {
+            "title": "Days 31 to 60",
+            "text": "Complete each Google Business Profile, correct directory listings, add service pages and request reviews."
+          },
+          {
+            "title": "Days 61 to 90",
+            "text": "Contact a researched list of local accounts, test a small paid search campaign and review enquiries by source."
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "How do I find clients for my warehouse?",
+        "a": "Publish clear pages for each site and service, keep your Google Business Profile current, list with relevant trade bodies and contact nearby importers, manufacturers and online retailers directly."
+      },
+      {
+        "q": "Should I publish pallet storage prices?",
+        "a": "A starting price or a clear explanation of how you charge helps buyers shortlist you and filters out poor fits. Say what changes the rate, such as volume, term and handling."
+      },
+      {
+        "q": "How long does warehouse marketing take to work?",
+        "a": "Paid search and outreach can bring conversations within weeks. Organic visibility usually takes several months, and large contracts follow the buyer's own timetable."
+      },
+      {
+        "q": "Is warehouse marketing different from 3PL marketing?",
+        "a": "Yes, in focus. Warehouse marketing sells capacity and services at particular sites, while 3PL marketing sells a wider outsourced operation that may include transport and returns across a network."
+      }
+    ]
+  },
+  {
+    "slug": "semrush-vs-moz-vs-ahrefs",
+    "seoTitle": "Semrush vs Moz vs Ahrefs 2027: Which SEO Tool Fits?",
+    "title": "Semrush vs Ahrefs vs Moz in 2027: Which SEO Tool Fits Your Team",
+    "description": "Semrush vs Moz vs Ahrefs compared for UK teams in 2027: current prices, tracking limits, data size, AI visibility features and how to choose the right one.",
+    "date": "2026-12-07",
+    "author": "team",
+    "topics": [
+      "SEO - Begins"
+    ],
+    "industries": [],
+    "image": "/insights/semrush-vs-moz-vs-ahrefs-banner.jpg",
+    "intro": "Your renewal is due, the finance team wants one SEO subscription instead of two, and every comparison you open crowns a different winner. The honest answer to Semrush vs Moz vs Ahrefs depends on your team. Pick Semrush if you want SEO, paid search research and daily rank tracking in one place. Pick Ahrefs if links, competitor research and content are the core of your work. Pick Moz Pro if you want a simpler, lower priced suite for one or a few websites.",
+    "tldr": [
+      "Semrush suits teams that need daily rank tracking and paid search research alongside SEO.",
+      "Ahrefs suits SEO led teams that spend their time on backlinks, competitors and content.",
+      "Moz Pro has the lowest entry price of the three and is the easiest to start with.",
+      "For three users and about 1,000 tracked keywords, our worked example comes to £295 a month on Ahrefs, $299 on Moz Pro and from $389 on Semrush, before tax.",
+      "Choose on seats, keyword limits and the reports you will open every week, then test with your own domain."
+    ],
+    "body": [
+      {
+        "type": "h2",
+        "text": "Semrush vs Moz vs Ahrefs: which should you choose?"
+      },
+      {
+        "type": "p",
+        "text": "Choose by the job your team does most. All three are paid all-in-one SEO suites with keyword research, site audits, rank tracking, backlink data and some form of AI visibility tracking. They differ in breadth, limits and price, and those differences matter more than any feature list."
+      },
+      {
+        "type": "table",
+        "head": [
+          "If your team mostly needs",
+          "Start with",
+          "Why"
+        ],
+        "rows": [
+          [
+            "SEO and paid search research together",
+            "Semrush",
+            "Covers organic and paid research, with keywords tracked daily"
+          ],
+          [
+            "Backlink, competitor and content research",
+            "Ahrefs",
+            "Strong link and page level data, with prices shown in pounds"
+          ],
+          [
+            "A straightforward suite on a tighter budget",
+            "Moz Pro",
+            "Lower entry price and a gentle learning curve"
+          ],
+          [
+            "Several people logging in",
+            "Compare seat costs first",
+            "Extra users change the monthly bill quickly"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Google's AI Overview for this search lands in a similar place, splitting the three by main use rather than naming one winner."
+      },
+      {
+        "type": "image",
+        "src": "/insights/semrush-moz-1.jpg",
+        "alt": "Google UK AI Overview for semrush vs moz vs ahrefs, suggesting Ahrefs for backlinks, Semrush for an all-in-one marketing suite and Moz Pro for beginners",
+        "caption": "Google UK's AI Overview for \"semrush vs moz vs ahrefs\", 7 December 2026."
+      },
+      {
+        "type": "h2",
+        "text": "How much do Semrush, Ahrefs and Moz cost in 2027?"
+      },
+      {
+        "type": "p",
+        "text": "Moz Pro starts lowest, at $49 a month for a single website, with its main Standard plan at $99. Ahrefs starts at £23 for a limited Starter plan, with the first full suite plan, Lite, at £99. Semrush's SEO plan starts at $139 a month. These are monthly billing prices we checked on 7 December 2026, before tax."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Plan level",
+          "Semrush (USD)",
+          "Ahrefs (GBP)",
+          "Moz Pro (USD)"
+        ],
+        "rows": [
+          [
+            "Entry",
+            "SEO: $139",
+            "Lite: £99",
+            "Standard: $99"
+          ],
+          [
+            "Middle",
+            "Starter: $199 / Pro+: $299",
+            "Standard: £199",
+            "Medium: $179"
+          ],
+          [
+            "Upper",
+            "Advanced: $549",
+            "Advanced: £359",
+            "Large: $299"
+          ],
+          [
+            "Annual billing",
+            "Saves up to 17%",
+            "Saves up to 17%",
+            "Saves 20%"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Ahrefs showed pounds to us as UK visitors, while the public Semrush and Moz pages listed US dollars. Check the currency and VAT at checkout, because your card exchange rate affects the real cost."
+      },
+      {
+        "type": "image",
+        "src": "/insights/semrush-moz-2.jpg",
+        "alt": "Ahrefs pricing page showing Lite at £99, Standard at £199 and Advanced at £359 a month, exclusive of tax",
+        "caption": "Ahrefs monthly plans as shown to a UK visitor, 7 December 2026."
+      },
+      {
+        "type": "image",
+        "src": "/insights/semrush-moz-3.jpg",
+        "alt": "Moz Pro pricing page showing Standard at 99 US dollars, Medium at 179 and Large at 299 a month",
+        "caption": "Moz Pro monthly plans, 7 December 2026."
+      },
+      {
+        "type": "h2",
+        "text": "What do you get for the money?"
+      },
+      {
+        "type": "p",
+        "text": "Compare limits before features. The number of keywords you can track, the number of websites you can add and the number of people who can log in are what usually push a team into a higher plan."
+      },
+      {
+        "type": "chart",
+        "title": "Tracked keywords on each tool's first full plan",
+        "series": [
+          {
+            "name": "Tracked keywords",
+            "color": "#E62E6B"
+          }
+        ],
+        "rows": [
+          {
+            "label": "Semrush SEO",
+            "values": [
+              500
+            ]
+          },
+          {
+            "label": "Ahrefs Lite",
+            "values": [
+              750
+            ]
+          },
+          {
+            "label": "Moz Standard",
+            "values": [
+              300
+            ]
+          }
+        ],
+        "unit": "",
+        "source": {
+          "label": "Semrush, Ahrefs and Moz pricing pages, 7 December 2026"
+        }
+      },
+      {
+        "type": "p",
+        "text": "The chart shows that Ahrefs Lite gives the most tracked keywords at entry level, but Ahrefs updates them weekly. Semrush tracks fewer and refreshes them daily, which helps if you report on movement often."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Entry plan limit",
+          "Semrush SEO",
+          "Ahrefs Lite",
+          "Moz Standard"
+        ],
+        "rows": [
+          [
+            "Websites or projects",
+            "5 websites",
+            "5 unverified, unlimited verified",
+            "3 tracked sites"
+          ],
+          [
+            "Tracked keywords",
+            "500, daily",
+            "750, weekly",
+            "300 a month"
+          ],
+          [
+            "Users included",
+            "Extra users from $45 a month",
+            "1, up to 2 more at £32",
+            "1"
+          ],
+          [
+            "AI prompt tracking",
+            "Not in the SEO plan",
+            "150 checks a month",
+            "150 prompts, weekly"
+          ]
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "What does a three person team really pay?"
+      },
+      {
+        "type": "p",
+        "text": "We priced the same illustrative brief on all three: three users, one main website and about 1,000 tracked keywords, billed monthly and before tax. The entry plans do not cover it on any of the three."
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Ahrefs:** Standard at £199 plus two extra users at £48 each comes to £295 a month.",
+          "**Moz Pro:** Large at $299 includes three users and 3,000 tracked keywords. Medium covers the keywords at $179 but includes two users.",
+          "**Semrush:** Pro+ at $299 plus two extra users from $45 each comes to at least $389 a month."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "The takeaway: write down your seats and keyword count before you compare anything else. A plan that looks cheapest for one person can look very different for three."
+      },
+      {
+        "type": "h2",
+        "text": "Which has the most data: Semrush, Ahrefs or Moz?"
+      },
+      {
+        "type": "p",
+        "text": "Semrush and Ahrefs publish far larger keyword databases than Moz, while all three report link indexes in the trillions. Semrush states 29.5 billion keywords, Ahrefs 29 billion filtered keywords and Moz more than 1.25 billion keyword suggestions."
+      },
+      {
+        "type": "chart",
+        "title": "Published keyword database size, billions",
+        "series": [
+          {
+            "name": "Keywords (billions)",
+            "color": "#E62E6B"
+          }
+        ],
+        "rows": [
+          {
+            "label": "Semrush",
+            "values": [
+              29.5
+            ]
+          },
+          {
+            "label": "Ahrefs",
+            "values": [
+              29
+            ]
+          },
+          {
+            "label": "Moz",
+            "values": [
+              1.25
+            ]
+          }
+        ],
+        "unit": "",
+        "source": {
+          "label": "Each company's own published figures, checked 7 December 2026"
+        }
+      },
+      {
+        "type": "p",
+        "text": "The chart compares each company's own count, and each counts in its own way, so read it as a sense of scale. For a UK business the useful test is smaller: search ten of your real keywords in each trial and see which one returns volumes and related terms for your niche."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Published figure",
+          "Semrush",
+          "Ahrefs",
+          "Moz"
+        ],
+        "rows": [
+          [
+            "Keywords",
+            "29.5 billion",
+            "29 billion filtered",
+            "1.25 billion+"
+          ],
+          [
+            "Backlinks",
+            "43 trillion",
+            "35 trillion in link history",
+            "44 trillion"
+          ],
+          [
+            "Locations",
+            "142 geographic databases",
+            "217 locations",
+            "Check for your market"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Ahrefs vs Semrush vs Moz for backlinks"
+      },
+      {
+        "type": "p",
+        "text": "Ahrefs is the one most SEO teams reach for when links are the main job, thanks to its detailed link reports and page level views. Semrush adds link building workflows and a backlink audit. Moz gives you Domain Authority, the score many UK businesses and publishers already quote."
+      },
+      {
+        "type": "p",
+        "text": "Remember that Domain Authority, Domain Rating and Authority Score are each a vendor's own estimate. Google does not use them to rank pages. Use one score consistently to compare sites, and read our guide to [what Domain Authority means](/insights/domain-authority-meaning) before you set targets around it."
+      },
+      {
+        "type": "list",
+        "items": [
+          "**For competitor research:** see our walkthrough of [Ahrefs Site Explorer](/insights/ahrefs-site-explorer).",
+          "**For a quick one off check:** try the [free ways to check a website's backlinks](/insights/check-backlinks-of-a-website)."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Which is best for keyword research and rank tracking?"
+      },
+      {
+        "type": "p",
+        "text": "Semrush is the strongest fit if you report rankings often or plan paid campaigns, because it tracks daily and shows paid search data. Ahrefs is excellent for judging which topics your pages can realistically win. Moz keeps keyword research simple, with a smaller monthly allowance of queries."
+      },
+      {
+        "type": "p",
+        "text": "Moz Standard includes 150 keyword queries a month, rising to 5,000 on Medium. A team that researches every week will feel that jump, so check your own usage before choosing Standard. If rank tracking is the only thing you need, a dedicated tool may serve you better, and our [comparison of SEO rank trackers](/insights/best-seo-rank-tracker) covers those."
+      },
+      {
+        "type": "h2",
+        "text": "Do Semrush, Ahrefs and Moz track AI search visibility?"
+      },
+      {
+        "type": "p",
+        "text": "All three now track how brands appear in AI answers, with different limits. Semrush includes daily prompt tracking from its Starter plan (50 prompts), rising to 100 on Pro+ and 200 on Advanced. Ahrefs includes 150 to 600 prompt checks a month across Lite to Advanced. Moz includes 150 to 600 tracked prompts, checked weekly on ChatGPT, Gemini and Google AI Mode."
+      },
+      {
+        "type": "p",
+        "text": "Read the unit carefully. An Ahrefs check is one prompt, on one platform, in one location, so 10 prompts on three platforms use 30 checks each time they run. If AI visibility is your main concern, compare these with the [specialist AI search monitoring tools](/insights/best-ai-search-monitoring-tools) too."
+      },
+      {
+        "type": "h2",
+        "text": "Which SEO tool is the most popular in the UK?"
+      },
+      {
+        "type": "p",
+        "text": "By search interest, Semrush and Ahrefs are far ahead of Moz Pro in the UK. Google Trends shows the two moving closely together for most of the past five years, with a sharp Semrush spike in 2026. The line for \"moz pro\" stays close to zero."
+      },
+      {
+        "type": "image",
+        "src": "/insights/semrush-moz-4.jpg",
+        "alt": "Google Trends chart for the United Kingdom over five years comparing searches for semrush, ahrefs and moz pro",
+        "caption": "Google Trends, United Kingdom, past five years, captured 7 December 2026."
+      },
+      {
+        "type": "p",
+        "text": "Popularity is a weak reason to buy. It does tell you that new hires are more likely to know Semrush or Ahrefs already, and that you will find more tutorials for both. Searching \"moz pro\" also undercounts people who simply type Moz."
+      },
+      {
+        "type": "h2",
+        "text": "How should you test an all-in-one SEO suite before paying?"
+      },
+      {
+        "type": "p",
+        "text": "Run the same five tasks on your own website in each tool, in the same week. A short, identical test shows you which data your team trusts and which screens people understand without training."
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Check ten real keywords",
+            "text": "Use terms your customers say on the phone. Note which tool has volumes for them in the UK."
+          },
+          {
+            "title": "Compare your rankings with Search Console",
+            "text": "Search Console shows your own clicks and positions. See which tool's picture sits closest to it."
+          },
+          {
+            "title": "Run a site audit",
+            "text": "Count the issues you would actually fix this month, and how clearly each one is explained."
+          },
+          {
+            "title": "Look up two competitors",
+            "text": "Check which tool surfaces pages and links you did not already know about."
+          },
+          {
+            "title": "Build the monthly report",
+            "text": "Recreate the report your manager reads. Time how long it takes."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Semrush offers a seven day free trial and a limited free account. Ahrefs gives website owners free limited access to Site Explorer and Site Audit for verified sites. Moz offers a free trial on Moz Pro. If free access is enough for now, start with our list of [free Ahrefs alternatives](/insights/ahrefs-free-alternative)."
+      },
+      {
+        "type": "p",
+        "text": "Whichever you pick, agree what you will report each month before you buy. Our [SEO report template](/insights/seo-report-template) shows what a useful report includes, so you pay only for data that appears in it."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Which is better, Moz or Semrush?",
+        "a": "Semrush is better for teams that want daily rank tracking, paid search research and a larger keyword database. Moz Pro is better for smaller teams that want core SEO features at a lower price with less to learn."
+      },
+      {
+        "q": "Is Ahrefs more accurate than Moz?",
+        "a": "No tool measures traffic or links perfectly, because each one estimates from its own crawl and data. Ahrefs publishes a much larger keyword database. Test both against your own Search Console figures before deciding."
+      },
+      {
+        "q": "Do I need more than one SEO suite?",
+        "a": "Most small and mid sized teams manage well with one suite plus Google Search Console and Google Analytics 4. Add a second tool only when a specific job is going undone."
+      },
+      {
+        "q": "Is Moz Pro still good for SEO in 2027?",
+        "a": "Yes, for core work on a few websites: keyword research, site crawls, rank tracking and link checks. Check the query and keyword limits against your usage first."
+      }
+    ]
+  },
+  {
+    "slug": "seo-for-property-developers",
+    "seoTitle": "SEO for Property Developers 2027: Sell Off-Plan via Search",
+    "title": "SEO for Property Developers in 2027: How to Sell Off-Plan Through Search",
+    "description": "SEO for property developers in 2027: keywords, development pages, local search and AI answers that help UK developers sell off-plan homes through search.",
+    "date": "2026-12-07",
+    "author": "team",
+    "topics": [
+      "SEO - Begins"
+    ],
+    "industries": [
+      "Real estate"
+    ],
+    "image": "/insights/seo-for-property-developers-banner.jpg",
+    "intro": "A first-time buyer sees your hoarding on the way to work. That evening they search the development name, then the area, then \"is buying off-plan a good idea\". SEO for property developers makes sure your website answers all three. The short version: give every scheme its own detailed page, build location and buying guides around it, and keep the facts current from launch to sell-out.",
+    "tldr": [
+      "SEO for property developers is built around schemes, locations and buyer questions, with one detailed page for every development.",
+      "Hamptons found 33% of new homes in England and Wales were sold off-plan in 2025, down from 49% in 2016.",
+      "Put prices, completion dates, tenure and reservation steps in readable text, outside PDFs and plot maps.",
+      "Google Business Profiles are for staffed sales offices. Individual homes and show homes are not eligible.",
+      "Judge SEO by registrations, viewings and reservations per scheme."
+    ],
+    "body": [
+      {
+        "type": "h2",
+        "text": "What is SEO for property developers?"
+      },
+      {
+        "type": "callout",
+        "variant": "definition",
+        "title": "Definition",
+        "text": "SEO for property developers is the work of getting your developments, locations and company found in Google and AI answers by the people who buy new homes. It is built around schemes, places and buying questions, so that a buyer can find your site, understand the homes and register interest before they are finished."
+      },
+      {
+        "type": "p",
+        "text": "It differs from estate agency SEO in one important way. An agent has a steady stream of resale listings in the same patch. You have a handful of schemes, each with a start, a sales window and a sell-out date. Your website has to build visibility early, keep it through construction and hold on to it for the next phase."
+      },
+      {
+        "type": "image",
+        "src": "/insights/seo-dev-1.jpg",
+        "alt": "Google UK AI Overview for the search seo for property developers, saying it focuses on high-intent buyers and investors through project-led and location-led search",
+        "caption": "Google UK's AI Overview for \"seo for property developers\", 7 December 2026."
+      },
+      {
+        "type": "p",
+        "text": "Google's own summary of the topic points the same way: project-led and location-led search beats chasing broad property terms that the portals already dominate."
+      },
+      {
+        "type": "h2",
+        "text": "Why does SEO matter for selling off-plan homes in 2027?"
+      },
+      {
+        "type": "p",
+        "text": "SEO matters for off-plan sales because fewer new homes are now sold before they are built, so every early buyer is harder to win. [Hamptons](https://www.hamptons.co.uk/articles/off-plan-sales-2025) found that 33% of new homes in England and Wales were sold off-plan in 2025, down from 36% in 2024 and a peak of 49% in 2016."
+      },
+      {
+        "type": "chart",
+        "title": "Share of new homes sold off-plan in England and Wales",
+        "series": [
+          {
+            "name": "Sold off-plan (%)",
+            "color": "#E62E6B"
+          }
+        ],
+        "rows": [
+          {
+            "label": "2016",
+            "values": [
+              49
+            ]
+          },
+          {
+            "label": "2024",
+            "values": [
+              36
+            ]
+          },
+          {
+            "label": "2025",
+            "values": [
+              33
+            ]
+          }
+        ],
+        "unit": "%",
+        "source": {
+          "label": "Hamptons off-plan sales index, 2026",
+          "href": "https://www.hamptons.co.uk/articles/off-plan-sales-2025"
+        }
+      },
+      {
+        "type": "p",
+        "text": "Hamptons links part of the fall to buy-to-let investors leaving the market. Smaller builders report the demand problem directly. In the [Home Builders Federation](https://www.hbf.co.uk/news/industry-sentiment-august-2026/) survey for the third quarter of 2026, 74% of 114 SME home builders named low buyer confidence as a constraint."
+      },
+      {
+        "type": "stats",
+        "items": [
+          {
+            "value": "74%",
+            "label": "of SME home builders surveyed cited low buyer confidence as a constraint, Q3 2026"
+          }
+        ],
+        "source": {
+          "label": "Home Builders Federation SME survey, August 2026",
+          "href": "https://www.hbf.co.uk/news/industry-sentiment-august-2026/"
+        }
+      },
+      {
+        "type": "p",
+        "text": "For you, that means buyers are researching longer and checking more before they reserve. A site that answers their questions gives your sales team warmer enquiries, and it keeps working between paid campaigns."
+      },
+      {
+        "type": "h2",
+        "text": "How do off-plan buyers search before they reserve?"
+      },
+      {
+        "type": "p",
+        "text": "Off-plan buyers usually search in stages: the area first, then new homes in that area, then your scheme by name, then the risks of buying before completion. Each stage needs its own page, because the person asking about commute times wants something very different from the person asking about deposit protection."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Buyer stage",
+          "Example search",
+          "Page you need"
+        ],
+        "rows": [
+          [
+            "Choosing an area",
+            "living in Salford, schools near Ancoats",
+            "Area guide"
+          ],
+          [
+            "Looking for new homes",
+            "new build homes in Manchester, 2 bed new build flats Leeds",
+            "Location page listing your schemes"
+          ],
+          [
+            "Checking your scheme",
+            "[scheme name] floor plans, prices, completion date",
+            "Development page"
+          ],
+          [
+            "Checking the risks",
+            "buying off plan property, off plan deposit protection",
+            "Buying guide and FAQs"
+          ],
+          [
+            "Checking you",
+            "[developer name] reviews, past developments",
+            "About page and completed schemes"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "The risk searches are easy to skip, yet they sit close to the decision. Search \"buying off plan property\" and Google answers with the reservation process, deposit, mortgage timing and delay risks."
+      },
+      {
+        "type": "image",
+        "src": "/insights/seo-dev-3.jpg",
+        "alt": "Google UK AI Overview for buying off plan property, explaining reservation fees, exchange, deposits and completion",
+        "caption": "What a buyer sees for \"buying off plan property\" on Google UK, 7 December 2026."
+      },
+      {
+        "type": "p",
+        "text": "If you publish a clear, honest guide to your own reservation, exchange and completion process, you have a page that can answer these questions in your words. Our guide to [search intent](/insights/search-intent) shows how to match each page to the job the searcher is doing."
+      },
+      {
+        "type": "h2",
+        "text": "Which keywords should property developers target?"
+      },
+      {
+        "type": "p",
+        "text": "Property developers should target keywords that combine a place, a home type and the word \"new\", plus scheme names and buying questions. Broad phrases such as \"flats for sale\" are crowded with portals, while specific phrases describe a buyer who already knows what and where they want."
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Location and type.** \"New build 3 bedroom houses in Stockport\", \"new apartments near Leeds station\".",
+          "**Buying route.** \"Off plan flats Birmingham\", \"shared ownership new build Bristol\", \"part exchange new homes\".",
+          "**Features buyers filter on.** Parking, garden, energy rating, lift access, commuting links.",
+          "**Scheme and brand.** Your development name with \"prices\", \"floor plans\", \"completion\" and \"reviews\".",
+          "**Investor terms**, if you sell to investors: \"buy to let new build Liverpool\", \"service charges new build flats\"."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Look at what already ranks before you write. For \"new build homes in Manchester\", Google UK shows an AI Overview with a price range and named builders, then a portal and builder location pages."
+      },
+      {
+        "type": "image",
+        "src": "/insights/seo-dev-2.jpg",
+        "alt": "Google UK results for new build homes in Manchester with an AI Overview naming builders and a Rightmove listing below",
+        "caption": "\"New build homes in Manchester\" on Google UK, 7 December 2026: builders and a portal share the first screen."
+      },
+      {
+        "type": "p",
+        "text": "That result is good news. Developer location pages can appear beside the portals when they carry real information: live plots, starting prices and completion dates. For a wider list of property search terms, see our [real estate SEO keywords](/insights/real-estate-seo-keywords)."
+      },
+      {
+        "type": "h2",
+        "text": "What should a development page include to rank and convert?"
+      },
+      {
+        "type": "p",
+        "text": "A development page should answer, in plain text, where the homes are, what is available, what they cost, when they will be ready and how to reserve. Brochure sites often put this inside PDFs, image galleries or interactive plot maps, where search engines and AI tools can struggle to read it."
+      },
+      {
+        "type": "checklist",
+        "title": "Development page checklist",
+        "items": [
+          "Scheme name, full location and postcode in the heading and first paragraph",
+          "Home types, sizes and starting prices in a text table, updated as plots sell",
+          "Expected completion by phase, with the date you last updated it",
+          "Floor plans with a written summary of each, as well as the downloadable file",
+          "CGI images clearly labelled as computer-generated, plus real site progress photos",
+          "Tenure, expected service charge, ground rent and warranty provider",
+          "Reservation fee, deposit stages and what happens if completion is delayed",
+          "A short enquiry form and a phone number for the sales suite"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "The cost and tenure details matter for compliance as well as ranking. Consumer protection rules under the Digital Markets, Competition and Consumers Act apply to selling new homes, and the Competition and Markets Authority expects the information buyers need, including unavoidable charges, to be clear. Ask your solicitor what your pages must show."
+      },
+      {
+        "type": "h3",
+        "text": "What happens to the page when a development sells out?"
+      },
+      {
+        "type": "p",
+        "text": "Keep a sold-out development page live and turn it into a completed project page. Say clearly that the homes are sold, show the finished building, and link to your current and upcoming schemes. The page can keep earning links and brand searches, and it proves your track record to the next buyer."
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Keep the same URL.** Do not delete the page or move it for the sake of tidiness.",
+          "**Remove sales claims.** Take down prices and \"reserve now\" buttons so nobody is misled.",
+          "**Add the next step.** Link to the nearest live scheme and offer an early interest list."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "How should a developer structure the website?"
+      },
+      {
+        "type": "p",
+        "text": "Structure a developer website in three layers: location pages, development pages under them, and plot or home type details under each development. Launch the development page as soon as you can talk about the scheme publicly, with an interest list, so Google has time to find it before the first release."
+      },
+      {
+        "type": "flow",
+        "title": "SEO timeline for one off-plan scheme",
+        "steps": [
+          {
+            "label": "Before launch",
+            "text": "Publish a scheme page and area guide. Collect interest registrations."
+          },
+          {
+            "label": "Launch",
+            "text": "Add prices, floor plans and availability. Announce to local press."
+          },
+          {
+            "label": "Construction",
+            "text": "Post progress photos and dates. Answer buyer questions."
+          },
+          {
+            "label": "Sold out",
+            "text": "Convert to a completed project page and point to the next scheme."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Check the technical basics before each launch. Heavy CGI files slow pages down, so compress them. Make sure the staging site's noindex tag is removed, the new pages are in your sitemap and the key text loads without a visitor having to click a map."
+      },
+      {
+        "type": "h2",
+        "text": "How does local SEO work for new developments?"
+      },
+      {
+        "type": "p",
+        "text": "Local SEO for a development relies on your sales office, local pages and local mentions. Google's Business Profile guidelines say that for-sale properties such as model homes or vacant apartments are not eligible, while sales or leasing offices are. So create a profile for a staffed sales office, not for each home or empty plot."
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Sales office profile.** Real address, opening hours staff actually keep, site photos and the matching development page as the website link.",
+          "**Reviews.** Ask buyers at completion and again after they have settled in, and reply to every review.",
+          "**Local PR.** Ground breaking, affordable homes, community funding and completions are real stories for local news sites.",
+          "**Social proof.** Share progress on your own pages and answer questions in local community groups where the rules allow it.",
+          "**Consistent details.** Use the same scheme name and address on your site, portals, agents' listings and directories."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Our guide to [local SEO for real estate](/insights/local-seo-for-real-estate) covers map ranking in more depth."
+      },
+      {
+        "type": "h2",
+        "text": "How can property developers appear in AI answers?"
+      },
+      {
+        "type": "p",
+        "text": "Developers appear in AI answers when their facts are easy to find, specific and repeated by trusted sources. Buyers now ask assistants to compare areas and to list what to check before buying. Write pages that answer those exact questions, and keep prices, dates and tenure details current."
+      },
+      {
+        "type": "image",
+        "src": "/insights/seo-dev-4.jpg",
+        "alt": "ChatGPT answer listing checks before buying an off-plan flat in Manchester, starting with the developer's track record, planning permission and leasehold terms",
+        "caption": "ChatGPT with web search, asked what to check before buying an off-plan flat in Manchester, 7 December 2026."
+      },
+      {
+        "type": "p",
+        "text": "Notice what comes first in that answer: the developer's track record, planning permission and lease terms. Give each one a clear section on your site. List completed schemes with dates, link your planning reference and state the lease length and charges."
+      },
+      {
+        "type": "p",
+        "text": "Structured data such as Organization, BreadcrumbList and residence types from schema.org helps machines read your pages, though it does not guarantee a mention. Our guide to [ranking in Google AI Overviews](/insights/how-to-rank-in-ai-overviews) explains what to do next."
+      },
+      {
+        "type": "h2",
+        "text": "How do you measure SEO for property developers?"
+      },
+      {
+        "type": "p",
+        "text": "Measure SEO by enquiries, viewings and reservations for each development, with rankings and clicks as early signals. A scheme with little traffic and several reservations is doing better than a busy page that produces none, so connect your website forms to your sales records."
+      },
+      {
+        "type": "table",
+        "head": [
+          "What to track",
+          "Where to find it",
+          "What it tells you"
+        ],
+        "rows": [
+          [
+            "Searches and clicks per scheme page",
+            "Google Search Console",
+            "Whether buyers can find the development"
+          ],
+          [
+            "Registrations, calls and brochure requests",
+            "Google Analytics 4 key events and call tracking",
+            "Whether pages turn visits into interest"
+          ],
+          [
+            "Viewings and reservations by source",
+            "Your sales CRM",
+            "Whether search produces buyers"
+          ],
+          [
+            "Mentions in AI answers",
+            "A monthly set of the same buyer questions",
+            "Whether assistants name you or your scheme"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Our guide to [tracking AI traffic for free](/insights/track-ai-traffic) shows the Google Analytics 4 setup. If your portfolio includes offices or industrial units, read [commercial real estate marketing](/insights/commercial-real-estate-marketing). Comparing outside help? See our list of the [best real estate SEO companies](/insights/best-seo-company-for-real-estate)."
+      },
+      {
+        "type": "h2",
+        "text": "What can you do in the next 30 days?"
+      },
+      {
+        "type": "p",
+        "text": "In the next 30 days, fix the pages for the schemes you are selling now before you write anything new. Those pages sit closest to a reservation."
+      },
+      {
+        "type": "steps",
+        "title": "A 30-day starting plan",
+        "items": [
+          {
+            "title": "Week 1: check what Google can see",
+            "path": "Search Console > Indexing > Pages",
+            "text": "Confirm every live development page is indexed."
+          },
+          {
+            "title": "Week 2: complete the facts",
+            "text": "Add prices, dates, tenure and reservation steps as readable text."
+          },
+          {
+            "title": "Week 3: answer buyer questions",
+            "text": "Publish one off-plan buying guide and one area guide for your most important scheme."
+          },
+          {
+            "title": "Week 4: build local proof",
+            "text": "Tidy the sales office profile, request reviews and send one local news story."
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Is SEO worth it for a small property developer?",
+        "a": "Yes, if you have homes to sell over several months or plan further schemes. A small developer can compete on specific searches, such as new homes in one town, and every completed project page adds to the track record the next buyer checks."
+      },
+      {
+        "q": "How long does SEO take for a new development?",
+        "a": "Expect months. Google has to find, index and trust a new page, so publish the scheme page as early as you can announce it. Use paid advertising and portals to cover the launch while organic visibility builds."
+      },
+      {
+        "q": "Should each development have its own website?",
+        "a": "In most cases, keep developments on your main website. Each scheme then benefits from your company's links and reputation, and those gains stay with you after the homes sell. A separate site makes sense mainly for large, long-running places with their own brand."
+      },
+      {
+        "q": "Do property portals replace SEO for developers?",
+        "a": "No. Portals bring buyers who are comparing many homes. Your own site captures people searching your scheme, your name and their buying questions, and it gives you the enquiry directly."
+      },
+      {
+        "q": "Can CGI images help a development page rank?",
+        "a": "Images can appear in image search when they have descriptive file names and alt text. Label CGIs clearly as computer-generated, add real progress photos and compress the files so the page stays fast."
+      }
+    ]
+  },
+  {
+    "slug": "search-intent",
+    "seoTitle": "Search Intent in SEO 2027: 4 Types and How to Match Them",
+    "title": "Search Intent in SEO: The 4 Types and How to Match Content to Each in 2027",
+    "description": "Search intent in SEO explained: the 4 types, how to read the results page, and how to match each page to what buyers want, with examples and a simple checklist.",
+    "date": "2026-12-05",
+    "author": "team",
+    "topics": [
+      "SEO - Begins",
+      "B2B"
+    ],
+    "industries": [],
+    "image": "/insights/search-intent-banner.jpg",
+    "intro": "A marketing manager types \"best accounting software for small business\" into Google. She does not want a feature list from one vendor, and she is not ready to sign up. She wants a short, fair comparison. Google knows this, so it fills the results with roundups and an AI Overview of top picks, and a single vendor's sales page struggles to rank. That gap between what a page says and what the searcher wants is the whole story of search intent. This guide explains the four types of search intent, how to read the intent of any keyword in a few minutes, and how to match each page you publish to it.",
+    "tldr": [
+      "Search intent is the goal behind a search. The four types are informational, commercial, transactional and navigational, and each one wants a different kind of page.",
+      "The fastest way to read intent is to search the keyword yourself and look at which page types Google ranks, as the AI Overview and the top results show the format searchers expect.",
+      "Ahrefs reports that 99.9% of the keywords that trigger an AI Overview are informational in intent, so answer-first guides are where AI answers and your content meet.",
+      "Ahrefs lifted traffic to one landing page by 516% in under six months by adding the free tool that searchers for \"backlink checker\" expected to find there.",
+      "Give every keyword one page with one job, and map each page to a stage of the buying journey so your informational posts lead naturally to commercial and transactional pages."
+    ],
+    "body": [
+      {
+        "type": "h2",
+        "text": "What is search intent in SEO?"
+      },
+      {
+        "type": "callout",
+        "variant": "definition",
+        "title": "Definition",
+        "text": "Search intent is the main goal a person has when they type a query into a search engine. It tells you whether they want to learn something, compare options, buy, or reach a particular website. Google and AI assistants rank and cite the pages that best match that goal, so search intent decides whether a page can rank at all."
+      },
+      {
+        "type": "p",
+        "text": "Search intent is also called user intent or audience intent. Google's own AI Overview for the search \"search intent in seo\" describes it as the main goal a person has when they type a query, and says getting it right is crucial because search engines rank the pages that best match what users want to accomplish."
+      },
+      {
+        "type": "image",
+        "src": "/insights/search-intent-ai-overview.jpg",
+        "alt": "Google UK AI Overview for the search search intent in seo, defining search intent as the main goal a person has when they type a query and listing the 4 main types of search intent",
+        "caption": "Google UK's AI Overview for \"search intent in seo\", 5 December 2026."
+      },
+      {
+        "type": "p",
+        "text": "For a B2B marketer the practical point is simple. Keywords are not the unit of SEO. Searcher goals are. Two keywords with the same words can need different pages, and two keywords with different words can need the same page. Our guide to [B2B keyword research](/insights/b2b-keyword-research) shows how to find the terms buyers use. This guide covers what to do once you have them: decide what each searcher wants and build the right page."
+      },
+      {
+        "type": "h2",
+        "text": "What are the 4 types of search intent?"
+      },
+      {
+        "type": "p",
+        "text": "The four types of search intent are informational, commercial, transactional and navigational. SEOs and tools such as Ahrefs and Semrush group keywords into these four buckets because each bucket points to a different page type and a different stage of the buying journey."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Intent type",
+          "What the searcher wants",
+          "Example search",
+          "Page that matches it"
+        ],
+        "rows": [
+          [
+            "Informational",
+            "To learn or get an answer",
+            "what is search intent",
+            "Guide, how-to post, FAQ, glossary page"
+          ],
+          [
+            "Commercial",
+            "To compare options before choosing",
+            "best accounting software for small business",
+            "Comparison, roundup, review, buyer's guide"
+          ],
+          [
+            "Transactional",
+            "To act: buy, book, sign up, get a quote",
+            "buy running shoes",
+            "Product, service, pricing or booking page"
+          ],
+          [
+            "Navigational",
+            "To reach a specific site or page",
+            "xero login",
+            "Brand homepage, login or account page"
+          ]
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "What is informational search intent?"
+      },
+      {
+        "type": "p",
+        "text": "Informational intent means the searcher wants to learn something or find an answer, such as \"what is a 301 redirect\" or \"how does payroll software work\". These searchers are early in the journey and are rarely ready to buy. Match them with clear, answer-first guides that explain the topic in the first 40 to 60 words, then add detail."
+      },
+      {
+        "type": "h3",
+        "text": "What is commercial search intent?"
+      },
+      {
+        "type": "p",
+        "text": "Commercial intent means the searcher is researching and comparing options before a decision, such as \"best accounting software for small business\" or \"CRM vs spreadsheet\". They want fair side-by-side information. Match them with comparisons, roundups and buyer's guides that state criteria, prices and who each option suits."
+      },
+      {
+        "type": "h3",
+        "text": "What is transactional search intent?"
+      },
+      {
+        "type": "p",
+        "text": "Transactional intent means the searcher is ready to act: buy, book, sign up or request a quote, as in \"buy running shoes\" or \"book a dentist appointment\". Match them with product, service, pricing and booking pages that remove friction, show the price or next step clearly and make the action one click away."
+      },
+      {
+        "type": "h3",
+        "text": "What is navigational search intent?"
+      },
+      {
+        "type": "p",
+        "text": "Navigational intent means the searcher wants a particular site or page, such as a brand name plus \"login\". You mainly meet it with your own brand searches. Make sure your homepage, login page and key product pages rank first for your brand name, and that your brand details are consistent across Google, Bing and your profiles."
+      },
+      {
+        "type": "h2",
+        "text": "How do you tell what search intent a keyword has?"
+      },
+      {
+        "type": "p",
+        "text": "You tell the search intent of a keyword by searching it and reading what Google already ranks. The results show the page type, the format and the angle that searchers reward, and that is a more reliable signal than guessing from the words in the query."
+      },
+      {
+        "type": "steps",
+        "title": "Read the intent of any keyword in five minutes",
+        "items": [
+          {
+            "title": "Search it on the right Google",
+            "text": "Use Google in the country you sell to, logged out or in a private window, so personalisation does not skew the results."
+          },
+          {
+            "title": "Note the page type",
+            "text": "Are the top results blog posts, product pages, category pages, tools or videos? A page type that dominates tells you what searchers expect."
+          },
+          {
+            "title": "Note the format",
+            "text": "Look for how-to guides, list posts, comparisons or reviews in the titles. Ahrefs calls page type, format and angle the three Cs of search intent."
+          },
+          {
+            "title": "Read the AI Overview",
+            "text": "The overview and the sources behind it show how Google summarises the topic and which pages it trusts to answer it."
+          },
+          {
+            "title": "Check the People Also Ask box",
+            "text": "These questions show the follow-up needs of the searcher and give you headings to cover."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Ahrefs gives a clear example. For the search \"best SUV\", the results are rankings and reviews, not any one manufacturer's product page, because Google knows the searcher wants to learn first and buy later."
+      },
+      {
+        "type": "image",
+        "src": "/insights/search-intent-commercial-ai-overview.jpg",
+        "alt": "Google UK AI Overview for the search best accounting software for small business, showing a list of top picks for UK small businesses with the sources it draws on",
+        "caption": "A commercial search on Google UK: \"best accounting software for small business\" returns an AI Overview of top picks, 5 December 2026."
+      },
+      {
+        "type": "p",
+        "text": "In that result Google answers a comparison with a comparison. A vendor page that only talks about its own product does not match the format, so it is unlikely to be among the pages Google chooses to show. If you sell accounting software, the right move for this keyword is a fair roundup, and the right move for your own product page is to target a transactional keyword instead."
+      },
+      {
+        "type": "h2",
+        "text": "What do you do when a keyword has mixed intent?"
+      },
+      {
+        "type": "p",
+        "text": "When a keyword has mixed intent, the results blend page types, and you should answer the core question first and then guide the reader to the next step. Ahrefs notes that a query such as \"best air fryer\" can be informational, commercial and transactional at the same time, because the results include reviews, recommendations, ads and basic explanations."
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Lead with the dominant format.** If most of the top results are list posts, publish a list post.",
+          "**Add the secondary need lower down.** A short \"how to choose\" section can serve the informational searcher inside a comparison.",
+          "**Offer one clear next step.** Link to the page that serves the next stage of the journey.",
+          "**Check volatility.** Ahrefs suggests that keywords whose rankings swing a lot over six months often have unclear intent, so treat them with caution."
+        ]
+      },
+      {
+        "type": "stats",
+        "title": "Why intent now decides what AI search shows",
+        "items": [
+          {
+            "value": "99.9%",
+            "label": "of keywords that trigger an AI Overview are informational in intent (Ahrefs)"
+          },
+          {
+            "value": "21%",
+            "label": "of all keywords in Ahrefs' data trigger an AI Overview"
+          },
+          {
+            "value": "516%",
+            "label": "more traffic in under six months for one Ahrefs landing page after it matched the intent for \"backlink checker\""
+          }
+        ],
+        "source": {
+          "label": "Ahrefs",
+          "href": "https://ahrefs.com/blog/search-intent/",
+          "note": "Ahrefs search intent guide (updated 11 October 2024) and Ahrefs study of 146 million SERPs on what triggers AI Overviews"
+        }
+      },
+      {
+        "type": "p",
+        "text": "The first two numbers show where AI answers sit. AI Overviews appear mostly on informational searches, so those are the searches where your pages compete with an answer written by Google. The third number shows the upside of matching intent: Ahrefs reports that its \"backlink checker\" landing page was not ranking well because searchers expected a free tool and the page did not have one. Adding the tool aligned the page with the query."
+      },
+      {
+        "type": "h2",
+        "text": "How do you match content to each type of search intent?"
+      },
+      {
+        "type": "p",
+        "text": "You match content to search intent by giving each keyword one page with one job, built in the format the results reward. The four steps below work for any business and any industry."
+      },
+      {
+        "type": "h3",
+        "text": "Step 1: Map keywords to intent"
+      },
+      {
+        "type": "p",
+        "text": "List your target keywords and label each one informational, commercial, transactional or navigational. Use the results page as evidence, not the wording. Where two keywords share the same intent and the same top results, plan one page for both, because splitting them creates pages that compete with each other."
+      },
+      {
+        "type": "h3",
+        "text": "Step 2: Choose the page type and format"
+      },
+      {
+        "type": "p",
+        "text": "Pick the page type from the table above, then copy the winning format and add what the top results miss. If the top pages are how-to guides, write a how-to guide with better steps, real screenshots and a clearer answer. This is how you earn information gain without fighting the format."
+      },
+      {
+        "type": "h3",
+        "text": "Step 3: Write the answer first"
+      },
+      {
+        "type": "p",
+        "text": "Put the direct answer in the first 40 to 60 words under each question-led heading. Answer-first sections serve the searcher and are easy for Google's AI features and assistants to quote. Our guide to [B2B SEO strategy](/insights/seo-for-b2b-companies) shows how this fits the wider B2B customer journey."
+      },
+      {
+        "type": "image",
+        "src": "/insights/search-intent-chatgpt-answer.jpg",
+        "alt": "ChatGPT answer to the question what is the difference between informational and transactional search intent, listing the intent type, an example and the best content for each",
+        "caption": "ChatGPT's answer to a question about informational and transactional intent, 5 December 2026. Assistants lift answer-first explanations like this one."
+      },
+      {
+        "type": "h3",
+        "text": "Step 4: Add the next step for the next stage"
+      },
+      {
+        "type": "p",
+        "text": "Every page should lead somewhere. An informational guide links to the comparison that helps the reader choose. A comparison links to the service or pricing page. A service page gives a clear way to book a call or request a quote. This internal linking turns separate pages into a journey, and it helps Google see which page is the main one for each topic."
+      },
+      {
+        "type": "checklist",
+        "title": "Search intent page checklist",
+        "items": [
+          "**One keyword group, one page.** No two pages chase the same intent.",
+          "**Format matches the results.** The page type and layout follow what already ranks.",
+          "**Answer in the first 40 to 60 words.** Under every question-led heading.",
+          "**Clear next step.** One link or button that suits the reader's stage.",
+          "**Brand and service pages for navigational searches.** Your name ranks first for your name."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "How does search intent change what you publish at each stage of the buying journey?"
+      },
+      {
+        "type": "p",
+        "text": "Search intent maps to the buying journey: informational pages attract people who are learning, commercial pages help people compare, and transactional pages convert people who are ready. A healthy B2B site has pages at all three stages and links them together."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Journey stage",
+          "Intent",
+          "Example B2B keyword",
+          "Page to publish",
+          "Measure"
+        ],
+        "rows": [
+          [
+            "Learning",
+            "Informational",
+            "what is payroll software",
+            "Plain-English guide",
+            "Impressions, clicks, time on page"
+          ],
+          [
+            "Comparing",
+            "Commercial",
+            "best payroll software for small business",
+            "Fair comparison with criteria",
+            "Clicks to service pages, assisted conversions"
+          ],
+          [
+            "Ready to buy",
+            "Transactional",
+            "payroll software demo",
+            "Service or pricing page with a clear enquiry route",
+            "Enquiries, booked calls"
+          ],
+          [
+            "Existing buyer",
+            "Navigational",
+            "brand login",
+            "Fast login and account page",
+            "Brand impressions and clicks"
+          ]
+        ]
+      },
+      {
+        "type": "image",
+        "src": "/insights/search-intent-transactional-serp.jpg",
+        "alt": "Google UK results for the search buy running shoes, showing an AI Overview listing UK retailers and product listings above retailer pages",
+        "caption": "A transactional search on Google UK: \"buy running shoes\" returns retailers and product listings, 5 December 2026."
+      },
+      {
+        "type": "p",
+        "text": "Compare this with the informational and commercial results above. Searchers who type \"buy running shoes\" see retailers and product listings, not a guide to choosing trainers. The right page for that keyword is a category or product page, and a long how-to post would be the wrong format."
+      },
+      {
+        "type": "h2",
+        "text": "How do you measure whether a page matches search intent?"
+      },
+      {
+        "type": "p",
+        "text": "You measure intent match by looking at whether the page earns the right kind of visit for its stage. A page that matches intent gets clicks for its target queries, keeps readers engaged and moves them to the next step."
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Search Console queries.** Check that the queries bringing impressions match the page's job. A guide appearing for buying queries, or a product page for \"what is\" queries, signals a mismatch.",
+          "**Click-through rate and average position.** A page that ranks but gets few clicks may have a title that promises the wrong thing.",
+          "**Engagement in GA4.** Short visits followed by a return to Google suggest the page did not answer the query.",
+          "**Next-step clicks.** Track clicks from guides to comparison and service pages to see whether the journey works.",
+          "**AI visibility.** Search your key questions in Google AI Overviews and AI assistants and note whether your pages are cited."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Review each page four to eight weeks after publishing. If it ranks for the wrong intent, change the format or split the content into two pages, one for each intent."
+      },
+      {
+        "type": "h2",
+        "text": "What are the most common search intent mistakes?"
+      },
+      {
+        "type": "compare",
+        "title": "Common mistakes and the fix",
+        "columns": [
+          {
+            "title": "Mistake",
+            "tone": "bad",
+            "items": [
+              "Writing a blog post for a keyword where Google shows product pages",
+              "Publishing two pages for the same intent",
+              "Selling hard on an informational guide",
+              "Ignoring the AI Overview and People Also Ask",
+              "Optimising for the keyword's wording, not the searcher's goal"
+            ]
+          },
+          {
+            "title": "Fix",
+            "tone": "good",
+            "items": [
+              "Build the page type that ranks, or pick a different keyword",
+              "Merge them into one stronger page",
+              "Answer the question first, then link to the next step",
+              "Use them to shape headings and answers",
+              "Read the results page before you write"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Avoiding these mistakes also protects you from keyword cannibalisation, where your own pages compete against each other and neither ranks well."
+      }
+    ],
+    "faq": [
+      {
+        "q": "What are the four types of search intent?",
+        "a": "The four types are informational (the searcher wants to learn), commercial (they want to compare options), transactional (they want to buy, book or sign up) and navigational (they want a specific site or page)."
+      },
+      {
+        "q": "How do you find the search intent of a keyword?",
+        "a": "Search the keyword on Google in your target country and look at the page types, formats and AI Overview that rank. If most results are guides, the intent is informational. If they are comparisons, it is commercial. If they are product or service pages, it is transactional."
+      },
+      {
+        "q": "Is search intent a ranking factor?",
+        "a": "Google does not list search intent as a single ranking factor, but it ranks the pages it judges most relevant to what the searcher wants. Ahrefs describes search intent as one of the most important ranking factors in practice, because a page that does not match it rarely ranks."
+      },
+      {
+        "q": "What is mixed search intent?",
+        "a": "Mixed intent means the results combine page types, for example reviews, recommendations and product pages for the same query. Lead with the dominant format, then add a clear next step for the secondary need."
+      },
+      {
+        "q": "Does search intent matter for AI search?",
+        "a": "Yes. AI Overviews and assistants answer the question behind the query. Ahrefs found that 99.9% of keywords that trigger an AI Overview are informational, so clear, answer-first content is the content most likely to meet AI answers."
+      },
+      {
+        "q": "Can one page target more than one search intent?",
+        "a": "Usually it should not. One page should have one main job. If two keywords have the same intent and the same top results, target them with one page. If the intents differ, publish separate pages and link them."
+      }
+    ]
+  },
+  {
+    "slug": "seo-for-freight-forwarders",
+    "seoTitle": "SEO for Freight Forwarders 2027: Rank for Shipping Enquiries",
+    "title": "SEO for Freight Forwarders in 2027: How to Rank for High-Value Shipping Enquiries",
+    "description": "SEO for freight forwarders in 2027: how to rank lane, service and commodity pages in Google and get named in ChatGPT and AI Overviews, step by step.",
+    "date": "2026-12-03",
+    "author": "team",
+    "topics": [
+      "B2B"
+    ],
+    "industries": [
+      "Logistics"
+    ],
+    "image": "/insights/seo-for-freight-forwarders-banner.jpg",
+    "intro": "An importer in Birmingham needs a pallet of electronics moved from Shenzhen. They do not search for \"logistics company\". They search for \"freight forwarder China to UK\", read an AI answer, and message the two or three firms it names. SEO for freight forwarders is the work of making your website the one that appears at that moment. This guide shows how forwarders win high-value shipping enquiries in 2027: which searches matter, how to build lane, service and commodity pages, what Google and ChatGPT reward, and how to measure quote requests by source.",
+    "tldr": [
+      "SEO for freight forwarders means ranking for the exact lane, mode and goods a shipper searches, such as \"freight forwarder China to UK\", not for broad terms like \"logistics\".",
+      "When we searched \"seo for freight forwarders\" on Google UK, the AI Overview said the approach works best when you target specific shipping routes, modes and commodities.",
+      "Google shows AI Overviews on 57.9% of question searches against 21% of all keywords (Ahrefs), and shippers ask plenty of questions about customs, Incoterms and transit times.",
+      "ChatGPT's shortlist of forwarders for a China to UK import leaned on specifics each firm states on its own site, such as in-house customs clearance and its own teams in China.",
+      "Track quote requests by lane and by source, not just visits, so you know which pages bring profitable freight."
+    ],
+    "body": [
+      {
+        "type": "h2",
+        "text": "What is SEO for freight forwarders?"
+      },
+      {
+        "type": "callout",
+        "variant": "definition",
+        "title": "Definition",
+        "text": "SEO for freight forwarders is the practice of improving your website so it appears in Google, Bing and AI answers when shippers search for the lanes, services and goods you handle. The aim is quote requests from importers and exporters who are ready to book, not general traffic."
+      },
+      {
+        "type": "p",
+        "text": "In plain English, it is about being the clear answer when a buyer types a real shipping question. A freight forwarder sells a service that is hard to compare at first glance, so buyers search in detail: the route, the mode (sea, air, rail or road), the goods and who handles customs. Your site needs a page that answers each of those."
+      },
+      {
+        "type": "p",
+        "text": "This guide covers forwarders only. If you run a wider logistics business, read our guides on [logistics marketing](/insights/logistics-marketing) and [logistics leads](/insights/logistics-leads), or [3PL marketing](/insights/third-party-logistics-marketing) if you run warehouses. For an agency view of the whole channel, see our page on [SEO for logistics companies](/seo-agency-for-logistics-companies)."
+      },
+      {
+        "type": "h2",
+        "text": "Why does SEO matter for freight forwarders in 2027?"
+      },
+      {
+        "type": "p",
+        "text": "SEO matters because shippers research alone before they contact anyone. [Gartner](https://www.gartner.com/en/newsroom/press-releases/2025-06-25-gartner-sales-survey-finds-61-percent-of-b2b-buyers-prefer-a-rep-free-buying-experience) found 61% of B2B buyers prefer a rep-free buying experience, which means your website and your AI answer presence do the first sales conversation for you."
+      },
+      {
+        "type": "p",
+        "text": "Search also now ends in an answer, not a list of links. [Ahrefs](https://ahrefs.com/blog/ai-overview-triggers/) found AI Overviews on 57.9% of question searches, against 21% of all keywords. Ranking in the top 10 still helps too: an [Ahrefs update](https://ahrefs.com/blog/ai-overview-citations-top-10/) found 38% of pages cited in Google AI Overviews also rank in the top 10 for the same query."
+      },
+      {
+        "type": "stats",
+        "title": "Why shippers find forwarders through search",
+        "items": [
+          {
+            "value": "61%",
+            "label": "of B2B buyers prefer a rep-free buying experience (Gartner, 2025)"
+          },
+          {
+            "value": "57.9%",
+            "label": "of question searches show an AI Overview, against 21% of all keywords (Ahrefs)"
+          },
+          {
+            "value": "38%",
+            "label": "of pages cited in AI Overviews also rank in the top 10 (Ahrefs, March 2026 update)"
+          }
+        ],
+        "source": {
+          "label": "Gartner and Ahrefs",
+          "href": "https://ahrefs.com/blog/ai-overview-triggers/",
+          "note": "Gartner sales survey, 25 June 2025; Ahrefs AI Overview studies"
+        }
+      },
+      {
+        "type": "p",
+        "text": "For your business, that means a forwarder with clear, specific pages can be recommended even when a much bigger name has more brand awareness. Google and AI assistants pick the page that answers the question best."
+      },
+      {
+        "type": "h2",
+        "text": "What do shippers search for before choosing a freight forwarder?"
+      },
+      {
+        "type": "p",
+        "text": "Shippers search by lane, mode, goods, customs task and comparison. Each type of search needs its own page, because one general \"services\" page cannot answer all of them. The examples below show one search of each type."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Search type",
+          "Example search",
+          "Page that answers it"
+        ],
+        "rows": [
+          [
+            "Lane",
+            "freight forwarder china to uk",
+            "One page per trade lane"
+          ],
+          [
+            "Mode",
+            "LCL shipping from China to UK",
+            "One page per mode, such as sea, air, rail and road"
+          ],
+          [
+            "Goods",
+            "how to ship batteries by sea",
+            "One page per commodity you handle well"
+          ],
+          [
+            "Customs and terms",
+            "DDP vs FOB for UK imports",
+            "A short guide per customs or Incoterms question"
+          ],
+          [
+            "Comparison and cost",
+            "how much do freight forwarders charge in the UK",
+            "A pricing explainer with ranges and what changes the price"
+          ],
+          [
+            "Place",
+            "freight forwarder Felixstowe",
+            "A page for each port, airport or depot you serve"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "How do you rank a freight forwarder website in Google?"
+      },
+      {
+        "type": "p",
+        "text": "You rank by publishing specific pages for the routes, modes and goods you really handle, and making each one the most useful answer for its search. Google's own AI Overview says so. When we searched \"seo for freight forwarders\" on Google UK on 3 December 2026, the AI Overview said the approach works best when you target specific shipping routes, modes and commodities rather than broad terms like \"logistics\" or \"freight forwarding\"."
+      },
+      {
+        "type": "image",
+        "src": "/insights/seo-for-freight-forwarders-ai-overview.jpg",
+        "alt": "Google UK AI Overview for the search seo for freight forwarders, saying it works best when you target specific shipping routes, modes and commodities, with core pillars including trade lane pages and service and mode pages",
+        "caption": "Google UK's AI Overview for \"seo for freight forwarders\", 3 December 2026."
+      },
+      {
+        "type": "h3",
+        "text": "Which pages should a freight forwarder build first?"
+      },
+      {
+        "type": "p",
+        "text": "Start with the lanes that already bring you work, then add modes and goods. Each page should be built the same way so a buyer finds the same answers every time."
+      },
+      {
+        "type": "steps",
+        "title": "Build a lane page that ranks",
+        "items": [
+          {
+            "title": "Name the lane in the title and H1",
+            "text": "Use the exact words a buyer types, for example \"Freight forwarder China to UK\", with the mode if the page is mode specific."
+          },
+          {
+            "title": "Answer the first questions in the opening paragraph",
+            "text": "Say which modes you run on the lane, typical transit times, and whether you handle UK customs clearance yourselves."
+          },
+          {
+            "title": "Show your own detail",
+            "text": "Add ports and airports you use, how often you consolidate, the Incoterms you quote on and your collection area. Specifics are what make a page citable."
+          },
+          {
+            "title": "Add proof",
+            "text": "Show trade body membership such as BIFA where you hold it, insurance, years on the lane and anonymous or approved customer quotes."
+          },
+          {
+            "title": "Finish with a short quote form",
+            "text": "Ask for origin, destination, goods, weight or volume and timing. Fewer fields mean more enquiries."
+          }
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "Do commodity and port pages help a freight forwarder rank?"
+      },
+      {
+        "type": "p",
+        "text": "Yes, because they match narrower searches with real buying intent. Someone searching \"how to ship batteries by sea\" or \"freight forwarder Felixstowe\" is closer to booking than someone reading about shipping in general. Build a commodity page only for goods you handle well and can explain properly, such as dangerous goods paperwork, temperature control or project cargo. Build a place page for each port or airport where you have a real operation."
+      },
+      {
+        "type": "h2",
+        "text": "How do AI assistants decide which freight forwarders to recommend?"
+      },
+      {
+        "type": "p",
+        "text": "AI assistants recommend forwarders whose pages state clear, checkable detail and who are mentioned on trusted sites. We tested this with a neutral prompt in ChatGPT with search on: \"What should I look for when choosing a freight forwarder for importing from China to the UK? Give me a short list of freight forwarders to consider.\""
+      },
+      {
+        "type": "image",
+        "src": "/insights/seo-for-freight-forwarders-chatgpt-criteria.jpg",
+        "alt": "ChatGPT answer listing seven criteria for choosing a freight forwarder: China network, shipping options, customs clearance, transparent pricing, tracking, insurance and credentials such as BIFA membership",
+        "caption": "ChatGPT's criteria for choosing a freight forwarder for China to UK imports, 3 December 2026."
+      },
+      {
+        "type": "p",
+        "text": "The answer first gave buyers seven checks: China network, shipping options, customs clearance, transparent pricing, tracking, insurance and credentials such as BIFA membership. It then named five forwarders, and the reasons given were specific details each firm publishes, such as having its own teams in 36 Chinese cities, in-house UK customs clearance, rail freight and bonded storage."
+      },
+      {
+        "type": "image",
+        "src": "/insights/seo-for-freight-forwarders-chatgpt-shortlist.jpg",
+        "alt": "ChatGPT shortlist of freight forwarders for China to UK imports, with CTS International and Mercator Cargo listed with the reasons each was chosen",
+        "caption": "The start of ChatGPT's shortlist, with the reason given for each forwarder, 3 December 2026."
+      },
+      {
+        "type": "p",
+        "text": "The takeaway for your site is simple. Each of the seven criteria is a section you can write. If your page says plainly whether you clear customs in-house, where your overseas partners are, how you price door to door and what insurance you arrange, an assistant has facts to quote. A page that only says \"global logistics solutions\" gives it nothing."
+      },
+      {
+        "type": "p",
+        "text": "Google's AI Overview for \"freight forwarder china to uk\" works the same way. It listed forwarders for commercial cargo, explained FCL and LCL, DDP, FOB and EXW, gave typical sea and air transit times, and listed the paperwork buyers need, including commercial invoice, packing list and HS codes. The sources it cited include pages from forwarders such as Mercator Cargo and KG Logistics."
+      },
+      {
+        "type": "image",
+        "src": "/insights/seo-for-freight-forwarders-china-uk-ai-overview.jpg",
+        "alt": "Google UK AI Overview for the search freight forwarder china to uk, listing UK freight forwarders, parcel brokers and consolidation agents with source panels on the right",
+        "caption": "Google UK's AI Overview for \"freight forwarder china to uk\", 3 December 2026."
+      },
+      {
+        "type": "p",
+        "text": "To see how to get named in these answers in more detail, read our guides on [how to rank in ChatGPT](/insights/how-to-rank-in-chatgpt) and [how to rank in Google AI Overviews and AI Mode](/insights/how-to-rank-in-ai-overviews)."
+      },
+      {
+        "type": "h2",
+        "text": "What should a freight forwarder put on every lane page?"
+      },
+      {
+        "type": "checklist",
+        "title": "Lane page checklist",
+        "items": [
+          "**Modes and transit times.** State sea (FCL and LCL), air, rail or road, with realistic ranges and what can change them.",
+          "**Customs.** Say whether you make declarations in-house, who pays duty and VAT, and which paperwork you need from the shipper.",
+          "**Incoterms.** Explain EXW, FOB, CIF and DDP in two lines each and say which you quote on most.",
+          "**Pricing.** Show what is included in a door to door quote and which destination charges can apply.",
+          "**Insurance and liability.** Say what cargo cover you arrange and where your trading conditions can be read.",
+          "**Tracking and contact.** Explain how updates reach the shipper and name a team or person to call.",
+          "**Proof.** Add accreditations, years on the lane and a short, approved customer quote."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "How do you get links and mentions for a freight forwarder website?"
+      },
+      {
+        "type": "p",
+        "text": "You earn mentions by being useful where freight buyers and trade media already look. Branded web mentions matter for AI visibility, and a forwarder can build them without large budgets."
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Publish a practical guide.** A paperwork checklist or a transit time explainer on your main lane is the kind of resource trade writers link to.",
+          "**Use trade body and directory listings.** Keep your name, address and details identical on listings such as your BIFA member profile, and your Google Business Profile and Bing Places entries.",
+          "**Give expert comment.** Offer short, factual comments to freight and import media on port delays, customs changes or seasonal peaks.",
+          "**Ask partners and customers.** Overseas agents, warehouse partners and customers can mention and link to you on their own sites.",
+          "**Be active on LinkedIn.** Share lane updates and customs notes from named people on your team, because buyers check there."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "How do you measure SEO for freight forwarders?"
+      },
+      {
+        "type": "p",
+        "text": "Measure quote requests by lane and source, then check which pages bring profitable freight. Visits alone hide this, because a hundred visits to a general page can bring less than five visits to a lane page."
+      },
+      {
+        "type": "steps",
+        "title": "Set up lane tracking",
+        "items": [
+          {
+            "title": "Track quote form submissions as a key event",
+            "path": "Google Analytics 4 > Admin > Events > Mark as key event",
+            "text": "Record each quote request and pass the lane or page path with it."
+          },
+          {
+            "title": "Group queries by lane in Search Console",
+            "path": "Search Console > Performance > Search results > New > Query > Custom (regex)",
+            "text": "Filter with a regex such as china|asia|shenzhen to see impressions and clicks for one lane at a time."
+          },
+          {
+            "title": "Check AI referrals",
+            "text": "Look for visits from ChatGPT and other assistants in your acquisition report. Our guide to [tracking AI traffic for free](/insights/track-ai-traffic) shows the exact steps."
+          },
+          {
+            "title": "Match enquiries to jobs won",
+            "text": "Ask every new customer how they found you and record the lane. Review monthly and build more pages for the lanes that bring repeat work."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "How long does SEO take for a freight forwarder?"
+      },
+      {
+        "type": "p",
+        "text": "It usually takes months, not weeks, and it depends on how competitive your lane is and how much of your site is already in place. Specific lane and commodity searches have fewer competitors, so a focused page can start to show earlier than a broad one. Our guide on [how long SEO takes](/insights/how-long-does-seo-take) sets out a realistic timeline."
+      }
+    ],
+    "faq": [
+      {
+        "q": "What is SEO for freight forwarders?",
+        "a": "It is the work of making a freight forwarder's website appear in Google, Bing and AI answers for the lanes, modes and goods shippers search for, so the site brings quote requests from ready-to-book buyers."
+      },
+      {
+        "q": "What keywords should a freight forwarder target?",
+        "a": "Target lane searches such as \"freight forwarder China to UK\", mode searches such as \"LCL shipping from China\", goods searches such as shipping batteries by sea, customs questions such as DDP vs FOB, and port searches such as \"freight forwarder Felixstowe\"."
+      },
+      {
+        "q": "Do freight forwarders need local SEO?",
+        "a": "Yes if you have an office, depot or collection area that buyers search by place. Keep your Google Business Profile and Bing Places details complete and consistent, and build a page for each port or airport where you have a real operation."
+      },
+      {
+        "q": "How do I get my freight forwarding company recommended by ChatGPT?",
+        "a": "Publish clear, checkable details on your site, such as customs handling, overseas partners, pricing and insurance, and earn mentions on trusted sites. Then test prompts your buyers would use and track visits from AI assistants."
+      },
+      {
+        "q": "Is SEO better than paid ads for a freight forwarder?",
+        "a": "They do different jobs. Ads give quick enquiries while you pay for them. SEO builds pages that keep bringing enquiries from lanes you serve, so many forwarders use both and track cost per won shipment."
+      }
+    ]
+  },
+  {
+    "slug": "check-backlinks-of-a-website",
+    "seoTitle": "Check Backlinks of a Website in 2027: Free Methods",
+    "title": "How to Check the Backlinks of Any Website in 2027: Free Methods",
+    "description": "Check backlinks of a website for free in 2027: Search Console for your own site, a free backlink checker for any competitor, and how to read the results.",
+    "date": "2026-12-03",
+    "author": "team",
+    "topics": [
+      "SEO - Begins"
+    ],
+    "industries": [],
+    "image": "/insights/check-backlinks-of-a-website-banner.jpg",
+    "intro": "Every few weeks someone asks us who is linking to their website, or why a competitor keeps outranking them. Both questions start in the same place: a backlink check. You can check the backlinks of a website for free in a few minutes. Use Google Search Console for your own site and a free backlink checker for any other site, then read four numbers: referring domains, anchor text, link relevance and new or lost links. This guide shows exactly where to click, which free tools to use, how to read what you find and how to spot links worth copying.",
+    "tldr": [
+      "To check the backlinks of your own website for free, open Google Search Console, go to Links and read the Top linking sites report.",
+      "To check the backlinks of any other website, paste the domain into a free backlink checker such as the Ahrefs, Semrush or Moz free tools. Free versions show a sample, usually the top 100 links.",
+      "Count referring domains (the sites that link to you), not total backlinks. Our own Search Console shows 22 external links from just 4 sites.",
+      "A good backlink comes from a relevant, trusted site, uses natural anchor text and sits on a page real people read.",
+      "Check monthly, note new and lost links, and use a competitor's link list to find sites worth approaching."
+    ],
+    "body": [
+      {
+        "type": "h2",
+        "text": "What does it mean to check the backlinks of a website?"
+      },
+      {
+        "type": "p",
+        "text": "Checking the backlinks of a website means finding every other site that links to it and reading what those links say. A backlink is a link from another website to yours. Search engines treat links as votes of trust, so the list of who links to a site tells you a lot about how well it can rank."
+      },
+      {
+        "type": "callout",
+        "variant": "definition",
+        "title": "Backlinks versus referring domains",
+        "text": "A backlink is one link. A referring domain is one website that links to you, however many times. Ten links from one blog are ten backlinks but one referring domain. Referring domains are the number to watch."
+      },
+      {
+        "type": "h2",
+        "text": "How do you check the backlinks of your own website for free?"
+      },
+      {
+        "type": "p",
+        "text": "Use Google Search Console. It is free, it shows links Google has actually found, and it is the most accurate source for your own site. You need to have verified your site first. Google's own AI Overview for this search names Search Console first for your own website, then Ahrefs Webmaster Tools."
+      },
+      {
+        "type": "image",
+        "src": "/insights/check-backlinks-1.jpg",
+        "alt": "Google AI Overview for the search check backlinks of a website, recommending Google Search Console for your own site and a free backlink checker tool for a competitor's",
+        "caption": "Google's AI Overview for \"check backlinks of a website\", searched on google.co.uk on 3 December 2026."
+      },
+      {
+        "type": "steps",
+        "title": "Check your backlinks in Google Search Console",
+        "items": [
+          {
+            "title": "Open the Links report",
+            "text": "Sign in to Search Console, choose your property and click Links in the left menu.",
+            "path": "Search Console > Links"
+          },
+          {
+            "title": "Read the external links panel",
+            "text": "External links shows your top linked pages, your top linking sites and your top linking text (the anchor text). Internal links, on the right, are links between your own pages.",
+            "path": "Links > External links"
+          },
+          {
+            "title": "Open the full list",
+            "text": "Click More under Top linking sites to see every site Google reports, with the number of links from each.",
+            "path": "Top linking sites > More"
+          },
+          {
+            "title": "Export it",
+            "text": "Use Export external links at the top right to save the data to Google Sheets or a CSV file, so you can compare it month by month.",
+            "path": "Links > Export external links"
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Here is our own report from 3 December 2026. It is a useful example because it shows why you should look past the headline number."
+      },
+      {
+        "type": "image",
+        "src": "/insights/check-backlinks-2.jpg",
+        "alt": "Google Search Console Links report for maai.agency showing 22 external links, top linking sites medium.com 12, tumgik.com 5, startupxplore.com 4 and curato.ai 1",
+        "caption": "The Links report in our own Search Console on 3 December 2026."
+      },
+      {
+        "type": "stats",
+        "title": "What our own Links report shows",
+        "items": [
+          {
+            "value": "22",
+            "label": "external links to maai.agency"
+          },
+          {
+            "value": "4",
+            "label": "sites those links come from"
+          },
+          {
+            "value": "12",
+            "label": "links from a single site, more than half of the total"
+          }
+        ],
+        "source": {
+          "label": "Google Search Console, maai.agency property",
+          "note": "Links report, read 3 December 2026"
+        }
+      },
+      {
+        "type": "p",
+        "text": "Twenty-two links sounds healthier than four sites. The second figure is the honest one. When more than half of your links come from one site, losing that site would change your profile overnight. That is why we always look at the top linking sites list before the total."
+      },
+      {
+        "type": "p",
+        "text": "Google shows the main sources it has found, which may not be every link on the web. For a fuller picture of your own site, add two more free sources. Bing Webmaster Tools has its own backlinks report (our guide to [Bing Webmaster Tools](/insights/bing-webmaster-tools) shows how to set it up), and Ahrefs Webmaster Tools gives verified site owners a broader breakdown, including follow and nofollow links."
+      },
+      {
+        "type": "h2",
+        "text": "How do you check the backlinks of any website or competitor?"
+      },
+      {
+        "type": "p",
+        "text": "Use a free backlink checker. Paste the competitor's domain into the tool and it returns a sample of that site's strongest links, its referring domains and a strength score. Search Console only works for sites you own, so a backlink checker is the only free way to see another site's links."
+      },
+      {
+        "type": "image",
+        "src": "/insights/check-backlinks-3.jpg",
+        "alt": "ChatGPT answer listing six free backlink checker tools: Ahrefs, Google Search Console, Semrush, Moz Link Explorer, Bing Webmaster Tools and Seobility, with what each gives for free",
+        "caption": "ChatGPT's answer to \"what are the best free ways to check the backlinks of a website?\", with web search on, on 3 December 2026."
+      },
+      {
+        "type": "p",
+        "text": "The free tools that appear in Google results and in AI answers all work the same way, but each shows something slightly different:"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Free tool",
+          "What you see for free",
+          "Best for"
+        ],
+        "rows": [
+          [
+            "Ahrefs free backlink checker",
+            "Top 100 backlinks, referring domains and Domain Rating",
+            "Quick competitor checks"
+          ],
+          [
+            "Semrush free backlink checker",
+            "Authority Score, total backlinks, referring domains and follow or nofollow split",
+            "Seeing link types"
+          ],
+          [
+            "Moz Link Explorer (free account)",
+            "Domain Authority, backlinks and Spam Score",
+            "Judging link quality"
+          ],
+          [
+            "Backlinko free checker",
+            "Authority Score, referring domains and top backlinks, powered by Semrush data, three free checks a day",
+            "A second opinion"
+          ],
+          [
+            "Bing Webmaster Tools",
+            "Backlinks to sites you verify, plus comparisons with other sites",
+            "Extra data on your own site"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "No two tools show the same numbers, because each one crawls the web separately. Pick one checker and stick with it, so that your month-to-month comparison is fair. Free versions cap the results, so use them to spot patterns, not to count every link. When a checker asks you to prove you are human, complete that check yourself in your own browser."
+      },
+      {
+        "type": "p",
+        "text": "People ask a lot of follow-up questions once they run their first check, and Google shows them in its People Also Ask box."
+      },
+      {
+        "type": "image",
+        "src": "/insights/check-backlinks-4.jpg",
+        "alt": "Google People Also Ask box for how to check backlinks of a website, with questions about checking backlinks for free, whether backlinks still matter, finding backlinks using Google and finding backlink sites",
+        "caption": "People Also Ask for \"how to check backlinks of a website\" on google.co.uk, 3 December 2026."
+      },
+      {
+        "type": "p",
+        "text": "Searching Google directly for your competitor's links is not a reliable method. The old link: search operator no longer returns backlinks, so use Search Console or a checker instead."
+      },
+      {
+        "type": "h2",
+        "text": "How do you read a backlink report?"
+      },
+      {
+        "type": "p",
+        "text": "Read a backlink report in four steps: count referring domains, check where the links point, read the anchor text and look at the trend. Total backlinks is the least useful number on the page."
+      },
+      {
+        "type": "checklist",
+        "title": "What to look at in any backlink report",
+        "items": [
+          "**Referring domains.** How many different sites link to the site. A profile with 40 referring domains beats one with 400 links from 3 sites.",
+          "**Top linked pages.** Which pages earn links. These are the pages your buyers and other sites find most useful.",
+          "**Anchor text.** The words used for the link. A mix of brand names, page titles and plain phrases looks natural. Hundreds of identical keyword-heavy anchors look forced.",
+          "**Relevance.** Whether the linking site covers the same topic or industry. One link from a respected trade site is worth more than twenty from unrelated blogs.",
+          "**Follow and nofollow.** Nofollow links tell search engines not to pass credit. They still send visitors and can still earn brand mentions.",
+          "**New and lost links.** Links appearing or disappearing over the last 30 to 90 days."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Authority scores such as Domain Rating, Authority Score and Domain Authority are each a tool's own estimate. Google does not use them. Treat them as a quick way to compare sites inside the same tool, and compare a competitor's number with yours in the same checker."
+      },
+      {
+        "type": "h2",
+        "text": "Which backlinks are good and which are risky?"
+      },
+      {
+        "type": "p",
+        "text": "A good backlink comes from a relevant, real site, sits in useful content and uses natural wording. A risky backlink comes from a site built only to sell links, from an unrelated foreign-language directory or from a page stuffed with hundreds of outbound links."
+      },
+      {
+        "type": "compare",
+        "title": "Quick test for a link",
+        "columns": [
+          {
+            "title": "Usually good",
+            "tone": "good",
+            "items": [
+              "A trade body, supplier or customer site in your industry",
+              "A local news site or business directory with real listings",
+              "An article that names you in a useful context",
+              "A page that real visitors could plausibly read"
+            ]
+          },
+          {
+            "title": "Usually worth ignoring or checking",
+            "tone": "bad",
+            "items": [
+              "Pages that exist only to list hundreds of links",
+              "Sudden spikes of links with identical anchor text",
+              "Sites in unrelated topics or languages with no real audience",
+              "Links you did not ask for that sit in comment spam"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Most odd-looking links are harmless. Google says its systems ignore most spammy links, so you do not need to disavow them. Consider the disavow tool only if you have a Manual Actions message in Search Console for unnatural links or you have paid for links in the past. For everything else, put your effort into earning better links."
+      },
+      {
+        "type": "h2",
+        "text": "How do you use a competitor's backlinks to find link opportunities?"
+      },
+      {
+        "type": "p",
+        "text": "Run your closest competitor through a free checker, list the sites that link to them and sort those sites by whether you could earn a link from them as well. This is often called a link gap check, and it turns a backlink report into a to-do list."
+      },
+      {
+        "type": "steps",
+        "title": "A simple competitor link check",
+        "items": [
+          {
+            "title": "Choose two or three competitors",
+            "text": "Pick businesses that rank above you for the searches you want. Local firms and direct rivals are better than the biggest brand in the market."
+          },
+          {
+            "title": "Export or note their top referring domains",
+            "text": "A free checker shows around the top 100 links. That is enough to see the pattern."
+          },
+          {
+            "title": "Sort the sites by type",
+            "text": "Group them into trade bodies, directories, press, partners, customers and supplier pages. Each group has a different way in."
+          },
+          {
+            "title": "Remove what you cannot copy",
+            "text": "Skip paid links and sponsored posts. Keep the sites that list members, publish industry news, run awards or accept expert comment."
+          },
+          {
+            "title": "Pitch the first five",
+            "text": "Offer something useful: a quote, a data point, a guest article or a correction. Then recheck in a month."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "If you would rather hand this over, our [link building services](/link-building-services) cover the research and outreach, and our guide to [B2B link building](/insights/b2b-link-building) explains the tactics that still work, from digital PR to original data. Both go further than a checker can on the question of how to win the link, which is the part a report will never tell you."
+      },
+      {
+        "type": "h2",
+        "text": "How often should you check your backlinks?"
+      },
+      {
+        "type": "p",
+        "text": "Check your backlinks once a month. A monthly check is frequent enough to catch a lost link or a spam spike early and infrequent enough to keep the numbers meaningful."
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "text": "Export the Search Console Links report on the same day each month and save it in a sheet."
+          },
+          {
+            "text": "Record referring domains, top linking sites and top linked pages."
+          },
+          {
+            "text": "Note new links, lost links and any link that points to a page that no longer exists, so you can redirect it."
+          },
+          {
+            "text": "Add the figures to your monthly SEO report. Our [SEO report template](/insights/seo-report-template) shows where link data sits among the other numbers."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Do backlinks still matter in 2027?"
+      },
+      {
+        "type": "p",
+        "text": "Yes. Backlinks still help pages rank in Google, and links and mentions from trusted sites also shape which businesses AI tools mention in their answers. A backlink check is the quickest way to see which of those signals you have today. Our [Ahrefs Site Explorer guide](/insights/ahrefs-site-explorer) shows how to go deeper on any competitor when a free checker is not enough, and our guide to a [free Ahrefs alternative](/insights/ahrefs-free-alternative) lists the other free tools worth setting up."
+      }
+    ],
+    "faq": [
+      {
+        "q": "How can I check my website's backlinks for free?",
+        "a": "Open Google Search Console, choose your site and click Links. The Top linking sites report lists the sites that link to you. You can also use Bing Webmaster Tools and Ahrefs Webmaster Tools, both free for sites you verify."
+      },
+      {
+        "q": "How do I check the backlinks of a competitor's website?",
+        "a": "Paste their domain into a free backlink checker from Ahrefs, Semrush or Moz. You will see a sample of their strongest links and referring domains. Search Console cannot show another site's links."
+      },
+      {
+        "q": "How to find backlinks of a website using Google?",
+        "a": "Google does not show a full list of backlinks in its search results, and the old link: search no longer works. Use Search Console for your own site or a backlink checker for any other site."
+      },
+      {
+        "q": "Why do two backlink checkers show different numbers?",
+        "a": "Each tool runs its own crawler and keeps its own index, so each finds a different set of links. Use one tool consistently and compare it with itself over time."
+      },
+      {
+        "q": "How many backlinks does a website need?",
+        "a": "There is no fixed number. Look at the sites ranking above you for your main searches and compare their referring domains with yours, then focus on relevant links rather than a target count."
+      },
+      {
+        "q": "Should I disavow bad backlinks?",
+        "a": "Rarely. Google says its systems ignore most spammy links. Use the disavow tool only if you have a manual action for unnatural links or you know you paid for links. Want a second opinion on your backlink profile? [Book a call with Team MAAI](/book)."
+      }
+    ]
+  },
+  {
+    "slug": "seo-for-letting-agents",
+    "seoTitle": "SEO for Letting Agents in 2027: Win More Landlords",
+    "title": "SEO for Letting Agents in 2027: How to Win More Landlord Instructions",
+    "description": "SEO for letting agents in 2027: the landlord searches to target, the pages to build, Google Business Profile steps and how to track valuation requests.",
+    "date": "2026-12-02",
+    "author": "team",
+    "topics": [
+      "SEO - Begins"
+    ],
+    "industries": [
+      "Real estate"
+    ],
+    "image": "/insights/seo-for-letting-agents-banner.jpg",
+    "intro": "Tenants start on Rightmove and Zoopla. Landlords start on Google. A landlord thinking of switching agent, or letting a property for the first time, types a search like \"letting agents in Leeds\" or \"free rental valuation\" and picks from the few agencies that show up. SEO for letting agents is the work of being one of them. This guide covers what landlords search for, the pages that win instructions, how to rank in the map pack and in AI answers, and how to track it.",
+    "tldr": [
+      "SEO for letting agents targets landlord searches (valuations, management, switching agent), because the portals already own tenant searches.",
+      "Build one page per service and one page per area, plus a rental valuation page that is easy to complete.",
+      "Your Google Business Profile, landlord reviews and consistent details decide your place in the map pack.",
+      "Landlord guides on the Renters' Rights Act, written plainly and kept fresh, earn trust and AI citations.",
+      "Track valuation requests and instructions, not just rankings, and expect results in months rather than weeks."
+    ],
+    "body": [
+      {
+        "type": "h2",
+        "text": "What is SEO for letting agents?"
+      },
+      {
+        "type": "callout",
+        "variant": "definition",
+        "title": "Definition",
+        "text": "SEO for letting agents is the practice of making your agency's website and Google Business Profile appear when landlords search for an agent to let or manage their property. The goal is landlord instructions and rental valuation requests, not tenant traffic."
+      },
+      {
+        "type": "p",
+        "text": "It differs from [SEO for estate agents](/insights/seo-for-estate-agents), which is built around sellers and sales valuations. Lettings has its own searcher, its own questions and its own trust signals. Google's AI Overview for the search \"seo for letting agents\" makes the same point: win the landlord and valuation searches, because the portals hold the tenant searches."
+      },
+      {
+        "type": "image",
+        "src": "/insights/seo-for-letting-agents-ai-overview.jpg",
+        "alt": "Google UK AI Overview for the search seo for letting agents, saying it focuses on local searches from landlords looking for property management or rental valuations rather than competing with portals",
+        "caption": "Google UK's AI Overview for \"seo for letting agents\" separates landlord searches from the portals' tenant searches."
+      },
+      {
+        "type": "p",
+        "text": "The same pages also help when a landlord asks an AI assistant who to hire. Everything below is written to work for Google, the map pack and AI answers together."
+      },
+      {
+        "type": "h2",
+        "text": "What do landlords search for before they choose a letting agent?"
+      },
+      {
+        "type": "p",
+        "text": "Landlords search in four stages: finding an agent, valuing the property, understanding the rules and comparing fees. Each stage needs its own page, because each search has a different answer."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Landlord search type",
+          "Example searches",
+          "Page that answers it"
+        ],
+        "rows": [
+          [
+            "Find an agent",
+            "letting agents in [town], property management [postcode]",
+            "Area page with services, reviews and contact"
+          ],
+          [
+            "Value the property",
+            "free rental valuation [town], how much rent can I charge",
+            "Rental valuation page with a short form"
+          ],
+          [
+            "Check the rules",
+            "Renters' Rights Act landlord guide, how to evict a tenant",
+            "Plain-English landlord guides"
+          ],
+          [
+            "Compare fees",
+            "letting agent fees [town], full management cost",
+            "Fees page with clear packages"
+          ],
+          [
+            "Switch agent",
+            "how to change letting agent, leave my agent",
+            "Switching guide with a step-by-step handover"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Google Trends shows why the generic term is not enough. Over five years in the UK, \"letting agents\" and \"landlord insurance\" sit at a steady level, while \"rental valuation\" is a much smaller but growing search. The big volume is competitive and mostly portal-led. The smaller valuation and switching searches are where an independent agency can win."
+      },
+      {
+        "type": "image",
+        "src": "/insights/letting-agents-google-trends.jpg",
+        "alt": "Google Trends chart for the UK over five years comparing rental valuation, letting agents and landlord insurance, with letting agents and landlord insurance far above rental valuation",
+        "caption": "Google Trends, UK, past five years: \"letting agents\" and \"landlord insurance\" against \"rental valuation\"."
+      },
+      {
+        "type": "h2",
+        "text": "What pages does a letting agency website need to rank?"
+      },
+      {
+        "type": "p",
+        "text": "A letting agency website needs a page for every service, a page for every area and a rental valuation page, all linked together. One generic \"Landlords\" page cannot rank for a dozen different searches, so split it."
+      },
+      {
+        "type": "h3",
+        "text": "How do you build service pages for landlords?"
+      },
+      {
+        "type": "p",
+        "text": "Write one page for each thing a landlord can buy from you. Each page should answer the first question a landlord has in its opening lines."
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "lead": "Tenant find only.",
+            "text": "Explain what is included, how you advertise, how you reference tenants and what it costs."
+          },
+          {
+            "lead": "Rent collection.",
+            "text": "Show how rent is collected, when the landlord is paid and what happens with arrears."
+          },
+          {
+            "lead": "Full management.",
+            "text": "Cover repairs, inspections, compliance and the out-of-hours line."
+          },
+          {
+            "lead": "Switching agent.",
+            "text": "Explain notice periods, how you take over the tenancy and how long the handover takes."
+          },
+          {
+            "lead": "Fees.",
+            "text": "Publish your fees. Landlords search for them, and a page that answers is more likely to be cited."
+          }
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "How do you build area pages without writing the same page ten times?"
+      },
+      {
+        "type": "p",
+        "text": "An area page works when it holds local facts a generic page cannot copy. Name the streets, postcodes and neighbourhoods you cover, the kinds of property you let, typical demand from tenants and the team members who look after the area. Link each area page to your service pages and back."
+      },
+      {
+        "type": "p",
+        "text": "The principles are the same ones that apply to [local SEO for real estate](/insights/local-seo-for-real-estate), and the 20-step [local SEO checklist](/insights/local-seo-checklist) covers the setup details. Do not duplicate text across area pages. If two pages could swap town names and read the same, merge them or add real local detail."
+      },
+      {
+        "type": "h3",
+        "text": "What should a rental valuation page include?"
+      },
+      {
+        "type": "p",
+        "text": "A rental valuation page should state the offer, ask for the minimum details and promise a reply time. It is the page most likely to turn a search into an instruction, so it gets the most attention."
+      },
+      {
+        "type": "steps",
+        "title": "How to build a rental valuation page",
+        "items": [
+          {
+            "title": "Name the area and the offer",
+            "text": "Use a heading that matches the search, such as \"Free rental valuation in [town]\", and say whether the valuation is instant online or an in-person visit."
+          },
+          {
+            "title": "Keep the form short",
+            "text": "Ask for postcode, property type, bedrooms and contact details. Every extra field loses landlords."
+          },
+          {
+            "title": "Show proof next to the form",
+            "text": "Add your redress scheme, client money protection, Propertymark membership if you hold it, and a few real landlord reviews."
+          },
+          {
+            "title": "Answer the follow-up questions",
+            "text": "Explain how you set the rent, how long a typical let takes and what happens after the valuation."
+          },
+          {
+            "title": "Link to the next step",
+            "text": "Point to your fees page and the full management page so the landlord can keep reading."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Google already answers these searches directly. For \"free rental valuation Leeds\", the AI Overview lists agents offering instant online estimates and in-person appraisals, and shows the pages it drew from. Pages that say clearly what the valuation involves are easier for Google to quote."
+      },
+      {
+        "type": "image",
+        "src": "/insights/letting-agents-rental-valuation-ai-overview.jpg",
+        "alt": "Google UK AI Overview for free rental valuation Leeds, listing letting agents that offer instant online rental estimates and in-person appraisals, with source pages on the right",
+        "caption": "Google UK's AI Overview for \"free rental valuation leeds\" names agents that state their valuation offer clearly."
+      },
+      {
+        "type": "h2",
+        "text": "How do letting agents rank in the Google map pack?"
+      },
+      {
+        "type": "p",
+        "text": "Letting agents rank in the map pack by choosing the right Google Business Profile categories, keeping details consistent, earning reviews from landlords and linking the profile to a strong page. Local results sit above the organic links, so this is often where a landlord first sees you."
+      },
+      {
+        "type": "checklist",
+        "items": [
+          "Primary category matches what you want to be found for, such as Letting agent, with Property management company added only if you offer it.",
+          "Name, address, phone number and opening hours match your website and every directory exactly.",
+          "Services are listed in full: tenant find, rent collection, full management and rental valuations.",
+          "Reviews come from landlords as well as tenants, and you reply to each one.",
+          "Photos and posts show your local team and the areas you cover.",
+          "The website link goes to the most relevant page, such as your area or valuation page, not just the homepage."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Landlord reviews matter most, because a landlord reading them is looking for proof that you collect rent and handle repairs well. Ask at a natural moment, such as the first rent payment or a resolved maintenance issue. For a deeper walk-through, see our guide to [local SEO for real estate](/insights/local-seo-for-real-estate)."
+      },
+      {
+        "type": "h2",
+        "text": "How does the Renters' Rights Act change SEO for letting agents?"
+      },
+      {
+        "type": "p",
+        "text": "The Renters' Rights Act 2025 changes tenancy rules in England, including the end of section 21 no-fault evictions, so landlords are searching for plain explanations of what it means for them. Agencies that publish accurate, current guides become the source landlords and AI tools quote."
+      },
+      {
+        "type": "p",
+        "text": "Write guides around the questions landlords ask: what changes for existing tenancies, how rent increases work, how to regain possession and what an agent does to keep them compliant. Date each guide, check it against the government's own guidance and update it when the rules or guidance change. Do not publish a guide you cannot keep current."
+      },
+      {
+        "type": "h2",
+        "text": "How do letting agents show up in Google AI Overviews and ChatGPT?"
+      },
+      {
+        "type": "p",
+        "text": "Letting agents show up in AI answers by ranking in normal search first, then making each page answer one question in its opening lines and keeping agency facts consistent everywhere. AI Overviews draw mostly from pages that already rank, so SEO comes before AI visibility, as we explain in our guide to [ranking in Google AI Overviews](/insights/how-to-rank-in-ai-overviews)."
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "lead": "Answer first.",
+            "text": "Open each section with the direct answer, then add detail."
+          },
+          {
+            "lead": "Name the facts.",
+            "text": "State your areas, services, fees and redress scheme in plain text, not only in images."
+          },
+          {
+            "lead": "Keep details identical.",
+            "text": "Use the same agency name, address and phone number on your site, Google Business Profile and directories."
+          },
+          {
+            "lead": "Set up Bing.",
+            "text": "ChatGPT search and Copilot lean on Bing, so follow our [Bing Webmaster Tools guide](/insights/bing-webmaster-tools)."
+          },
+          {
+            "lead": "Earn mentions.",
+            "text": "Local press, landlord associations and partner sites that name your agency help AI tools trust you."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Our guides on [Answer Engine Optimisation](/insights/answer-engine-optimisation) and [how to rank in ChatGPT](/insights/how-to-rank-in-chatgpt) cover the wider method."
+      },
+      {
+        "type": "h2",
+        "text": "How do you find landlord searches your site does not answer yet?"
+      },
+      {
+        "type": "p",
+        "text": "Search Console shows every query that put your site in front of someone, including ones you have no page for. Filter for a landlord term and see how many impressions you earn and where you sit. Our own data shows how this looks: the query \"seo for letting agents\" earned 117 impressions and no clicks in three months on maai.agency, at an average position of 76.8, because we had no matching page. That is the signal to write one."
+      },
+      {
+        "type": "stats",
+        "title": "One query with no matching page: Search Console, last 3 months",
+        "items": [
+          {
+            "value": "117",
+            "label": "impressions"
+          },
+          {
+            "value": "0",
+            "label": "clicks"
+          },
+          {
+            "value": "76.8",
+            "label": "average position"
+          }
+        ],
+        "source": {
+          "label": "MAAI",
+          "note": "Google Search Console, maai.agency, query \"seo for letting agents\", 3 months to 30 November 2026"
+        }
+      },
+      {
+        "type": "image",
+        "src": "/insights/letting-agents-search-console-query.jpg",
+        "alt": "Google Search Console performance chart for the query seo for letting agents showing 0 clicks, 117 impressions and an average position of 76.8 over three months",
+        "caption": "Search Console, query filter \"seo for letting agents\": impressions with no page to answer them."
+      },
+      {
+        "type": "steps",
+        "title": "How to find landlord queries without a page",
+        "items": [
+          {
+            "title": "Open Performance",
+            "path": "Search Console > Performance > Search results",
+            "text": "Set the date range to 3 months."
+          },
+          {
+            "title": "Filter by query",
+            "path": "Add filter > Query > Query containing",
+            "text": "Try landlord, rental valuation, property management and letting agent in turn."
+          },
+          {
+            "title": "Sort by impressions",
+            "text": "Queries with high impressions and an average position above 20 have no strong page behind them."
+          },
+          {
+            "title": "Match each to a page",
+            "text": "If a query has no relevant page, write one. If it has a weak page, improve it."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "How do you measure SEO for letting agents?"
+      },
+      {
+        "type": "p",
+        "text": "Measure SEO for letting agents by the business results it should produce: valuation requests, landlord enquiries and instructions, then rankings and impressions as supporting signals. Rankings on their own do not pay the rent."
+      },
+      {
+        "type": "table",
+        "head": [
+          "What to track",
+          "Where to find it",
+          "What it tells you"
+        ],
+        "rows": [
+          [
+            "Valuation requests",
+            "Your form or CRM, tagged by source",
+            "Whether search brings landlords"
+          ],
+          [
+            "Landlord enquiries by page",
+            "GA4, key events by landing page",
+            "Which pages convert"
+          ],
+          [
+            "Impressions and position for landlord queries",
+            "Search Console",
+            "Whether visibility is growing"
+          ],
+          [
+            "Map pack calls and direction requests",
+            "Google Business Profile performance",
+            "Local visibility"
+          ],
+          [
+            "Landlord instructions won",
+            "CRM, asked at onboarding",
+            "The result that counts"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Ask every new landlord how they found you and record the answer. It is the simplest way to connect search to instructions."
+      },
+      {
+        "type": "h2",
+        "text": "How long does SEO for letting agents take?"
+      },
+      {
+        "type": "p",
+        "text": "Expect changes to your Google Business Profile to help within weeks and new pages to take months to rank. Competitive towns take longer, and a new page with no links starts from a low position, as our own query above shows. Plan for a steady programme rather than a one-off project, and review results every month."
+      },
+      {
+        "type": "h2",
+        "text": "What mistakes hold letting agents back in search?"
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "lead": "One \"Landlords\" page for everything.",
+            "text": "Split it into service, area and valuation pages."
+          },
+          {
+            "lead": "Hidden fees.",
+            "text": "Landlords search for fees. Publish them."
+          },
+          {
+            "lead": "Tenant-first websites.",
+            "text": "A site that is all property listings gives Google no landlord content to rank."
+          },
+          {
+            "lead": "Expired listings left as errors.",
+            "text": "Redirect or archive let properties cleanly so crawlers do not hit dead pages."
+          },
+          {
+            "lead": "Software limits ignored.",
+            "text": "Many agency websites run on property software that restricts page titles and URLs. Check what you can edit before planning the work."
+          },
+          {
+            "lead": "Out-of-date legal guides.",
+            "text": "A guide that describes old rules damages trust. Date it and update it."
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "What is SEO for letting agents?",
+        "a": "SEO for letting agents is the work of making your agency appear in Google, the map pack and AI answers when landlords search for an agent to let or manage their property. It focuses on valuations, management services and switching agent rather than tenant listings."
+      },
+      {
+        "q": "How do letting agents get more landlords?",
+        "a": "Letting agents get more landlords by building service, area and rental valuation pages, ranking in the Google map pack, collecting landlord reviews and publishing accurate guides on current rules. Referrals and local partnerships add to that."
+      },
+      {
+        "q": "Should a letting agent compete with Rightmove and Zoopla?",
+        "a": "No. Portals hold the tenant searches. Focus your SEO on landlord searches such as rental valuation, property management and changing agent, where an independent agency can compete."
+      },
+      {
+        "q": "How long does SEO take for a letting agency?",
+        "a": "Google Business Profile changes can help within weeks. New pages usually take months to rank, and competitive towns take longer."
+      },
+      {
+        "q": "Do reviews help a letting agent rank?",
+        "a": "Yes. Reviews support your place in the map pack, and landlords read them before they call. Ask landlords as well as tenants, and reply to every review."
+      },
+      {
+        "q": "What is the difference between SEO for estate agents and letting agents?",
+        "a": "Estate agent SEO targets sellers and sales valuations. Letting agent SEO targets landlords, rental valuations and management services, and it has its own legal topics, such as tenancy reform."
+      }
+    ]
+  },
+  {
+    "slug": "bing-webmaster-tools",
+    "seoTitle": "Bing Webmaster Tools: Setup Guide for 2027 | MAAI",
+    "title": "Bing Webmaster Tools in 2027: How to Set It Up and Why It Matters for ChatGPT Search",
+    "description": "Set up Bing Webmaster Tools in minutes: verify your site, submit your sitemap, switch on IndexNow and read the AI Performance report for Copilot citations.",
+    "date": "2026-12-02",
+    "author": "team",
+    "topics": [
+      "SEO - Begins",
+      "AEO/GEO"
+    ],
+    "industries": [],
+    "image": "/insights/bing-webmaster-tools-banner.jpg",
+    "intro": "Open Google and search for the tool that tells you how Bing sees your website, and you will find that a lot of businesses never set it up. That matters more than it used to, because ChatGPT search and Microsoft Copilot both lean on Bing. This guide shows you how to set up Bing Webmaster Tools, verify your site, submit your sitemap, switch on IndexNow and read the new AI Performance report.",
+    "tldr": [
+      "Bing Webmaster Tools is free, and setup takes about 20 minutes: sign in, add your site, verify it and submit your sitemap.",
+      "You can import your site from Google Search Console to skip verification.",
+      "ChatGPT search and Microsoft Copilot use Bing's results, so pages missing from Bing are harder for AI tools to find.",
+      "The AI Performance report, in public preview since 10 February 2026, shows which pages Copilot and Bing's AI summaries cite.",
+      "IndexNow tells Bing about new and changed pages straight away, instead of waiting for a crawl."
+    ],
+    "body": [
+      {
+        "type": "h2",
+        "text": "What is Bing Webmaster Tools and is it free?"
+      },
+      {
+        "type": "callout",
+        "variant": "definition",
+        "title": "Definition",
+        "text": "Bing Webmaster Tools is Microsoft's free service for website owners. It shows how Bing crawls, indexes and ranks your site, lets you submit pages and sitemaps, and reports when Microsoft Copilot and Bing's AI summaries cite your pages."
+      },
+      {
+        "type": "p",
+        "text": "It is free, and you can sign up with an existing Microsoft, Google or Facebook account. It does the same job for Bing that Google Search Console does for Google, so a webmaster tools site account is the first thing to set up if you want your pages to appear in Bing and in the AI tools that use Bing's results."
+      },
+      {
+        "type": "p",
+        "text": "Most business owners only ever check Google. That leaves a blind spot, because [ChatGPT search draws on Bing](/insights/how-to-rank-in-chatgpt) among its search sources, and Microsoft Copilot runs on Bing directly. A page that Bing has not indexed is much harder for those tools to find."
+      },
+      {
+        "type": "h2",
+        "text": "How do you set up Bing Webmaster Tools?"
+      },
+      {
+        "type": "p",
+        "text": "You set up Bing Webmaster Tools in four steps: open an account, add your site, verify that you own it, and submit your sitemap. Microsoft's own getting started checklist says steps one and two get you running, while the sitemap and optimisation steps are optional but highly recommended. Allow about 20 minutes."
+      },
+      {
+        "type": "image",
+        "src": "/insights/bing-webmaster-tools-getting-started-checklist.jpg",
+        "alt": "Microsoft's Bing Webmaster Tools help page titled Getting started checklist, showing step 1 open an account, step 2 add and verify your website and step 3 create and upload your sitemaps",
+        "caption": "Microsoft's getting started checklist for Bing Webmaster Tools. Steps 1 and 2 get you up and running."
+      },
+      {
+        "type": "steps",
+        "title": "How to add your site to Bing Webmaster Tools",
+        "items": [
+          {
+            "title": "Sign in",
+            "path": "bing.com/webmasters > Get started",
+            "text": "Choose Microsoft, Google or Facebook. A Google sign-in makes the next step quicker."
+          },
+          {
+            "title": "Add your site",
+            "path": "Add a site",
+            "text": "Either import your site from Google Search Console, which verifies it and pulls in your sitemaps, or type your website address in by hand."
+          },
+          {
+            "title": "Verify ownership",
+            "text": "If you added the site manually, pick one of the verification methods in the next section, then select Verify. A green tick means the site is added."
+          },
+          {
+            "title": "Submit your sitemap",
+            "path": "Sitemaps > Submit sitemap",
+            "text": "Paste the address of your sitemap, for example your domain followed by /sitemap.xml."
+          },
+          {
+            "title": "Check back",
+            "text": "Reports fill with data over the following days, so do not worry if the dashboards look empty on day one."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "If you already use Google Search Console, the import option is the fastest route. Google's AI Overview for the search \"how to set up Bing Webmaster Tools\" gives the same advice and cites Microsoft's own help pages as its source."
+      },
+      {
+        "type": "image",
+        "src": "/insights/bing-webmaster-tools-setup-ai-overview.jpg",
+        "alt": "Google UK AI Overview for how to set up Bing Webmaster Tools, listing sign in, add your site by importing from Google Search Console or manually, and citing Bing's Getting Started Checklist",
+        "caption": "Google UK's AI Overview for \"how to set up Bing Webmaster Tools\" cites Microsoft's getting started checklist."
+      },
+      {
+        "type": "h2",
+        "text": "How do you verify your site in Bing Webmaster Tools?"
+      },
+      {
+        "type": "p",
+        "text": "You verify your site by proving you control it, using an XML file, an HTML meta tag or a DNS record. Pick the one that matches how much access you have. A marketer without developer help will usually find the meta tag easiest, because most website platforms have a place to paste it."
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "lead": "Import from Google Search Console.",
+            "text": "If your site is already verified there, Bing accepts that and skips the rest."
+          },
+          {
+            "lead": "HTML meta tag.",
+            "text": "Bing gives you a line that starts with <meta name=\"msvalidate.01\". Paste it into the head section of your homepage, or into your SEO plugin's verification field."
+          },
+          {
+            "lead": "XML file.",
+            "text": "Download the file Bing gives you and upload it to the root folder of your website."
+          },
+          {
+            "lead": "DNS record.",
+            "text": "Add the CNAME record Bing gives you at your domain provider. If your provider supports Domain Connect, Bing can add it for you."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Once verified, you can add colleagues or your agency under User management, with the access level each person needs. That is better than sharing a login."
+      },
+      {
+        "type": "h2",
+        "text": "How do you submit a sitemap in Bing Webmaster Tools?"
+      },
+      {
+        "type": "p",
+        "text": "Open Sitemaps in the left menu, choose Submit sitemap and paste the full address of your sitemap file. Bing accepts XML sitemaps and sitemap index files, Atom, RSS and plain text files with one address per line. Most websites already have an XML sitemap at their domain followed by /sitemap.xml."
+      },
+      {
+        "type": "p",
+        "text": "A sitemap tells Bing which pages exist. It does not guarantee each page is indexed, so check the Sitemaps report a few days later and compare the pages Bing found with the pages you expected. A large gap usually points to blocked pages, duplicate content or thin pages."
+      },
+      {
+        "type": "h2",
+        "text": "What reports does Bing Webmaster Tools give you?"
+      },
+      {
+        "type": "p",
+        "text": "Bing Webmaster Tools gives you search performance, AI citations, URL inspection, backlinks, keyword research, site scans and crawl controls. Microsoft's help menu lists them as separate tools. This table shows what each one is for."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Report",
+          "What you use it for"
+        ],
+        "rows": [
+          [
+            "Search Performance",
+            "Clicks, impressions and average position in Bing, by query and page"
+          ],
+          [
+            "AI Performance",
+            "Which pages Microsoft Copilot and Bing's AI summaries cite, and the grounding queries behind them"
+          ],
+          [
+            "URL Inspection",
+            "Whether Bing has indexed a single page, and a way to request a crawl"
+          ],
+          [
+            "Sitemaps and URL Submission",
+            "Telling Bing about new and changed pages"
+          ],
+          [
+            "IndexNow",
+            "Automatic notification when you publish, update or delete a page"
+          ],
+          [
+            "Site Explorer and Backlinks",
+            "Seeing how Bing views your site structure and who links to you"
+          ],
+          [
+            "Keyword Research",
+            "Bing search volumes for terms you want to rank for"
+          ],
+          [
+            "Site Scan and Recommendations",
+            "Technical and SEO issues Bing finds on your pages"
+          ],
+          [
+            "Crawl Control, Block URLs and robots.txt tester",
+            "Setting how fast Bingbot crawls and checking what you block"
+          ]
+        ]
+      },
+      {
+        "type": "image",
+        "src": "/insights/bing-webmaster-tools-ai-performance-help.jpg",
+        "alt": "Microsoft's help page for AI Performance in Bing Webmaster Tools, listing the supported AI experiences Microsoft Copilot, AI-generated summaries in Bing and select partner AI integrations, with the Webmaster Tools feature menu on the left",
+        "caption": "Microsoft's help page for AI Performance. The left menu shows every tool inside Bing Webmaster Tools."
+      },
+      {
+        "type": "h2",
+        "text": "How do you use the AI Performance report in Bing Webmaster Tools?"
+      },
+      {
+        "type": "p",
+        "text": "The AI Performance report shows how often your pages are cited as a source in AI-generated answers. Microsoft launched it in public preview on 10 February 2026. It covers Microsoft Copilot, AI-generated summaries in Bing and select partner AI integrations, and it is free for any verified site."
+      },
+      {
+        "type": "p",
+        "text": "Google's AI Overview for this search describes the main pieces of the report, and they are worth knowing before you open it:"
+      },
+      {
+        "type": "image",
+        "src": "/insights/bing-ai-performance-ai-overview.jpg",
+        "alt": "Google UK AI Overview for the Bing Webmaster Tools AI Performance report, explaining total citations, average cited pages, grounding queries, citation share and page-level citation activity",
+        "caption": "Google UK's AI Overview summarising the AI Performance report, with sources from Bing and the Bing Webmaster blog."
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "lead": "Pages cited.",
+            "text": "The pages from your site that AI answers used as a source, with how often each was cited."
+          },
+          {
+            "lead": "Grounding queries.",
+            "text": "The searches the AI ran to find your content. They are a sample, and they are not always the exact words a person typed."
+          },
+          {
+            "lead": "Trends.",
+            "text": "Citation activity over time, so you can see whether a new page or a rewrite made a difference."
+          }
+        ]
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "How to act on it",
+        "text": "Sort cited pages by citations and look at what they share. They are usually clear, factual pages that answer one question directly. Rewrite your weakest important pages in the same style, then watch the trend for those pages over the next month. Small sites may see sparse data at first, because the report samples activity."
+      },
+      {
+        "type": "p",
+        "text": "The report counts citations, so it does not show clicks or visits. For traffic from AI tools, pair it with the GA4 steps in our guide on [how to track AI traffic for free](/insights/track-ai-traffic)."
+      },
+      {
+        "type": "h2",
+        "text": "How do you use IndexNow with Bing Webmaster Tools?"
+      },
+      {
+        "type": "p",
+        "text": "IndexNow is an open protocol that lets your site tell search engines the moment a page is added, changed or deleted, instead of waiting for them to crawl it. Bing supports it, and any engine that joins IndexNow shares submitted addresses with the other participating engines. Many website platforms and SEO plugins can switch it on with one setting."
+      },
+      {
+        "type": "steps",
+        "title": "How to set up IndexNow",
+        "items": [
+          {
+            "title": "Generate a key",
+            "text": "A key is 8 to 128 characters, using letters, numbers and dashes."
+          },
+          {
+            "title": "Host the key file",
+            "text": "Save a text file named after your key, for example your-key.txt, in the root folder of your website, with the key as its only content."
+          },
+          {
+            "title": "Send your addresses",
+            "text": "Submit changed addresses to the IndexNow endpoint. One request can carry up to 10,000 addresses."
+          },
+          {
+            "title": "Check the response",
+            "text": "A 200 response means the search engine received your addresses. It does not mean the pages are indexed yet."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "If your platform has no IndexNow option, use URL Submission or URL Inspection in Bing Webmaster Tools to send your most important new pages by hand."
+      },
+      {
+        "type": "h2",
+        "text": "Why does Bing Webmaster Tools matter for ChatGPT search?"
+      },
+      {
+        "type": "p",
+        "text": "Bing Webmaster Tools matters for ChatGPT search because ChatGPT retrieves live web results from search providers that include Bing, so being indexed in Bing is a precondition for being found. We cover the full ChatGPT process in [how to rank your business in ChatGPT](/insights/how-to-rank-in-chatgpt). This guide covers the Bing side: indexed pages, healthy crawling and visible citations."
+      },
+      {
+        "type": "p",
+        "text": "Take a B2B example. An industrial equipment supplier publishes a detailed buyer's guide. If Bing has not crawled it, a buyer asking Copilot or ChatGPT to compare suppliers cannot be shown it. A verified Bing Webmaster Tools account, a submitted sitemap and IndexNow remove that risk in an afternoon. This example is illustrative."
+      },
+      {
+        "type": "h2",
+        "text": "What should you check in Bing Webmaster Tools every month?"
+      },
+      {
+        "type": "p",
+        "text": "A 15 minute monthly check keeps Bing healthy and shows early warning signs."
+      },
+      {
+        "type": "checklist",
+        "items": [
+          "Sitemaps: submitted and found counts match your real page count.",
+          "URL Inspection: your five most important pages show as indexed.",
+          "Site Scan and Recommendations: fix any new high-priority issues.",
+          "Search Performance: note clicks and impressions for your top pages.",
+          "AI Performance: note which pages were cited and which grounding queries triggered them.",
+          "Crawl Control and robots.txt tester: confirm Bingbot is not blocked by mistake."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "What is Bing Webmaster Tools?",
+        "a": "Bing Webmaster Tools is Microsoft's free service that shows how Bing crawls, indexes and ranks your website, and lets you submit pages, sitemaps and fix issues. It also includes the AI Performance report for Copilot citations."
+      },
+      {
+        "q": "Is Bing Webmaster Tools free?",
+        "a": "Yes. It is free to use. You can sign up with a Microsoft, Google or Facebook account and add your sites."
+      },
+      {
+        "q": "Do I need Bing Webmaster Tools if I use Google Search Console?",
+        "a": "Yes, if you want to be found in Bing, Copilot and tools that draw on Bing's results, such as ChatGPT search. You can import your site from Google Search Console, so setup takes minutes."
+      },
+      {
+        "q": "How do I verify my site in Bing Webmaster Tools?",
+        "a": "Import it from Google Search Console, add the msvalidate.01 meta tag to your homepage, upload the XML file Bing gives you, or add the CNAME record at your domain provider."
+      },
+      {
+        "q": "What is the AI Performance report in Bing Webmaster Tools?",
+        "a": "It shows how often your pages are cited in AI-generated answers across Microsoft Copilot, AI summaries in Bing and select partner experiences, with the grounding queries and cited pages behind them. It launched in public preview in February 2026."
+      },
+      {
+        "q": "What is IndexNow?",
+        "a": "IndexNow is an open protocol that notifies search engines when you add, update or delete a page, so they can crawl the change sooner. Bing supports it."
+      }
+    ]
+  },
+  {
+    "slug": "aeo-for-self-storage",
+    "seoTitle": "AEO for Self Storage 2027: Get Recommended by AI",
+    "title": "AEO for Self Storage in 2027: How Facilities Get Recommended by ChatGPT and AI Overviews",
+    "description": "AEO for self storage explained: how ChatGPT and Google AI Overviews pick which storage facilities to recommend, and the steps that get your units named in 2027.",
+    "date": "2026-12-01",
+    "author": "team",
+    "topics": [
+      "AEO/GEO"
+    ],
+    "industries": [],
+    "image": "/insights/aeo-for-self-storage-banner.jpg",
+    "intro": "Someone clearing a flat in Leeds no longer scrolls through ten storage websites. They ask ChatGPT which facilities have 24 hour access, or they read the AI Overview at the top of Google, and they ring one of the names it gives them. AEO for self storage is the work that makes your facility one of those names. In this guide we show what renters ask AI tools, what we found when we tested eight real storage questions on Google, how AI Overviews and ChatGPT choose which facilities to recommend, and the steps that get your units into the answer.",
+    "tldr": [
+      "AEO (answer engine optimisation) for self storage means making your facility the one that ChatGPT, Google AI Overviews and other AI tools name when renters ask for storage.",
+      "In our test of eight common renter questions on Google UK, all eight showed an AI Overview, and one national operator's pages were cited first in six of them.",
+      "AI tools build their answers from facts they can find and trust: unit sizes, prices, access hours, security, reviews and mentions on other sites.",
+      "The work is practical: a clear answer block on every facility page, an FAQ for renter questions, SelfStorage schema, matching listings, local mentions and open access for AI crawlers.",
+      "Measure it with a monthly prompt test, AI referral traffic in Google Analytics 4 and question searches in Search Console."
+    ],
+    "body": [
+      {
+        "type": "h2",
+        "text": "What is AEO for self storage?"
+      },
+      {
+        "type": "callout",
+        "variant": "definition",
+        "title": "Definition",
+        "text": "AEO for self storage is answer engine optimisation for storage facilities: shaping your website, listings and reputation so that AI tools such as ChatGPT, Google AI Overviews, Gemini and Copilot recommend your facility when someone asks where to store their things."
+      },
+      {
+        "type": "p",
+        "text": "In plain English, normal SEO gets your page into the list of blue links. AEO gets your facility named inside the answer itself. A renter who asks \"which storage units near me have drive-up access?\" often gets a short list of facilities, with ratings and opening hours, before any website appears. If your facility is not in that list, the renter may never see you."
+      },
+      {
+        "type": "p",
+        "text": "The ideas behind AEO are the same for every business, and our guide to [answer engine optimisation](/insights/answer-engine-optimisation) covers them in full. This post focuses only on what decides AI answer visibility for storage facilities."
+      },
+      {
+        "type": "h2",
+        "text": "Why does AEO matter for self storage operators in 2027?"
+      },
+      {
+        "type": "p",
+        "text": "**AEO matters because renters are asking AI tools for local recommendations, and fewer of them click through to websites when an AI answer appears.** The [BrightLocal Local Consumer Review Survey 2026](https://www.brightlocal.com/research/local-consumer-review-survey/) found that 45% of consumers now use ChatGPT or other AI tools for local business recommendations, up from 6% a year earlier."
+      },
+      {
+        "type": "chart",
+        "title": "Consumers using AI tools for local business recommendations",
+        "series": [
+          {
+            "name": "Share of consumers",
+            "color": "#E62E6B"
+          }
+        ],
+        "rows": [
+          {
+            "label": "Previous year",
+            "values": [
+              6
+            ]
+          },
+          {
+            "label": "2026",
+            "values": [
+              45
+            ]
+          }
+        ],
+        "unit": "%",
+        "source": {
+          "label": "BrightLocal",
+          "href": "https://www.brightlocal.com/research/local-consumer-review-survey/",
+          "note": "Local Consumer Review Survey 2026"
+        }
+      },
+      {
+        "type": "p",
+        "text": "The chart shows how quickly the habit has grown: from 6% to 45% of consumers in a single year. Storage is a local, high-intent purchase, so it sits right in the middle of that shift."
+      },
+      {
+        "type": "p",
+        "text": "The click problem makes it sharper. [Pew Research Center](https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/) found that Google users clicked a normal search result in 8% of visits when an AI summary appeared, against 15% when it did not. For a storage operator, that means the facility named in the summary gets the call, and the facility ranked underneath gets fewer visits than it used to."
+      },
+      {
+        "type": "h2",
+        "text": "Which self storage questions trigger AI answers on Google?"
+      },
+      {
+        "type": "p",
+        "text": "**Almost every question a renter asks before booking now triggers an AI Overview.** On 1 December 2026 we searched eight common storage questions on Google UK and recorded whether an AI Overview appeared and which source it cited first. All eight showed one."
+      },
+      {
+        "type": "stats",
+        "title": "Our test: 8 renter questions on Google UK",
+        "items": [
+          {
+            "value": "8 of 8",
+            "label": "questions showed an AI Overview"
+          },
+          {
+            "value": "6 of 8",
+            "label": "cited the same national operator first"
+          },
+          {
+            "value": "2 of 8",
+            "label": "listed named local facilities with ratings"
+          }
+        ],
+        "source": {
+          "label": "MAAI",
+          "note": "Google UK searches, 1 December 2026. AI Overviews change between searches and users"
+        }
+      },
+      {
+        "type": "table",
+        "head": [
+          "Question searched",
+          "AI Overview?",
+          "First source cited"
+        ],
+        "rows": [
+          [
+            "how much does self storage cost per month uk",
+            "Yes",
+            "Safestore"
+          ],
+          [
+            "what size storage unit do i need",
+            "Yes",
+            "Safestore"
+          ],
+          [
+            "best self storage in manchester",
+            "Yes",
+            "Safestore, with named facilities"
+          ],
+          [
+            "is my stuff insured in self storage uk",
+            "Yes",
+            "Self Storage Association UK"
+          ],
+          [
+            "what can you not store in a storage unit uk",
+            "Yes",
+            "Safestore"
+          ],
+          [
+            "self storage vs container storage",
+            "Yes",
+            "Safestore"
+          ],
+          [
+            "how does self storage work",
+            "Yes",
+            "The Self Storage Centre"
+          ],
+          [
+            "self storage with 24 hour access leeds",
+            "Yes",
+            "Container Park Leeds, with named facilities"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "The pattern is clear. Google leans on whichever site answers each question most directly, and one large operator has written a clear page for almost every renter question. That is the opening for independent and regional operators: Google is choosing pages that answer the question, so a smaller facility with better answers can be cited too. Ahrefs research supports this. Across 146 million results pages, [Ahrefs](https://ahrefs.com/blog/ai-overview-triggers/) found AI Overviews on 57.9% of question searches, against 21% of all keywords."
+      },
+      {
+        "type": "image",
+        "src": "/insights/aeo-storage-1-ai-overview-insurance.jpg",
+        "alt": "Google AI Overview answering whether belongings are insured in UK self storage, citing the Self Storage Association UK, The Box Co, GoCompare and MoneySuperMarket",
+        "caption": "Google AI Overview for \"is my stuff insured in self storage uk\", Google UK, 1 December 2026."
+      },
+      {
+        "type": "p",
+        "text": "The insurance answer above shows the other half of the picture. Here the cited sources are the trade body and comparison sites, not storage operators. When no operator explains a topic clearly, Google takes the answer from someone else. Every renter question you leave unanswered on your own site is a citation you hand to another website."
+      },
+      {
+        "type": "h2",
+        "text": "How do Google AI Overviews choose which storage facilities to recommend?"
+      },
+      {
+        "type": "p",
+        "text": "**For local storage searches, Google AI Overviews combine your Google Business Profile data with pages that rank well, then add trusted directories.** When we searched \"best self storage in manchester\", the AI Overview named four operators and showed a facility card with its star rating, review count and opening status, while citing operator location pages on the right."
+      },
+      {
+        "type": "image",
+        "src": "/insights/aeo-storage-2-ai-overview-manchester.jpg",
+        "alt": "Google AI Overview for best self storage in Manchester naming Big Yellow, Shurgard, Safestore and Apex Self Storage, with a facility card showing a 4.9 star rating from 401 reviews, cited operator pages and a Find results on panel with Threebestrated and Yelp",
+        "caption": "Google AI Overview for \"best self storage in manchester\", Google UK, 1 December 2026."
+      },
+      {
+        "type": "p",
+        "text": "Three things decide who appears in an answer like this:"
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "lead": "Your Google Business Profile.",
+            "text": "The rating, review count, category and hours on the facility card come straight from the profile. Our guide to [Google My Business for self storage](/insights/google-my-business-self-storage) covers the set-up in detail."
+          },
+          {
+            "lead": "A location page that ranks.",
+            "text": "The cited pages are each operator's page for that city. [Ahrefs](https://ahrefs.com/blog/search-rankings-ai-citations/) studied 1.9 million AI Overview citations and found 76.1% came from pages in Google's top 10, so a facility page that does not rank is rarely cited."
+          },
+          {
+            "lead": "Trusted third-party listings.",
+            "text": "Below the answer, Google points to Threebestrated, Yelp and Facebook. These are the same kinds of sources AI tools use to check that your facility is real and well reviewed."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "For a deeper look at how Google builds these answers for any business, see our guide on [how to rank in Google AI Overviews](/insights/how-to-rank-in-ai-overviews)."
+      },
+      {
+        "type": "h2",
+        "text": "How does ChatGPT decide which self storage facility to recommend?"
+      },
+      {
+        "type": "p",
+        "text": "**ChatGPT searches the web, reads facility pages, listings and reviews, then recommends the facilities whose facts match the question best.** We asked ChatGPT, with web search on, which Leeds facilities have 24 hour access. Its top pick came with an address, a rating from a stated number of reviews, and a list of specific features."
+      },
+      {
+        "type": "image",
+        "src": "/insights/aeo-storage-4-chatgpt-leeds.jpg",
+        "alt": "ChatGPT answer recommending the top self storage facilities in Leeds with 24 hour access, listing Store First Leeds with its address, 24/7 access, a 4.5 out of 5 rating from 158 reviews, CCTV, fob entry, free parking, Wi-Fi, forklift use and free collection",
+        "caption": "ChatGPT answer with web search for \"Which self storage facilities in Leeds have 24 hour access? Recommend the top 3.\", 1 December 2026."
+      },
+      {
+        "type": "p",
+        "text": "Look at what ChatGPT pulled out: 24/7 access, the review score, CCTV, fob entry, free parking, forklift use and free collection. Every one of those is a plain fact the facility publishes somewhere ChatGPT can read. ChatGPT even added a caution that 24/7 unit access does not mean the office is staffed around the clock, which shows it reads the detail on your page."
+      },
+      {
+        "type": "p",
+        "text": "Reviews on other sites matter here as well. [Whitespark](https://whitespark.ca/blog/want-to-rank-in-chatgpt-focus-on-these-review-sites-new-research/) researched the review sites that influence ChatGPT's local recommendations and found Bing listings shape the web results it looks at. Our guide on [how to rank your business in ChatGPT](/insights/how-to-rank-in-chatgpt) explains the wider process."
+      },
+      {
+        "type": "h2",
+        "text": "How do you do AEO for a self storage facility, step by step?"
+      },
+      {
+        "type": "p",
+        "text": "**Give AI tools clear, consistent facts about each facility, answer the questions renters ask, and earn mentions on the sites AI tools trust.** These six steps cover it, in the order we would do them."
+      },
+      {
+        "type": "h3",
+        "text": "1. Add an answer block to every facility page"
+      },
+      {
+        "type": "p",
+        "text": "Put the facts an AI tool needs in the first screen of each facility page, written as plain sentences and a short list. Our ChatGPT test showed these are exactly the details that get quoted."
+      },
+      {
+        "type": "checklist",
+        "title": "What every facility page should state near the top",
+        "items": [
+          "**Unit sizes** in square feet, with what each size fits (\"a 50 sq ft unit fits the contents of a one-bedroom flat\").",
+          "**A from-price** per week or month, and whether it includes VAT.",
+          "**Access hours** and office hours, stated separately.",
+          "**Security**: CCTV, gated or fob entry, alarms, on-site staff.",
+          "**Loading**: drive-up units, parking, trolleys, forklift, lift access.",
+          "**Insurance and contract terms**: whether cover is required and the minimum let.",
+          "**Extras**: collection service, packing supplies, business storage, parcel acceptance."
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "2. Answer the renter questions AI tools are asked"
+      },
+      {
+        "type": "p",
+        "text": "Build one helpful page for each question renters ask before booking, and link each one from your facility pages. People Also Ask shows the questions Google sees most often."
+      },
+      {
+        "type": "image",
+        "src": "/insights/aeo-storage-3-people-also-ask.jpg",
+        "alt": "Google search result for a Safestore guide to choosing a self storage facility followed by People Also Ask questions: what is the best self-storage company, is self-storage a growing business, how much should self-storage cost and how can you identify a good storage facility",
+        "caption": "Search result and People Also Ask for \"how to choose a self storage company\", Google UK, 1 December 2026."
+      },
+      {
+        "type": "p",
+        "text": "Start with the questions from our test: cost, unit size, insurance, what you cannot store, how self storage works and how it compares with container storage. Answer each in the first two sentences, then add detail. Use your own prices and your own rules, because specific local facts are what an AI tool cannot find on a national site."
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "lead": "Use the question as the heading.",
+            "text": "\"How much does a 50 sq ft storage unit cost in Leeds?\" works better than \"Pricing\"."
+          },
+          {
+            "lead": "Answer first.",
+            "text": "Give the direct answer in 40 to 60 words, so it can be lifted into an AI answer without editing."
+          },
+          {
+            "lead": "Name the facility and the town.",
+            "text": "Write \"our Kirkstall facility\" rather than \"we\", so a quoted passage still makes sense on its own."
+          }
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "3. Mark up each facility with SelfStorage schema"
+      },
+      {
+        "type": "p",
+        "text": "Schema.org has a dedicated SelfStorage type, a kind of LocalBusiness. Add it to each facility page with the same name, address, phone number, hours and rating your page shows."
+      },
+      {
+        "type": "code",
+        "title": "SelfStorage schema for one facility page (replace the examples)",
+        "code": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"SelfStorage\",\n  \"name\": \"Example Self Storage Kirkstall\",\n  \"url\": \"https://www.example.co.uk/storage/leeds-kirkstall\",\n  \"telephone\": \"+44 113 000 0000\",\n  \"address\": {\n    \"@type\": \"PostalAddress\",\n    \"streetAddress\": \"1 Example Road\",\n    \"addressLocality\": \"Leeds\",\n    \"postalCode\": \"LS4 0AA\",\n    \"addressCountry\": \"GB\"\n  },\n  \"openingHoursSpecification\": [{\n    \"@type\": \"OpeningHoursSpecification\",\n    \"dayOfWeek\": [\"Monday\",\"Tuesday\",\"Wednesday\",\"Thursday\",\"Friday\",\"Saturday\",\"Sunday\"],\n    \"opens\": \"00:00\",\n    \"closes\": \"23:59\"\n  }]\n}"
+      },
+      {
+        "type": "p",
+        "text": "Treat schema as housekeeping. It helps search engines read your facts accurately, but it does not win citations on its own. Mark up only what is visible on the page, and check it with Google's Rich Results Test."
+      },
+      {
+        "type": "h3",
+        "text": "4. Keep your facts identical everywhere"
+      },
+      {
+        "type": "p",
+        "text": "AI tools cross-check your facility across Google Business Profile, Bing Places, Apple Business Connect, Facebook and storage directories. If one listing says the facility closes at 6pm and your website says 24 hour access, the AI tool has a reason to leave you out."
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "lead": "Pick one version of each fact.",
+            "text": "Use the same facility name, address format, phone number and hours on every listing."
+          },
+          {
+            "lead": "Update hours everywhere at once.",
+            "text": "Bank holiday and seasonal changes are the most common cause of mismatches."
+          },
+          {
+            "lead": "Claim the listings you do not control yet.",
+            "text": "Bing Places and Apple Business Connect are free and often left unclaimed."
+          }
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "5. Earn mentions on the pages AI tools cite"
+      },
+      {
+        "type": "p",
+        "text": "Brand mentions on trusted pages are one of the strongest signals for AI visibility. In its study of 75,000 brands, [Ahrefs](https://ahrefs.com/blog/ai-overview-brand-correlation/) found branded web mentions had a correlation of 0.664 with appearing in Google AI Overviews, stronger than backlinks at 0.218."
+      },
+      {
+        "type": "cards",
+        "title": "Where storage facilities can earn mentions",
+        "items": [
+          {
+            "title": "Best-of and directory lists",
+            "meta": "Cited in AI answers",
+            "text": "Local \"best storage\" lists, review directories and comparison sites, like the ones Google showed under our Manchester search."
+          },
+          {
+            "title": "Trade bodies",
+            "meta": "Trusted by Google",
+            "text": "Membership pages from your national self storage association, which Google cited for the insurance question."
+          },
+          {
+            "title": "Local partners",
+            "meta": "Real referrals",
+            "text": "Removal firms, letting agents, estate agents and universities that recommend storage to their customers."
+          },
+          {
+            "title": "Local press and community",
+            "meta": "Fresh mentions",
+            "text": "Stories about charity storage, student summer storage or a new facility opening."
+          }
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "6. Let AI crawlers read your site"
+      },
+      {
+        "type": "p",
+        "text": "If your robots.txt file or your CDN blocks AI search crawlers, ChatGPT and others cannot read your facility pages, however good they are. Check that these crawlers are allowed."
+      },
+      {
+        "type": "code",
+        "title": "robots.txt rules that allow AI search crawlers",
+        "code": "User-agent: OAI-SearchBot\nAllow: /\n\nUser-agent: ChatGPT-User\nAllow: /\n\nUser-agent: PerplexityBot\nAllow: /\n\nUser-agent: Claude-SearchBot\nAllow: /"
+      },
+      {
+        "type": "p",
+        "text": "Crawler names change, so check each company's current documentation before you edit the file, and ask your web host whether a firewall setting blocks AI bots by default."
+      },
+      {
+        "type": "h2",
+        "text": "How do you measure AEO for self storage?"
+      },
+      {
+        "type": "p",
+        "text": "**Measure AEO by testing the AI answers each month and tracking the visits and enquiries they send.** Rankings alone will not show it."
+      },
+      {
+        "type": "steps",
+        "title": "A monthly AEO check for storage operators",
+        "items": [
+          {
+            "title": "Run the same prompts",
+            "path": "ChatGPT, Gemini and Google > your 10 renter questions",
+            "text": "Ask the same ten questions for each town you serve, and record whether your facility is named and which sources are cited."
+          },
+          {
+            "title": "Check AI referral traffic",
+            "path": "GA4 > Reports > Acquisition > Traffic acquisition",
+            "text": "Filter session source for chatgpt.com, gemini.google.com and perplexity.ai. Our guide to [tracking AI traffic](/insights/track-ai-traffic) shows the set-up."
+          },
+          {
+            "title": "Watch question searches",
+            "path": "Search Console > Performance > Search results > Queries",
+            "text": "Filter for queries starting with how, what, is and can to see whether your answer pages are gaining impressions."
+          },
+          {
+            "title": "Count enquiries and bookings",
+            "path": "Your booking system or call tracking",
+            "text": "Ask new tenants how they found you and add \"AI assistant\" as an answer option."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "For tools that automate the prompt test, see our comparison of the [best ways to track brand mentions in AI search](/insights/best-ways-to-track-brand-mentions-in-ai-search)."
+      },
+      {
+        "type": "h2",
+        "text": "Is AEO for self storage different from self storage SEO?"
+      },
+      {
+        "type": "p",
+        "text": "**AEO and SEO for self storage share the same foundations, but AEO is judged on whether your facility is named in the answer, while SEO is judged on where your page ranks.** You need both, because AI Overviews mostly cite pages that already rank."
+      },
+      {
+        "type": "compare",
+        "title": "Self storage SEO and AEO side by side",
+        "columns": [
+          {
+            "title": "Self storage SEO",
+            "tone": "good",
+            "items": [
+              "Goal: rank facility pages on page one",
+              "Measured by rankings, clicks and map pack position",
+              "Main work: location pages, Google Business Profile, links"
+            ]
+          },
+          {
+            "title": "AEO for self storage",
+            "tone": "good",
+            "items": [
+              "Goal: be named in ChatGPT and AI Overview answers",
+              "Measured by prompt tests and AI referral traffic",
+              "Main work: answer blocks, renter FAQs, consistent facts, mentions"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Our [self storage marketing guide](/insights/self-storage-marketing) covers the wider mix of ways to fill units, and if you would rather hand the work to a specialist, our guide to the [best AI marketing agencies for self storage](/insights/best-ai-marketing-agency-self-storage) explains what to look for. You can also see how we work with [self storage businesses](/industries/self-storage)."
+      }
+    ],
+    "faq": [
+      {
+        "q": "What does AEO mean for a self storage business?",
+        "a": "AEO stands for answer engine optimisation. For a self storage business it means making your facility the one that ChatGPT, Google AI Overviews and other AI tools recommend when renters ask where to store their things."
+      },
+      {
+        "q": "How do I get my storage facility recommended by ChatGPT?",
+        "a": "Publish clear facts on each facility page (sizes, prices, access hours, security), keep your listings consistent, collect reviews and earn mentions on local and directory sites. Make sure your robots.txt allows OAI-SearchBot."
+      },
+      {
+        "q": "Do AI Overviews show for self storage searches?",
+        "a": "Yes. In our test of eight common renter questions on Google UK on 1 December 2026, all eight showed an AI Overview."
+      },
+      {
+        "q": "Is there schema markup for self storage?",
+        "a": "Yes. Schema.org has a SelfStorage type, which is a kind of LocalBusiness. Use it on each facility page with the same details the page shows."
+      },
+      {
+        "q": "How long does AEO take for a storage facility?",
+        "a": "Fixing facility pages and listings can change AI answers within weeks, once the pages are crawled again. Building mentions and reviews takes several months."
+      },
+      {
+        "q": "Can a small independent storage facility compete with national brands in AI answers?",
+        "a": "Yes, for local questions. AI tools favour pages that answer the exact question, so a local facility with specific prices, hours and features can be named alongside national operators."
+      }
+    ]
+  },
+  {
+    "slug": "ahrefs-site-explorer",
+    "seoTitle": "Ahrefs Site Explorer 2027: Analyse Any Competitor",
+    "title": "Ahrefs Site Explorer Explained in 2027: How to Analyse Any Competitor Website",
+    "description": "Ahrefs Site Explorer explained for 2027: the reports that matter, the order to use them in and how to turn a competitor's keywords, pages and links into a plan.",
+    "date": "2026-12-01",
+    "author": "team",
+    "topics": [
+      "SEO - Begins"
+    ],
+    "industries": [],
+    "image": "/insights/ahrefs-site-explorer-banner.jpg",
+    "intro": "Your competitor seems to appear for every search you care about, and you are not sure why. Ahrefs Site Explorer answers that question. Type in any domain and it shows the keywords the site ranks for, the pages that bring in its traffic, the websites that link to it and, more recently, how often it is mentioned in AI answers. This guide explains what Site Explorer is, which reports matter for competitor analysis, the order we use them in, and how to turn what you find into a plan for your own website.",
+    "tldr": [
+      "Ahrefs Site Explorer is a research tool that shows any website's organic keywords, top pages, backlinks, paid ads and AI visibility.",
+      "For competitor analysis, five reports do most of the work: Overview, Organic keywords, Top pages, Backlinks (with Referring domains) and Organic competitors.",
+      "Use the reports in order: understand the site, find what earns its traffic, then find the gaps between that site and yours.",
+      "Site Explorer is part of the paid Ahrefs plans, which start at $129 a month for Lite. The free Ahrefs plan covers your own verified site only.",
+      "The traffic numbers are estimates. Compare competitors with each other and look for patterns, rather than treating any single figure as exact."
+    ],
+    "body": [
+      {
+        "type": "h2",
+        "text": "What is Ahrefs Site Explorer?"
+      },
+      {
+        "type": "callout",
+        "variant": "definition",
+        "title": "Definition",
+        "text": "Ahrefs Site Explorer is a competitive research tool. You enter any domain, subfolder or URL and it shows that site's estimated organic traffic, the keywords it ranks for, its best pages, its backlinks and referring domains, its paid search ads and its visibility in AI answers."
+      },
+      {
+        "type": "p",
+        "text": "In plain English, Site Explorer lets you look at a competitor's search performance from the outside. You do not need access to their Google Analytics or Search Console. Ahrefs builds the picture from its own crawl of the web and its keyword database, so you can study any website, including your own."
+      },
+      {
+        "type": "image",
+        "src": "/insights/site-explorer-google-ai-overview.jpg",
+        "alt": "Google AI Overview describing Ahrefs Site Explorer as a tool for analysing any website's search performance, backlink profile, traffic sources and AI visibility, with key capabilities for organic and AI search and backlink analysis",
+        "caption": "Google AI Overview for \"ahrefs site explorer\", Google UK, 1 December 2026."
+      },
+      {
+        "type": "p",
+        "text": "Google's own summary picks out the four things most people use Site Explorer for: search performance, backlinks, traffic sources and AI visibility. The size of the data behind it is what makes it useful for competitor work."
+      },
+      {
+        "type": "stats",
+        "title": "The data behind Ahrefs Site Explorer",
+        "items": [
+          {
+            "value": "23.3B",
+            "label": "pages in the Ahrefs index"
+          },
+          {
+            "value": "35T",
+            "label": "live backlinks tracked"
+          },
+          {
+            "value": "189",
+            "label": "locations with search data"
+          }
+        ],
+        "source": {
+          "label": "Ahrefs",
+          "note": "Site Explorer product page, checked 1 December 2026"
+        }
+      },
+      {
+        "type": "p",
+        "text": "The cards show the scale Ahrefs states for its index: 23.3 billion pages, 35 trillion live backlinks and search data for 189 locations. For you, that means even small local competitors usually have data, although the smaller the site, the rougher the estimates."
+      },
+      {
+        "type": "h2",
+        "text": "What can you learn about a competitor with Site Explorer?"
+      },
+      {
+        "type": "p",
+        "text": "**Site Explorer shows you where a competitor's search traffic comes from, which content earns it and which websites vouch for it with links.** Each answer points to a different action on your own site."
+      },
+      {
+        "type": "cards",
+        "title": "What each part of Site Explorer tells you",
+        "items": [
+          {
+            "title": "Overview",
+            "meta": "The big picture",
+            "text": "Domain Rating, estimated organic traffic, number of keywords, referring domains and the traffic trend over time."
+          },
+          {
+            "title": "Organic keywords",
+            "meta": "Keyword strategy",
+            "text": "Every keyword the site ranks for, its position, search volume and the page that ranks."
+          },
+          {
+            "title": "Top pages",
+            "meta": "Content that works",
+            "text": "The pages that bring in the most estimated organic traffic, and the main keyword for each."
+          },
+          {
+            "title": "Backlinks and Referring domains",
+            "meta": "Authority",
+            "text": "Which websites link to the competitor, which pages they link to and the anchor text they use."
+          },
+          {
+            "title": "Organic competitors",
+            "meta": "Who you really compete with",
+            "text": "Sites that rank in the top 10 for the same keywords as the site you entered."
+          },
+          {
+            "title": "Paid keywords and ads",
+            "meta": "Paid search",
+            "text": "The keywords a competitor bids on in Google Ads and the ad copy it uses."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Newer reports add the AI side: Ahrefs now shows whether a site is cited in AI answers and how its traffic splits across channels such as AI search. Some of these sit in paid add-ons, so check what your plan includes before you build a process around them."
+      },
+      {
+        "type": "h2",
+        "text": "How do you use Ahrefs Site Explorer for competitor analysis?"
+      },
+      {
+        "type": "p",
+        "text": "**Enter the competitor's domain, choose the right search mode, then work through the reports in a set order: Overview, Organic keywords, Top pages, Site structure, Backlinks and finally the gaps against your own site.** Google's AI Overview gives the same starting steps."
+      },
+      {
+        "type": "image",
+        "src": "/insights/site-explorer-ai-overview-steps.jpg",
+        "alt": "Google AI Overview explaining how to analyse competitors in Ahrefs Site Explorer: enter a competitor's domain, choose a search mode such as Domain or Subdomains, check the Overview report, then use Organic competitors and Top pages",
+        "caption": "Google AI Overview for \"how to use ahrefs site explorer for competitor analysis\", Google UK, 1 December 2026."
+      },
+      {
+        "type": "p",
+        "text": "Here is the process we follow, step by step, with where to click."
+      },
+      {
+        "type": "h3",
+        "text": "1. How do you set up a competitor in Site Explorer?"
+      },
+      {
+        "type": "p",
+        "text": "Start with the right scope. The search mode decides how much of the site Ahrefs looks at, and the wrong one can hide half the data."
+      },
+      {
+        "type": "steps",
+        "title": "Setting up the target",
+        "items": [
+          {
+            "title": "Enter the domain",
+            "path": "Site Explorer > search bar > competitor.com",
+            "text": "Paste the competitor's domain without https or www."
+          },
+          {
+            "title": "Choose the search mode",
+            "path": "Search bar > mode dropdown",
+            "text": "Use Subdomains for the whole business (including blog. or shop. subdomains), Domain for the main site only, Path for one section such as /blog/, and Exact URL for one page."
+          },
+          {
+            "title": "Set the country",
+            "path": "Any report > country filter",
+            "text": "Pick the market you compete in. A UK accountancy firm should look at UK rankings, not worldwide totals."
+          }
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "2. What should you check in the Overview report?"
+      },
+      {
+        "type": "p",
+        "text": "The Overview tells you how strong the competitor is and whether it is growing. Note four numbers for every competitor so you can compare them side by side."
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "lead": "Domain Rating (DR).",
+            "text": "Ahrefs' score from 0 to 100 for the strength of a site's backlink profile compared with other sites in its database. It is relative, so compare it with your own DR rather than reading it as good or bad on its own."
+          },
+          {
+            "lead": "Organic traffic.",
+            "text": "Ahrefs' estimate of monthly visits from Google. Use it to rank competitors against each other, not as their real visitor count."
+          },
+          {
+            "lead": "Organic keywords.",
+            "text": "How many keywords the site ranks for. A big jump usually means new content or a new section."
+          },
+          {
+            "lead": "Referring domains.",
+            "text": "How many separate websites link to the site. This often explains a gap in rankings better than DR alone."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Then look at the traffic chart over the last two years. A sudden rise or fall that lines up with a Google core update tells you something about how Google sees that site."
+      },
+      {
+        "type": "h3",
+        "text": "3. How do you find which keywords a competitor ranks for?"
+      },
+      {
+        "type": "p",
+        "text": "Open Organic keywords and filter it so you only see what matters to you."
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "lead": "Filter by position 1 to 10.",
+            "text": "These are the keywords actually bringing the competitor traffic."
+          },
+          {
+            "lead": "Filter by intent or include words.",
+            "text": "For example, include \"near me\", \"cost\" or \"best\" to see the commercial terms, or \"how\" and \"what\" for questions."
+          },
+          {
+            "lead": "Use the change view.",
+            "text": "Compare with three or six months ago to see which keywords the competitor has recently won or lost."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "If you need a full method for building your own keyword list from scratch, our guide to [B2B keyword research](/insights/b2b-keyword-research) covers that. Here the aim is narrower: understand which keywords pay off for this one competitor."
+      },
+      {
+        "type": "h3",
+        "text": "4. How do you find a competitor's best pages?"
+      },
+      {
+        "type": "p",
+        "text": "Top pages shows which URLs earn the most estimated traffic and the keyword each one ranks for best. This is usually the most useful report in Site Explorer, because it shows the content that works rather than a list of keywords."
+      },
+      {
+        "type": "p",
+        "text": "Look for patterns. Is most of the traffic coming from location pages, comparison pages, a price guide or a free tool? Then open Site structure to see the same picture by folder, for example how much traffic /services/ earns compared with /blog/. An online kitchen retailer might find a competitor earns more from its buying guides than its product pages. A SaaS company might find a rival's integration pages bring in a quarter of its traffic. These examples are illustrative, but this is the kind of finding that changes a content plan."
+      },
+      {
+        "type": "h3",
+        "text": "5. How do you analyse a competitor's backlinks?"
+      },
+      {
+        "type": "p",
+        "text": "Go to Referring domains first, then Backlinks. Referring domains lists each linking website once, which is easier to read than every individual link."
+      },
+      {
+        "type": "steps",
+        "title": "Reading a competitor's link profile",
+        "items": [
+          {
+            "title": "Sort by Domain Rating",
+            "path": "Backlink profile > Referring domains",
+            "text": "Start with the strongest sites linking to the competitor and note what type of site each is: press, directory, trade body, supplier or blog."
+          },
+          {
+            "title": "See which pages earn links",
+            "path": "Pages > Best by links",
+            "text": "Find the competitor pages that attract the most links. Data studies, free tools and guides usually top this list."
+          },
+          {
+            "title": "Check new and lost links",
+            "path": "Backlink profile > Referring domains > New / Lost",
+            "text": "See where the competitor is earning links right now, such as a recent PR campaign or award."
+          },
+          {
+            "title": "Read the anchor text",
+            "path": "Backlink profile > Anchors",
+            "text": "Brand-name anchors are normal. Lots of exact-match keyword anchors can mean paid or low-quality links you should not copy."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Our guide to [B2B link building](/insights/b2b-link-building) explains how to win links like the ones you find here once you know where to look."
+      },
+      {
+        "type": "h3",
+        "text": "6. How do you find the gaps between you and a competitor?"
+      },
+      {
+        "type": "p",
+        "text": "Enter your own domain and open Organic competitors to see who you actually compete with in search. They are often different from the businesses you compete with for sales. Then use the gap tools: Content gap shows keywords your competitors rank for that you do not, and Link intersect shows websites that link to several competitors but not to you. Those two lists are the most direct to-do list Site Explorer can give you."
+      },
+      {
+        "type": "h2",
+        "text": "Which Site Explorer reports matter most?"
+      },
+      {
+        "type": "p",
+        "text": "**If you only have half an hour, use Overview, Top pages, Organic keywords, Referring domains and Organic competitors.** We asked ChatGPT, with web search on, the same question to see how it ranks them."
+      },
+      {
+        "type": "image",
+        "src": "/insights/site-explorer-chatgpt-reports.jpg",
+        "alt": "ChatGPT answer listing the five most useful Ahrefs Site Explorer reports for competitor analysis: Organic Keywords, Top Pages, Backlinks, Site Structure and Organic Competitors or Content Gap, with a recommended order starting from Overview",
+        "caption": "ChatGPT answer with web search, 1 December 2026."
+      },
+      {
+        "type": "p",
+        "text": "ChatGPT's list matches ours closely, and so does its advice to read the numbers together. Traffic, keywords, referring domains and top pages only make sense side by side. A competitor with fewer links but far more traffic is probably winning on content. A competitor with more links and similar content is probably winning on authority."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Question you are asking",
+          "Report to open",
+          "What to do with the answer"
+        ],
+        "rows": [
+          [
+            "How strong is this competitor?",
+            "Overview",
+            "Compare DR, traffic and referring domains with your own site"
+          ],
+          [
+            "What content earns their traffic?",
+            "Top pages and Site structure",
+            "Plan pages that answer the same need better"
+          ],
+          [
+            "Which keywords do they win?",
+            "Organic keywords",
+            "Pick the keywords you can realistically compete for"
+          ],
+          [
+            "Who links to them?",
+            "Referring domains",
+            "Build a list of sites to approach"
+          ],
+          [
+            "What are we missing?",
+            "Content gap and Link intersect",
+            "Turn the gaps into your content and outreach plan"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "How accurate is Ahrefs Site Explorer data?"
+      },
+      {
+        "type": "p",
+        "text": "**Site Explorer data is a good estimate for comparing sites, but it will not match a competitor's real analytics.** Ahrefs estimates traffic from rankings, search volumes and expected click rates, so the figures depend on how well Ahrefs tracks each keyword."
+      },
+      {
+        "type": "compare",
+        "title": "Where Site Explorer is reliable and where to be careful",
+        "columns": [
+          {
+            "title": "Reliable for",
+            "tone": "good",
+            "items": [
+              "Comparing several competitors with each other",
+              "Spotting trends and sudden changes over time",
+              "Finding which pages and sections earn traffic",
+              "Listing the websites that link to a competitor"
+            ]
+          },
+          {
+            "title": "Be careful with",
+            "tone": "bad",
+            "items": [
+              "Treating a traffic figure as an exact visitor count",
+              "Very small or very local sites with little data",
+              "Keywords with low or seasonal search volume",
+              "Branded traffic, which estimates can understate or overstate"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Check your own site in Site Explorer and compare the estimate with your Google Search Console clicks. That tells you how far off Ahrefs is in your market, and you can mentally adjust the competitor figures in the same way."
+      },
+      {
+        "type": "h2",
+        "text": "How much does Ahrefs Site Explorer cost?"
+      },
+      {
+        "type": "p",
+        "text": "**Full Site Explorer access comes with the paid Ahrefs plans, which start at $129 a month for Lite.** The plans differ mainly in how much history you can see, how many projects you can run and how many users are included."
+      },
+      {
+        "type": "chart",
+        "title": "Ahrefs monthly plan prices (USD)",
+        "series": [
+          {
+            "name": "Price per month",
+            "color": "#E62E6B"
+          }
+        ],
+        "rows": [
+          {
+            "label": "Lite",
+            "values": [
+              129
+            ]
+          },
+          {
+            "label": "Standard",
+            "values": [
+              249
+            ]
+          },
+          {
+            "label": "Advanced",
+            "values": [
+              449
+            ]
+          }
+        ],
+        "source": {
+          "label": "Ahrefs",
+          "note": "Pricing page, checked 1 December 2026. Annual billing is cheaper. Enterprise is priced on request"
+        }
+      },
+      {
+        "type": "p",
+        "text": "The chart shows the three main plans. Lite includes 6 months of historical data, Standard 2 years and Advanced 5 years, according to the Ahrefs pricing page. For competitor analysis, history matters: two years lets you see how a rival responded to past Google updates. Ahrefs also lists a cheaper Starter plan and a free plan. The free plan gives you Ahrefs data on your own verified site, not on competitors. If budget is tight, our guide to [free Ahrefs alternatives](/insights/ahrefs-free-alternative) covers what you can do without a paid plan."
+      },
+      {
+        "type": "h2",
+        "text": "How do you turn Site Explorer findings into a plan?"
+      },
+      {
+        "type": "p",
+        "text": "**Pick three competitors, run the same checks on each, and turn the results into three lists: pages to create, pages to improve and websites to approach for links.** Without that last step, competitor research becomes an interesting afternoon and nothing more."
+      },
+      {
+        "type": "checklist",
+        "title": "A one-page competitor review",
+        "items": [
+          "**Three real search competitors,** taken from Organic competitors rather than guessed.",
+          "**Four numbers each:** DR, organic traffic, organic keywords and referring domains.",
+          "**Their five best pages** from Top pages, and whether you have a better page for each.",
+          "**Ten keywords to target,** chosen from Content gap and filtered to ones you can realistically win.",
+          "**Ten websites to approach,** taken from Link intersect.",
+          "**A date to repeat the review,** usually every quarter."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Then track the result. Add your target keywords to a rank tracker (our [rank tracker comparison](/insights/best-seo-rank-tracker) can help you choose), and report progress monthly with a simple [SEO report](/insights/seo-report-template)."
+      },
+      {
+        "type": "h2",
+        "text": "Can Site Explorer show a competitor's visibility in AI search?"
+      },
+      {
+        "type": "p",
+        "text": "**Partly. Ahrefs now tracks AI answers and citations across a large prompt database, so you can see whether a competitor is mentioned or cited in AI search, but some of this sits in paid add-ons such as Brand Radar.** Ahrefs states it holds more than 601 million prompts in its AI visibility data."
+      },
+      {
+        "type": "p",
+        "text": "Use it alongside your own checks. Ask ChatGPT, Gemini and Google's AI Overviews the questions your buyers ask and note which competitors appear and which pages they cite. Our guide on [how to rank in Google AI Overviews](/insights/how-to-rank-in-ai-overviews) explains what helps a page get cited."
+      },
+      {
+        "type": "image",
+        "src": "/insights/site-explorer-people-also-ask.jpg",
+        "alt": "Google People also ask box for Ahrefs competitor analysis with the questions how to analyse competitor analysis, how to use Ahrefs Keyword Explorer, how to analyze competitors' backlinks and how to do a competitor analysis for SEO",
+        "caption": "People Also Ask for \"how to use ahrefs site explorer for competitor analysis\", Google UK, 1 December 2026."
+      },
+      {
+        "type": "p",
+        "text": "The People Also Ask questions show what people want next: how to analyse backlinks and how to run a full SEO competitor analysis. The steps above cover both inside Site Explorer. Start with one competitor this week, fill in the one-page review, and you will have a clearer plan than most of your market."
+      }
+    ],
+    "faq": [
+      {
+        "q": "What is Ahrefs Site Explorer used for?",
+        "a": "Ahrefs Site Explorer is used to research any website's organic keywords, top pages, backlinks, paid ads and AI visibility. Most people use it to analyse competitors and find content and link opportunities."
+      },
+      {
+        "q": "Is Ahrefs Site Explorer free?",
+        "a": "Full Site Explorer access needs a paid Ahrefs plan, starting at $129 a month for Lite. The free Ahrefs plan only shows data for your own verified website."
+      },
+      {
+        "q": "What is the difference between Site Explorer and Keyword Explorer?",
+        "a": "Site Explorer starts from a website and shows what it ranks for and who links to it. Keyword Explorer starts from a keyword and shows its search volume, difficulty and the pages that rank for it."
+      },
+      {
+        "q": "Which search mode should I use in Site Explorer?",
+        "a": "Use Subdomains to see the whole business, Domain for the main site only, Path for one section such as a blog, and Exact URL for a single page."
+      },
+      {
+        "q": "How accurate is Ahrefs traffic data?",
+        "a": "It is an estimate based on rankings and search volumes. It is reliable for comparing sites and spotting trends, but it will not match a site's real analytics."
+      },
+      {
+        "q": "How often should I review competitors in Site Explorer?",
+        "a": "Every quarter is enough for most businesses, with a quick check after each Google core update."
+      }
+    ]
+  },
+  {
+    "slug": "healthcare-content-marketing",
+    "seoTitle": "Healthcare Content Marketing 2027: Rank in Google and AI",
+    "title": "Healthcare Content Marketing in 2027: Content That Ranks in Google and AI Search",
+    "description": "Healthcare content marketing in 2027: how clinics and health brands plan, write, review and measure content that ranks in Google and gets cited in AI answers.",
+    "date": "2026-11-30",
+    "author": "team",
+    "topics": [
+      "Everything Marketing",
+      "B2C"
+    ],
+    "industries": [],
+    "image": "/insights/healthcare-content-marketing-banner.jpg",
+    "intro": "Before a patient books a hip replacement, a skin check or a fertility consultation, they read. They search their symptoms, ask Google how long recovery takes and, more and more, put the same question to ChatGPT. The pages that answer those questions well become the names patients trust. Healthcare content marketing is the work of creating those pages: accurate, clinically reviewed content that answers real patient questions and leads them to the right care. This guide covers the content side only: what to write, how to get it reviewed, how to make it rank in Google and get cited in AI answers, and how to measure it.",
+    "tldr": [
+      "Healthcare content marketing means publishing accurate, clinically reviewed content that answers patient questions and guides them towards care.",
+      "About a third (32%) of US adults used AI tools for health information or advice in the past year, and 68% used a search engine (KFF, 2026).",
+      "Google holds health content to a higher standard because it can affect someone's health. Show who wrote it, who reviewed it and when.",
+      "In our checks, Google's AI Overview for a knee replacement recovery question cited the NHS alongside private hospital groups, while ChatGPT favoured official and specialist NHS sources.",
+      "Plan content around real patient questions at each stage, from symptoms to treatment to recovery, and measure enquiries and bookings, not only traffic."
+    ],
+    "body": [
+      {
+        "type": "h2",
+        "text": "What is healthcare content marketing?"
+      },
+      {
+        "type": "callout",
+        "variant": "definition",
+        "title": "Definition",
+        "text": "Healthcare content marketing is the planning, writing and sharing of useful health content, such as condition guides, treatment pages, recovery advice, FAQs and videos, that answers patient or clinician questions and guides people towards care. It puts clinical accuracy, clarity and trust ahead of promotion."
+      },
+      {
+        "type": "p",
+        "text": "In plain English, it is how a clinic, hospital group or health brand becomes the trusted answer before a patient is ready to book. It sits inside wider [digital marketing for doctors](/insights/digital-marketing-for-doctors), alongside your website, local listings and ads. Content is the part that answers questions, and it is the part AI tools quote."
+      },
+      {
+        "type": "image",
+        "src": "/insights/hcm-google-ai-overview.jpg",
+        "alt": "Google AI Overview for the search healthcare content marketing, saying it uses accurate, educational information to build trust and answer patient or clinician questions, with clinical accuracy and trust listed as the first core pillar",
+        "caption": "Google AI Overview for \"healthcare content marketing\", Google UK, 30 November 2026."
+      },
+      {
+        "type": "p",
+        "text": "Google's own summary puts clinical accuracy first: qualified professionals writing or reviewing content, reliable sources and clear author credentials. That is the thread running through everything below. In healthcare, trust is the strategy."
+      },
+      {
+        "type": "h2",
+        "text": "Why does healthcare content marketing matter in 2027?"
+      },
+      {
+        "type": "p",
+        "text": "**Patients now research health questions across search engines and AI tools before they speak to anyone, so the content they find shapes which provider they choose.** The [KFF](https://www.kff.org/public-opinion/kff-tracking-poll-on-health-information-and-trust-use-of-ai-for-health-information-and-advice/) Tracking Poll on Health Information and Trust, published in March 2026, asked US adults where they had looked for health information or advice in the past year."
+      },
+      {
+        "type": "chart",
+        "title": "Where adults sought health information or advice in the past year (%)",
+        "series": [
+          {
+            "name": "Share of US adults",
+            "color": "#E62E6B"
+          }
+        ],
+        "rows": [
+          {
+            "label": "Health care professional",
+            "values": [
+              80
+            ]
+          },
+          {
+            "label": "Internet search engine",
+            "values": [
+              68
+            ]
+          },
+          {
+            "label": "AI tools or chatbots",
+            "values": [
+              32
+            ]
+          }
+        ],
+        "source": {
+          "label": "KFF",
+          "href": "https://www.kff.org/public-opinion/kff-tracking-poll-on-health-information-and-trust-use-of-ai-for-health-information-and-advice/",
+          "note": "Tracking Poll on Health Information and Trust, 24 Feb to 2 Mar 2026, US adults"
+        }
+      },
+      {
+        "type": "p",
+        "text": "The chart shows that 80% spoke to a health professional, 68% used a search engine and 32% used AI tools. The same poll found that 41% of AI health users said looking up information before deciding whether to see a provider was a major reason for using AI. For your clinic, that means the decision often starts with content, and that content may be yours, a competitor's or a national health service's."
+      },
+      {
+        "type": "p",
+        "text": "There is a second shift. Google now shows AI Overviews on many health questions, and people click fewer links when one appears."
+      },
+      {
+        "type": "stats",
+        "title": "Clicks on Google results with and without an AI summary",
+        "items": [
+          {
+            "value": "8%",
+            "label": "of visits with an AI summary led to a click on a traditional result"
+          },
+          {
+            "value": "15%",
+            "label": "of visits without an AI summary led to a click on a traditional result"
+          }
+        ],
+        "source": {
+          "label": "Pew Research Center",
+          "href": "https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/",
+          "note": "Browsing data from 900 US adults, March 2025"
+        }
+      },
+      {
+        "type": "p",
+        "text": "[Pew Research Center](https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/) found that people clicked a normal search result nearly half as often when an AI summary appeared. Being the page the summary cites now matters as much as ranking below it."
+      },
+      {
+        "type": "h2",
+        "text": "How do patients search for health information?"
+      },
+      {
+        "type": "p",
+        "text": "**Patients search in questions, not in medical terms, and they move from symptoms to treatment options to recovery.** We searched \"how long does it take to recover from a knee replacement\" on Google UK to see who answers a typical patient question."
+      },
+      {
+        "type": "image",
+        "src": "/insights/hcm-ai-overview-knee-recovery.jpg",
+        "alt": "Google AI Overview answering how long it takes to recover from a knee replacement with a typical recovery timeline, citing nhs.uk, The Horder Centre, Circle Health Group, Bupa UK and Cleveland Clinic",
+        "caption": "Google AI Overview for \"how long does it take to recover from a knee replacement\", Google UK, 30 November 2026."
+      },
+      {
+        "type": "p",
+        "text": "The AI Overview built a week-by-week recovery timeline and cited the NHS alongside The Horder Centre, Circle Health Group, Bupa UK and Cleveland Clinic. Most of those are providers, not publishers. They earned the citation with clear, specific recovery content on their own websites. A well-written recovery guide from a private hospital or clinic can sit right next to the NHS."
+      },
+      {
+        "type": "image",
+        "src": "/insights/hcm-people-also-ask-knee.jpg",
+        "alt": "Google People also ask box for knee replacement recovery with the questions what is the hardest time after knee replacement, what can you never do after total knee replacement, how painful is a total knee replacement and what is the fastest way to recover",
+        "caption": "People Also Ask for the same search, Google UK, 30 November 2026."
+      },
+      {
+        "type": "p",
+        "text": "The People Also Ask questions are what patients worry about: pain, the hardest weeks, what they can never do again. Each one is a section or a page waiting to be written. Collect these questions for every treatment you offer, then add the questions your reception team hears every day."
+      },
+      {
+        "type": "h2",
+        "text": "How do you build a healthcare content marketing strategy?"
+      },
+      {
+        "type": "p",
+        "text": "**Start from patient questions, map them to each stage of care, agree a clinical review process, and then write.** Here are the steps we follow."
+      },
+      {
+        "type": "h3",
+        "text": "1. How do you find the questions patients ask?"
+      },
+      {
+        "type": "p",
+        "text": "The best topics come from real conversations, then search data confirms which ones people look for."
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "lead": "Ask your front desk and clinicians.",
+            "text": "List the ten questions patients ask most before and after each treatment."
+          },
+          {
+            "lead": "Check Google.",
+            "text": "Search each treatment and record People Also Ask, related searches and the AI Overview sources."
+          },
+          {
+            "lead": "Ask AI tools.",
+            "text": "Put the same questions to ChatGPT and Gemini and note which sources they name."
+          },
+          {
+            "lead": "Use Search Console.",
+            "text": "Filter your queries for question words such as how, what and can to see what already brings people to your site."
+          }
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "2. What content should you create at each stage of care?"
+      },
+      {
+        "type": "p",
+        "text": "Match each piece to where the patient is. Early questions need plain explanations. Later questions need detail, prices and a clear next step."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Stage",
+          "What the patient asks",
+          "Content that answers it"
+        ],
+        "rows": [
+          [
+            "Symptoms",
+            "\"Why does my knee ache when I climb stairs?\"",
+            "Condition guides that explain causes and when to see someone"
+          ],
+          [
+            "Options",
+            "\"Do I need surgery or physio?\"",
+            "Treatment pages comparing options, risks and outcomes"
+          ],
+          [
+            "Choosing a provider",
+            "\"How much is a private knee replacement?\"",
+            "Price pages, surgeon profiles, what happens at your clinic"
+          ],
+          [
+            "Recovery",
+            "\"When can I drive after a knee replacement?\"",
+            "Recovery timelines, exercise videos and aftercare FAQs"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Most clinics only publish the third row. The first and last rows are where patients first meet you and where loyal patients come back, and they are the questions AI Overviews answer most often."
+      },
+      {
+        "type": "h3",
+        "text": "3. How do you get healthcare content clinically reviewed?"
+      },
+      {
+        "type": "p",
+        "text": "Every health page needs a named clinician to check it before it goes live and again when guidance changes. Build the review into your process so it never becomes a bottleneck."
+      },
+      {
+        "type": "steps",
+        "title": "A simple clinical review workflow",
+        "items": [
+          {
+            "title": "Brief",
+            "text": "The writer lists the question, the sources (NICE, NHS, the relevant royal college or specialist society) and the key facts."
+          },
+          {
+            "title": "Draft",
+            "text": "Write in plain English, answer first, with the sources noted for the reviewer."
+          },
+          {
+            "title": "Clinical review",
+            "text": "A named doctor, nurse or specialist checks accuracy, risks and anything that sounds like a promise."
+          },
+          {
+            "title": "Compliance check",
+            "text": "Check claims against advertising rules and remove any patient detail that could identify someone."
+          },
+          {
+            "title": "Publish with credits",
+            "text": "Show the author, the reviewer with their role and registration, and the date reviewed."
+          },
+          {
+            "title": "Review date",
+            "text": "Set a date to recheck the page, usually every 12 months or when guidance changes."
+          }
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "4. Which formats work best in healthcare?"
+      },
+      {
+        "type": "p",
+        "text": "Use the format that answers the question fastest. Written guides suit search and AI answers. Short videos suit exercises and procedures. Checklists suit preparation and aftercare."
+      },
+      {
+        "type": "cards",
+        "title": "Healthcare content formats and where they help",
+        "items": [
+          {
+            "title": "Condition and treatment guides",
+            "meta": "Search and AI answers",
+            "text": "The core of your content. One clear page per condition or treatment."
+          },
+          {
+            "title": "Recovery timelines",
+            "meta": "Search and returning patients",
+            "text": "Week-by-week guides, often cited in AI Overviews."
+          },
+          {
+            "title": "Clinician Q&A videos",
+            "meta": "YouTube and your site",
+            "text": "Short answers from your own doctors build trust in the person patients will see."
+          },
+          {
+            "title": "Price and what-to-expect pages",
+            "meta": "Decision stage",
+            "text": "Plain facts that AI tools quote when patients compare providers."
+          },
+          {
+            "title": "Patient stories",
+            "meta": "Trust",
+            "text": "Only with written consent, and without any claim about results others can expect."
+          },
+          {
+            "title": "Downloadable checklists",
+            "meta": "Email and aftercare",
+            "text": "Preparation and aftercare lists patients keep and share."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "How do you make healthcare content rank in Google?"
+      },
+      {
+        "type": "p",
+        "text": "**Google treats health topics as \"Your Money or Your Life\" (YMYL) content, which means pages that could affect someone's health are held to a higher standard of trust.** In plain English, Google wants to see that a real expert stands behind the page. Its guidance on helpful content asks three questions: who created the content, how it was created and why."
+      },
+      {
+        "type": "checklist",
+        "title": "Trust signals every healthcare page should show",
+        "items": [
+          "**A named author** with a short bio and qualifications.",
+          "**A named clinical reviewer** with their role and registration, for example their GMC or NMC number in the UK.",
+          "**A \"last reviewed\" date** that changes only when the content really changes.",
+          "**Sources** from NICE, the NHS, royal colleges or peer-reviewed research, named in the text.",
+          "**Clear limits**, such as when to see a doctor or call emergency services.",
+          "**Accurate details about your practice**, matching your regulator listing and Google Business Profile."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Then cover the basics: the keyword in the title and first paragraph, question-led headings, one page per topic, and internal links between related guides. Pages that only repeat what the NHS says rarely outrank the NHS. Add what only you know: your clinicians' experience, your own recovery protocols and the questions your patients actually ask."
+      },
+      {
+        "type": "h2",
+        "text": "How do you get healthcare content cited in AI answers?"
+      },
+      {
+        "type": "p",
+        "text": "**AI tools cite health pages that are clear, specific and clearly trustworthy, and they lean heavily on official sources.** We asked ChatGPT, with web search on, which websites give the most trustworthy information on recovering from a hip replacement in the UK."
+      },
+      {
+        "type": "image",
+        "src": "/insights/hcm-chatgpt-hip-recovery.jpg",
+        "alt": "ChatGPT answer naming NHS, NHS inform and the Royal National Orthopaedic Hospital as the most trustworthy UK websites for hip replacement recovery, saying it prioritises official NHS guidance and specialist orthopaedic hospitals over commercial physiotherapy websites",
+        "caption": "ChatGPT answer with web search, 30 November 2026."
+      },
+      {
+        "type": "p",
+        "text": "ChatGPT said it prioritised official NHS guidance and specialist orthopaedic hospitals over commercial physiotherapy websites. Google's AI Overview, for a similar question, cited private providers too. The difference tells you what to do: make your content look and read like the specialist source."
+      },
+      {
+        "type": "compare",
+        "title": "What helps and what holds back health content in AI answers",
+        "columns": [
+          {
+            "title": "Helps",
+            "tone": "good",
+            "items": [
+              "A direct answer in the first two sentences of each section",
+              "Specific numbers, timelines and steps",
+              "Named clinicians and visible review dates",
+              "Mentions of your clinic on trusted sites, such as regulators, charities and local news",
+              "Content that agrees with NICE and NHS guidance"
+            ]
+          },
+          {
+            "title": "Holds back",
+            "tone": "bad",
+            "items": [
+              "Vague, sales-led copy with no facts",
+              "No author or reviewer named",
+              "Claims that go further than the evidence",
+              "Key facts hidden in PDFs or images",
+              "Pages that have not been updated for years"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Our guides on [how to rank in Google AI Overviews](/insights/how-to-rank-in-ai-overviews) and [how to rank in ChatGPT](/insights/how-to-rank-in-chatgpt) cover the technical steps in more detail."
+      },
+      {
+        "type": "h2",
+        "text": "What rules apply to healthcare content marketing?"
+      },
+      {
+        "type": "p",
+        "text": "**Health content must be accurate, must not overstate results and must protect patient privacy.** In the UK, the ASA's CAP Code covers health claims, and prescription-only medicines cannot be promoted to the public. In the US, the FTC expects health claims to be backed by competent and reliable scientific evidence. Patient stories need written consent in both markets, and health data is a special category under UK GDPR and protected under HIPAA in the US. Our guide to [healthcare advertising](/insights/healthcare-advertising) sets out the UK and US rules in detail, and the [medical spa marketing](/insights/medical-spa-marketing) guide covers aesthetics."
+      },
+      {
+        "type": "h2",
+        "text": "How do you measure healthcare content marketing?"
+      },
+      {
+        "type": "p",
+        "text": "**Measure whether content leads to enquiries and bookings, then track the visibility that drives them.** Traffic alone can mislead, because many health searches are answered on the results page."
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "lead": "Enquiries and bookings.",
+            "text": "Set up GA4 key events for booking forms, calls and enquiry clicks, and see which guides lead to them."
+          },
+          {
+            "lead": "Search Console.",
+            "text": "Track impressions, clicks and position for each guide, especially question queries."
+          },
+          {
+            "lead": "AI visibility.",
+            "text": "Ask ChatGPT and Google the same ten patient questions every month and record whether you are cited. Our guide on [tracking AI traffic](/insights/track-ai-traffic) shows how to see AI visits in GA4."
+          },
+          {
+            "lead": "Content freshness.",
+            "text": "Keep a list of every health page with its reviewer and next review date."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Give content six to twelve months. Health topics are competitive and trust builds slowly, but a strong recovery or treatment guide keeps bringing patients for years."
+      },
+      {
+        "type": "h2",
+        "text": "Where should you start with healthcare content marketing?"
+      },
+      {
+        "type": "p",
+        "text": "**Pick your three most valuable treatments and write the best patient guide for each, from symptoms to recovery, with a named clinical reviewer.** Then add the questions your patients ask most, check AI answers every month and update each page when guidance changes. If you work in dentistry, our guide to [digital marketing for dentists](/insights/digital-marketing-for-dentists) shows how this fits a practice's wider plan."
+      }
+    ],
+    "faq": [
+      {
+        "q": "What is healthcare content marketing?",
+        "a": "Healthcare content marketing is creating accurate, clinically reviewed content, such as condition guides, treatment pages and recovery advice, that answers patient questions and guides them towards care."
+      },
+      {
+        "q": "What type of content works best for healthcare?",
+        "a": "Condition and treatment guides, recovery timelines, price and what-to-expect pages, and short clinician videos. Choose the format that answers the patient's question fastest."
+      },
+      {
+        "q": "Who should write healthcare content?",
+        "a": "A skilled writer can draft it, but a named clinician should review every page before it goes live and show their role and registration on the page."
+      },
+      {
+        "q": "How often should healthcare content be updated?",
+        "a": "Review each page at least once a year and whenever clinical guidance changes. Update the review date only when the content really changes."
+      },
+      {
+        "q": "Can healthcare content appear in AI Overviews?",
+        "a": "Yes. Google's AI Overviews often cite private hospitals and clinics alongside the NHS when their pages give clear, specific, well-sourced answers."
+      },
+      {
+        "q": "How long does healthcare content marketing take to work?",
+        "a": "Most clinics see early rankings within three to six months and steady enquiries within six to twelve months, depending on competition and how much content they publish."
+      }
+    ]
+  },
+  {
+    "slug": "local-seo-for-doctors",
+    "seoTitle": "Local SEO for Doctors 2027: Rank Your Clinic Locally",
+    "title": "Local SEO for Doctors in 2027: How Clinics Rank in the Map Pack and AI Answers",
+    "description": "Local SEO for doctors in 2027: how clinics rank in Google's map pack and AI answers, with profiles for each doctor, location pages, reviews and tracking.",
+    "date": "2026-11-30",
+    "author": "team",
+    "topics": [
+      "SEO - Begins",
+      "B2C"
+    ],
+    "industries": [],
+    "image": "/insights/local-seo-for-doctors-banner.jpg",
+    "intro": "When someone needs a private GP, a dermatologist or a physio this week, they rarely browse. They search \"private GP near me\", look at the three clinics on the map, check the stars and call one. More and more of them also ask ChatGPT which clinic to book. Local SEO for doctors is the work that puts your clinic in those three map spots and in those AI answers, for the area you actually serve. This guide covers the local side only: how Google ranks clinics nearby, how to set up profiles for a practice with several doctors, location pages, healthcare directories, reviews and how to track it all.",
+    "tldr": [
+      "Local SEO for doctors helps your clinic appear in Google's map pack, local results and AI answers when patients search for care near them.",
+      "Google lets each public-facing doctor have their own Business Profile, separate from the clinic's profile. Set these up carefully so they support each other.",
+      "In our Leeds check, Google's map pack and ChatGPT shared two of their top three private GP clinics. ChatGPT explained its picks with CQC ratings, review scores and published prices.",
+      "45% of consumers now use ChatGPT or other AI tools for local recommendations, up from 6% a year earlier (BrightLocal, 2026).",
+      "Track calls, direction requests and bookings per location, and ask AI tools the same local questions every month."
+    ],
+    "body": [
+      {
+        "type": "h2",
+        "text": "What is local SEO for doctors?"
+      },
+      {
+        "type": "callout",
+        "variant": "definition",
+        "title": "Definition",
+        "text": "Local SEO for doctors is the work that helps a clinic or practice appear when patients search for medical care in a specific place. It covers your Google Business Profile and the profiles of each doctor, location pages on your website, healthcare directories, patient reviews and local links, so you show in the Google map pack, local results and AI answers."
+      },
+      {
+        "type": "p",
+        "text": "In plain English, it is how a patient a few miles away finds your clinic before a competitor's. It sits inside wider [digital marketing for doctors](/insights/digital-marketing-for-doctors), which also covers your website, content, social media and ads. Local SEO is the part that decides whether you show up for \"near me\" and \"in [town]\" searches."
+      },
+      {
+        "type": "image",
+        "src": "/insights/local-seo-doctors-google-ai-overview.jpg",
+        "alt": "Google AI Overview for the search local seo for doctors, saying it helps nearby patients find your clinic in map results and local searches, with Google Business Profile listed as the first action",
+        "caption": "Google AI Overview for \"local seo for doctors\", Google UK, 30 November 2026."
+      },
+      {
+        "type": "p",
+        "text": "Google's own summary puts your Business Profile first, then consistent details across directories, location and service pages, and reviews. Those are the same building blocks we cover below, with the parts that are specific to clinics: several doctors at one address, regulated information and patient confidentiality."
+      },
+      {
+        "type": "h2",
+        "text": "Why does local SEO matter for doctors and clinics?"
+      },
+      {
+        "type": "p",
+        "text": "**Patients choose a clinic from a short list they see in search results, reviews and AI answers, often before they visit any website.** That short list is local. A patient in Roundhay will rarely travel across the city for a routine appointment, so you only need to win the searches in your own catchment."
+      },
+      {
+        "type": "p",
+        "text": "The way people get that short list is changing fast. The [BrightLocal Local Consumer Review Survey 2026](https://www.brightlocal.com/research/local-consumer-review-survey/) found that use of ChatGPT and other AI tools for local business recommendations jumped in a single year, making AI the third most used source after Google and Facebook."
+      },
+      {
+        "type": "chart",
+        "title": "Consumers using ChatGPT or other AI tools for local business recommendations (%)",
+        "series": [
+          {
+            "name": "Share of consumers",
+            "color": "#E62E6B"
+          }
+        ],
+        "rows": [
+          {
+            "label": "2025",
+            "values": [
+              6
+            ]
+          },
+          {
+            "label": "2026",
+            "values": [
+              45
+            ]
+          }
+        ],
+        "source": {
+          "label": "BrightLocal",
+          "href": "https://www.brightlocal.com/research/local-consumer-review-survey/",
+          "note": "Local Consumer Review Survey 2026, 1,002 US adults"
+        }
+      },
+      {
+        "type": "p",
+        "text": "The chart shows AI use for local recommendations rising from 6% to 45% of consumers. The same survey found Google is still the most used source, and that review sites such as Healthgrades and Apple Maps grew too. For a clinic, that means one Google profile is no longer enough: your details, reviews and services need to be right everywhere a patient or an AI tool looks."
+      },
+      {
+        "type": "h2",
+        "text": "How do patients find a local doctor in Google and AI answers?"
+      },
+      {
+        "type": "p",
+        "text": "**Patients find a local doctor through three surfaces: Google's map pack, Google's AI Overviews and AI Mode, and AI assistants such as ChatGPT.** Each one picks clinics in a slightly different way, so it helps to know what decides visibility in each."
+      },
+      {
+        "type": "h3",
+        "text": "How does Google choose clinics for the map pack?"
+      },
+      {
+        "type": "p",
+        "text": "Google ranks map results on relevance, distance and prominence. Relevance is how well your profile matches the search, distance is how close you are to the patient, and prominence is how well known and trusted you look, which includes reviews, links and mentions. We searched \"private GP Leeds\" on Google UK to see what that looks like for clinics."
+      },
+      {
+        "type": "image",
+        "src": "/insights/local-seo-doctors-map-pack-leeds.jpg",
+        "alt": "Google map pack for private GP Leeds showing Private GP Services Leeds, The Private Doctors and The Leeds Clinic, each rated 4.9 stars, with review snippets that name individual doctors",
+        "caption": "Google map pack for \"private GP Leeds\", Google UK, 30 November 2026."
+      },
+      {
+        "type": "p",
+        "text": "All three clinics have a 4.9 rating, and each review snippet Google chose names a doctor. Patients search for a service but often judge the clinic by the doctor they will see. That is a good reason to ask patients to mention who treated them, and to give each doctor a strong profile."
+      },
+      {
+        "type": "h3",
+        "text": "How do ChatGPT and AI Overviews choose clinics?"
+      },
+      {
+        "type": "p",
+        "text": "AI tools pull from your website, your listings, review sites and regulator pages, then explain their picks. We asked ChatGPT, with search switched on, for the best private GP clinics in Leeds."
+      },
+      {
+        "type": "image",
+        "src": "/insights/local-seo-doctors-chatgpt-leeds.jpg",
+        "alt": "ChatGPT answer listing the top private GP clinics in Leeds, saying it prioritises qualified GPs, CQC registration, appointment availability, consultation length and diagnostics, with The Leeds Clinic first, its CQC rating and its published prices",
+        "caption": "ChatGPT answer with web search for \"best private GP clinics in Leeds\", 30 November 2026."
+      },
+      {
+        "type": "table",
+        "head": [
+          "",
+          "Google map pack",
+          "ChatGPT"
+        ],
+        "rows": [
+          [
+            "Clinics named",
+            "Private GP Services Leeds, The Private Doctors, The Leeds Clinic",
+            "The Leeds Clinic, The Private Doctors, The Whitehall Clinic"
+          ],
+          [
+            "What decided the order",
+            "Category, distance, reviews and profile details",
+            "CQC registration and rating, consultation length, diagnostics, published prices and reviews"
+          ],
+          [
+            "What the clinic controls",
+            "Business Profile, reviews, website and local links",
+            "Website facts (prices, services, doctors), CQC page, reviews and listings"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Two clinics appear in both lists. ChatGPT added a clinic with 646 reviews that was not in the top three on the map, and it said it could not find a reliable published GP price for that clinic. The lesson for your practice: put the facts a patient would ask about on your website in plain text, including prices, consultation length, the services you offer and your CQC rating. Our guide on [how to rank in ChatGPT](/insights/how-to-rank-in-chatgpt) covers the wider steps."
+      },
+      {
+        "type": "h2",
+        "text": "How do you set up Google Business Profile for a clinic with several doctors?"
+      },
+      {
+        "type": "p",
+        "text": "**Create one Business Profile for the clinic at each address, and let each public-facing doctor have their own profile named with only their name.** Google treats doctors as \"individual practitioners\", and its guidelines set out exactly how clinics and doctors should be listed."
+      },
+      {
+        "type": "image",
+        "src": "/insights/local-seo-doctors-google-practitioner-guidelines.jpg",
+        "alt": "Google Business Profile guidelines for individual practitioners, saying doctors are individual practitioners, that the organisation should create a profile for the location separate from the practitioner, and that a solo practitioner should share a profile named brand: practitioner name",
+        "caption": "Google Business Profile guidelines, individual practitioners section, 30 November 2026."
+      },
+      {
+        "type": "p",
+        "text": "Getting this right avoids two common problems: duplicate profiles that split your reviews, and doctor profiles that outrank the clinic for its own name. Follow these steps for each location."
+      },
+      {
+        "type": "steps",
+        "title": "Set up clinic and doctor profiles the way Google expects",
+        "items": [
+          {
+            "title": "Create the clinic profile first",
+            "path": "Google Business Profile > Add business",
+            "text": "Use the clinic's real-world name exactly as it appears on your signage, with no added keywords or town names. Choose the most specific primary category, such as \"Medical clinic\", \"General practitioner\" or \"Dermatologist\"."
+          },
+          {
+            "title": "Decide which doctors need their own profile",
+            "text": "Only public-facing doctors who can be contacted at that address during stated hours qualify. Reception and support staff do not get profiles, and a doctor should not have several profiles for different specialisms."
+          },
+          {
+            "title": "Name doctor profiles with the doctor's name only",
+            "text": "Where several doctors work at one clinic, the doctor's profile title is their name and title, for example \"Dr Sarah Patel\", without the clinic's name."
+          },
+          {
+            "title": "Use one shared profile for a solo doctor",
+            "text": "If one doctor is the only public-facing practitioner at a branded clinic, use a single profile named in Google's format, for example \"Arnedale: Dr Joe Miller\"."
+          },
+          {
+            "title": "Link each profile to the right page",
+            "text": "Point the clinic profile to its location page and each doctor's profile to their own page on your site, so Google and patients see a clear match."
+          },
+          {
+            "title": "Handle doctors who leave",
+            "text": "When a doctor leaves, mark their profile as moved or ask Google to close it, so patients are not sent to someone who no longer works there."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Then complete every field on the clinic profile: services with short descriptions, opening hours including bank holidays, booking link, photos of the entrance, waiting area and consultation rooms, and regular updates. The [local SEO checklist](/insights/local-seo-checklist) lists the general profile fields in order, so we will not repeat them here."
+      },
+      {
+        "type": "h2",
+        "text": "How do you build location pages that help a clinic rank locally?"
+      },
+      {
+        "type": "p",
+        "text": "**Build one page for each clinic location and one page for each doctor, each with facts a patient and an AI tool can check.** A location page is what your Business Profile links to, so it should confirm everything the profile says and add detail the profile cannot hold."
+      },
+      {
+        "type": "checklist",
+        "title": "What to include on each clinic location page",
+        "items": [
+          "**Name, address and phone number** written exactly as on your Business Profile, with an embedded map and parking or transport notes.",
+          "**The services offered at that site**, since many groups offer different services at each clinic.",
+          "**Prices or price ranges** for common appointments, with the consultation length.",
+          "**The doctors who work there**, linking to each doctor's page with their qualifications and registration details.",
+          "**Your CQC rating for that location**, with a link to your CQC page. Rated providers in England must show their latest rating on their website under [Regulation 20A](https://www.legislation.gov.uk/uksi/2014/2936/regulation/20A).",
+          "**Opening hours and how to book**, including same-day or video appointments if you offer them.",
+          "**Recent reviews from patients at that site**, shown with their permission."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Write each page for its own area. A clinic in Roundhay and a clinic in the city centre serve different patients, with different travel and parking questions. Pages that only swap the town name rarely rank and give AI tools nothing new to quote."
+      },
+      {
+        "type": "h2",
+        "text": "Which directories and listings matter for doctors?"
+      },
+      {
+        "type": "p",
+        "text": "**The listings that matter most for doctors are the ones patients and AI tools actually read: Google, Apple Maps, Bing, the regulator and the healthcare review sites in your market.** Keep your clinic name, address, phone number and services the same on each one. The BrightLocal survey found Apple Maps use for local recommendations nearly doubled, from 14% to 27%, so do not skip it."
+      },
+      {
+        "type": "cards",
+        "title": "Listings worth claiming for a clinic",
+        "items": [
+          {
+            "title": "Google Business Profile",
+            "meta": "Every clinic",
+            "text": "Your main local listing for the map pack, AI Overviews and AI Mode."
+          },
+          {
+            "title": "Apple Business Connect and Bing Places",
+            "meta": "Every clinic",
+            "text": "Feed Apple Maps, Siri, Bing and the AI tools that draw on Bing's results."
+          },
+          {
+            "title": "CQC and NHS website listings",
+            "meta": "UK providers",
+            "text": "Regulator and NHS pages are trusted sources. Check your registered name, address and services match your website."
+          },
+          {
+            "title": "Doctor review sites",
+            "meta": "UK: Doctify, Top Doctors, iWantGreatCare. US: Healthgrades, Zocdoc",
+            "text": "Patients compare doctors here, and these pages often rank for doctor and specialism searches."
+          },
+          {
+            "title": "Insurer directories",
+            "meta": "Private clinics",
+            "text": "If you accept private medical insurance, make sure each doctor's listing with each insurer is current."
+          },
+          {
+            "title": "Local business directories",
+            "meta": "Every clinic",
+            "text": "Chamber of commerce and local council or community directories add local trust with little effort."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "How should doctors get and reply to patient reviews?"
+      },
+      {
+        "type": "p",
+        "text": "**Ask every patient for a review after their appointment, and reply to every review without confirming that the person is a patient.** Reviews are a prominence signal for the map pack and the main evidence AI tools use to recommend a clinic. Patients also judge you by how you reply."
+      },
+      {
+        "type": "stats",
+        "title": "What consumers expect from review replies",
+        "items": [
+          {
+            "value": "89%",
+            "label": "expect business owners to respond to reviews"
+          },
+          {
+            "value": "80%",
+            "label": "are likely to use a business that responds to all of its reviews"
+          },
+          {
+            "value": "50%",
+            "label": "are put off by templated or generic replies"
+          }
+        ],
+        "source": {
+          "label": "BrightLocal",
+          "href": "https://www.brightlocal.com/research/local-consumer-review-survey/",
+          "note": "Local Consumer Review Survey 2026, 1,002 US adults"
+        }
+      },
+      {
+        "type": "p",
+        "text": "These figures show that replying is expected, and that a copy-and-paste reply can do more harm than none. For doctors, confidentiality adds a rule other businesses do not have: your reply must not reveal anything about the person's care, or even confirm they were seen."
+      },
+      {
+        "type": "compare",
+        "title": "Replying to patient reviews",
+        "columns": [
+          {
+            "title": "Do",
+            "tone": "good",
+            "items": [
+              "Thank the reviewer and mention the clinic or service in general terms",
+              "Invite anyone with a concern to contact the practice manager directly",
+              "Ask patients to mention the doctor who treated them, if they are happy to",
+              "Send a review link by text or email after each appointment",
+              "Spread requests across Google and the doctor review sites you use"
+            ]
+          },
+          {
+            "title": "Avoid",
+            "tone": "bad",
+            "items": [
+              "Confirming the reviewer was a patient or mentioning their treatment",
+              "Arguing with a negative review in public",
+              "Offering discounts or gifts in return for reviews",
+              "Asking only happy patients, which Google's policies do not allow",
+              "Posting reviews written by staff or family"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "How do you build local links and mentions for a clinic?"
+      },
+      {
+        "type": "p",
+        "text": "**Local links and mentions come from being useful to your community: talks, partnerships and local news, not paid link lists.** They help both the map pack and AI answers, because AI tools trust a clinic that other local sources mention."
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "lead": "Local health talks and events.",
+            "text": "Run a free menopause, sports injury or health check evening and list it on community event pages and local Facebook groups."
+          },
+          {
+            "lead": "Referral partners.",
+            "text": "Gyms, physios, pharmacies and care homes often link to clinics they work with. Ask for a mention on their partners page."
+          },
+          {
+            "lead": "Local news and expert comment.",
+            "text": "Offer your doctors as local experts on seasonal topics such as flu season or hay fever."
+          },
+          {
+            "lead": "Sponsorships.",
+            "text": "Sponsor a local sports club or charity run, which usually earns a link and a mention."
+          },
+          {
+            "lead": "Local social media.",
+            "text": "Post in local Facebook groups and pages when you add services or open new appointment times, within advertising rules."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Keep every claim in these mentions within the rules for health advertising. Our guide to [healthcare advertising](/insights/healthcare-advertising) covers what UK and US rules allow."
+      },
+      {
+        "type": "h2",
+        "text": "How do you track local SEO for doctors?"
+      },
+      {
+        "type": "p",
+        "text": "**Track local SEO by location: calls, direction requests, website clicks and bookings from each Business Profile, plus your map position in the areas around each clinic.** Rankings alone do not tell you whether patients are booking."
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "lead": "Business Profile performance.",
+            "text": "Record calls, direction requests, website clicks and the searches that found each profile every month."
+          },
+          {
+            "lead": "Tagged profile links.",
+            "text": "Add UTM tags to the website link on each profile so GA4 shows bookings from each location separately."
+          },
+          {
+            "lead": "Search Console.",
+            "text": "Filter queries by town names and \"near me\" to see impressions and clicks for each location page."
+          },
+          {
+            "lead": "Geo-grid rank checks.",
+            "text": "Use a local rank tracker that checks the map pack at points around each clinic. Our [rank tracker comparison](/insights/best-seo-rank-tracker) lists options."
+          },
+          {
+            "lead": "AI answers.",
+            "text": "Ask ChatGPT and Google the same three local questions for each clinic every month and note whether you are named. Our guide on [tracking AI traffic](/insights/track-ai-traffic) shows how to see AI visits in GA4."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "How long does local SEO for doctors take?"
+      },
+      {
+        "type": "p",
+        "text": "**Most clinics see profile and map pack changes within one to three months, and steady local rankings in six to twelve months.** Fixing categories, duplicate doctor profiles and inconsistent details can move results within weeks. Reviews, location pages and local links build more slowly, and AI answers tend to follow once those are strong. A busy city with many established clinics takes longer than a market town."
+      },
+      {
+        "type": "p",
+        "text": "Start with the profile structure for your clinic and doctors, set up a review request after every appointment, and build one strong location page at a time."
+      }
+    ],
+    "faq": [
+      {
+        "q": "What is local SEO for doctors?",
+        "a": "Local SEO for doctors is the work that helps a clinic appear in Google's map pack, local results and AI answers when patients search for medical care nearby. It covers Business Profiles, location pages, directories, reviews and local links."
+      },
+      {
+        "q": "Should each doctor have their own Google Business Profile?",
+        "a": "Yes, if they are public-facing and can be contacted at the clinic during stated hours. Google says the clinic should have its own profile and each doctor's profile should use only the doctor's name. A solo doctor at a branded clinic should share one profile named brand: doctor name."
+      },
+      {
+        "q": "How do I get my clinic into the Google map pack?",
+        "a": "Choose the most specific primary category, complete every profile field, keep your details consistent across listings, collect steady recent reviews, and link your profile to a strong location page."
+      },
+      {
+        "q": "How do doctors respond to negative reviews?",
+        "a": "Reply politely and in general terms, without confirming the person was a patient or mentioning any treatment, and invite them to contact the practice manager directly."
+      },
+      {
+        "q": "Can I do local SEO for my clinic myself?",
+        "a": "Yes. Most of the work is setting up profiles correctly, asking for reviews and writing good location pages. Many clinics bring in help for location pages, local links and tracking once the basics are in place."
+      },
+      {
+        "q": "How much does local SEO cost for a clinic?",
+        "a": "It depends on the number of locations and the competition in your area. Our guide to SEO pricing in the UK sets out typical monthly costs and what they include."
+      }
+    ]
+  },
+  {
+    "slug": "digital-marketing-for-dentists",
+    "seoTitle": "Digital Marketing for Dentists 2027: Get More Patients",
+    "title": "Digital Marketing for Dentists in 2027: How Dental Practices Get More Patients",
+    "description": "Digital marketing for dentists in 2027: how dental practices win patients from Google maps, AI answers and treatment pages, within the GDC advertising rules.",
+    "date": "2026-11-30",
+    "author": "team",
+    "topics": [
+      "B2C",
+      "Everything Marketing"
+    ],
+    "industries": [],
+    "image": "/insights/digital-marketing-for-dentists-banner.jpg",
+    "intro": "Someone with a chipped tooth on a Saturday morning, a parent looking for a family dentist after a move, an adult who has wanted straighter teeth for years: they all start on their phone. They search, scan the map, read a few reviews and, more and more often, ask ChatGPT which practice to book. Digital marketing for dentists in 2027 is about being the practice that shows up, looks trustworthy and is easy to book at each of those moments. This guide shows you how, step by step, within the rules the General Dental Council (GDC) sets for dental advertising.",
+    "tldr": [
+      "Digital marketing for dentists means winning patients online: the Google map pack, your website's treatment pages, reviews, AI answers and, where it pays, ads.",
+      "Only 40% of adults in England were seen by an NHS dentist in the 24 months to March 2026 (NHS Business Services Authority), so many people are actively searching for a practice.",
+      "In our Bristol check, Google's map pack, Google's AI Overview and ChatGPT each named a different set of practices. Only one practice appeared in both AI answers.",
+      "ChatGPT explained its picks with Google ratings, review counts, published Invisalign prices and provider status, so put those facts on your website.",
+      "The GDC requires your website to show each dentist's qualification and GDC number, your complaints procedure and whether you are NHS, mixed or private."
+    ],
+    "body": [
+      {
+        "type": "h2",
+        "text": "What is digital marketing for dentists?"
+      },
+      {
+        "type": "callout",
+        "variant": "definition",
+        "title": "Definition",
+        "text": "Digital marketing for dentists is everything a dental practice does online to attract and keep patients: its Google Business Profile, website and treatment pages, reviews, search engine optimisation (SEO), visibility in AI answers, email recalls, social media and paid ads."
+      },
+      {
+        "type": "p",
+        "text": "In plain English, it is how your practice gets chosen by someone who has never walked through your door. A family practice wants new NHS or plan patients nearby. A cosmetic or implant clinic wants people researching Invisalign, veneers or implants, which are high-value treatments with a long decision time. An emergency dentist needs to appear the moment someone searches with toothache."
+      },
+      {
+        "type": "p",
+        "text": "Google's own AI Overview for \"digital marketing for dentists\" sums it up the same way: attract local patients, build trust and turn searches into booked appointments for routine care, emergencies and high-value treatments. It then lists local SEO and Google Business Profile as the first channel."
+      },
+      {
+        "type": "image",
+        "src": "/insights/dentists-google-ai-overview.jpg",
+        "alt": "Google AI Overview for the search digital marketing for dentists, saying it focuses on attracting local patients, building trust and converting searches into booked appointments, with local SEO and Google Business Profile listed first",
+        "caption": "Google AI Overview for \"digital marketing for dentists\", Google UK, 30 November 2026."
+      },
+      {
+        "type": "p",
+        "text": "This guide is for dental practices only. If you run a GP, specialist or private medical clinic, our guide to [digital marketing for doctors](/insights/digital-marketing-for-doctors) covers the medical rules and channels, and our guide to [healthcare advertising](/insights/healthcare-advertising) covers paid campaigns across health services."
+      },
+      {
+        "type": "h2",
+        "text": "How do patients choose a dentist in 2027?"
+      },
+      {
+        "type": "p",
+        "text": "**Patients choose a dentist by searching nearby, comparing a short list on reviews, price and availability, and checking whether the practice takes NHS patients or offers the treatment they want.** For cosmetic treatments the research lasts longer, and AI assistants now often do the first round of comparison."
+      },
+      {
+        "type": "p",
+        "text": "Demand for a new practice is high. The [NHS Business Services Authority](https://nhsbsa-opendata.s3.eu-west-2.amazonaws.com/dental/dental_narrative_2025_26_v001.html) reports that 18.8 million adults in England were seen by an NHS dentist in the 24 months to 31 March 2026. That is 40% of the adult population, which leaves most adults either paying privately, on a plan or without a regular dentist."
+      },
+      {
+        "type": "donut",
+        "title": "Adults in England seen by an NHS dentist in the 24 months to March 2026",
+        "center": {
+          "value": "40%",
+          "label": "seen by an NHS dentist"
+        },
+        "parts": [
+          {
+            "label": "seen by an NHS dentist",
+            "value": 40,
+            "color": "#E62E6B",
+            "display": "40%"
+          },
+          {
+            "label": "not seen by an NHS dentist",
+            "value": 60,
+            "color": "#E6E8EC",
+            "display": "60%"
+          }
+        ],
+        "source": {
+          "label": "NHS Business Services Authority",
+          "href": "https://nhsbsa-opendata.s3.eu-west-2.amazonaws.com/dental/dental_narrative_2025_26_v001.html",
+          "note": "NHS Dental Statistics for England 2025/26, published 27 August 2026"
+        }
+      },
+      {
+        "type": "p",
+        "text": "The chart shows why so many people search for a dentist rather than return to one. For a private or mixed practice, that 60% includes the people you want to reach: adults who need a new practice, want a plan, or are ready to pay for a specific treatment."
+      },
+      {
+        "type": "p",
+        "text": "Treatment searches follow their own patterns. Google Trends for the UK over the past five years shows \"teeth whitening\" with the highest average search interest of three common cosmetic treatments, followed by \"invisalign\" and then \"dental implants\". Each of those deserves its own page on your website, because each draws a different patient with different questions."
+      },
+      {
+        "type": "image",
+        "src": "/insights/dentists-google-trends.jpg",
+        "alt": "Google Trends chart for the United Kingdom over the past five years comparing search interest for invisalign, dental implants and teeth whitening, with teeth whitening highest on average",
+        "caption": "Google Trends, United Kingdom, past five years, viewed 30 November 2026."
+      },
+      {
+        "type": "h2",
+        "text": "How do you get a dental practice into the Google map pack?"
+      },
+      {
+        "type": "p",
+        "text": "**A dental practice gets into the Google map pack by having a complete Google Business Profile with the right category, a steady flow of good reviews, and the same name, address and phone number everywhere online.** Distance from the searcher matters too, which you cannot change, so the other signals carry the weight."
+      },
+      {
+        "type": "p",
+        "text": "We searched \"dentist bristol\" on Google UK on 30 November 2026. The three practices in the map pack all had ratings of 4.7 or higher and between 386 and 798 Google reviews. Each listing also showed a short quote from a review, which Google picks from what patients write."
+      },
+      {
+        "type": "image",
+        "src": "/insights/dentists-google-map-pack.jpg",
+        "alt": "Google map pack for dentist bristol showing The Bristol Dental Practice rated 4.9 from 692 reviews, Night and Day Emergency Dentist Bristol rated 4.7 from 386 reviews and Bristol Dental Anaesthetic Clinic rated 4.9 from 798 reviews",
+        "caption": "Google local results for \"dentist bristol\", Google UK, 30 November 2026."
+      },
+      {
+        "type": "steps",
+        "title": "Set up your Google Business Profile for a dental practice",
+        "items": [
+          {
+            "title": "Choose the exact primary category",
+            "path": "Google Business Profile > Edit profile > Business category",
+            "text": "Use \"Dentist\" or \"Dental clinic\" as the primary category, then add secondary categories that match real services, such as \"Cosmetic dentist\", \"Emergency dental service\" or \"Orthodontist\" where a specialist works with you."
+          },
+          {
+            "title": "List every treatment as a service",
+            "path": "Edit profile > Services",
+            "text": "Add Invisalign, implants, whitening, hygiene, emergency appointments and NHS or plan options, each with a short description and a price where you can show one."
+          },
+          {
+            "title": "Keep hours and booking links accurate",
+            "path": "Edit profile > Hours and Booking",
+            "text": "Add special hours for bank holidays and a direct link to online booking. Emergency practices should make same-day availability clear."
+          },
+          {
+            "title": "Add real photos",
+            "path": "Edit profile > Photos",
+            "text": "Show the entrance, reception, surgeries and team. Patients who are nervous about the dentist look for a calm, clean space."
+          },
+          {
+            "title": "Ask every patient for a review",
+            "text": "Send a short link by text after each appointment. Reviews that mention the treatment and area (\"my Invisalign in Clifton\") help both the map pack and AI answers. Reply to every review, without confirming any clinical details."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Our [local SEO checklist](/insights/local-seo-checklist) covers citations, local links and the rest of the map work in more detail."
+      },
+      {
+        "type": "h2",
+        "text": "How do dental practices get recommended by ChatGPT and AI Overviews?"
+      },
+      {
+        "type": "p",
+        "text": "**Dental practices get recommended by AI assistants when trusted sources describe them clearly: strong reviews, detailed treatment pages with prices and credentials, and mentions on directories and local sites.** Google AI Overviews and ChatGPT read the same web, but they do not choose the same practices."
+      },
+      {
+        "type": "p",
+        "text": "To test this, we searched \"invisalign dentist bristol\" on Google UK and asked ChatGPT with web search \"Which 3 dental practices in Bristol should I book with for Invisalign?\" on 30 November 2026."
+      },
+      {
+        "type": "image",
+        "src": "/insights/dentists-ai-overview-bristol.jpg",
+        "alt": "Google AI Overview for invisalign dentist bristol naming practices including mydentist Bristol Orthodontics in Kingswood, Smmmile Bristol and The Bristol Dental Practice, with The Bristol Dental Practice shown as a top provider rated 4.9 from 692 reviews",
+        "caption": "Google AI Overview for \"invisalign dentist bristol\", Google UK, 30 November 2026."
+      },
+      {
+        "type": "p",
+        "text": "Google's AI Overview named several practices, including Smmmile Bristol, and highlighted The Bristol Dental Practice as a top provider, which also led the map pack for \"dentist bristol\". ChatGPT gave a different shortlist."
+      },
+      {
+        "type": "image",
+        "src": "/insights/dentists-chatgpt-invisalign.jpg",
+        "alt": "ChatGPT answer recommending Smmmile Bristol rated 4.7 from 266 Google reviews with Invisalign from about 995 pounds, and Queen Square Dental Clinic rated 4.7 from 339 reviews with Invisalign Elite Platinum provider status",
+        "caption": "ChatGPT answer with web search for \"Which 3 dental practices in Bristol should I book with for Invisalign?\", 30 November 2026."
+      },
+      {
+        "type": "callout",
+        "variant": "note",
+        "title": "Our Bristol check",
+        "text": "ChatGPT recommended Smmmile Bristol, Queen Square Dental Clinic and Bristol Dental Specialists. Only Smmmile Bristol also appeared in Google's AI Overview, and none of ChatGPT's three picks were in the top three of Google's map pack. ChatGPT explained each choice with the practice's Google rating and review count, its published Invisalign price and its Invisalign provider status."
+      },
+      {
+        "type": "p",
+        "text": "For your practice, that means the facts an AI assistant can quote are what get you onto its shortlist. A page that says \"Invisalign from £X\", names the dentist and their experience, and shows real reviews gives ChatGPT something to work with. A page that only says \"we offer clear aligners\" does not."
+      },
+      {
+        "type": "checklist",
+        "title": "Make your practice easy for AI assistants to recommend",
+        "items": [
+          "**Publish prices or price ranges** for your main private treatments, with what is included.",
+          "**Name the clinician on each treatment page**, with their qualifications, GDC number and experience with that treatment.",
+          "**State provider status where you hold it**, such as an Invisalign provider tier, in plain text rather than only in a logo.",
+          "**Keep your details identical** on your website, Google, Bing Places, NHS listings and dental directories.",
+          "**Earn mentions on local sites**, such as community news, school and sports club sponsorships and local business awards."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Our guides on [how to rank in ChatGPT](/insights/how-to-rank-in-chatgpt) and [how to rank in Google AI Overviews](/insights/how-to-rank-in-ai-overviews) explain how each system chooses its sources."
+      },
+      {
+        "type": "h2",
+        "text": "What pages should a dental practice website have?"
+      },
+      {
+        "type": "p",
+        "text": "**A dental practice website needs one page for each main treatment, a clear fees page, an emergency page and a page for each dentist, plus the details the GDC requires.** Each treatment page should answer the questions patients ask before they book."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Page",
+          "What patients want to know",
+          "What to include"
+        ],
+        "rows": [
+          [
+            "Invisalign or clear aligners",
+            "Price, how long it takes, whether they are suitable",
+            "Price from, typical treatment time, free consultation details, the clinician and before and after cases with consent"
+          ],
+          [
+            "Dental implants",
+            "Cost, pain, recovery, finance",
+            "Price range, steps of treatment, finance options, the implant dentist's training"
+          ],
+          [
+            "Teeth whitening",
+            "Safety, cost, how long it lasts",
+            "Who can provide it legally, home and in-practice options, price"
+          ],
+          [
+            "Emergency dentist",
+            "Can I be seen today?",
+            "Same-day slots, phone number at the top, out-of-hours advice"
+          ],
+          [
+            "NHS and private fees",
+            "Do you take NHS patients? What will it cost?",
+            "Whether you are NHS, mixed or private, current NHS bands, private price list, plans"
+          ],
+          [
+            "Meet the team",
+            "Who will treat me?",
+            "Each dentist's qualification, where it was gained, GDC number and special interests"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Write each page for a nervous patient, not for another dentist. Explain terms in plain English, answer the cost question early and make the booking button easy to find on a phone."
+      },
+      {
+        "type": "h2",
+        "text": "What are the GDC rules for dental marketing?"
+      },
+      {
+        "type": "p",
+        "text": "**The GDC requires all dental advertising to be accurate, backed by facts and not misleading, and it sets specific information that every practice website must show.** Breaking the rules is unprofessional, can lead to a fitness to practise investigation and can be a criminal offence, according to the GDC's guidance on advertising."
+      },
+      {
+        "type": "checklist",
+        "title": "GDC advertising checks for your website and ads",
+        "items": [
+          "**Show each dentist's professional qualification**, the country it comes from and their GDC registration number.",
+          "**Show the practice name, address, email and phone number.**",
+          "**Link to the GDC** or show its contact details.",
+          "**Explain your complaints procedure** and who patients can contact if they are not satisfied: the NHS body for NHS care and the Dental Complaints Service for private care.",
+          "**Say whether the practice is NHS, mixed or wholly private** in your ads and practice publicity.",
+          "**Show the date the website was last updated**, and keep team and service details current.",
+          "**Use \"Specialist\" only for dentists on a GDC specialist list**, and do not compare your team's skills with other dentists."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Advertising claims also fall under the CAP Code, enforced by the Advertising Standards Authority (ASA). Avoid promising results (\"perfect smile guaranteed\"), pressure tactics such as countdown offers, and naming prescription-only medicines in consumer ads."
+      },
+      {
+        "type": "h2",
+        "text": "Should dentists use Google Ads and social media?"
+      },
+      {
+        "type": "p",
+        "text": "**Dentists should use Google Ads for high-value treatments and emergency appointments once their profile, website and reviews are in good shape, and use social media to show the team, the practice and real results.** Ads bring patients only while you pay; search and AI visibility keep working."
+      },
+      {
+        "type": "compare",
+        "title": "Where paid ads and social help a dental practice",
+        "columns": [
+          {
+            "title": "Worth paying for",
+            "tone": "good",
+            "items": [
+              "Google Ads for Invisalign, implants and emergency appointments in your area",
+              "A new practice or new associate with spare chair time",
+              "Instagram and Facebook posts showing the team and patient stories, with written consent",
+              "Local Facebook groups and community pages where people ask for recommendations",
+              "Email and text recalls to existing patients for check-ups and hygiene"
+            ]
+          },
+          {
+            "title": "Usually wasted budget",
+            "tone": "bad",
+            "items": [
+              "Sending ad clicks to the home page instead of the treatment page",
+              "Broad targeting far beyond the distance patients will travel",
+              "Ads for treatments without a clear price or consultation offer",
+              "Boosting posts with no booking link",
+              "Running ads with no call or booking tracking in place"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "As an illustrative example of budget logic: if an Invisalign case is worth £3,000 to your practice and one in five consultations goes ahead, each consultation is worth up to £600. If Google Ads bring consultations for well under that, the channel pays. Track cost per started case, not cost per click."
+      },
+      {
+        "type": "h2",
+        "text": "How do you measure digital marketing for a dental practice?"
+      },
+      {
+        "type": "p",
+        "text": "**Measure digital marketing for a dental practice by new patients booked and treatments started for each channel, alongside calls and booking clicks from Google Business Profile.** Rankings and clicks matter only when they turn into appointments."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Metric",
+          "What it tells you",
+          "Where to find it"
+        ],
+        "rows": [
+          [
+            "New patients by source",
+            "Which channels bring patients",
+            "Practice management software source field, Google Analytics 4"
+          ],
+          [
+            "Calls, booking clicks and direction requests",
+            "How your map listing performs",
+            "Google Business Profile > Performance"
+          ],
+          [
+            "Clicks to treatment pages",
+            "Which treatments patients research",
+            "Google Search Console > Performance > Pages"
+          ],
+          [
+            "Consultations and cases started",
+            "Whether cosmetic marketing pays",
+            "Practice software and treatment plans"
+          ],
+          [
+            "AI mentions",
+            "Whether ChatGPT and AI Overviews name you",
+            "The same prompts checked each month"
+          ],
+          [
+            "Review count and rating",
+            "Trust signals for maps and AI",
+            "Google and Bing profiles"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "To see visits from ChatGPT and other AI tools in your analytics, follow our guide on [how to track AI traffic for free](/insights/track-ai-traffic). Check the numbers monthly and move effort towards the treatments and channels that bring booked patients."
+      }
+    ],
+    "faq": [
+      {
+        "q": "What is digital marketing for dentists?",
+        "a": "Digital marketing for dentists is how a dental practice attracts and keeps patients online, through its Google Business Profile, website treatment pages, reviews, SEO, AI answers, email recalls, social media and paid ads."
+      },
+      {
+        "q": "How do dentists get more patients online?",
+        "a": "Complete your Google Business Profile, ask every patient for a review, build one clear page per treatment with prices and the clinician's details, and keep your practice details identical across the web. Add Google Ads for high-value treatments once those basics are in place."
+      },
+      {
+        "q": "Can dentists advertise on social media in the UK?",
+        "a": "Yes. Dental practices can advertise on social media, but the GDC guidance and the CAP Code apply: claims must be accurate and backed by facts, results cannot be guaranteed, and patient photos need written consent."
+      },
+      {
+        "q": "What must a dental practice website show in the UK?",
+        "a": "The GDC requires the practice name, address and contact details, each dentist's qualification and GDC number, a link to the GDC, the complaints procedure, whether the practice is NHS, mixed or private, and the date the site was last updated."
+      },
+      {
+        "q": "How long does dental SEO take to work?",
+        "a": "Map pack improvements from a better profile and more reviews can show within a few weeks. Treatment pages usually take three to six months to rank well, depending on local competition."
+      }
+    ]
+  },
+  {
+    "slug": "healthcare-advertising",
+    "seoTitle": "Healthcare Advertising 2027: Get Patients from Search",
+    "title": "Healthcare Advertising in 2027: How Clinics and Health Brands Get Patients from Search and AI",
+    "description": "Healthcare advertising in 2027: how clinics and health brands win patients from search, maps and AI answers, which ad rules apply and where paid ads fit.",
+    "date": "2026-11-28",
+    "author": "team",
+    "topics": [
+      "B2C",
+      "Everything Marketing"
+    ],
+    "industries": [],
+    "image": "/insights/healthcare-advertising-banner.jpg",
+    "intro": "Most patients who need a physio, a scan, a hearing test or a private consultation start the same way: they search, compare a few names and, more and more often, ask an AI assistant who to book. Healthcare advertising in 2027 is about being the name that keeps showing up across those places, within rules that are stricter than in almost any other sector. This guide explains where healthcare ads work, which rules apply and why the clinics that win usually lead with search and use paid ads to support it.",
+    "tldr": [
+      "Healthcare advertising is any paid or promoted message for a health service or product: search ads, social ads, map listings, sponsored content, posters and more.",
+      "Patients still trust providers and major health websites far more than AI chatbots or social media for health information (Pew Research Center, October 2025 survey of 5,111 US adults).",
+      "In our Leeds check, two of the three physio clinics ChatGPT recommended also appeared in Bing's local map listings, and ChatGPT quoted each clinic's Google rating and review count.",
+      "Health ads carry strict rules: in the UK you cannot advertise prescription-only medicines to the public, and the ASA regularly bans paid social and search ads from clinics.",
+      "Build the base first (website, map listings, reviews, helpful content), then use paid search for high-intent services and measure cost per booked patient, not clicks."
+    ],
+    "body": [
+      {
+        "type": "h2",
+        "text": "What is healthcare advertising?"
+      },
+      {
+        "type": "callout",
+        "variant": "definition",
+        "title": "Definition",
+        "text": "Healthcare advertising is any paid or promoted message that markets a health service, treatment or product to patients or professionals. It covers search ads, social media ads, display and video ads, sponsored listings, posters, print and broadcast. For clinics, it sits inside wider healthcare marketing, which also includes SEO, reviews, content and referrals."
+      },
+      {
+        "type": "p",
+        "text": "In plain English, healthcare advertising is how a clinic, hospital, pharmacy or health brand puts its name in front of people who need care. A private physio clinic bidding on \"physio near me\", a hearing care chain running a local radio slot and a health app promoting itself on Instagram are all healthcare advertising."
+      },
+      {
+        "type": "p",
+        "text": "Ask a search engine what healthcare advertising means and you get a broad, mostly American answer. Bing's AI summary for \"healthcare advertising\" talks about HIPAA, the US patient privacy law, and lists paid search, social, video and display as the main channels. That is a fair start, but it says little about the rules outside the US or about how patients actually pick a provider."
+      },
+      {
+        "type": "image",
+        "src": "/insights/healthcare-ads-bing-answer.jpg",
+        "alt": "Bing AI Overview for the search healthcare advertising, describing digital-first HIPAA-compliant strategies using AI, paid search, social media and video, with three agency guides listed as sources",
+        "caption": "Bing's AI Overview for \"healthcare advertising\", Bing UK, 28 November 2026."
+      },
+      {
+        "type": "p",
+        "text": "This guide covers clinics and health brands in general. If you run a GP or specialist practice, our guide to [digital marketing for doctors](/insights/digital-marketing-for-doctors) goes deeper on the medical rules, and our guide to [medical spa marketing](/insights/medical-spa-marketing) covers aesthetics clinics."
+      },
+      {
+        "type": "h2",
+        "text": "How do patients choose a healthcare provider in 2027?"
+      },
+      {
+        "type": "p",
+        "text": "**Patients choose a healthcare provider by searching, comparing a short list on reviews, location and price, and checking the names they already trust.** AI assistants now add another step: many people ask ChatGPT or Gemini for a shortlist before they ring anyone."
+      },
+      {
+        "type": "p",
+        "text": "Trust still decides the booking. In a [Pew Research Center](https://www.pewresearch.org/science/2026/04/07/users-of-social-media-and-ai-chatbots-for-health-information-are-more-likely-to-say-they-are-convenient-than-accurate/) survey of 5,111 US adults in October 2025, 85% said they get health information from healthcare providers at least sometimes and 60% from major health websites. Fewer used social media (36%) or AI chatbots (22%)."
+      },
+      {
+        "type": "hbar",
+        "title": "Where US adults get health information at least sometimes",
+        "series": [
+          {
+            "name": "Share of US adults",
+            "color": "#E62E6B"
+          }
+        ],
+        "unit": "%",
+        "rows": [
+          {
+            "label": "Health care providers",
+            "values": [
+              85
+            ]
+          },
+          {
+            "label": "Major health information websites",
+            "values": [
+              60
+            ]
+          },
+          {
+            "label": "Social media",
+            "values": [
+              36
+            ]
+          },
+          {
+            "label": "AI chatbots",
+            "values": [
+              22
+            ]
+          }
+        ],
+        "source": {
+          "label": "Pew Research Center",
+          "href": "https://www.pewresearch.org/science/2026/04/07/users-of-social-media-and-ai-chatbots-for-health-information-are-more-likely-to-say-they-are-convenient-than-accurate/",
+          "note": "Survey of 5,111 US adults, 20 to 26 October 2025"
+        }
+      },
+      {
+        "type": "p",
+        "text": "The chart shows that patients lean on sources they see as expert. The same survey found that 65% of people who use providers for health information rate them highly accurate, against 18% of AI chatbot users who say the same about chatbots. For your clinic, that means ads work best when they point to proof: qualified staff, clear prices, real reviews and pages that answer patient questions properly."
+      },
+      {
+        "type": "h2",
+        "text": "Which healthcare advertising channels work best?"
+      },
+      {
+        "type": "p",
+        "text": "**The healthcare advertising channels that work best are the ones that catch patients when they are already looking: local map listings, organic search, AI answers and paid search.** Social and display ads build awareness, but they reach people who are not yet ready to book and they face the tightest rules."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Channel",
+          "Best for",
+          "What to watch"
+        ],
+        "rows": [
+          [
+            "Google and Bing map listings",
+            "Local clinics: physio, dental, optician, hearing, private GP",
+            "Correct category, consistent address, steady reviews"
+          ],
+          [
+            "Organic search (SEO)",
+            "Treatment and condition pages that patients research",
+            "Accurate, reviewed content with clear authorship"
+          ],
+          [
+            "AI answers (ChatGPT, Gemini, AI Overviews)",
+            "Shortlists such as \"best physio in Leeds\"",
+            "Reviews, mentions on trusted sites, consistent details"
+          ],
+          [
+            "Paid search (Google Ads, Microsoft Ads)",
+            "High-intent services with a clear price, such as scans or assessments",
+            "Health policies, no prescription-only medicine ads to the UK public"
+          ],
+          [
+            "Paid social (Meta, TikTok)",
+            "Awareness, new clinic openings, events",
+            "Strict targeting limits and frequent ASA rulings"
+          ],
+          [
+            "Offline (radio, posters, print)",
+            "Older audiences and local awareness",
+            "Same CAP Code rules as online ads"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Pick the two or three channels that match how your patients search. A single-site physio clinic gets most of its bookings from maps and organic search. A national health brand with a clear price for a scan or test can use paid search at scale."
+      },
+      {
+        "type": "h2",
+        "text": "How do you get patients from search and AI without relying on ads?"
+      },
+      {
+        "type": "p",
+        "text": "**You get patients from search and AI by owning your map listing, building one strong page per treatment, collecting reviews and keeping your details identical everywhere.** These are the same signals that local results and AI assistants use to decide which clinics to show."
+      },
+      {
+        "type": "p",
+        "text": "To see how this works in practice, we searched \"physiotherapy clinic leeds\" on Bing UK on 28 November 2026. Four clinics appeared in the local map listings. The only ad on the page was for a US online therapy service, which shows how little relevant paid competition there can be on local health searches."
+      },
+      {
+        "type": "image",
+        "src": "/insights/healthcare-ads-bing-map.jpg",
+        "alt": "Bing local map listings for physiotherapy clinic leeds showing Leeds Physiotherapy Clinic Ltd, Ideal Physio Leeds City Centre, The Physiotherapy Clinic at Nuffield Health Leeds Hospital and Regen Physio Leeds City Centre beside a map of central Leeds",
+        "caption": "Bing local results for \"physiotherapy clinic leeds\", Bing UK, 28 November 2026."
+      },
+      {
+        "type": "p",
+        "text": "We then asked ChatGPT with web search: \"Which 3 physiotherapy clinics in Leeds city centre should I book with?\" It named Ideal Physio, Freedom Care Clinics and Leeds Physiotherapy Clinic, and quoted each clinic's Google rating and review count."
+      },
+      {
+        "type": "image",
+        "src": "/insights/healthcare-ads-chatgpt-shortlist.jpg",
+        "alt": "ChatGPT answer recommending physiotherapy clinics in Leeds city centre, showing Ideal Physio with 5 stars from 55 Google reviews and Freedom Care Clinics with 4.9 stars from 742 Google reviews",
+        "caption": "ChatGPT answer with web search for \"Which 3 physiotherapy clinics in Leeds city centre should I book with?\", 28 November 2026."
+      },
+      {
+        "type": "callout",
+        "variant": "note",
+        "title": "Our Leeds check",
+        "text": "Two of ChatGPT's three picks also appeared in Bing's four map listings. The third, Freedom Care Clinics, had the most Google reviews (742) but was not among Bing's four map listings. ChatGPT explained its picks using Google ratings and review counts, and one clinic appeared at two different addresses across the two results. Reviews and consistent business details decided who showed up."
+      },
+      {
+        "type": "steps",
+        "title": "Build the base before you pay for ads",
+        "items": [
+          {
+            "title": "Complete both map profiles",
+            "path": "Google Business Profile and Bing Places > Edit profile",
+            "text": "Use the exact category (\"Physiotherapist\", \"Hearing aid store\", \"Medical diagnostic imaging centre\"), list every service and add opening hours, photos and prices where you can."
+          },
+          {
+            "title": "Keep your details identical",
+            "text": "Use the same clinic name, address and phone number on your website, map profiles, directories and booking platforms. Update every listing when you move."
+          },
+          {
+            "title": "Ask every patient for a review",
+            "text": "Send a short link after each appointment. Reviews that mention the treatment and location help maps and AI answers."
+          },
+          {
+            "title": "Build one page per treatment",
+            "text": "Explain who it is for, what happens, how long it takes, the price, who delivers it and their qualifications. Answer the questions patients ask before booking."
+          },
+          {
+            "title": "Earn local mentions",
+            "text": "Sports clubs, employers, local news and health charities are good places to be named. Mentions on trusted sites help AI assistants recommend you."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Our [local SEO checklist](/insights/local-seo-checklist) covers the map work step by step, and our guide on [how to rank in ChatGPT](/insights/how-to-rank-in-chatgpt) explains how AI assistants choose which businesses to name."
+      },
+      {
+        "type": "h2",
+        "text": "What are the rules for healthcare advertising in the UK and US?"
+      },
+      {
+        "type": "p",
+        "text": "**Healthcare advertising rules require every claim to be honest and backed by evidence, ban some products from being advertised to the public and limit how you can use patient data.** The details depend on the country, the product and the profession."
+      },
+      {
+        "type": "cards",
+        "title": "The main rules by market",
+        "items": [
+          {
+            "title": "United Kingdom",
+            "rows": [
+              [
+                "Ad rules",
+                "The CAP Code, enforced by the Advertising Standards Authority (ASA)"
+              ],
+              [
+                "Medicines",
+                "Prescription-only medicines cannot be advertised to the public"
+              ],
+              [
+                "Devices and apps",
+                "Medical claims need MHRA registration where it applies"
+              ],
+              [
+                "Professions",
+                "Doctors, dentists and others also follow their regulator's guidance"
+              ]
+            ]
+          },
+          {
+            "title": "United States",
+            "rows": [
+              [
+                "Ad rules",
+                "The FTC requires truthful, evidence-based claims"
+              ],
+              [
+                "Medicines",
+                "FDA rules govern prescription drug ads"
+              ],
+              [
+                "Patient data",
+                "HIPAA limits how patient information is shared, including through tracking tools"
+              ],
+              [
+                "States",
+                "Some states add their own rules for clinics and professions"
+              ]
+            ]
+          },
+          {
+            "title": "Ad platforms",
+            "rows": [
+              [
+                "Google Ads",
+                "Health policies restrict medicines, pharmacies and some treatments"
+              ],
+              [
+                "Targeting",
+                "Google does not allow personalised ads based on health conditions"
+              ],
+              [
+                "Meta",
+                "Health advertisers face limits on targeting and the data they can use"
+              ],
+              [
+                "Approval",
+                "Some categories need certification before ads can run"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "The ASA publishes its rulings every week, and health clinics appear often. A search of the ASA rulings database for \"clinic\" on 28 November 2026 returned 189 rulings. Of those, 63 involved paid social media ads and 11 involved paid search ads. Recent cases include a Meta ad for an AI sleep app making medical claims without MHRA registration, and Google search ads for weight-loss injections that promoted prescription-only medicines."
+      },
+      {
+        "type": "image",
+        "src": "/insights/healthcare-ads-asa-rulings.jpg",
+        "alt": "ASA rulings search results for clinic sorted by most recent, showing 189 rulings, an upheld ruling of 25 November 2026 against a paid Meta ad for an AI sleep app and an upheld ruling of 18 November 2026 against poster and Facebook ads for an online healthcare provider",
+        "caption": "ASA rulings database search for \"clinic\", most recent first, 28 November 2026."
+      },
+      {
+        "type": "checklist",
+        "title": "Before any healthcare ad goes live",
+        "items": [
+          "**Check every claim has evidence.** If you say a treatment works, you need proof that would satisfy the regulator.",
+          "**Never name a prescription-only medicine in UK consumer ads.** This includes indirect references such as \"weight-loss jabs\".",
+          "**Avoid pressure and fear.** Countdown offers on surgery and ads that play on body image are common reasons for bans.",
+          "**Show who provides the care.** Name the qualified professional and their registration where it applies.",
+          "**Check your tracking.** Make sure booking forms and analytics tags do not send patient health details to ad platforms."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Where do paid ads fit in healthcare advertising?"
+      },
+      {
+        "type": "p",
+        "text": "**Paid ads fit best as a top-up for high-intent services, new locations and quiet periods, once your map listings, website and reviews are in good shape.** Ads stop the moment you stop paying, while search and AI visibility keep bringing patients in."
+      },
+      {
+        "type": "compare",
+        "title": "Healthcare paid ads: when they help and when they waste budget",
+        "columns": [
+          {
+            "title": "Ads help",
+            "tone": "good",
+            "items": [
+              "A new clinic or location with no reviews yet",
+              "Services with a clear price and urgent need, such as scans or same-day appointments",
+              "Searches where organic results are crowded by big directories",
+              "Seasonal demand, such as sports injuries or allergy clinics",
+              "Testing which service pages convert before investing in content"
+            ]
+          },
+          {
+            "title": "Ads waste budget",
+            "tone": "bad",
+            "items": [
+              "Sending clicks to a home page instead of the treatment page",
+              "Broad targeting with no location limits",
+              "Ads for treatments the platform restricts or the regulator bans",
+              "No call tracking or booking tracking in place",
+              "Running ads while the map listing has few or poor reviews"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "A simple way to set a budget is to work back from the value of a patient. As an illustrative example: if a new patient is worth £400 to your clinic over a year and one in four enquiries books, each enquiry is worth up to £100. If paid search brings enquiries for less than that, it pays. If it costs more, put the money into reviews, pages and local mentions instead. Our guide on [UK SEO pricing](/insights/seo-pricing-uk) explains what the organic side usually costs."
+      },
+      {
+        "type": "h2",
+        "text": "How do you measure healthcare advertising?"
+      },
+      {
+        "type": "p",
+        "text": "**Measure healthcare advertising by booked patients and cost per booked patient for each channel, not by clicks or impressions.** A cheap click that never books is worth nothing."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Metric",
+          "What it tells you",
+          "Where to find it"
+        ],
+        "rows": [
+          [
+            "Bookings by source",
+            "Which channels bring patients",
+            "Booking system source field, Google Analytics 4"
+          ],
+          [
+            "Cost per booked patient",
+            "Whether paid channels pay back",
+            "Ad platform spend divided by bookings"
+          ],
+          [
+            "Calls and direction requests",
+            "How map listings perform",
+            "Google Business Profile > Performance"
+          ],
+          [
+            "Organic clicks to treatment pages",
+            "Which services patients research",
+            "Google Search Console > Performance"
+          ],
+          [
+            "AI mentions",
+            "Whether assistants name your clinic",
+            "The same prompts checked each month"
+          ],
+          [
+            "Review count and rating",
+            "Trust signals for maps and AI",
+            "Google and Bing profiles"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "To see visits from ChatGPT and other AI tools in your analytics, follow our guide on [how to track AI traffic for free](/insights/track-ai-traffic). Review the numbers monthly and move budget towards the channels that bring booked patients at a cost you can sustain."
+      }
+    ],
+    "faq": [
+      {
+        "q": "What is healthcare advertising?",
+        "a": "Healthcare advertising is any paid or promoted message for a health service, treatment or product, such as search ads, social ads, sponsored listings, posters or broadcast ads. It sits inside wider healthcare marketing, which also includes SEO, reviews and content."
+      },
+      {
+        "q": "Can clinics advertise on Google Ads?",
+        "a": "Yes, clinics can advertise on Google Ads, but health policies apply. Some treatments, medicines and pharmacies are restricted or need certification, and Google does not allow personalised ads based on health conditions. In the UK, prescription-only medicines cannot be advertised to the public at all."
+      },
+      {
+        "q": "Who regulates healthcare advertising in the UK?",
+        "a": "The Advertising Standards Authority enforces the CAP Code for non-broadcast ads and the BCAP Code for TV and radio. The MHRA regulates medicines and medical devices, and professional regulators such as the GMC set extra rules for their members."
+      },
+      {
+        "q": "Is SEO or paid advertising better for healthcare?",
+        "a": "Most clinics get the best long-term return from search: map listings, treatment pages and reviews keep bringing patients without paying per click. Paid ads work well on top for new locations, urgent services and testing demand."
+      },
+      {
+        "q": "How much should a clinic spend on advertising?",
+        "a": "Work back from the value of a patient and your booking rate. If an enquiry is worth more to you than it costs to get through ads, the channel pays. Track cost per booked patient for each channel and adjust monthly."
+      }
+    ]
+  },
+  {
+    "slug": "logistics-leads",
+    "seoTitle": "Logistics Leads 2027: How to Get Logistics Clients",
+    "title": "Logistics Leads in 2027: How to Get Clients for Your Logistics Business",
+    "description": "Logistics leads in 2027: where freight, courier and haulage firms find clients, from search and AI answers to tenders and outreach, and how to win them.",
+    "date": "2026-11-28",
+    "author": "team",
+    "topics": [
+      "B2B"
+    ],
+    "industries": [
+      "Logistics"
+    ],
+    "image": "/insights/logistics-leads-banner.jpg",
+    "intro": "Ask any freight forwarder, courier or haulier what keeps them up at night and the answer is rarely the trucks. It is where the next contract comes from. Most logistics firms grow on referrals and a few big accounts, then hit a wall when one of those accounts leaves. Logistics leads are the enquiries, quote requests and tender opportunities that keep the pipeline full. This guide explains where logistics companies get clients in 2027, how to win leads from search, AI assistants and public tenders, why cold outreach needs to change, and how to turn a quote request into a signed account.",
+    "tldr": [
+      "Logistics leads are businesses that need goods moved, stored or delivered and have shown interest in your service, through a quote request, a tender, a referral or a reply to outreach.",
+      "The steadiest sources mix inbound (search, AI answers, quote forms, referrals) with targeted outbound (tenders, partner networks, relevant outreach).",
+      "61% of B2B buyers prefer a rep-free buying experience and 73% actively avoid suppliers who send irrelevant outreach (Gartner, 2025).",
+      "In our Manchester check, none of the three freight forwarders ChatGPT recommended appeared in Bing's local map listings for the same search, so you need to win both surfaces.",
+      "Track quote requests by source, reply time, quote-to-win rate and revenue per lead, not just enquiry volume."
+    ],
+    "body": [
+      {
+        "type": "h2",
+        "text": "What are logistics leads?"
+      },
+      {
+        "type": "callout",
+        "variant": "definition",
+        "title": "Definition",
+        "text": "Logistics leads are businesses or people who need goods moved, stored or delivered and have shown interest in your logistics service. A lead can be a quote request on your website, a phone call from a map listing, a public tender, a referral from a partner or a reply to an outreach message. A qualified lead also has a real lane, volume and timeline you can serve."
+      },
+      {
+        "type": "p",
+        "text": "In plain English, a lead is the start of a sales conversation. For a freight forwarder it might be an importer asking for a sea freight rate from Shanghai. For a courier it might be an online shop asking about next-day collections. For a haulier it might be a manufacturer with a regular full-load lane."
+      },
+      {
+        "type": "p",
+        "text": "It helps to split leads into two groups. **Inbound leads** come to you: search, AI answers, your quote form, referrals. **Outbound leads** are ones you go after: tenders, partner networks and outreach. The firms with the steadiest growth run both, so one quiet channel never empties the pipeline."
+      },
+      {
+        "type": "p",
+        "text": "This post focuses on getting clients and leads. For the wider brand and website plan, see our guides on [logistics marketing](/insights/logistics-marketing) and [3PL marketing](/insights/third-party-logistics-marketing)."
+      },
+      {
+        "type": "h2",
+        "text": "Where do logistics companies get clients in 2027?"
+      },
+      {
+        "type": "p",
+        "text": "**Logistics companies get clients from six main sources: search and AI answers, quote and booking forms, referrals and past clients, public and private tenders, partner networks, and targeted outreach.** The right mix depends on your service. A local courier lives on map listings and repeat customers. An international forwarder relies more on agent networks and tenders."
+      },
+      {
+        "type": "p",
+        "text": "Bing's AI answer for \"how to get clients for logistics business\" lists the usual advice: a clear selling point, referrals, past clients, target industries, digital marketing and networking. It is a fair summary, but it stops short of where buyers actually look today and how to turn an enquiry into a contract."
+      },
+      {
+        "type": "image",
+        "src": "/insights/logistics-leads-bing-answer.jpg",
+        "alt": "Bing AI answer for the search how to get clients for logistics business, listing defining a unique selling proposition, referrals, reconnecting with past clients, targeting specific industries, digital marketing and networking",
+        "caption": "Bing's AI answer for \"how to get clients for logistics business\", Bing UK, 28 November 2026."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Lead source",
+          "Best for",
+          "What it takes"
+        ],
+        "rows": [
+          [
+            "Google, Bing and map listings",
+            "Couriers, hauliers, local warehouses",
+            "A complete business profile, reviews, one page per service and area"
+          ],
+          [
+            "AI assistants (ChatGPT, Gemini, Copilot)",
+            "Forwarders and specialist carriers",
+            "Reviews, mentions on trusted sites, clear service pages"
+          ],
+          [
+            "Quote and booking forms",
+            "Every logistics firm",
+            "A short form, a fast reply and a named contact"
+          ],
+          [
+            "Referrals and past clients",
+            "Firms with a strong service record",
+            "A simple referral ask and regular check-ins"
+          ],
+          [
+            "Public tenders",
+            "Firms with compliance paperwork in place",
+            "Alerts, a bid library and capacity to respond"
+          ],
+          [
+            "Partner and agent networks",
+            "International forwarders",
+            "Membership, reliability and reciprocal work"
+          ],
+          [
+            "Targeted outreach",
+            "Firms with a clear niche",
+            "Relevant, specific messages to a short list"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "The table shows where effort usually pays off. Pick two or three sources that suit your service and do them well before adding more."
+      },
+      {
+        "type": "h2",
+        "text": "How do you get logistics leads from Google, Bing and AI assistants?"
+      },
+      {
+        "type": "p",
+        "text": "**To get logistics leads from search, you need to appear in three places: the local map listings, the normal search results and the shortlists AI assistants give.** Each one picks providers in a different way, so a firm that wins one can be invisible in another."
+      },
+      {
+        "type": "h3",
+        "text": "Map listings on Google and Bing"
+      },
+      {
+        "type": "p",
+        "text": "When a shipper searches \"freight forwarders manchester\", the first thing they see is a map with a handful of firms. Those listings are driven by your business profile, your category, your distance from the searcher and your reviews."
+      },
+      {
+        "type": "image",
+        "src": "/insights/logistics-leads-bing-local.jpg",
+        "alt": "Bing local results for freight forwarders manchester showing a sponsored listing, Global Corporate Logistics, Express Cargo UK and FedEx Trade Networks with a map of Manchester",
+        "caption": "Bing local results for \"freight forwarders manchester\", Bing UK, 28 November 2026."
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Claim both profiles.** Set up Google Business Profile and Bing Places for Business with the same name, address and phone number.",
+          "**Choose the exact category.** \"Freight forwarding service\", \"Courier service\" or \"Trucking company\" matters more than a long description.",
+          "**List every service.** Add air freight, customs clearance, pallet delivery or cold storage as separate services.",
+          "**Ask for reviews after each successful delivery.** Reviews that mention the lane or service help both map rankings and AI summaries."
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "AI assistants such as ChatGPT"
+      },
+      {
+        "type": "p",
+        "text": "Buyers now ask AI assistants for a shortlist before they ask for quotes. We asked ChatGPT with web search: \"Which 3 freight forwarders in Manchester should I ask for a quote?\" It named three firms and said it had prioritised established operators with good review signals."
+      },
+      {
+        "type": "image",
+        "src": "/insights/logistics-leads-chatgpt-shortlist.jpg",
+        "alt": "ChatGPT answer recommending three freight forwarders in Manchester to ask for a quote, Tuscor Lloyds, Charles Kendall Freight and Interspan Freight Solutions, each with a star rating, review count and services",
+        "caption": "ChatGPT answer with web search for \"Which 3 freight forwarders in Manchester should I ask for a quote?\", 28 November 2026."
+      },
+      {
+        "type": "callout",
+        "variant": "note",
+        "title": "Our Manchester check",
+        "text": "On 28 November 2026 we compared ChatGPT's three picks with Bing's local map listings for \"freight forwarders manchester\". None of the three ChatGPT firms appeared in the Bing map listings. ChatGPT's picks each had 15 to 57 reviews, while the first two unpaid Bing listings showed two reviews each. One check is not a study, but the pattern is clear: AI assistants lean on review volume and reputation across the web, while map listings lean on profile and location."
+      },
+      {
+        "type": "p",
+        "text": "For your business, that means reviews and mentions on trusted sites do double duty. They help your map listing and they give AI assistants a reason to name you. Our guide on [how to rank in ChatGPT](/insights/how-to-rank-in-chatgpt) covers the full process."
+      },
+      {
+        "type": "h3",
+        "text": "Service and lane pages on your website"
+      },
+      {
+        "type": "p",
+        "text": "Shippers search for the exact job they need: \"pallet delivery to Ireland\", \"temperature controlled transport Birmingham\", \"air freight from India to UK\". A page for each service and main lane gives you a chance to rank for those searches and gives AI tools a clear answer to quote."
+      },
+      {
+        "type": "list",
+        "items": [
+          "**One page per service or lane.** Say what you move, where, how often and how fast.",
+          "**Show proof.** Accreditations, insurance, fleet size, transit times and a short case story.",
+          "**Put the quote form on every page.** Ask only what you need for a first price."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "How do you win logistics clients from public tenders?"
+      },
+      {
+        "type": "p",
+        "text": "**Public tenders are one of the few lead sources where the buyer, budget and deadline are published for you.** In the UK, central and local government contracts are listed on Find a Tender, and smaller contracts on Contracts Finder. Other countries run their own portals, such as SAM.gov in the US and TED in the EU."
+      },
+      {
+        "type": "p",
+        "text": "When we searched Find a Tender for \"freight\" on 28 November 2026, open notices included a Ministry of Defence contract for worldwide conveyance of HM Forces mail, worth £14,472,000 including VAT, with a submission deadline of 5 January 2027."
+      },
+      {
+        "type": "image",
+        "src": "/insights/logistics-leads-find-a-tender.jpg",
+        "alt": "Find a Tender search results for freight showing an open Ministry of Defence tender for worldwide conveyance services of HM Forces mail worth 14,472,000 pounds including VAT with a deadline of 5 January 2027",
+        "caption": "Find a Tender search for \"freight\", open opportunities, 28 November 2026."
+      },
+      {
+        "type": "steps",
+        "title": "Set up a tender pipeline",
+        "items": [
+          {
+            "title": "Save searches with alerts",
+            "path": "Find a Tender > Search > Keywords > Save search",
+            "text": "Create searches for your services (freight, courier, haulage, warehousing, cold chain) and turn on email alerts."
+          },
+          {
+            "title": "Check the full notice",
+            "text": "Read the lots, value, contract length, location and award criteria before you decide to bid."
+          },
+          {
+            "title": "Build a bid library",
+            "text": "Keep insurance certificates, accreditations, policies, fleet details and case stories ready to reuse."
+          },
+          {
+            "title": "Bid where you can win",
+            "text": "Smaller lots and regional contracts often suit a mid-sized firm better than a national framework."
+          },
+          {
+            "title": "Ask for feedback",
+            "text": "Request scoring feedback on every bid, win or lose, and improve the next one."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Tenders take time to win, so treat them as a steady long-term source rather than a quick fix. Many firms also win work as a subcontractor to a larger supplier that holds the main contract."
+      },
+      {
+        "type": "h2",
+        "text": "Does cold outreach still work for logistics leads?"
+      },
+      {
+        "type": "p",
+        "text": "**Cold outreach still works for logistics leads when it is relevant, specific and sent to a short list of companies you can genuinely help.** Generic mass emails now do more harm than good, because buyers remember who wasted their time."
+      },
+      {
+        "type": "stats",
+        "title": "How B2B buyers want to buy",
+        "items": [
+          {
+            "value": "61%",
+            "label": "of B2B buyers prefer an overall rep-free buying experience"
+          },
+          {
+            "value": "73%",
+            "label": "of B2B buyers actively avoid suppliers who send irrelevant outreach"
+          },
+          {
+            "value": "632",
+            "label": "B2B buyers surveyed, August to September 2024"
+          }
+        ],
+        "source": {
+          "label": "Gartner",
+          "href": "https://www.gartner.com/en/newsroom/press-releases/2025-06-25-gartner-sales-survey-finds-61-percent-of-b2b-buyers-prefer-a-rep-free-buying-experience",
+          "note": "Sales survey, published 25 June 2025"
+        }
+      },
+      {
+        "type": "p",
+        "text": "The figures above show two things. Most buyers want to research on their own first, which is why search and AI visibility matter so much. And nearly three in four will avoid a supplier whose outreach is off the mark. [Gartner](https://www.gartner.com/en/newsroom/press-releases/2025-06-25-gartner-sales-survey-finds-61-percent-of-b2b-buyers-prefer-a-rep-free-buying-experience) also found buyers do want a seller's input when they are deciding whether a service fits their needs."
+      },
+      {
+        "type": "compare",
+        "title": "Logistics outreach: what works and what to avoid",
+        "columns": [
+          {
+            "title": "Works",
+            "tone": "good",
+            "items": [
+              "Targeting firms that ship on lanes you already run",
+              "Mentioning a specific trigger, such as a new warehouse, a new market or a seasonal peak",
+              "Offering something useful, such as a lane rate check or a customs question answered",
+              "A short message from a named person with a direct phone number",
+              "Following up with a relevant case story, not a reminder"
+            ]
+          },
+          {
+            "title": "Avoid",
+            "tone": "bad",
+            "items": [
+              "The same template sent to every importer on a list",
+              "Leading with your fleet size instead of their problem",
+              "Pitching services the company does not use",
+              "Long sequences with no new information",
+              "Buying large contact lists with no fit check"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "LinkedIn works the same way. A useful post about a lane, a port delay or a customs change does more for your pipeline than connection requests with a sales pitch attached."
+      },
+      {
+        "type": "h2",
+        "text": "How do you get more logistics clients from referrals and partners?"
+      },
+      {
+        "type": "p",
+        "text": "**Referrals and partners bring the warmest logistics leads, because someone the buyer trusts has already vouched for you.** Most firms get some referrals by accident. The ones that grow ask for them on purpose."
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Ask at the right moment.** After a smooth delivery or a problem solved well, ask the client who else they know who ships.",
+          "**Stay in touch with past clients.** A quarterly check-in on rates or capacity brings back accounts that drifted away.",
+          "**Join a forwarder or agent network.** International networks pass inbound work between members in different countries.",
+          "**Partner with businesses that sit next to you.** Customs brokers, packaging suppliers, ecommerce platforms and warehouses all meet your buyers first.",
+          "**Be easy to recommend.** A clear one-line description of what you do best makes it easy for others to pass your name on."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "How do you turn a logistics lead into a client?"
+      },
+      {
+        "type": "p",
+        "text": "**You turn a logistics lead into a client by replying fast, qualifying the job properly and making the first shipment easy.** Many leads are lost after the enquiry arrives, not before."
+      },
+      {
+        "type": "checklist",
+        "title": "From quote request to signed account",
+        "items": [
+          "**Reply the same working day.** A buyer asking for quotes is usually asking several firms at once.",
+          "**Qualify the lane and volume.** Origin, destination, goods, weight, frequency and deadline tell you whether the job fits.",
+          "**Send a clear quote.** Show what is included, transit time, terms and the next step in plain language.",
+          "**Offer a trial shipment.** One successful load lowers the risk of switching for the buyer.",
+          "**Follow up with a named contact.** Give one person who answers the phone and knows the account.",
+          "**Review after 90 days.** Share performance, fix any issues and ask for the next lane or a referral."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "If search is part of your plan, our guide on [whether SEO can generate leads](/insights/can-seo-generate-leads) explains how to connect search visibility to real enquiries."
+      },
+      {
+        "type": "h2",
+        "text": "How do you measure logistics lead generation?"
+      },
+      {
+        "type": "p",
+        "text": "**Measure logistics lead generation by what each source brings in revenue, not by the number of enquiries.** Ten qualified quote requests on lanes you run well are worth more than a hundred one-off parcel enquiries."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Metric",
+          "What it tells you",
+          "Where to find it"
+        ],
+        "rows": [
+          [
+            "Leads by source",
+            "Which channels bring enquiries",
+            "CRM source field, Google Analytics 4"
+          ],
+          [
+            "Reply time",
+            "How fast your team responds",
+            "CRM or shared inbox timestamps"
+          ],
+          [
+            "Quote-to-win rate",
+            "How many quotes become clients",
+            "CRM pipeline stages"
+          ],
+          [
+            "Revenue per lead source",
+            "Which channels bring profitable work",
+            "CRM linked to invoicing"
+          ],
+          [
+            "Map listing calls and clicks",
+            "How local search performs",
+            "Google Business Profile > Performance"
+          ],
+          [
+            "AI visibility",
+            "Whether assistants name you",
+            "The same prompts checked each month"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "To see visits from ChatGPT and other AI tools in your analytics, follow our guide on [how to track AI traffic for free](/insights/track-ai-traffic). Review the numbers monthly and move effort towards the sources that bring profitable, repeat work."
+      }
+    ],
+    "faq": [
+      {
+        "q": "How do I get clients for my logistics business?",
+        "a": "Mix inbound and outbound sources. Build strong map listings, service pages and reviews so buyers find you in search and AI answers, then add tenders, partner networks and targeted outreach to firms that ship on your lanes."
+      },
+      {
+        "q": "Where can I find logistics leads for free?",
+        "a": "Free sources include your Google Business Profile and Bing Places listing, public tender portals such as Find a Tender and Contracts Finder, referrals from past clients and useful LinkedIn posts about your lanes and services."
+      },
+      {
+        "q": "Should I buy logistics leads?",
+        "a": "Bought lead lists are rarely a good fit, because the contacts have not shown interest in your service. Gartner found 73% of B2B buyers actively avoid suppliers who send irrelevant outreach, so a short, well-researched list usually performs better."
+      },
+      {
+        "q": "How long does it take to get logistics leads from SEO?",
+        "a": "Map listings and reviews can bring calls within weeks. Ranking service and lane pages usually takes several months, and tenders often take longer again because of fixed bidding cycles."
+      },
+      {
+        "q": "What is a qualified logistics lead?",
+        "a": "A qualified logistics lead has a real need you can serve: a lane you run, goods you can handle, a volume that makes sense and a timeline for starting."
+      }
+    ]
+  },
+  {
+    "slug": "local-seo-for-real-estate",
+    "seoTitle": "Local SEO for Real Estate 2027: Rank in the Map Pack",
+    "title": "Local SEO for Real Estate in 2027: How Agents Rank in the Map Pack and AI Answers",
+    "description": "Local SEO for real estate in 2027: how agents rank in the Google map pack, AI Overviews and ChatGPT, with profile, area page, review and tracking steps.",
+    "date": "2026-11-27",
+    "author": "team",
+    "topics": [
+      "SEO - Begins"
+    ],
+    "industries": [
+      "Real estate"
+    ],
+    "image": "/insights/local-seo-for-real-estate-banner.jpg",
+    "intro": "A homeowner types \"estate agents near me\" or \"best realtor in Austin\" and sees three agents on a map before any website. Those three get the calls, the valuation requests and, more and more, the mention when the same homeowner asks ChatGPT who to trust. Local SEO for real estate is the work that puts your agency in those three spots and in those AI answers. It is a narrower job than general real estate SEO: it is about one office, one patch and the neighbourhoods you actually sell in. This guide explains how Google Maps, AI Overviews and ChatGPT pick real estate agents, the profile and page decisions that are specific to agents and brokerages, and how to track the results.",
+    "tldr": [
+      "Local SEO for real estate gets your agency into the Google map pack, local AI Overviews and AI assistant answers for searches in the areas you sell.",
+      "97% of consumers read reviews for local businesses and 45% now use ChatGPT or other AI tools for local recommendations, up from 6% a year earlier (BrightLocal, 2026).",
+      "Agents face problems most local businesses do not: individual agent profiles, one office serving many neighbourhoods, and listing pages that copy the same feed as every rival.",
+      "In our Bristol check, the agent with the strongest review profile appeared in the map pack, Google's local AI Overview and ChatGPT's top three.",
+      "Track map pack positions by neighbourhood, Google Business Profile calls and valuation requests, and a monthly set of AI prompts."
+    ],
+    "body": [
+      {
+        "type": "h2",
+        "text": "What is local SEO for real estate?"
+      },
+      {
+        "type": "callout",
+        "variant": "definition",
+        "title": "Definition",
+        "text": "Local SEO for real estate is the work that helps an estate agency, realtor or brokerage appear when people search for property help in a specific place. It covers your Google Business Profile, reviews, neighbourhood pages, local listings and links, so you show in the Google map pack, local organic results and AI answers for the towns and neighbourhoods you serve."
+      },
+      {
+        "type": "p",
+        "text": "Google's own AI Overview describes it the same way: it is about appearing in Google Maps, the local pack and location-specific searches, and it rests on relevance, distance and prominence. Those three words come from Google's explanation of how it ranks local results, and every step in this guide maps back to one of them."
+      },
+      {
+        "type": "image",
+        "src": "/insights/local-seo-real-estate-ai-overview.jpg",
+        "alt": "Google AI Overview for the search local seo for real estate, defining it as helping agents, brokerages and developers appear in Google Maps, the local pack and location-specific searches, focused on relevance, distance and prominence",
+        "caption": "Google AI Overview for \"local seo for real estate\", Google UK, 27 November 2026."
+      },
+      {
+        "type": "p",
+        "text": "If you want the wider picture of SEO for an agency website, including technical checks and content, read our guide to [SEO for estate agents](/insights/seo-for-estate-agents). This post stays on the local layer: the map, the patch and the AI answers for \"agents near me\" searches."
+      },
+      {
+        "type": "h2",
+        "text": "Why does local SEO matter for real estate agents in 2027?"
+      },
+      {
+        "type": "p",
+        "text": "**Local SEO matters because the choice of agent now happens in search results, reviews and AI answers before anyone calls you.** Sellers compare agents on star ratings, review counts and what an AI tool tells them, and they do it quickly. The latest Local Consumer Review Survey from BrightLocal, a representative panel of 1,002 US adults, shows how much weight those signals carry."
+      },
+      {
+        "type": "stats",
+        "title": "How consumers choose a local business in 2026",
+        "items": [
+          {
+            "value": "97%",
+            "label": "of consumers read reviews for local businesses"
+          },
+          {
+            "value": "45%",
+            "label": "use ChatGPT or other AI tools for local recommendations, up from 6% a year earlier"
+          },
+          {
+            "value": "47%",
+            "label": "will not use a business with fewer than 20 reviews"
+          }
+        ],
+        "source": {
+          "label": "BrightLocal",
+          "href": "https://www.brightlocal.com/research/local-consumer-review-survey/",
+          "note": "Local Consumer Review Survey 2026, 1,002 US adults"
+        }
+      },
+      {
+        "type": "p",
+        "text": "For an agent, the 45% figure is the one to watch. AI tools became the third most used source of local business recommendations in a single year, behind Google and Facebook. A seller who asks an assistant \"who should I sell my house with?\" gets a shortlist of two or three names, and the agents on that list are usually the ones with strong local search signals already."
+      },
+      {
+        "type": "h2",
+        "text": "How do Google Maps, AI Overviews and ChatGPT choose which real estate agents to show?"
+      },
+      {
+        "type": "p",
+        "text": "**Each surface leans on the same local signals but shows them differently.** The map pack ranks agents by relevance, distance and prominence. Google's local AI Overview summarises the agents in that pack using their reviews. ChatGPT searches the web and builds a shortlist from review counts, ratings and third-party rankings. To see how this plays out, we ran the same seller search in all three for Bristol, UK, on 27 November 2026."
+      },
+      {
+        "type": "h3",
+        "text": "What does the map pack show for a real estate search?"
+      },
+      {
+        "type": "p",
+        "text": "The map pack for \"estate agents in bristol\" showed three agencies, each with a 4.8 or 4.9 rating, between 200 and 1,200 Google reviews, ten or more years in business and an office close to the centre of the map. Notice what Google puts on each card: category, rating, review count, years in business, address, opening hours and a review snippet that mentions local knowledge."
+      },
+      {
+        "type": "image",
+        "src": "/insights/local-seo-real-estate-map-pack.jpg",
+        "alt": "Google map pack for estate agents in Bristol showing three agencies with ratings of 4.8 and 4.9, review counts from 200 to 1,200, the estate agent category, years in business, opening hours and a map of the Redland and Clifton area",
+        "caption": "Google map pack for \"estate agents in bristol\", Google UK, 27 November 2026."
+      },
+      {
+        "type": "h3",
+        "text": "What does Google's local AI Overview say about agents?"
+      },
+      {
+        "type": "p",
+        "text": "Below the map, Google added an AI Overview that described each of the three agents in one line, using themes from their reviews: broad coverage, focused follow-up and strong recommendations for home sales. The words customers use in reviews are now the words Google uses to describe you."
+      },
+      {
+        "type": "image",
+        "src": "/insights/local-seo-real-estate-local-ai-overview.jpg",
+        "alt": "Google AI Overview under the Bristol estate agent map pack, summarising the three agencies as offering citywide coverage, focused local follow-up and being heavily recommended for home sales",
+        "caption": "Google AI Overview shown under the map pack for \"estate agents in bristol\", 27 November 2026."
+      },
+      {
+        "type": "h3",
+        "text": "Which agents does ChatGPT recommend?"
+      },
+      {
+        "type": "p",
+        "text": "We asked ChatGPT, with web search on, for the top three estate agents in Bristol to sell a house with. It explained it chose on customer ratings, review volume and recent sales activity, and its first pick was also in Google's map pack. Every agent it named had a 4.8 or 4.9 rating and more than 800 reviews."
+      },
+      {
+        "type": "image",
+        "src": "/insights/local-seo-real-estate-chatgpt.jpg",
+        "alt": "ChatGPT answer with web search to the question who are the best estate agents in Bristol to sell my house with, listing Boardwalk Property Co first with a 4.9 rating and 937 reviews and Ocean Estate Agents second with 4.8 and 964 reviews",
+        "caption": "ChatGPT with web search, \"Who are the best estate agents in Bristol to sell my house with? Give me the top 3.\", 27 November 2026."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Surface",
+          "What decides visibility",
+          "What you control"
+        ],
+        "rows": [
+          [
+            "Google map pack",
+            "Relevance (category, services), distance to the searcher, prominence (reviews, links, mentions)",
+            "Google Business Profile, reviews, local links"
+          ],
+          [
+            "Google local AI Overview",
+            "The agents in the pack and the themes in their reviews",
+            "What clients say in reviews, your replies"
+          ],
+          [
+            "ChatGPT and other assistants",
+            "Ratings, review volume, third-party rankings and local press it can find on the web",
+            "Reviews across sites, portal profiles, local mentions"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "The pattern is clear. Reviews and local prominence carry across all three surfaces, so an agent who wins the map pack is well placed for AI answers too. For general advice on AI answers beyond local search, see our guide on [how to rank in ChatGPT](/insights/how-to-rank-in-chatgpt)."
+      },
+      {
+        "type": "h2",
+        "text": "How do real estate agents rank in the Google map pack?"
+      },
+      {
+        "type": "p",
+        "text": "**Real estate agents rank in the map pack by getting four profile decisions right and then building reviews and local prominence.** The general setup steps for any local business are in our [local SEO checklist](/insights/local-seo-checklist). The decisions below are the ones that trip up agents and brokerages in particular."
+      },
+      {
+        "type": "h3",
+        "text": "Which Google Business Profile category should a real estate agent choose?"
+      },
+      {
+        "type": "p",
+        "text": "Choose the primary category that describes the business as a whole, then add secondary categories for other services. Category is one of the strongest relevance signals Google uses, so test it against the agents already in your map pack."
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "lead": "Agency or brokerage:",
+            "text": "\"Real estate agency\" (US) or \"Estate agent\" (UK) as primary."
+          },
+          {
+            "lead": "Individual agent:",
+            "text": "\"Real estate agent\" as primary on your own practitioner profile."
+          },
+          {
+            "lead": "Lettings or rentals:",
+            "text": "add \"Letting agent\" or \"Property management company\" as a secondary category if you offer it."
+          },
+          {
+            "lead": "Check the leaders:",
+            "text": "look at the category shown on each card in your local pack and match the one that ranks for your main search."
+          }
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "Should each agent have their own Google Business Profile?"
+      },
+      {
+        "type": "p",
+        "text": "Google's Business Profile guidelines treat real estate agents as individual practitioners, so an agent can have a profile of their own. When several agents work from one office, the office keeps its own profile and each public-facing agent can have a separate practitioner profile. When one agent is the only public-facing person at a branded office, Google asks for a single shared profile named \"Brand: Agent name\"."
+      },
+      {
+        "type": "p",
+        "text": "Separate agent profiles can help a team cover more searches, but every profile needs real reviews and accurate details. A thin profile with three reviews will not rank, and it splits reviews that would have strengthened the office profile."
+      },
+      {
+        "type": "h3",
+        "text": "Should a real estate office show its address or set a service area?"
+      },
+      {
+        "type": "p",
+        "text": "Show your address if clients can visit your office during staffed hours, because a visible address in the city you target is a strong local signal. Use a service area without an address only if you work from home or meet clients elsewhere. Adding service areas does not make you rank across all of them: distance to the searcher still applies."
+      },
+      {
+        "type": "h3",
+        "text": "How do you rank in neighbourhoods away from your office?"
+      },
+      {
+        "type": "p",
+        "text": "You cannot move your pin, so you win distant neighbourhoods through organic results and AI answers instead of the map. Three things help most:"
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "lead": "Neighbourhood pages:",
+            "text": "a strong page for each area you genuinely sell in (see the next section)."
+          },
+          {
+            "lead": "Reviews that name the area:",
+            "text": "ask clients to mention the street or neighbourhood when it is natural, for example \"sold our flat in Redland in three weeks\"."
+          },
+          {
+            "lead": "Local proof:",
+            "text": "sold properties, local market updates and community links tied to that area."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "How do you build neighbourhood pages that rank without becoming doorway pages?"
+      },
+      {
+        "type": "p",
+        "text": "**Build one page per neighbourhood you actively sell in, with facts only a local agent would know.** Google's spam policies call pages that differ only by place name \"doorway\" pages, and they rarely rank. A good neighbourhood page answers the questions a seller or buyer in that area asks."
+      },
+      {
+        "type": "compare",
+        "title": "Neighbourhood pages: what works and what to avoid",
+        "columns": [
+          {
+            "title": "Include",
+            "tone": "good",
+            "items": [
+              "Recent sold prices and typical days on market for the area",
+              "Streets, schools, transport and the types of property you sell there",
+              "Properties you have sold in the area, with photos",
+              "Short reviews from clients in that neighbourhood",
+              "A \"What is my home worth in [area]?\" valuation link"
+            ]
+          },
+          {
+            "title": "Avoid",
+            "tone": "bad",
+            "items": [
+              "The same text with only the place name swapped",
+              "Pages for areas you never sell in",
+              "Lists of keywords such as \"realtor near me [area]\"",
+              "Copying council or portal descriptions word for word",
+              "Pages with no internal links from your main site"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Link each neighbourhood page from your main areas page and from relevant sold listings. If you need help choosing which areas and searches to target, our [real estate SEO keywords](/insights/real-estate-seo-keywords) list groups the terms by buyer, seller and landlord."
+      },
+      {
+        "type": "h2",
+        "text": "How do IDX and portal listings affect local SEO for real estate?"
+      },
+      {
+        "type": "p",
+        "text": "**IDX and portal feeds give you listings, but the same listings appear on every rival site, so they rarely help you rank on their own.** IDX (Internet Data Exchange) is the US system that lets agents show MLS listings on their websites; UK agents often pull listings from their CRM to portals such as Rightmove and Zoopla. Google sees the same descriptions in many places and usually ranks the portal."
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "lead": "Add your own layer:",
+            "text": "write a short local note on your featured and sold listings, covering the street, nearby schools and why the home suited the buyer."
+          },
+          {
+            "lead": "Keep sold pages:",
+            "text": "a sold page with the area name shows proof of local activity long after the listing ends."
+          },
+          {
+            "lead": "Make your profiles consistent:",
+            "text": "use the same business name, address and phone number on Zillow, Realtor.com, Rightmove, Zoopla and Homes.com as on your Google profile. These portal profiles also feed the review data AI assistants read."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "How do reviews help real estate agents rank locally and in AI answers?"
+      },
+      {
+        "type": "p",
+        "text": "**Reviews help in two ways: they are a prominence signal for the map pack and the main evidence AI tools use to recommend an agent.** Expectations are rising fast. BrightLocal found the share of consumers who will only use a business with 4.5 stars or more nearly doubled in one year."
+      },
+      {
+        "type": "chart",
+        "title": "Consumers who will only use a business with this star rating or higher (%)",
+        "series": [
+          {
+            "name": "2025",
+            "color": "#BFBFBF"
+          },
+          {
+            "name": "2026",
+            "color": "#E62E6B"
+          }
+        ],
+        "rows": [
+          {
+            "label": "4 stars or more",
+            "values": [
+              55,
+              68
+            ]
+          },
+          {
+            "label": "4.5 stars or more",
+            "values": [
+              17,
+              31
+            ]
+          }
+        ],
+        "source": {
+          "label": "BrightLocal",
+          "href": "https://www.brightlocal.com/research/local-consumer-review-survey/",
+          "note": "Local Consumer Review Survey 2026"
+        }
+      },
+      {
+        "type": "p",
+        "text": "The chart shows that 68% of consumers now want four stars or more, and 31% want 4.5 or more. The same survey found 74% only pay attention to reviews from the last three months, so a burst of reviews two years ago does not carry you today. For an agent, every completion is a review moment."
+      },
+      {
+        "type": "checklist",
+        "title": "A review routine for real estate agents",
+        "items": [
+          "**Ask at completion.** Send the review link the day the keys change hands, when goodwill is highest.",
+          "**Ask buyers and landlords too.** Every side of a deal can leave a review, which keeps volume steady.",
+          "**Make it specific.** Ask clients to mention the area and what you did, so the review supports neighbourhood relevance and AI summaries.",
+          "**Reply to every review.** Use the client's name and a detail from their sale; generic replies put off 50% of consumers (BrightLocal).",
+          "**Spread across sites.** Google first, then the portal or review site your sellers use most."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "How do real estate agents earn local links and mentions?"
+      },
+      {
+        "type": "p",
+        "text": "**Agents earn local links by being useful to their community and publishing local data nobody else has.** Links and mentions from local sites raise prominence in the map pack and give AI tools more sources that name you."
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "lead": "Local market reports:",
+            "text": "a quarterly note on sold prices and time to sell in your area is a natural story for local news sites and community newsletters."
+          },
+          {
+            "lead": "Sponsorships with a web presence:",
+            "text": "school fairs, sports clubs and local events usually list sponsors on their sites."
+          },
+          {
+            "lead": "Partner pages:",
+            "text": "solicitors, conveyancers, mortgage brokers and removal firms you refer to often have a recommended partners page."
+          },
+          {
+            "lead": "Community groups:",
+            "text": "answer property questions in local Facebook groups and residents' forums with useful facts, not adverts."
+          },
+          {
+            "lead": "Chamber of commerce and business associations:",
+            "text": "membership listings are simple, trusted local links."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "How do you track local SEO for real estate?"
+      },
+      {
+        "type": "p",
+        "text": "**Track where you appear by neighbourhood, what people do on your profile, and how many valuations come from search.** A single ranking check from your office tells you little, because results change street by street."
+      },
+      {
+        "type": "steps",
+        "title": "Monthly local SEO tracking for an agency",
+        "items": [
+          {
+            "title": "Check Google Business Profile performance",
+            "path": "Google Business Profile > Performance",
+            "text": "Record calls, website clicks and direction requests, and the searches that found you."
+          },
+          {
+            "title": "Run a geo-grid rank check",
+            "text": "Use a local rank tracker that checks your map position at points across your patch, so you can see which neighbourhoods you win and lose."
+          },
+          {
+            "title": "Filter Search Console by area",
+            "path": "Search Console > Performance > Search results > + Add filter > Query",
+            "text": "Filter queries containing each neighbourhood name to see impressions and clicks for your area pages."
+          },
+          {
+            "title": "Ask AI tools the same prompts",
+            "text": "Each month, ask ChatGPT and Google the same three seller questions for your town and note whether you are named."
+          },
+          {
+            "title": "Tie it to valuations",
+            "text": "Log the source of every valuation request in your CRM, so you can see which searches lead to instructions."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "For the full setup, including AI traffic in Google Analytics 4, see our guide on [how to track AI traffic for free](/insights/track-ai-traffic). Our post on the [best SEO rank trackers](/insights/best-seo-rank-tracker) compares tools that offer local and geo-grid tracking."
+      },
+      {
+        "type": "h2",
+        "text": "How long does local SEO for real estate take?"
+      },
+      {
+        "type": "p",
+        "text": "**Most agencies see profile and map pack changes within one to three months, and steady neighbourhood rankings in six to twelve months.** Fixes to your category, address and profile details can move results within weeks. Reviews, neighbourhood pages and local links build up more slowly, and AI answers tend to follow once your reviews and local mentions are strong. Competition matters: a busy city with many established agencies takes longer than a market town."
+      },
+      {
+        "type": "p",
+        "text": "Start with the profile decisions, set up a review routine at every completion, then build one strong neighbourhood page a month for the areas you most want to win."
+      },
+      {
+        "type": "image",
+        "src": "/insights/local-seo-real-estate-people-also-ask.jpg",
+        "alt": "Google People Also Ask box for local seo for real estate with the questions how to do SEO for real estate, can I do local SEO myself, how much does a local SEO cost and is local SEO free",
+        "caption": "People Also Ask for \"local seo for real estate\", Google UK, 27 November 2026. The FAQ below answers these questions."
+      }
+    ],
+    "faq": [
+      {
+        "q": "How do you do SEO for real estate?",
+        "a": "Start with a complete Google Business Profile in the right category, a steady flow of reviews, a page for each neighbourhood you sell in and local links from community sites. Then add helpful content for sellers and buyers and track results by area."
+      },
+      {
+        "q": "Can I do local SEO myself as a real estate agent?",
+        "a": "Yes. Profile setup, review requests, neighbourhood pages and monthly tracking are all things an agent can do in-house. Many agencies bring in help for technical website fixes, link building and AI visibility once the basics are in place."
+      },
+      {
+        "q": "How much does local SEO cost for real estate?",
+        "a": "The core tools are free: Google Business Profile, Google Search Console and Google Analytics 4. Agency support usually costs a monthly fee that depends on the number of offices and areas. Our guide to SEO pricing in the UK gives typical ranges."
+      },
+      {
+        "q": "Is local SEO free?",
+        "a": "Ranking in the map pack is free, as Google does not charge for Business Profile listings. The cost is time: writing neighbourhood pages, asking for reviews and building local links, plus any tools or agency help you choose."
+      },
+      {
+        "q": "What is the best Google Business Profile category for a real estate agent?",
+        "a": "An agency or brokerage usually uses \"Real estate agency\" in the US or \"Estate agent\" in the UK as the primary category. An individual agent with a practitioner profile uses \"Real estate agent\". Check which category the agents in your local pack use."
+      },
+      {
+        "q": "Do real estate agents need a separate profile for each office?",
+        "a": "Yes, if each office is staffed and clients can visit. Each location gets its own profile with its own address, phone number and reviews. Do not create profiles for virtual offices or addresses where nobody works."
+      }
+    ]
+  },
+  {
+    "slug": "best-seo-rank-tracker",
+    "seoTitle": "Best SEO Rank Tracker 2027: 8 Tools Compared",
+    "title": "Best SEO Rank Trackers in 2027: Compared for Google and AI Search",
+    "description": "Compare the best SEO rank trackers for 2027: prices from each vendor's own page, keyword limits, update speed, local tracking and which one suits your business.",
+    "date": "2026-11-27",
+    "author": "team",
+    "topics": [
+      "SEO - Begins"
+    ],
+    "industries": [],
+    "image": "/insights/best-seo-rank-tracker-banner.jpg",
+    "intro": "You publish a page, wait a few weeks and then wonder where it sits in Google. Checking by hand gives you a different answer on every device, and Search Console only shows an average. The best SEO rank tracker answers the question properly: it checks your keywords every day, in the location your buyers search from, and shows you which competitors moved above you. This guide compares eight rank tracking tools for 2027, with prices read from each vendor's own page, and shows how to choose one, set it up and read the results.",
+    "tldr": [
+      "An SEO rank tracker checks where your pages rank in Google for a fixed list of keywords, on a schedule, by location and device, and records the changes over time.",
+      "Google Search Console is the free starting point. It shows your average position, but not competitors, exact daily positions or keywords you do not rank for yet.",
+      "Paid trackers start at about $38 a month (Mangools, weekly updates) and $49 a month (Wincher, daily). SE Ranking gives the most daily keywords for the money in our comparison at about $65 per 1,000 keywords.",
+      "Choose by four things: how many keywords you need, how often they update, whether you need local and map pack tracking, and whether you want AI search tracking in the same tool.",
+      "Read rankings as a trend over four to eight weeks, alongside clicks and leads, and not as a single number on a single day."
+    ],
+    "body": [
+      {
+        "type": "h2",
+        "text": "What is an SEO rank tracker?"
+      },
+      {
+        "type": "callout",
+        "variant": "definition",
+        "title": "Definition",
+        "text": "An SEO rank tracker is a tool that checks where your website appears in search results for a list of keywords you choose, on a fixed schedule, in a set country, city and device. It saves every check, so you can see when a page moved up or down and which competitors moved with it."
+      },
+      {
+        "type": "p",
+        "text": "In plain English, a rank tracker does the searching for you. Instead of typing \"commercial cleaning Leeds\" into Google each Monday, you add it once and the tool records your position every day. Because Google personalises results, a manual check on your own laptop is often wrong. A rank tracker searches from a neutral location, so the number you see is close to what a new buyer sees."
+      },
+      {
+        "type": "p",
+        "text": "Google's own AI Overview for \"best seo rank tracker\" makes the same point we hear from clients: the right tool depends on your workflow, your budget and whether you also need AI search visibility. It names Semrush, SE Ranking, Ahrefs, Nightwatch, AccuRanker, SERPWatcher and Google Search Console."
+      },
+      {
+        "type": "image",
+        "src": "/insights/rank-tracker-1.jpg",
+        "alt": "Google UK AI Overview for the search best seo rank tracker, listing Semrush as best all-in-one suite, SE Ranking for price and AI visibility, Ahrefs for accuracy, Nightwatch for multi-engine tracking and AccuRanker for fast updates, with SE Ranking, Zapier and Nightwatch source cards on the right",
+        "caption": "The Google UK AI Overview for \"best seo rank tracker\", 27 November 2026."
+      },
+      {
+        "type": "h2",
+        "text": "Why do you need an SEO rank tracker in 2027?"
+      },
+      {
+        "type": "p",
+        "text": "You need an SEO rank tracker because position still decides who gets the click, and it now decides who gets quoted in AI answers too. A study of 4 million Google results by [Backlinko](https://backlinko.com/google-ctr-stats) found the first organic result gets an average click-through rate of 27.6% and is 10 times more likely to be clicked than the result in tenth place."
+      },
+      {
+        "type": "stats",
+        "title": "Why your position in Google still matters",
+        "items": [
+          {
+            "value": "27.6%",
+            "label": "average click-through rate for the first organic result"
+          },
+          {
+            "value": "10x",
+            "label": "more likely to be clicked in first place than in tenth"
+          },
+          {
+            "value": "76.1%",
+            "label": "of pages cited in Google AI Overviews also rank in the top 10"
+          }
+        ],
+        "source": {
+          "label": "Backlinko and Ahrefs",
+          "note": "Backlinko CTR study of 4 million results; Ahrefs study of 1.9 million AI Overview citations, July 2025"
+        }
+      },
+      {
+        "type": "p",
+        "text": "For your business, that means a drop from position three to position eight is a real loss of enquiries, and you want to know about it the week it happens. It also means classic rankings are the foundation for AI visibility. Most pages quoted in AI Overviews already rank on page one, so tracking your Google positions tells you whether you are even in the running. We explain the link in our guide to [search engine positioning examples](/insights/search-engine-positioning-examples)."
+      },
+      {
+        "type": "h2",
+        "text": "Can you track SEO rankings for free with Google Search Console?"
+      },
+      {
+        "type": "p",
+        "text": "Yes, Google Search Console is the best free way to track SEO rankings, and every business should set it up first. Its Performance report shows clicks, impressions, click-through rate and average position for each search query and page, taken straight from Google's own data."
+      },
+      {
+        "type": "image",
+        "src": "/insights/rank-tracker-4.jpg",
+        "alt": "Google Search Console Performance report for maai.agency over three months, showing 29 total clicks, 20.2 thousand impressions, 0.1% average CTR and an average position of 66.3, with the orange position line falling as impressions rise in November",
+        "caption": "Search Console Performance for maai.agency, last three months. The orange line is average position, where lower is better."
+      },
+      {
+        "type": "p",
+        "text": "Search Console has three limits that a paid tracker solves. First, average position is an average across every search a page appears for, so one page can show position 66 while it sits in the top five for its main term. Second, it shows nothing about competitors. Third, it only reports keywords you already appear for, so a new page you want to rank has no data until Google starts showing it."
+      },
+      {
+        "type": "steps",
+        "title": "How to check a keyword's position in Search Console",
+        "items": [
+          {
+            "title": "Open the Performance report",
+            "path": "Search Console > Performance > Search results",
+            "text": "Tick Average position at the top so the position line and column appear."
+          },
+          {
+            "title": "Filter to one keyword",
+            "path": "Add filter > Query > Queries containing",
+            "text": "Type the keyword, for example \"rank tracker\", and apply. The table now shows only that search."
+          },
+          {
+            "title": "Filter to one page",
+            "path": "Add filter > Page > URLs containing",
+            "text": "Add the page you care about, so the position is not mixed with your other pages."
+          },
+          {
+            "title": "Compare two date ranges",
+            "path": "Date > Compare > Last 28 days vs previous period",
+            "text": "The Position column now shows the before and after, so you can see whether the page moved."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "For more on reading these numbers, our guide on [what a good SEO visibility score is](/insights/seo-visibility-score) explains how average position, impressions and share of voice fit together."
+      },
+      {
+        "type": "h2",
+        "text": "What are the best SEO rank trackers in 2027?"
+      },
+      {
+        "type": "p",
+        "text": "The best SEO rank tracker for most small and mid-sized businesses is the one that tracks enough keywords daily, in your locations, at a price you will keep paying. We read every price below on the vendor's own pricing page on 27 November 2026. Prices and limits change often, so check them before you buy. The tools are listed in alphabetical order."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Tool",
+          "Entry price on its own page",
+          "Keywords on entry plan",
+          "Updates",
+          "Best suited to"
+        ],
+        "rows": [
+          [
+            "AccuRanker",
+            "Professional $269 a month; save up to 15% yearly",
+            "2,000",
+            "Daily",
+            "Agencies and teams that need fast, precise data"
+          ],
+          [
+            "Ahrefs Rank Tracker",
+            "Lite $129 a month, before tax",
+            "750",
+            "Set by your Ahrefs plan",
+            "Teams already using Ahrefs for backlinks and keywords"
+          ],
+          [
+            "Google Search Console",
+            "Free",
+            "Every query you already appear for",
+            "Daily, with a delay of about two days",
+            "Every website, as the baseline"
+          ],
+          [
+            "Mangools SERPWatcher",
+            "Basic $37.70 a month billed yearly ($452.40 a year)",
+            "200",
+            "Weekly on Basic",
+            "Solo owners on a tight budget"
+          ],
+          [
+            "Nightwatch",
+            "Starter €79 a month billed yearly; 14-day free trial",
+            "500",
+            "Daily",
+            "Businesses tracking many cities or countries"
+          ],
+          [
+            "Semrush Position Tracking",
+            "SEO plan $139 a month, or $117.33 a month billed yearly; 7-day free trial",
+            "500",
+            "Daily",
+            "Teams that want rankings inside a full SEO suite"
+          ],
+          [
+            "SE Ranking",
+            "Core $129 a month, or $103.20 a month billed yearly; 14-day free trial",
+            "2,000",
+            "Daily",
+            "Small businesses and agencies wanting the most keywords for the price"
+          ],
+          [
+            "Wincher",
+            "Basic $49 a month",
+            "500 (up to 10 websites)",
+            "Daily",
+            "Businesses that only need rank tracking"
+          ]
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "Which SEO rank tracker gives the best value?"
+      },
+      {
+        "type": "p",
+        "text": "SE Ranking gives the most daily-tracked keywords for the money in our comparison. To compare fairly we divided each tool's monthly-billing entry price by the keywords it tracks daily, then scaled to 1,000 keywords. We left out Mangools (weekly updates on Basic) and Nightwatch (priced in euros and billed yearly)."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Tool",
+          "Monthly price",
+          "Daily keywords",
+          "Cost per 1,000 keywords a month"
+        ],
+        "rows": [
+          [
+            "SE Ranking Core",
+            "$129",
+            "2,000",
+            "$64.50"
+          ],
+          [
+            "Wincher Basic",
+            "$49",
+            "500",
+            "$98.00"
+          ],
+          [
+            "AccuRanker Professional",
+            "$269",
+            "2,000",
+            "$134.50"
+          ],
+          [
+            "Ahrefs Lite",
+            "$129",
+            "750",
+            "$172.00"
+          ],
+          [
+            "Semrush SEO",
+            "$139",
+            "500",
+            "$278.00"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Cost per keyword is only part of the story. Ahrefs and Semrush include keyword research, backlink data and site audits in the same price, so if you would pay for those anyway, the rank tracker is close to free. If you only want positions, a dedicated tracker such as Wincher or AccuRanker is simpler to run."
+      },
+      {
+        "type": "h3",
+        "text": "What do AI assistants recommend as the best rank tracker?"
+      },
+      {
+        "type": "p",
+        "text": "When we asked ChatGPT with web search for the best SEO rank trackers for a small business, it picked SE Ranking as best overall, Mangools SERPWatcher as the budget option and Wincher as the best dedicated tracker. Its prices matched the vendor pages we checked."
+      },
+      {
+        "type": "image",
+        "src": "/insights/rank-tracker-3.jpg",
+        "alt": "ChatGPT answer with web search to the prompt what are the best SEO rank trackers for a small business, listing SE Ranking as best overall at 103.20 dollars a month billed annually with 2,000 keywords tracked daily, and Mangools SERPWatcher as the best budget option at 37.70 dollars a month",
+        "caption": "ChatGPT with web search, 27 November 2026."
+      },
+      {
+        "type": "p",
+        "text": "That answer is worth noting for a second reason. Buyers now ask AI assistants for tool shortlists, and the brands named are the ones with clear pricing pages and lots of independent comparisons. The same applies to your business, which we cover in our guide to [ranking in ChatGPT](/insights/how-to-rank-in-chatgpt)."
+      },
+      {
+        "type": "h2",
+        "text": "How do you choose the right SEO rank tracker for your business?"
+      },
+      {
+        "type": "p",
+        "text": "Choose an SEO rank tracker by matching four things to your business: how many keywords you need, how often they must update, where your buyers search from and what else you need the tool to do. Start with your keyword count, because it decides the plan more than any feature."
+      },
+      {
+        "type": "cards",
+        "title": "Which rank tracker suits which business",
+        "items": [
+          {
+            "title": "Local service business",
+            "meta": "One area, 50 to 200 keywords",
+            "text": "A plumber, dentist or accountant needs city-level tracking and the map pack. Search Console plus Wincher or SE Ranking covers it. Pair it with our [local SEO checklist](/insights/local-seo-checklist)."
+          },
+          {
+            "title": "Ecommerce or retail",
+            "meta": "Hundreds of product terms",
+            "text": "Track category and top product keywords daily on mobile. SE Ranking or AccuRanker handle large keyword lists at a lower cost per keyword."
+          },
+          {
+            "title": "B2B software or services",
+            "meta": "Fewer terms, high value",
+            "text": "A few hundred buying-stage keywords plus competitor tracking. Semrush or Ahrefs suit teams that also need keyword research and links."
+          },
+          {
+            "title": "Multi-location or international",
+            "meta": "Many cities or countries",
+            "text": "A franchise, hotel group or recruiter tracking dozens of places needs per-location results. Nightwatch and SE Ranking are built for that."
+          }
+        ]
+      },
+      {
+        "type": "checklist",
+        "title": "Questions to ask before you buy a rank tracker",
+        "items": [
+          "**How many keywords are tracked daily?** Check the daily limit on your plan, not the headline number for a higher tier.",
+          "**Can it track by city or postcode?** Local businesses need positions where their buyers are, not a national average.",
+          "**Does it track the map pack and SERP features?** Featured snippets, People Also Ask and AI Overviews take space above the blue links.",
+          "**Does it track mobile and desktop separately?** Positions often differ between the two.",
+          "**Can it connect to Search Console and Google Analytics?** Rankings mean more next to clicks and leads.",
+          "**Is there a free trial?** SE Ranking, Nightwatch and Semrush all offer one, so test with your real keywords first."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Do SEO rank trackers also track AI search?"
+      },
+      {
+        "type": "p",
+        "text": "Many SEO rank trackers now add some AI search tracking, but it is usually an add-on and works differently from rank tracking. Semrush includes AI visibility features in its plans, SE Ranking sells AI tracking through SE Visible, and Nightwatch and AccuRanker offer their own AI products. These tools check whether AI answers mention or cite you, not a fixed position."
+      },
+      {
+        "type": "compare",
+        "title": "Classic rank tracking and AI search tracking",
+        "columns": [
+          {
+            "title": "SEO rank tracker",
+            "tone": "good",
+            "items": [
+              "Tracks a position from 1 to 100",
+              "Keywords you choose",
+              "Stable day to day",
+              "Clear link to clicks in Search Console"
+            ]
+          },
+          {
+            "title": "AI search tracker",
+            "tone": "good",
+            "items": [
+              "Tracks mentions and citations",
+              "Prompts and questions you choose",
+              "Answers change between checks",
+              "Clicks are harder to measure"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "If AI answers matter to your buyers, start with your rank tracker's AI features and add a specialist tool only if you need more. We compare those specialist tools in our guides to [AI Overview trackers](/insights/ai-overviews-trackers), [AI Mode rank trackers](/insights/ai-mode-rank-trackers) and [AI search monitoring tools](/insights/best-ai-search-monitoring-tools)."
+      },
+      {
+        "type": "h2",
+        "text": "How do you set up an SEO rank tracker and read the results?"
+      },
+      {
+        "type": "p",
+        "text": "Set up a rank tracker by choosing the keywords that bring buyers, setting the right location and device, adding three competitors and tagging keywords by topic. Then read the results weekly as a trend. People Also Ask for \"best seo rank tracker\" shows the questions owners have at this stage: how to track rankings, how to measure them and which tool suits local businesses."
+      },
+      {
+        "type": "image",
+        "src": "/insights/rank-tracker-2.jpg",
+        "alt": "Google People Also Ask box for best seo rank tracker, with the question how to track SEO rankings expanded to show an AI Overview naming Google Search Console as the essential free tool, and other questions including how to measure SEO ranking and what is the best SEO rank tracker local",
+        "caption": "People Also Ask for \"best seo rank tracker\", Google UK, 27 November 2026."
+      },
+      {
+        "type": "steps",
+        "title": "How to set up a rank tracker in an afternoon",
+        "items": [
+          {
+            "title": "Pick 50 to 200 keywords that bring buyers",
+            "text": "Start with service and product terms, then the questions buyers ask. Pull ideas from Search Console queries where you already get impressions."
+          },
+          {
+            "title": "Set the location and device",
+            "text": "Choose the country, city or postcode your buyers search from, and track mobile if most of your traffic is mobile."
+          },
+          {
+            "title": "Add three real competitors",
+            "text": "Use the businesses that win your deals, not the biggest brands in your sector."
+          },
+          {
+            "title": "Tag keywords by topic and page",
+            "text": "Tags such as \"pricing\", \"locations\" or one per service let you see whether a whole topic is rising or falling."
+          },
+          {
+            "title": "Connect Search Console and Google Analytics",
+            "text": "Most trackers can pull in clicks and conversions, so a ranking change sits next to its effect on leads."
+          },
+          {
+            "title": "Set a weekly email report",
+            "text": "Read it as a trend over four to eight weeks. One-day drops of a few places are normal."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Rankings belong in your monthly report next to clicks and leads. Our [SEO report template](/insights/seo-report-template) shows how to lay them out so a business owner can see in two minutes whether SEO is working."
+      },
+      {
+        "type": "h2",
+        "text": "How accurate are SEO rank trackers?"
+      },
+      {
+        "type": "p",
+        "text": "SEO rank trackers are accurate for the exact location, device and time they check, but they will never match every searcher. Google tailors results by place, device and search history, so two people in the same street can see slightly different results. Treat a tracker's number as a consistent measuring stick rather than the one true position."
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Expect small gaps with Search Console.** Search Console averages every impression, while a tracker records one check a day. Both are right; they measure different things.",
+          "**Watch the direction, not the decimal.** A page moving from 9 to 4 over a month matters. A page moving from 4 to 5 for a day does not.",
+          "**Check after Google updates.** Core updates can reshuffle positions for two to three weeks before they settle."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "What is the best SEO rank tracker?",
+        "a": "For most small and mid-sized businesses, SE Ranking is the best value, with 2,000 keywords tracked daily from $103.20 a month billed yearly. Semrush and Ahrefs suit teams that also need keyword research and backlinks, and Google Search Console is the best free option."
+      },
+      {
+        "q": "Is there a free SEO rank tracker?",
+        "a": "Yes. Google Search Console is free and shows average position for every search you appear for. It does not show competitors or exact daily positions, which is what paid trackers add."
+      },
+      {
+        "q": "How do I track my SEO rankings?",
+        "a": "Set up Google Search Console and check the Performance report with Average position switched on. For daily positions in a set location and competitor data, add a rank tracker such as SE Ranking, Wincher or Semrush."
+      },
+      {
+        "q": "How much does an SEO rank tracker cost?",
+        "a": "Paid rank trackers start at about $38 a month (Mangools Basic, billed yearly, weekly updates) and $49 a month (Wincher Basic, daily updates). Larger plans for agencies run from about $200 to over $900 a month."
+      },
+      {
+        "q": "What is the best SEO rank tracker for local businesses?",
+        "a": "Pick a tracker that checks positions by city or postcode and tracks the Google map pack. SE Ranking, Nightwatch and Wincher all offer local tracking, and Search Console is the free baseline."
+      },
+      {
+        "q": "How often should I check my keyword rankings?",
+        "a": "Let the tool check daily, but review the results weekly and judge them over four to eight weeks. Day-to-day moves of a few places are normal and rarely need action."
+      }
+    ]
+  },
+  {
+    "slug": "real-estate-lead-generation-ideas",
+    "seoTitle": "Real Estate Lead Generation Ideas: 14 That Work in 2027",
+    "title": "Real Estate Lead Generation Ideas for 2027: How Agents Get Leads from Search and AI",
+    "description": "14 real estate lead generation ideas for agents: valuation pages, Google Business Profile, AI search, referrals and expired listings, and how to measure them.",
+    "date": "2026-11-26",
+    "author": "team",
+    "topics": [
+      "Everything Marketing",
+      "SEO - Begins"
+    ],
+    "industries": [
+      "Real estate"
+    ],
+    "image": "/insights/real-estate-lead-generation-ideas-banner.jpg",
+    "intro": "Every agent has had the month where the phone goes quiet and the portal enquiries dry up. Homeowners are staying put for longer, so the sellers who do move are worth more than ever, and the agents who win them are the ones those sellers already know or find first. The best real estate lead generation ideas for 2027 mix three things: being found when a homeowner searches Google or asks an AI assistant, staying in touch with the people who already trust you, and reaching sellers who have a clear reason to move. This guide gives you 14 ideas across those three areas, shows what Google and ChatGPT currently recommend, and explains how to measure which ideas bring you instructions.",
+    "tldr": [
+      "Ninety-two percent of US home sellers now use an agent, an all-time high, but sellers stay in their homes for a median of 12 years, so each seller lead is rare and valuable (National Association of REALTORS, 2026).",
+      "Search is where many seller leads start: a home valuation page, a complete Google Business Profile and neighbourhood guides catch homeowners months before they list.",
+      "Google AI Overviews and ChatGPT already recommend local SEO, valuation tools, referrals and targeted prospecting, so agents who show up in those answers get the first conversation.",
+      "Referrals, past clients and partner introductions are still the cheapest leads. A simple contact rhythm keeps you front of mind for 12 years, not 12 weeks.",
+      "Track every lead to its source and judge each idea by valuations booked and instructions won, not by clicks or form fills."
+    ],
+    "body": [
+      {
+        "type": "h2",
+        "text": "What are the best real estate lead generation ideas in 2027?"
+      },
+      {
+        "type": "p",
+        "text": "**The best real estate lead generation ideas in 2027 combine search, relationships and targeted prospecting.** Search ideas (a valuation page, Google Business Profile, local content and AI answer visibility) bring in homeowners who are researching. Relationship ideas (past clients, your sphere and partner referrals) turn trust into introductions. Prospecting ideas (expired listings, for-sale-by-owner sellers and patch farming) reach sellers with a reason to move now. The table shows all 14 and how quickly each one tends to pay back."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Idea",
+          "Main lead type",
+          "Cost",
+          "Speed to first leads"
+        ],
+        "rows": [
+          [
+            "1. Home valuation page",
+            "Sellers",
+            "Low",
+            "Weeks"
+          ],
+          [
+            "2. Google Business Profile and reviews",
+            "Sellers and buyers",
+            "Free",
+            "Weeks to months"
+          ],
+          [
+            "3. Neighbourhood guides and sold-price updates",
+            "Sellers",
+            "Time",
+            "Months"
+          ],
+          [
+            "4. Answers to seller questions",
+            "Sellers",
+            "Time",
+            "Months"
+          ],
+          [
+            "5. Visibility in Google AI Overviews",
+            "Sellers and buyers",
+            "Time",
+            "Months"
+          ],
+          [
+            "6. Visibility in ChatGPT and other assistants",
+            "Sellers and buyers",
+            "Time",
+            "Months"
+          ],
+          [
+            "7. Past client and sphere follow-up",
+            "Sellers and referrals",
+            "Low",
+            "Weeks"
+          ],
+          [
+            "8. Partner referrals",
+            "Sellers and buyers",
+            "Low",
+            "Weeks"
+          ],
+          [
+            "9. Expired and withdrawn listings",
+            "Sellers",
+            "Low",
+            "Days to weeks"
+          ],
+          [
+            "10. For-sale-by-owner sellers",
+            "Sellers",
+            "Low",
+            "Days to weeks"
+          ],
+          [
+            "11. Patch farming",
+            "Sellers",
+            "Medium",
+            "Months"
+          ],
+          [
+            "12. Short local videos",
+            "Sellers and buyers",
+            "Time",
+            "Months"
+          ],
+          [
+            "13. Local community and social groups",
+            "Sellers and buyers",
+            "Free",
+            "Weeks to months"
+          ],
+          [
+            "14. Fast, segmented follow-up",
+            "All",
+            "Low",
+            "Immediate"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "You do not need all 14. Pick two quick ideas to fill the next few months and two compounding ideas that will keep bringing leads next year. The sections below explain each one."
+      },
+      {
+        "type": "h2",
+        "text": "Why do residential agents need their own lead generation now?"
+      },
+      {
+        "type": "p",
+        "text": "Residential agents need their own lead generation because sellers are rarer and more valuable than they used to be. The [National Association of REALTORS](https://www.nar.realtor/news/economists-outlook/top-10-takeaways-from-nars-2026-profile-of-home-buyers-and-sellers) 2026 Profile of Home Buyers and Sellers found that 92% of sellers used an agent, an all-time high, while the median seller had owned their home for 12 years, also a record."
+      },
+      {
+        "type": "stats",
+        "title": "What the 2026 NAR profile says about sellers",
+        "items": [
+          {
+            "value": "92%",
+            "label": "of home sellers used an agent or broker, an all-time high"
+          },
+          {
+            "value": "12 years",
+            "label": "median time sellers owned their home before selling, a record"
+          },
+          {
+            "value": "5%",
+            "label": "of sellers sold without an agent (for sale by owner)"
+          }
+        ],
+        "source": {
+          "label": "National Association of REALTORS",
+          "href": "https://www.nar.realtor/news/economists-outlook/top-10-takeaways-from-nars-2026-profile-of-home-buyers-and-sellers",
+          "note": "2026 Profile of Home Buyers and Sellers, transactions July 2025 to June 2026"
+        }
+      },
+      {
+        "type": "p",
+        "text": "For your business, that means almost every seller will hire an agent, but each homeowner only moves once every decade or so. Whoever they know, find or hear about at that moment usually wins the instruction. Lead generation is the work of being that agent, and the ideas below are built around that one goal."
+      },
+      {
+        "type": "h2",
+        "text": "How do you get seller leads as a real estate agent from Google?"
+      },
+      {
+        "type": "p",
+        "text": "You get seller leads from Google by answering the searches homeowners make before they choose an agent: what their home is worth, how the local market is moving and who the trusted agents nearby are. Google Trends shows US searches for \"what is my house worth\" rising to a five-year high in 2026, up 40% on the previous five years."
+      },
+      {
+        "type": "image",
+        "src": "/insights/real-estate-lead-generation-ideas-google-trends.jpg",
+        "alt": "Google Trends chart for the search term what is my house worth in the United States over the past five years, rising from around 30 to 40 in 2023 and 2024 to a peak of 100 in 2026, with a label showing plus 40 percent versus the preceding five years",
+        "caption": "Google Trends, \"what is my house worth\", United States, past five years, 26 November 2026."
+      },
+      {
+        "type": "h3",
+        "text": "Idea 1: How does a home valuation page bring in seller leads?"
+      },
+      {
+        "type": "p",
+        "text": "A home valuation page brings in seller leads by giving homeowners the one thing they want first: a sense of what their property is worth. Make it a dedicated page for your town, not a generic form on your contact page."
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "lead": "Name the place.",
+            "text": "Title the page \"What is my house worth in [town]?\" so it matches the search."
+          },
+          {
+            "lead": "Show local proof.",
+            "text": "Add recent sold prices, average days on market and two or three short case notes from your patch."
+          },
+          {
+            "lead": "Offer two options.",
+            "text": "An instant estimate for people who are curious, and a free in-person valuation for people who are ready."
+          },
+          {
+            "lead": "Connect it to your CRM.",
+            "text": "Send every form straight to your CRM with the source set to \"valuation page\", and follow up the same day."
+          }
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "Idea 2: How does a Google Business Profile generate real estate leads?"
+      },
+      {
+        "type": "p",
+        "text": "A Google Business Profile generates leads by putting your office in the map results for searches such as \"estate agents near me\" or \"realtor in [town]\", with your reviews, phone number and directions on show. Google ranks local results on relevance, distance and prominence, and reviews are the most visible part of prominence."
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "lead": "Pick the right category.",
+            "text": "Use \"Real estate agency\" or \"Estate agent\" as the primary category and add secondary ones only if they are true."
+          },
+          {
+            "lead": "Ask every client for a review.",
+            "text": "Send the review link on completion day, when goodwill is highest, and reply to every review."
+          },
+          {
+            "lead": "Post weekly.",
+            "text": "Share new listings, sold updates and short market notes so the profile stays active."
+          },
+          {
+            "lead": "Keep details consistent.",
+            "text": "Use the same name, address and phone number on your website, portals and directories."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Our [local SEO checklist](/insights/local-seo-checklist) walks through all 20 steps for the map pack, and our guide to [SEO for estate agents](/insights/seo-for-estate-agents) covers the wider website side."
+      },
+      {
+        "type": "h3",
+        "text": "Idea 3: Why do neighbourhood guides and sold-price updates work?"
+      },
+      {
+        "type": "p",
+        "text": "Neighbourhood guides and sold-price updates work because they give homeowners a reason to visit and to come back, long before they list. A page for each area you cover, with schools, transport, typical prices and recent sales, ranks for local searches and shows you know the patch."
+      },
+      {
+        "type": "p",
+        "text": "Turn the same data into a monthly sold-price email or post. Homeowners who open it every month are the ones most likely to call you first when they decide to sell."
+      },
+      {
+        "type": "h3",
+        "text": "Idea 4: Which seller questions should you answer on your website?"
+      },
+      {
+        "type": "p",
+        "text": "Answer the questions sellers type before they pick an agent: how long it takes to sell, what fees to expect, when the best time to sell is and what to fix before listing. Each answer should open with a direct reply in the first two sentences, then give local detail. Our list of [real estate SEO keywords](/insights/real-estate-seo-keywords) groups the seller searches worth targeting."
+      },
+      {
+        "type": "h2",
+        "text": "How do you get real estate leads from AI search?"
+      },
+      {
+        "type": "p",
+        "text": "You get leads from AI search by being one of the sources Google AI Overviews and assistants such as ChatGPT quote when someone asks how to sell, which agent to use or what a home is worth. On 26 November 2026, Google's AI Overview for \"how to get leads as a real estate agent\" recommended local SEO, instant valuation tools, paid search and short-form video, and cited trade sites and agent videos as sources."
+      },
+      {
+        "type": "image",
+        "src": "/insights/real-estate-lead-generation-ideas-ai-overview.jpg",
+        "alt": "Google UK AI Overview for how to get leads as a real estate agent, recommending local SEO with Google Business Profile and neighbourhood guides, instant valuation tools connected to a CRM, and paid search and social ads, with sources from Estate Agent Today, Estate Track and a YouTube video",
+        "caption": "Google UK AI Overview for \"how to get leads as a real estate agent\", 26 November 2026."
+      },
+      {
+        "type": "h3",
+        "text": "Idea 5: How do you appear in Google AI Overviews?"
+      },
+      {
+        "type": "p",
+        "text": "To appear in Google AI Overviews, rank well in normal Google results first and write passages that answer the question directly. [Ahrefs](https://ahrefs.com/blog/search-rankings-ai-citations/) found that 76.1% of pages cited in AI Overviews rank in Google's top 10. For agents, that means your area guides, valuation page and seller FAQs need clear question headings and a short answer straight underneath. Our guide on [how to rank in Google AI Overviews](/insights/how-to-rank-in-ai-overviews) goes deeper."
+      },
+      {
+        "type": "h3",
+        "text": "Idea 6: How do you get recommended by ChatGPT?"
+      },
+      {
+        "type": "p",
+        "text": "To get recommended by ChatGPT, make sure your agency is mentioned on the pages it searches: local news, property guides, \"best agents in [town]\" lists, review sites and your own well-structured website. When we asked ChatGPT for the best way for a residential agent to generate seller leads, it put referrals first, hyperlocal SEO and homeowner content second, and targeted prospecting third."
+      },
+      {
+        "type": "image",
+        "src": "/insights/real-estate-lead-generation-ideas-chatgpt.jpg",
+        "alt": "ChatGPT answer with web search to the prompt what is the best way for a residential real estate agent to generate seller leads, recommending referral-based lead generation, hyperlocal marketing and targeted seller prospecting, and citing NAR figures on how sellers found their agent",
+        "caption": "ChatGPT with web search, 26 November 2026."
+      },
+      {
+        "type": "p",
+        "text": "Two things stand out. ChatGPT now treats local SEO and seller-intent content as a core lead source, not an extra. And it quotes research and named sources, so agencies with real local data on their site give it something to cite. Our step-by-step guide on [how to rank in ChatGPT](/insights/how-to-rank-in-chatgpt) explains how to earn those mentions."
+      },
+      {
+        "type": "h2",
+        "text": "What are the best ways to generate real estate leads from relationships?"
+      },
+      {
+        "type": "p",
+        "text": "The best relationship-based ways to generate real estate leads are regular contact with past clients and your sphere, and referral partnerships with people who meet movers first. These leads cost little and close well, because the trust is already there."
+      },
+      {
+        "type": "h3",
+        "text": "Idea 7: How do you get more referrals from past clients?"
+      },
+      {
+        "type": "p",
+        "text": "You get more referrals from past clients by staying useful between moves. With a 12-year gap between sales, a one-off thank-you card is not enough."
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "lead": "Build one clean database.",
+            "text": "Past clients, friends, family and local contacts, each tagged with their area and when they bought."
+          },
+          {
+            "lead": "Set a rhythm.",
+            "text": "A personal call or message every 60 to 90 days, plus a monthly market update by email."
+          },
+          {
+            "lead": "Send a home anniversary note.",
+            "text": "Each year, send an updated estimate of what their home is worth."
+          },
+          {
+            "lead": "Ask directly.",
+            "text": "When a client thanks you, ask who else they know who is thinking about moving."
+          }
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "Idea 8: Which partners send real estate referrals?"
+      },
+      {
+        "type": "p",
+        "text": "Mortgage brokers, conveyancers and property solicitors, financial planners, builders, removals firms and lettings managers all meet movers early. Agree a simple two-way referral arrangement, share each other's content and keep each partner updated when their introduction turns into a sale."
+      },
+      {
+        "type": "h2",
+        "text": "How do you find motivated sellers through prospecting?"
+      },
+      {
+        "type": "p",
+        "text": "You find motivated sellers by targeting homeowners with a clear reason to move: listings that did not sell, owners trying to sell alone and households in a patch you farm consistently. These ideas bring leads fastest, but they need care and a genuine offer."
+      },
+      {
+        "type": "h3",
+        "text": "Idea 9: How do you win expired and withdrawn listings?"
+      },
+      {
+        "type": "p",
+        "text": "Expired and withdrawn listings are homeowners who wanted to sell and still might. Contact them with a short, specific review of why the property did not sell (price, photos, description or timing) and a clear relaunch plan. Always follow your local telemarketing and contact rules."
+      },
+      {
+        "type": "h3",
+        "text": "Idea 10: Is it worth approaching for-sale-by-owner sellers?"
+      },
+      {
+        "type": "p",
+        "text": "Approaching for-sale-by-owner (FSBO) sellers can work, but the pool is small. The NAR 2026 profile found only 5% of sellers sold without an agent, and 62% of those already knew their buyer. Offer free pricing advice and help with the paperwork rather than a hard pitch, and focus on the owners who are still looking for a buyer."
+      },
+      {
+        "type": "h3",
+        "text": "Idea 11: What is patch farming and does it still work?"
+      },
+      {
+        "type": "p",
+        "text": "Patch farming means picking two or three neighbourhoods and becoming the known agent there through regular, useful contact: sold-price postcards, local market updates, sponsoring a school event or a street clean-up. It works when it is consistent for at least a year, and it pairs well with the neighbourhood guides in idea 3."
+      },
+      {
+        "type": "h3",
+        "text": "Idea 12: Do short local videos bring in leads?"
+      },
+      {
+        "type": "p",
+        "text": "Short local videos bring in leads when they are about the place, not only the listing. Street-by-street walkthroughs, \"what £400,000 buys in [area]\" tours and 60-second market updates build familiarity, and they also give Google and AI assistants another source to quote. Post them on your Google Business Profile, YouTube and the social channels your patch uses."
+      },
+      {
+        "type": "h3",
+        "text": "Idea 13: How do local community groups help?"
+      },
+      {
+        "type": "p",
+        "text": "Local Facebook groups, community newsletters and neighbourhood apps are where homeowners ask for agent recommendations. Join as a helpful local, answer property questions without selling, and share your area guides when they genuinely help. Recommendations from neighbours in these groups often turn into valuation requests."
+      },
+      {
+        "type": "h2",
+        "text": "Which real estate lead generation strategies work fastest?"
+      },
+      {
+        "type": "p",
+        "text": "Prospecting expired listings, calling your past clients and partner referrals work fastest, often within weeks. Search and content ideas take months but keep working without extra spend once they rank. The best plan runs both side by side."
+      },
+      {
+        "type": "compare",
+        "title": "Quick wins and compounding ideas",
+        "columns": [
+          {
+            "title": "Fast wins (weeks)",
+            "tone": "good",
+            "items": [
+              "Past client and sphere calls",
+              "Partner referrals",
+              "Expired and withdrawn listings",
+              "Valuation page with same-day follow-up",
+              "Paid local ads to the valuation page, as a short-term boost"
+            ]
+          },
+          {
+            "title": "Compounding (months)",
+            "tone": "good",
+            "items": [
+              "Google Business Profile and reviews",
+              "Neighbourhood guides and sold-price pages",
+              "Seller question pages",
+              "Visibility in AI Overviews and ChatGPT",
+              "Patch farming and local video"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "We would not build a pipeline on paid ads alone. They stop the day the budget stops. Our guide on whether [SEO can generate leads](/insights/can-seo-generate-leads) explains how search leads compound over time."
+      },
+      {
+        "type": "h2",
+        "text": "How do you turn more real estate leads into instructions?"
+      },
+      {
+        "type": "p",
+        "text": "You turn more leads into instructions by replying fast, sorting leads by intent and following up until each person moves or says no. Most lost leads are not bad leads. They simply hear from another agent first."
+      },
+      {
+        "type": "checklist",
+        "title": "Idea 14: a follow-up system that wins instructions",
+        "items": [
+          "**Reply within the hour.** Set alerts for valuation forms, calls and messages so nobody waits until tomorrow.",
+          "**Tag the intent.** Seller, landlord, buyer or tenant, and when they plan to move.",
+          "**Match the follow-up to the timeline.** A seller moving in 12 months gets monthly market updates; one moving in six weeks gets a call this week.",
+          "**Bring something useful to the valuation.** Local sold prices and a marketing plan for their street.",
+          "**Log every outcome.** Valuation booked, instruction won or lost, and why."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "How do you measure which lead generation ideas work?"
+      },
+      {
+        "type": "p",
+        "text": "Measure each idea by the valuations and instructions it produces, not by clicks or form fills. Give every lead a source in your CRM, then compare cost and time per instruction across sources every quarter."
+      },
+      {
+        "type": "steps",
+        "title": "How to track real estate leads to instructions",
+        "items": [
+          {
+            "title": "Add a source field to your CRM",
+            "text": "Use fixed options: valuation page, Google Business Profile, referral, past client, expired, farming, social, AI assistant, portal."
+          },
+          {
+            "title": "Track website forms in Google Analytics 4",
+            "path": "GA4 > Admin > Events > Mark as key event",
+            "text": "Mark the valuation form submission and phone clicks as key events so you can see which pages bring them."
+          },
+          {
+            "title": "Check Google Business Profile performance",
+            "path": "Google Business Profile > Performance",
+            "text": "Note calls, direction requests and website clicks each month."
+          },
+          {
+            "title": "Ask every new lead how they found you",
+            "text": "Especially for AI assistants, which often do not pass a clear referrer. Record the answer in the source field."
+          },
+          {
+            "title": "Review every quarter",
+            "text": "Compare valuations booked and instructions won per source, then put more time into the top two."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Our guide to [tracking AI traffic in GA4 and Search Console](/insights/track-ai-traffic) shows how to separate visits from ChatGPT and other assistants in your reports."
+      },
+      {
+        "type": "image",
+        "src": "/insights/real-estate-lead-generation-ideas-people-also-ask.jpg",
+        "alt": "Google UK People Also Ask box for how to get leads as a real estate agent, with the questions how do estate agents get leads, can ChatGPT generate leads, how to create real estate leads and what is the fastest way to generate leads",
+        "caption": "People Also Ask on Google UK for \"how to get leads as a real estate agent\", 26 November 2026. The FAQ below answers these questions."
+      }
+    ],
+    "faq": [
+      {
+        "q": "How do estate agents get leads?",
+        "a": "Estate agents get leads from three places: search (a valuation page, Google Business Profile, local content and AI answers), relationships (past clients, their sphere and partner referrals) and prospecting (expired listings, for-sale-by-owner sellers and patch farming)."
+      },
+      {
+        "q": "Can ChatGPT generate leads for real estate agents?",
+        "a": "ChatGPT can send you leads when it recommends your agency or quotes your content in its answers. That happens when your agency is mentioned on trusted local and property sites and your own pages answer seller questions clearly. It can also help you draft follow-up emails and area guides."
+      },
+      {
+        "q": "What is the fastest way to generate real estate leads?",
+        "a": "Calling past clients and your sphere, asking partners for referrals and contacting expired listings usually bring leads within weeks. Pair them with a valuation page and same-day follow-up."
+      },
+      {
+        "q": "How can a new real estate agent get leads for free?",
+        "a": "Start with your personal network, a fully completed Google Business Profile, reviews from every early client, helpful posts in local community groups and a simple neighbourhood guide on your website. None of these need a budget, only time."
+      },
+      {
+        "q": "What are the best real estate lead generation strategies for sellers?",
+        "a": "A home valuation page, regular sold-price updates to homeowners, past client follow-up and targeted prospecting of expired listings are the strongest seller strategies, because they reach homeowners before they choose an agent."
+      },
+      {
+        "q": "How long does it take for real estate SEO to bring leads?",
+        "a": "Google Business Profile changes and a valuation page can bring enquiries within weeks. Neighbourhood guides and seller question pages usually take three to six months to rank and bring steady leads."
+      }
+    ]
+  },
+  {
+    "slug": "search-engine-positioning-examples",
+    "seoTitle": "Search Engine Positioning Examples: 5 Real Cases (2027)",
+    "title": "Search Engine Positioning Examples: How Pages Win Top Spots in Google and AI Search in 2027",
+    "description": "See five real search engine positioning examples from Google UK, what earned each top spot, and how to check your own SEO page position in Search Console.",
+    "date": "2026-11-26",
+    "author": "team",
+    "topics": [
+      "SEO - Begins"
+    ],
+    "industries": [],
+    "image": "/insights/search-engine-positioning-examples-banner.jpg",
+    "intro": "Most guides to search engine positioning explain the idea with a made-up bakery or a shop that sells running shorts. That helps, but it does not show you what a real top spot looks like today, when one search can return an AI Overview, a map, People Also Ask and ten blue links at once. We ran five real searches on Google UK and recorded who held the top positions and what those pages had in common. This guide walks through each search engine positioning example, explains what your SEO page position actually means and shows you how to check it for your own site.",
+    "tldr": [
+      "Search engine positioning is where a specific page appears for a specific search, in the normal results, the map, People Also Ask or an AI answer.",
+      "In five real Google UK searches, the top spots went to pages that answered the exact question in the first lines, came from a trusted source or, for local searches, had hundreds or thousands of reviews.",
+      "Position still matters for clicks: the first organic result averages a 27.6% click-through rate and is 10 times more likely to be clicked than the tenth (Backlinko).",
+      "Position also feeds AI answers: 76.1% of pages cited in Google AI Overviews rank in the top 10 (Ahrefs).",
+      "Your SEO page position in Search Console is an average across every search a page appears for, so read it per page and per query, not as one site number."
+    ],
+    "body": [
+      {
+        "type": "h2",
+        "text": "What is search engine positioning?"
+      },
+      {
+        "type": "p",
+        "text": "**Search engine positioning is the place a specific page holds in the results for a specific search.** It is a narrower job than SEO as a whole: instead of improving a whole website, you pick one page and one query and work to move that page higher. Google's own AI Overview for \"search engine positioning examples\" describes it the same way, as ranking individual pages for specific queries."
+      },
+      {
+        "type": "image",
+        "src": "/insights/search-engine-positioning-examples-google-ai-overview.jpg",
+        "alt": "Google UK AI Overview for the search search engine positioning examples, defining it as the rank a specific webpage holds on a results page for a target keyword, with examples for ecommerce collection pages and local city pages, and sources from Semrush, Search Engine Land and Oxford Home Study College",
+        "caption": "The Google UK AI Overview for \"search engine positioning examples\", 26 November 2026."
+      },
+      {
+        "type": "p",
+        "text": "In 2027 a position is no longer just a number from 1 to 10. The same search can show an AI Overview, a map with three businesses, a People Also Ask box, videos and then the organic links. Each of those is a position you can win, and each is won in a slightly different way. The examples below show how."
+      },
+      {
+        "type": "h2",
+        "text": "Why does your search engine position still matter in 2027?"
+      },
+      {
+        "type": "p",
+        "text": "Your position still decides how many people click, and it now decides whether AI answers quote you too. A study of 4 million Google results by [Backlinko](https://backlinko.com/google-ctr-stats) found the first organic result gets an average click-through rate of 27.6%, and is 10 times more likely to be clicked than the page in tenth place."
+      },
+      {
+        "type": "stats",
+        "title": "What a top position is worth",
+        "items": [
+          {
+            "value": "27.6%",
+            "label": "average click-through rate of the first organic result"
+          },
+          {
+            "value": "10x",
+            "label": "more likely to be clicked in position 1 than in position 10"
+          },
+          {
+            "value": "76.1%",
+            "label": "of pages cited in Google AI Overviews also rank in the top 10"
+          }
+        ],
+        "source": {
+          "label": "Backlinko and Ahrefs",
+          "note": "Backlinko CTR study of 4 million results; Ahrefs study of 1.9 million AI Overview citations, July 2025"
+        }
+      },
+      {
+        "type": "p",
+        "text": "The second point matters more each year. [Ahrefs](https://ahrefs.com/blog/search-rankings-ai-citations/) studied 1.9 million citations from 1 million AI Overviews and found that 76.1% of the cited pages ranked in Google's top 10, 9.5% ranked between 11 and 100 and 14.4% ranked lower than that. The top-cited link in each AI Overview had a median ranking of 2."
+      },
+      {
+        "type": "donut",
+        "title": "Where pages cited in Google AI Overviews rank",
+        "center": {
+          "value": "76.1%",
+          "label": "from the top 10"
+        },
+        "parts": [
+          {
+            "label": "rank in positions 1 to 10",
+            "value": 76.1,
+            "color": "#E62E6B",
+            "display": "76.1%"
+          },
+          {
+            "label": "rank in positions 11 to 100",
+            "value": 9.5,
+            "color": "#C9CCD3",
+            "display": "9.5%"
+          },
+          {
+            "label": "rank below position 100",
+            "value": 14.4,
+            "color": "#E6E8EC",
+            "display": "14.4%"
+          }
+        ],
+        "source": {
+          "label": "Ahrefs",
+          "href": "https://ahrefs.com/blog/search-rankings-ai-citations/",
+          "note": "1.9 million citations from 1 million AI Overviews, July 2025"
+        }
+      },
+      {
+        "type": "p",
+        "text": "For your business, that means a strong organic position is the entry ticket to AI answers as well as to clicks. Our guide on [how to rank in Google AI Overviews and AI Mode](/insights/how-to-rank-in-ai-overviews) covers that side in depth."
+      },
+      {
+        "type": "h2",
+        "text": "What do real search engine positioning examples look like?"
+      },
+      {
+        "type": "p",
+        "text": "Real examples show that each type of search rewards a different kind of page. On 26 November 2026 we searched five queries on Google UK, each a different intent and industry, and noted who held the AI Overview sources, the map pack and the first organic result. The table sums it up, and the sections after it explain each one."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Search",
+          "Intent",
+          "Who held the top spots",
+          "What the winning pages had in common"
+        ],
+        "rows": [
+          [
+            "what is a 3pl",
+            "Definition",
+            "AI Overview led by ASCM; first organic result DHL Fulfillment Network",
+            "A one-line definition at the top from a recognised logistics name"
+          ],
+          [
+            "how to write a business plan",
+            "How-to",
+            "GOV.UK first in the organic results and the first AI Overview source",
+            "Official guidance, a plain definition, then clear steps"
+          ],
+          [
+            "best crm for small business",
+            "Comparison",
+            "Startups.co.uk first organic and the lead AI Overview source",
+            "An independent list, updated in September 2026, with a \"best for\" line per tool"
+          ],
+          [
+            "dentist in leeds",
+            "Local",
+            "Map pack led by Yorkshire Dental Suite Leeds (4.9 stars, 4.5k reviews)",
+            "High ratings, large review counts and a matching category"
+          ],
+          [
+            "search engine positioning examples",
+            "Learning",
+            "AI Overview led by Semrush; first organic result changed within 20 minutes",
+            "Pages built around the exact phrase, with worked examples"
+          ]
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "Example 1: How does a definition page win position one?"
+      },
+      {
+        "type": "p",
+        "text": "Definition pages win by stating the answer in the first sentence. For \"what is a 3pl\", the first organic result was DHL Fulfillment Network, whose snippet opens with \"3PL stands for 'third-party logistics'\". The AI Overview drew on the Association for Supply Chain Management (ASCM), Wikipedia and an explainer video, all of which define the term straight away."
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "lead": "Lead with the definition.",
+            "text": "Put a 40 to 60 word answer directly under a heading that repeats the question."
+          },
+          {
+            "lead": "Earn it with authority.",
+            "text": "Recognised industry names hold definition spots, so smaller firms need mentions and links from trusted sites in their sector."
+          },
+          {
+            "lead": "Add what the definition leaves out.",
+            "text": "The People Also Ask box for this search asked \"Is Amazon a 3PL or 4PL?\" and \"What is a 3PL vs 4PL?\". A page that answers those too covers the follow-up questions."
+          }
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "Example 2: How does a how-to page win the top spot?"
+      },
+      {
+        "type": "p",
+        "text": "How-to pages win with a short definition followed by clear, ordered steps from a source people trust. For \"how to write a business plan\", GOV.UK ranked first and was the first source in the AI Overview, followed by HSBC Business and Cambridge Judge Business School. The GOV.UK snippet is one plain sentence: a business plan is a written document that describes your business."
+      },
+      {
+        "type": "p",
+        "text": "You cannot become GOV.UK, but you can copy the structure: one sentence that defines the task, numbered steps with the action first, and a page that stays current. The AI Overview itself was laid out as five numbered steps, which tells you the format Google expects for this kind of search."
+      },
+      {
+        "type": "h3",
+        "text": "Example 3: How does a comparison page win a \"best\" search?"
+      },
+      {
+        "type": "p",
+        "text": "Comparison pages win \"best\" searches when they are independent, recently updated and say who each option suits. For \"best crm for small business\", the first organic result was a Startups.co.uk list dated 10 September 2026, and the AI Overview quoted it several times, including a \"best for\" line for each CRM. The vendors themselves, such as HubSpot and Microsoft, appeared further down."
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "lead": "Give each option a \"best for\" line.",
+            "text": "AI Overviews lifted those lines almost word for word."
+          },
+          {
+            "lead": "Update the page and its date.",
+            "text": "Lists refreshed within the last few months held the top spots."
+          },
+          {
+            "lead": "Get onto other people's lists.",
+            "text": "If you sell the product, being included in independent comparison pages often does more than ranking your own page."
+          }
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "Example 4: How does a local business win the map pack?"
+      },
+      {
+        "type": "p",
+        "text": "Local businesses win the map pack with relevance, distance and prominence, and reviews are the most visible part of prominence. For \"dentist in leeds\", the three businesses in the map pack were Yorkshire Dental Suite Leeds (4.9 stars from 4,500 reviews), Leeds City Dentalcare (4.9 from 611) and Aesthetique Dental Care (4.9 from 858). All three used the Dentist category and showed a full address."
+      },
+      {
+        "type": "image",
+        "src": "/insights/search-engine-positioning-examples-map-pack.jpg",
+        "alt": "Google UK map pack for dentist in leeds showing a map of Leeds and three dental practices, Yorkshire Dental Suite Leeds, Leeds City Dentalcare and Aesthetique Dental Care, each rated 4.9 stars with review counts",
+        "caption": "The Google UK map pack for \"dentist in leeds\", 26 November 2026."
+      },
+      {
+        "type": "p",
+        "text": "Below the map, the first organic result was an NHS trust page on finding a dentist, which shows that the map and the organic list are separate positions with separate winners. Leeds City Dentalcare appeared in both, through its map listing and its own website. Our [local SEO checklist](/insights/local-seo-checklist) gives the 20 steps that build this kind of map position."
+      },
+      {
+        "type": "h3",
+        "text": "Example 5: Why did the top result change within 20 minutes?"
+      },
+      {
+        "type": "p",
+        "text": "Positions move all the time, which is why one check is never the full picture. When we first searched \"search engine positioning examples\", the first organic result was searchenginebasics.net. Twenty minutes later the same search showed linkintechseo.com first, and the AI Overview had been reworded. Semrush stayed the lead AI Overview source both times, with an article from February 2024."
+      },
+      {
+        "type": "image",
+        "src": "/insights/search-engine-positioning-examples-people-also-ask.jpg",
+        "alt": "Google UK results for search engine positioning examples showing the first organic result from searchenginebasics.net followed by People Also Ask questions: what is search engine positioning, what are 10 examples of search engines, what is an example of SEO and what is the 80/20 rule in SEO",
+        "caption": "The first organic result and People Also Ask for \"search engine positioning examples\" on our first check, 26 November 2026."
+      },
+      {
+        "type": "p",
+        "text": "Two lessons come out of this. Track positions as an average over days and weeks, never as a single screenshot. And an older page can stay the main AI source while newer pages trade the top organic spot, because AI Overviews pick the passage that answers best, not only the page ranked first."
+      },
+      {
+        "type": "h2",
+        "text": "What earns a top position in Google and AI search?"
+      },
+      {
+        "type": "p",
+        "text": "Across all five examples, the pages in top positions shared four things: they matched the intent of the search, answered it in the opening lines, came from a source people already trust and were kept up to date. Local results added reviews and a complete business profile on top."
+      },
+      {
+        "type": "checklist",
+        "title": "What the top-ranked pages had in common",
+        "items": [
+          "**Intent match.** A definition for \"what is\", steps for \"how to\", a list for \"best\" and a map listing for \"near me\" style searches.",
+          "**The answer first.** The key sentence sits in the first lines, where both the snippet and the AI Overview take it from.",
+          "**Trust.** Official bodies, known brands and independent publishers held most top spots. Smaller sites earn this with mentions, links and reviews.",
+          "**Freshness.** Dated, recently updated pages led the comparison search.",
+          "**Follow-up answers.** People Also Ask questions show what else the page should cover.",
+          "**For local searches, reviews.** Every map pack business had a 4.9 rating and hundreds or thousands of reviews."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "If you want to see how the same page is built differently to rank and to be quoted by AI, our guide to [AEO vs SEO](/insights/aeo-vs-seo) shows a before and after."
+      },
+      {
+        "type": "h2",
+        "text": "What is SEO page position and how do you check it?"
+      },
+      {
+        "type": "p",
+        "text": "**SEO page position is where your page appears in Google for a given search, and Google Search Console reports it as an average.** Search Console takes the topmost position your site held each time it appeared and averages it across every search and every day in the date range. That makes it useful for trends and misleading as a single number."
+      },
+      {
+        "type": "steps",
+        "title": "How to check a page's position in Google Search Console",
+        "items": [
+          {
+            "title": "Open the Performance report",
+            "path": "Search Console > Performance > Search results",
+            "text": "Pick a date range of at least 28 days so one-off spikes even out."
+          },
+          {
+            "title": "Turn on Average position",
+            "text": "Click the Average position box above the chart so it shows next to clicks and impressions."
+          },
+          {
+            "title": "Open the Pages tab",
+            "text": "Click the page you care about. The report filters to that page only."
+          },
+          {
+            "title": "Switch to the Queries tab",
+            "text": "Now you see the position for each search that page appears for, which is the number that matters."
+          },
+          {
+            "title": "Compare periods",
+            "path": "Date > Compare",
+            "text": "Compare the last 28 days with the previous 28 to see whether the page is moving up or down."
+          }
+        ]
+      },
+      {
+        "type": "image",
+        "src": "/insights/search-engine-positioning-examples-search-console.jpg",
+        "alt": "Google Search Console Performance report for maai.agency over three months showing 28 total clicks, 17.6 thousand impressions and an average position of 66.4, with daily lines for clicks, impressions and position",
+        "caption": "Our own Search Console Performance report for maai.agency, last 3 months to 24 November 2026."
+      },
+      {
+        "type": "p",
+        "text": "Our own report shows why the site-wide number needs care. Over three months maai.agency had 17.6k impressions and an average position of 66.4. That does not mean our pages sit on page seven. Many new posts appear for hundreds of long searches where they rank deep, and those pull the average down even while the main search terms improve. Check position per page and per query instead."
+      },
+      {
+        "type": "p",
+        "text": "Search Console shows positions in Google, not in ChatGPT or other assistants. To track those as well, see our guides to [AI Mode rank trackers](/insights/ai-mode-rank-trackers) and the [SEO visibility score](/insights/seo-visibility-score), which rolls many positions into one number."
+      },
+      {
+        "type": "h2",
+        "text": "How do you improve your search engine positioning?"
+      },
+      {
+        "type": "p",
+        "text": "Improve one page for one search at a time: find where it already ranks, see what the pages above it do better and close that gap. Pages already in positions 5 to 20 usually move fastest, because Google already sees them as relevant."
+      },
+      {
+        "type": "ol",
+        "items": [
+          {
+            "text": "**Find pages close to the top.** In Search Console, filter queries where your page sits between positions 5 and 20."
+          },
+          {
+            "text": "**Search the query yourself.** Note the format of the top three results, the AI Overview sources and the People Also Ask questions."
+          },
+          {
+            "text": "**Rewrite the opening.** Put a direct answer under a heading that matches the question."
+          },
+          {
+            "text": "**Cover the follow-up questions.** Add short sections for the People Also Ask questions that fit."
+          },
+          {
+            "text": "**Add internal links.** Link to the page from related posts with descriptive anchor text."
+          },
+          {
+            "text": "**Build trust off the page.** Earn mentions, links and, for local businesses, reviews."
+          },
+          {
+            "text": "**Recheck after four to eight weeks.** Compare positions in Search Console and repeat."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "To find the right searches in the first place, our guide to [B2B keyword research](/insights/b2b-keyword-research) explains how to pick terms buyers actually use, and [how long SEO takes](/insights/how-long-does-seo-take) sets realistic timings for each step."
+      }
+    ],
+    "faq": [
+      {
+        "q": "What is an example of search engine positioning?",
+        "a": "A Leeds dental practice appearing first in the Google map pack for \"dentist in leeds\" is one. Another is GOV.UK holding the first organic result for \"how to write a business plan\". Each is a specific page or listing holding a specific position for a specific search."
+      },
+      {
+        "q": "What is the difference between SEO and search engine positioning?",
+        "a": "SEO improves a whole website's visibility. Search engine positioning focuses on moving one page higher for one search or a small group of searches."
+      },
+      {
+        "q": "What is a good average position in Google Search Console?",
+        "a": "For your main target searches, anything in the top 10 is on page one and the top 3 gets most clicks. A site-wide average is less useful, because it blends every long search a page appears for."
+      },
+      {
+        "q": "Why does my position change every day?",
+        "a": "Google tests results, updates its index and personalises some results by location and device, so positions move daily. Look at averages over at least 28 days."
+      },
+      {
+        "q": "Does position one guarantee a place in AI Overviews?",
+        "a": "No. Most cited pages rank in the top 10, but AI Overviews choose the passage that answers best, so a page in position 3 or 4 can be cited ahead of position one."
+      },
+      {
+        "q": "How long does it take to improve a page's position?",
+        "a": "Pages already ranking between 5 and 20 can move within weeks of a good rewrite. New pages usually take several months, depending on competition and authority."
+      }
+    ]
+  },
+  {
+    "slug": "best-seo-company-for-real-estate",
+    "seoTitle": "Best SEO Company for Real Estate: 8 Agencies in 2027",
+    "title": "Best Real Estate SEO Companies in 2027 (SEO + AEO)",
+    "description": "Compare eight SEO companies for real estate in 2027, from estate agent specialists to AI search agencies, with who each suits and what to ask before you hire.",
+    "date": "2026-11-25",
+    "author": "team",
+    "topics": [
+      "SEO - Begins"
+    ],
+    "industries": [
+      "Real estate"
+    ],
+    "image": "/insights/best-seo-company-for-real-estate-banner.jpg",
+    "intro": "Search for the best SEO company for real estate and you will find lists written by the agencies on them, plus Google's own AI Overview, which says there is no single best choice. The right agency depends on whether you run one estate agency, a chain of branches or a commercial property brand, and on how much of your work now starts in ChatGPT and Google AI answers. This guide compares eight real estate SEO companies using what they publish on their own websites, shows who each one suits and gives you the questions to ask before you sign.",
+    "tldr": [
+      "There is no single best SEO company for real estate. The right fit depends on your size, your market and whether you need valuations, landlord leads or listings traffic.",
+      "The eight agencies compared here are Appear Online, Art Division, ClickSlice, Homeflow, MAAI Agency, Onely, Reboot Online and Roar Digital, listed alphabetically.",
+      "\"Real estate seo services\" gets about 1,300 US searches a month, \"real estate seo agency\" 590 and \"best seo company for real estate\" 480 (Semrush, November 2026).",
+      "Ask every agency for dated property results, how it handles expired listings and local pages, and how it tracks AI answers.",
+      "Match the agency to your size: property specialists, boutique search teams and enterprise agencies solve different problems."
+    ],
+    "body": [
+      {
+        "type": "h2",
+        "text": "What is the best SEO company for real estate in 2027?"
+      },
+      {
+        "type": "p",
+        "text": "There is no single best SEO company for real estate, and Google's own AI Overview says the same. The right agency depends on your business size, your market and your goal, whether that is more valuation requests, more landlord enquiries or more enquiries for a development. Google's overview lists property specialists such as Art Division and Roar Digital, and advises you to look for real estate proof, match the scope to your size and ask how an agency handles thin location pages."
+      },
+      {
+        "type": "image",
+        "src": "/insights/best-seo-company-for-real-estate-google-ai-overview.jpg",
+        "alt": "Google UK AI Overview for the search best seo company for real estate, saying there is no single best SEO company and listing notable real estate and property SEO agencies with advice on how to choose one",
+        "caption": "The Google UK AI Overview for \"best seo company for real estate\", 25 November 2026."
+      },
+      {
+        "type": "stats",
+        "title": "How people search for a real estate SEO supplier",
+        "items": [
+          {
+            "value": "1,300",
+            "label": "US searches a month for \"real estate seo services\""
+          },
+          {
+            "value": "590",
+            "label": "US searches a month for \"real estate seo agency\""
+          },
+          {
+            "value": "480",
+            "label": "US searches a month for \"best seo company for real estate\""
+          }
+        ],
+        "source": {
+          "label": "Semrush",
+          "note": "US monthly search volume, November 2026"
+        }
+      },
+      {
+        "type": "p",
+        "text": "In plain English: most buyers of this service start with the word \"services\" or \"agency\" and only some add \"best\". Use all three phrases when you shortlist, and read each agency's own site, not only list articles. If you run a residential agency, our guide to [SEO for estate agents](/insights/seo-for-estate-agents) explains the work itself, and our [real estate SEO keyword list](/insights/real-estate-seo-keywords) shows the searches an agency should target for you."
+      },
+      {
+        "type": "h2",
+        "text": "Which are the best real estate SEO companies in 2027?"
+      },
+      {
+        "type": "p",
+        "text": "The best real estate SEO companies combine property experience, local search skill and a clear plan for AI answers. We read each agency's own website on 25 November 2026 and describe only what it publishes. Most do not publish prices, so ask for a quote. They are listed alphabetically."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Agency",
+          "Based in",
+          "Where it is strongest",
+          "Best suited to"
+        ],
+        "rows": [
+          [
+            "Appear Online",
+            "UK",
+            "SEO, link building and generative engine optimisation, with an estate agency client",
+            "Independent agents wanting a search specialist"
+          ],
+          [
+            "Art Division",
+            "UK, since 2001",
+            "Websites and digital marketing built only for property professionals",
+            "Estate and letting agents wanting leads and valuations"
+          ],
+          [
+            "ClickSlice",
+            "London",
+            "Boutique team blending traditional SEO with AI search",
+            "London agents wanting a small senior team"
+          ],
+          [
+            "Homeflow",
+            "UK",
+            "Estate agent websites with SEO services for any website",
+            "Agencies that want website and SEO from one supplier"
+          ],
+          [
+            "MAAI Agency",
+            "SEO, AEO and GEO specialist",
+            "Local SEO for multi-location businesses, premium backlinks and digital PR",
+            "Multi-location, commercial and property-adjacent brands"
+          ],
+          [
+            "Onely",
+            "Technical SEO specialist",
+            "Technical and AI search work, with its own real estate research",
+            "Portals, brokerages and PropTech"
+          ],
+          [
+            "Reboot Online",
+            "UK",
+            "Search strategy, GEO, earned media and data-led PR",
+            "Larger property brands wanting PR-led authority"
+          ],
+          [
+            "Roar Digital",
+            "London",
+            "SEO, PPC and a dedicated GEO service for enterprise",
+            "Large and multi-branch property businesses"
+          ]
+        ]
+      },
+      {
+        "type": "image",
+        "src": "/insights/best-seo-company-for-real-estate-people-also-ask.jpg",
+        "alt": "Google UK search results for best seo company for real estate showing the People Also Ask questions how to do SEO for real estate, who are the best SEO companies, what are the top 5 real estate companies and what is the best marketing platform for real estate",
+        "caption": "The People Also Ask questions under \"best seo company for real estate\" on Google UK, 25 November 2026."
+      },
+      {
+        "type": "h3",
+        "text": "Is Appear Online a good SEO company for estate agents?"
+      },
+      {
+        "type": "p",
+        "text": "Appear Online suits independent agents who want a search specialist that covers both Google and AI tools. It offers SEO, link building, paid search and what it calls AIO, or LLM optimisation, to improve visibility in ChatGPT, Gemini and Perplexity. Its client list includes No.86 Estate Agency, an independent agent serving Swansea, Llanelli and the surrounding areas."
+      },
+      {
+        "type": "h3",
+        "text": "Is Art Division a good SEO company for estate and letting agents?"
+      },
+      {
+        "type": "p",
+        "text": "Art Division is a strong fit if you want a supplier that works only with property businesses. It has been established since 2001, describes itself as multi-award winning and runs digital marketing and website design for estate and letting agents. Its homepage reports more than one million website enquiries generated and more than one million valuation requests booked, and it works with homeowners, landlords and overseas investors as audiences."
+      },
+      {
+        "type": "h3",
+        "text": "Is ClickSlice a good SEO agency for London property firms?"
+      },
+      {
+        "type": "p",
+        "text": "ClickSlice suits London businesses that prefer a boutique team. It describes itself as a boutique agency that blends proven SEO with AI search work and runs separate traditional search and AI search services. It also publishes case studies and a podcast, which gives you something to read before a call."
+      },
+      {
+        "type": "h3",
+        "text": "Is Homeflow a good SEO supplier for estate agents?"
+      },
+      {
+        "type": "p",
+        "text": "Homeflow suits agencies that want their website and SEO from one supplier. It builds estate agent websites and also offers SEO services built on Google best practice, whether or not you use a Homeflow site. Its service covers keyword research for each market, local SEO for buyers, sellers, landlords and tenants, content strategy and monthly reporting, and it now talks about AI as part of the website audience."
+      },
+      {
+        "type": "h3",
+        "text": "Is MAAI Agency a good SEO company for real estate and property brands?"
+      },
+      {
+        "type": "p",
+        "text": "MAAI Agency suits property brands with several locations or a national footprint that need local visibility in Google and AI answers. MAAI's founder brings eight years of marketing experience, and every resource and growth lever is tied to data, from the pages written to the AI answers tracked. The team runs local SEO for businesses with many locations and builds authority with premium backlinks, editorial links and digital PR."
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "lead": "Pickfords.",
+            "text": "Organic content clicks up 39%, held and grown through the 2026 Google core updates."
+          },
+          {
+            "lead": "Logistics company.",
+            "text": "Organic clicks up 53% from SEO, AEO and GEO work combined."
+          },
+          {
+            "lead": "Supply chain and B2B company.",
+            "text": "Organic traffic up 81%, with all qualified leads coming through country blogs."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "For how this approach applies to property, see our guide on [commercial real estate marketing](/insights/commercial-real-estate-marketing) and our [local SEO checklist](/insights/local-seo-checklist)."
+      },
+      {
+        "type": "h3",
+        "text": "Is Onely a good SEO company for real estate portals and brokerages?"
+      },
+      {
+        "type": "p",
+        "text": "Onely suits portals, large brokerages and PropTech companies with heavy technical needs. It positions itself around helping products get mentioned in AI answers and publishes its own research on real estate SEO agencies. A site with thousands of listings, expired pages and filtered search results is exactly where technical skill matters."
+      },
+      {
+        "type": "h3",
+        "text": "Is Reboot Online a good SEO company for property brands?"
+      },
+      {
+        "type": "p",
+        "text": "Reboot Online suits larger property brands that want authority built through PR. It describes itself as an award-winning search marketing agency and its services cover search strategy (technical SEO, GEO, content and digital PR planning), earned media, data pages and training. It also publishes a page comparing real estate SEO agencies."
+      },
+      {
+        "type": "h3",
+        "text": "Is Roar Digital a good SEO company for large estate agencies?"
+      },
+      {
+        "type": "p",
+        "text": "Roar Digital suits enterprise and multi-branch businesses that want search and AI work together. It is a London digital marketing agency that says it was one of the first in the UK to offer generative engine optimisation as a dedicated service, alongside SEO and paid media. Our guide to [generative engine optimisation agencies](/insights/generative-engine-optimization-agency) compares more agencies that work on AI search."
+      },
+      {
+        "type": "h2",
+        "text": "How do you choose the best SEO company for real estate?"
+      },
+      {
+        "type": "p",
+        "text": "Choose the company that can show property results, explains local search clearly and has a plan for AI answers. Google's AI Overview gives similar advice: check real estate proof, match the scope to your size and ask how the agency handles expired listings, duplicate property pages and location landing pages."
+      },
+      {
+        "type": "checklist",
+        "title": "What a good real estate SEO company should offer",
+        "items": [
+          "**Property proof.** Case studies from sales, lettings, valuations or development, with dates and numbers.",
+          "**Local SEO.** Google Business Profile work, branch pages and area guides, as in our [local SEO checklist](/insights/local-seo-checklist).",
+          "**Listing control.** A plan for sold, expired and duplicate property pages.",
+          "**AI visibility.** Tracking how ChatGPT, Gemini and Google AI Overviews describe you, with content built to be quoted.",
+          "**Authority building.** Digital PR and editorial links, not only on-page changes.",
+          "**Reporting.** Valuation requests and enquiries from GA4, not only rankings."
+        ]
+      },
+      {
+        "type": "image",
+        "src": "/insights/best-seo-company-for-real-estate-chatgpt-answer.jpg",
+        "alt": "ChatGPT answer to the question what are the best SEO companies for real estate agents, starting with InboundREM and showing its specialisms, pricing note and sources",
+        "caption": "A ChatGPT answer to \"What are the best SEO companies for real estate agents?\", 25 November 2026."
+      },
+      {
+        "type": "p",
+        "text": "ChatGPT gives a different shortlist, mostly US firms that work with individual agents, which shows why you should compare several sources. Each assistant draws on different pages, so a name that appears in one answer may not appear in another."
+      },
+      {
+        "type": "h2",
+        "text": "What questions should you ask a real estate SEO agency?"
+      },
+      {
+        "type": "p",
+        "text": "Ask questions that need a specific answer. A vague reply on measurement or local work is the clearest warning sign."
+      },
+      {
+        "type": "steps",
+        "title": "Seven questions to ask before you sign",
+        "items": [
+          {
+            "title": "Which property clients can you show, and what changed?",
+            "text": "Look for a start date, a starting figure and a result in a market like yours."
+          },
+          {
+            "title": "How will you rank us in the map pack and area searches?",
+            "text": "Strong answers cover Google Business Profile, reviews and one page per area."
+          },
+          {
+            "title": "How do you handle expired and sold listings?",
+            "text": "Ask about redirects, duplicate pages and thin location pages."
+          },
+          {
+            "title": "How do you track AI answers?",
+            "text": "Our guide to [AI search monitoring tools](/insights/best-ai-search-monitoring-tools) shows what good tracking looks like."
+          },
+          {
+            "title": "What do you do off our website?",
+            "text": "Look for digital PR, local links and partnerships."
+          },
+          {
+            "title": "How do you report on valuation requests?",
+            "text": "They should set up GA4 key events and connect them to your CRM."
+          },
+          {
+            "title": "What happens if nothing moves in three months?",
+            "text": "A reasonable agency explains timelines. Our guide on [how long SEO takes](/insights/how-long-does-seo-take) gives realistic ranges."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "For questions that apply to any SEO supplier, read our guide on [how to choose an SEO company](/insights/how-to-find-a-good-seo-company), and for budgets see [how much SEO costs in the UK](/insights/seo-pricing-uk)."
+      },
+      {
+        "type": "h2",
+        "text": "What is the difference between real estate SEO services and a real estate SEO agency?"
+      },
+      {
+        "type": "p",
+        "text": "There is little difference in the work. Real estate SEO services describe what you buy and a real estate SEO agency describes who delivers it. Google Trends shows that in the US over the past 12 months \"real estate seo services\" was searched far more than \"real estate seo agency\" or \"best seo company for real estate\", so use all three when you search."
+      },
+      {
+        "type": "image",
+        "src": "/insights/best-seo-company-for-real-estate-google-trends.jpg",
+        "alt": "Google Trends interest over time for the United States over 12 months comparing real estate seo services, real estate seo agency and best seo company for real estate, with real estate seo services highest on average",
+        "caption": "Google Trends, United States, past 12 months to 25 November 2026."
+      },
+      {
+        "type": "h2",
+        "text": "Which agency suits which type of property business?"
+      },
+      {
+        "type": "compare",
+        "title": "Matching the agency to the need",
+        "columns": [
+          {
+            "title": "Estate and letting agents",
+            "tone": "good",
+            "items": [
+              "Art Division and Homeflow focus on estate agent websites and marketing",
+              "Appear Online and ClickSlice suit agents wanting a search specialist",
+              "Check that each local branch gets its own page and profile"
+            ]
+          },
+          {
+            "title": "Larger and national property brands",
+            "tone": "good",
+            "items": [
+              "Onely, Reboot Online and Roar Digital suit portals, large brokerages and enterprise teams",
+              "MAAI Agency suits multi-location and commercial brands needing local SEO plus PR-led authority",
+              "Check that AI visibility has its own reporting"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "If you sell to other businesses in property, such as developers or landlords, our [B2B SEO strategy guide](/insights/seo-for-b2b-companies) shows what the buyer journey looks like."
+      }
+    ],
+    "faq": [
+      {
+        "q": "What is the best SEO company for real estate?",
+        "a": "It depends on your size and market. Art Division and Homeflow focus on estate agents, Appear Online and ClickSlice suit agents wanting a search specialist, and Onely, Reboot Online, Roar Digital and MAAI Agency suit larger or multi-location property brands. Ask each for dated property results."
+      },
+      {
+        "q": "What do real estate SEO services include?",
+        "a": "Typically keyword research, local SEO, Google Business Profile work, area and branch pages, content, link building and reporting. Better services also cover listing pages and AI answer visibility."
+      },
+      {
+        "q": "How much do real estate SEO services cost?",
+        "a": "Most agencies on this list do not publish prices, so request a written quote and ask what is included each month. Compare scope and reporting, not only the monthly fee."
+      },
+      {
+        "q": "How long does real estate SEO take to work?",
+        "a": "Most businesses see early movement within a few months and stronger results over six months or more, depending on competition and starting authority."
+      },
+      {
+        "q": "Do estate agents still need SEO with Rightmove and Zoopla?",
+        "a": "Yes. Portals bring buyers, but your own site wins valuation and landlord enquiries, and local search is where sellers and landlords look for an agent."
+      },
+      {
+        "q": "Can a real estate SEO company help with AI search?",
+        "a": "Yes. Several agencies here offer generative engine optimisation or AI search services. Ask how they measure mentions in ChatGPT, Gemini and Google AI Overviews."
+      }
+    ]
+  },
+  {
+    "slug": "generative-engine-optimization-agency",
+    "seoTitle": "Generative Engine Optimization Agency: 8 Best in 2027",
+    "title": "Best GEO and LLM Optimisation Agencies in 2027 (AEO + SEO)",
+    "description": "Compare eight generative engine optimization agencies for 2027, from London to the US, with what each offers, who it suits and questions to ask before you hire.",
+    "date": "2026-11-25",
+    "author": "team",
+    "topics": [
+      "AEO/GEO"
+    ],
+    "industries": [],
+    "image": "/insights/generative-engine-optimization-agency-banner.jpg",
+    "intro": "Ask ChatGPT, Gemini or Google AI Mode for a supplier and you get a short list of names, not ten blue links. A generative engine optimization agency exists to make sure your brand is one of those names. The category is new, the labels vary (GEO, AEO, LLM optimisation, AI SEO) and many agencies have added the words to their homepage in the last year. This guide compares eight agencies that publish real services on their own websites, shows who each one suits and gives you the questions to ask before you sign.",
+    "tldr": [
+      "A generative engine optimization (GEO) agency helps your brand get cited, recommended and described correctly in AI answers from ChatGPT, Gemini, Perplexity, Google AI Overviews and AI Mode.",
+      "GEO agency, LLM optimisation agency, AEO agency and AI SEO agency describe overlapping work. Judge the services on offer, not the label.",
+      "The eight agencies compared here are First Page Sage, Found, IDHL, MAAI Agency, NoGood, Omniscient Digital, Passion Digital and Push Group, listed alphabetically.",
+      "Ask every agency how it measures AI citations, whether it builds mentions on other websites and whether it can show dated results, because GEO is still an emerging service.",
+      "Match the agency to your size and market: a London full-service agency, a US B2B specialist and a niche search agency solve different problems."
+    ],
+    "body": [
+      {
+        "type": "h2",
+        "text": "What does a generative engine optimization agency do?"
+      },
+      {
+        "type": "callout",
+        "variant": "definition",
+        "title": "Definition",
+        "text": "A generative engine optimization agency helps a brand earn citations, recommendations and accurate descriptions inside AI answer engines such as ChatGPT, Perplexity, Gemini and Google's AI Overviews. It combines content, technical SEO, digital PR and tracking so that AI tools retrieve, trust and quote your pages."
+      },
+      {
+        "type": "p",
+        "text": "Google's own AI Overview for the search \"generative engine optimization agency\" gives the same picture. It says these agencies test how AI tools currently describe, rank or leave out your brand, then structure clear question-led content and build trusted mentions so models can quote you. Traditional SEO still sits underneath, because AI answers draw on pages that already rank. Our guide to [what GEO is](/insights/what-is-geo) explains the mechanics in plain English."
+      },
+      {
+        "type": "image",
+        "src": "/insights/generative-engine-optimization-agency-google-ai-overview.jpg",
+        "alt": "Google UK AI Overview for the search generative engine optimization agency, describing a GEO agency as one that helps brands get cited, recommended and accurately represented in AI-generated answers, with a list of what GEO agencies typically do",
+        "caption": "The Google UK AI Overview for \"generative engine optimization agency\", 25 November 2026."
+      },
+      {
+        "type": "stats",
+        "title": "Why brands now hire for AI search",
+        "items": [
+          {
+            "value": "Up to 40%",
+            "label": "visibility boost in generative engine answers from GEO methods in the original research"
+          },
+          {
+            "value": "0.664",
+            "label": "correlation between branded web mentions and brand appearance in Google AI Overviews (Ahrefs)"
+          },
+          {
+            "value": "76%",
+            "label": "of 1.9 million AI Overview citations came from pages in the top 10 (Ahrefs)"
+          }
+        ],
+        "source": {
+          "label": "Princeton University researchers and Ahrefs",
+          "href": "https://arxiv.org/abs/2311.09735",
+          "note": "GEO paper (KDD 2024) and Ahrefs AI Overview studies"
+        }
+      },
+      {
+        "type": "p",
+        "text": "In plain English: the original [GEO research](https://arxiv.org/abs/2311.09735) found that specific content changes can lift how often a source appears in AI answers, and Ahrefs found that mentions across the web and strong normal rankings both matter. A good agency works on all three: your pages, your mentions and your rankings."
+      },
+      {
+        "type": "h2",
+        "text": "What are the best generative engine optimization agencies in 2027?"
+      },
+      {
+        "type": "p",
+        "text": "The best generative engine optimization agency depends on your market, budget and the size of your team. We read each agency's own website on 25 November 2026 and describe only what it publishes. Pricing is not published by most of them, so ask for a quote. They are listed alphabetically."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Agency",
+          "Based in",
+          "Where it is strongest",
+          "Best suited to"
+        ],
+        "rows": [
+          [
+            "First Page Sage",
+            "B2B focus",
+            "SEO and GEO content for lead generation",
+            "B2B companies that want leads from search and AI"
+          ],
+          [
+            "Found",
+            "London, with a New York office",
+            "Full-service search, AI SEO, GEO and digital PR",
+            "Brands wanting one agency across search and paid media"
+          ],
+          [
+            "IDHL",
+            "Performance marketing and web specialist",
+            "GEO services alongside digital marketing and web",
+            "Brands that also need commerce and web work"
+          ],
+          [
+            "MAAI Agency",
+            "SEO, AEO and GEO specialist",
+            "Local SEO, premium backlinks and digital PR, backed by data",
+            "Logistics, moving, storage, supply chain and multi-location businesses"
+          ],
+          [
+            "NoGood",
+            "AI-native growth agency",
+            "AEO, SEO, content, social and paid",
+            "Startups, scaleups and large brands"
+          ],
+          [
+            "Omniscient Digital",
+            "Global team",
+            "SEO strategy, answer engine optimization and digital PR",
+            "Software and content-led companies"
+          ],
+          [
+            "Passion Digital",
+            "London",
+            "Search-led performance marketing including GEO",
+            "Growth brands wanting search and paid together"
+          ],
+          [
+            "Push Group",
+            "UK performance marketing agency",
+            "Award-winning search work with AI automation",
+            "Brands wanting a large performance team"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Google's results for the same search also show agencies such as AgencyUK, Reflect Digital, The SEO Works and Havas Market. We have not reviewed those, so check their service pages before you shortlist them."
+      },
+      {
+        "type": "image",
+        "src": "/insights/generative-engine-optimization-agency-people-also-ask.jpg",
+        "alt": "Google UK search results for generative engine optimization agency showing the People Also Ask questions what is the best agency for generative engine optimization, who is the best SEO agency, is SEO replaced by AI and can ChatGPT do SEO",
+        "caption": "The People Also Ask questions under \"generative engine optimization agency\" on Google UK, 25 November 2026."
+      },
+      {
+        "type": "h3",
+        "text": "Is First Page Sage a good GEO agency?"
+      },
+      {
+        "type": "p",
+        "text": "First Page Sage suits B2B companies that want content-led lead generation. The agency describes itself as an SEO and GEO agency and says it has over 17 years of experience. It says its writers and researchers produce content as if it were written by your own experts, and it publishes lead generation pages for sectors such as software, construction, healthcare, insurance, financial services, law and real estate. It also has a research centre, which gives you something to read before you speak to anyone."
+      },
+      {
+        "type": "h3",
+        "text": "Is Found a good generative engine optimization company?"
+      },
+      {
+        "type": "p",
+        "text": "Found is a strong choice if you want one agency for search, AI and paid media. It is a London digital marketing agency with a New York office, a Google Premier Partner and a Drum Recommended Agency. It calls itself an AI-first agency and lists SEO, AI SEO, GEO, technical SEO, international SEO, digital PR and data science as separate services, with sectors including ecommerce, hospitality, travel, B2B, SaaS and fintech."
+      },
+      {
+        "type": "h3",
+        "text": "Is IDHL a good AI SEO and GEO agency?"
+      },
+      {
+        "type": "p",
+        "text": "IDHL suits brands that need GEO alongside web and commerce work. It describes itself as a performance marketing, web and commerce specialist and runs an AI incubator called IDHL Labs. Its GEO page says it helps businesses protect their reputation across AI-powered platforms by monitoring brand visibility, and it publishes a report called The State of AI Search."
+      },
+      {
+        "type": "h3",
+        "text": "Is MAAI Agency a good LLM optimisation agency?"
+      },
+      {
+        "type": "p",
+        "text": "MAAI Agency suits businesses that need local and national visibility in Google and AI answers, especially in logistics, moving, storage and supply chain. MAAI's founder brings eight years of marketing experience, and every resource and growth lever is tied to data, from the pages written to the AI answers tracked. The team runs local SEO for businesses with many locations and builds authority in the client's niche with premium backlinks, editorial links and digital PR."
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "lead": "Pickfords.",
+            "text": "Organic content clicks up 39%, held and grown through the 2026 Google core updates."
+          },
+          {
+            "lead": "Logistics company.",
+            "text": "Organic clicks up 53% from SEO, AEO and GEO work combined."
+          },
+          {
+            "lead": "Supply chain and B2B company.",
+            "text": "Organic traffic up 81%, with all qualified leads coming through country blogs."
+          },
+          {
+            "lead": "Medtech brand.",
+            "text": "Referral traffic up 118% from backlinks, holding the number one position on its core commercial term."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "You can read the full Pickfords story on MAAI's case study page. For how the team approaches the work, see our guides on [answer engine optimisation](/insights/answer-engine-optimisation) and [generative engine optimisation for B2B](/insights/generative-engine-optimization-b2b)."
+      },
+      {
+        "type": "h3",
+        "text": "Is NoGood a good AEO and GEO agency?"
+      },
+      {
+        "type": "p",
+        "text": "NoGood suits startups, scaleups and large brands that want content, social and paid work in one place. The agency calls itself an AI-native growth squad and lists AEO, SEO, content, organic social, creative and paid among its services. It says AEO means research-backed optimisation that boosts brand visibility in AI search."
+      },
+      {
+        "type": "h3",
+        "text": "Is Omniscient Digital a good GEO agency for software companies?"
+      },
+      {
+        "type": "p",
+        "text": "Omniscient Digital suits software and content-led companies that want strategy and authority work. Its service list covers SEO strategy, answer engine optimization (described as getting recommended by LLMs), digital PR, programmatic SEO, technical SEO, content production, analytics and conversion rate optimisation. It also publishes original research and a podcast, which shows how it thinks."
+      },
+      {
+        "type": "h3",
+        "text": "Is Passion Digital a good GEO agency in the UK?"
+      },
+      {
+        "type": "p",
+        "text": "Passion Digital suits growth brands that want search and paid media from one London team. It describes itself as a search-led performance marketing agency and says its expertise spans SEO, PPC, content marketing, paid social, GEO and data analytics. Its own site says customers now search LLMs, social platforms and AI discovery tools as well as Google."
+      },
+      {
+        "type": "h3",
+        "text": "Is Push Group a good AI marketing agency?"
+      },
+      {
+        "type": "p",
+        "text": "Push Group suits brands that want a large performance team with heavy automation. It says it has 19 years of performance marketing experience and runs 157 live AI agents and 145 automated workflows across client accounts. It was named Innovative Agency of the Year at the UK Agency Awards 2026 and Microsoft Search Performance Partner of the Year 2026, and it publishes a dedicated generative engine optimisation service."
+      },
+      {
+        "type": "h2",
+        "text": "What is the difference between a GEO agency and an LLM optimisation agency?"
+      },
+      {
+        "type": "p",
+        "text": "There is little difference in the work. A GEO agency, an LLM optimisation agency, an AEO agency and an AI SEO agency all aim to get your brand named and linked in AI answers. The label changes with who is selling. Our guide to [LLM SEO](/insights/llm-seo) covers the content side, and our comparison of [GEO and SEO](/insights/geo-vs-seo) explains where the work overlaps with classic search."
+      },
+      {
+        "type": "p",
+        "text": "Search demand shows how the names are used. On Google Trends for the UK over the past 12 months, \"ai seo agency\" was searched more than \"geo agency\", and \"llm optimization agency\" registered almost nothing. If you are searching for an agency yourself, try all three terms."
+      },
+      {
+        "type": "image",
+        "src": "/insights/generative-engine-optimization-agency-google-trends.jpg",
+        "alt": "Google Trends interest over time for the United Kingdom over 12 months comparing geo agency, ai seo agency and llm optimization agency, with ai seo agency highest on average and llm optimization agency near zero",
+        "caption": "Google Trends, United Kingdom, past 12 months to 25 November 2026."
+      },
+      {
+        "type": "h2",
+        "text": "How do you choose a generative engine optimization company?"
+      },
+      {
+        "type": "p",
+        "text": "Choose the company that can show dated results, explains how it measures AI visibility and works beyond your own website. GEO is an emerging service, and ChatGPT says as much when asked: many agency rankings are published by agencies themselves, so claims are not independently verified, and you should ask for dated case studies, baseline measurements and methodology before treating results as proven."
+      },
+      {
+        "type": "image",
+        "src": "/insights/generative-engine-optimization-agency-chatgpt-answer.jpg",
+        "alt": "ChatGPT answer to the question best generative engine optimisation agencies for B2B companies, recommending which agencies to study first and warning that agency rankings are often published by the agencies themselves",
+        "caption": "A ChatGPT answer to \"What are the best generative engine optimisation agencies for B2B companies?\", 25 November 2026."
+      },
+      {
+        "type": "checklist",
+        "title": "What a good GEO agency should offer",
+        "items": [
+          "**An AI visibility audit.** A baseline of how ChatGPT, Gemini, Perplexity and Google describe your brand today.",
+          "**Content built to be quoted.** Answer-first sections, question headings and clear facts, as in our guide to [ranking in ChatGPT](/insights/how-to-rank-in-chatgpt).",
+          "**Off-site authority.** Digital PR, editorial links and mentions on trusted pages, since AI tools lean on what the web says about you.",
+          "**Technical access.** Crawlers allowed, pages server-rendered and schema that matches the page.",
+          "**Measurement.** Mentions, citations and share of voice tracked over weeks, with traffic and leads from GA4."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "What questions should you ask agencies who specialise in AI search optimisation?"
+      },
+      {
+        "type": "p",
+        "text": "Ask questions that force a specific answer. A vague reply on measurement or methods is the clearest warning sign."
+      },
+      {
+        "type": "steps",
+        "title": "Seven questions to ask before you sign",
+        "items": [
+          {
+            "title": "How do you measure AI citations and mentions?",
+            "text": "Ask which tools they use and how often they check. Our guides to [AI search monitoring tools](/insights/best-ai-search-monitoring-tools) and [tracking brand mentions](/insights/best-ways-to-track-brand-mentions-in-ai-search) show what good tracking looks like."
+          },
+          {
+            "title": "Can you show a dated case study with a baseline?",
+            "text": "Look for a start date, a starting figure and a result in the same market as yours."
+          },
+          {
+            "title": "What do you do off our website?",
+            "text": "Strong answers mention digital PR, editorial links, partnerships and reviews."
+          },
+          {
+            "title": "Which AI platforms do you track for us?",
+            "text": "Platforms differ, so one platform's results do not carry to another."
+          },
+          {
+            "title": "How do you connect AI visibility to leads?",
+            "text": "They should name GA4 reporting, key events and CRM tracking, not only mentions."
+          },
+          {
+            "title": "Who writes and checks the content?",
+            "text": "Someone with industry knowledge should review every page."
+          },
+          {
+            "title": "What happens if nothing moves in three months?",
+            "text": "A reasonable agency explains timelines and what it will change. Our guide on [how long AI SEO takes](/insights/how-long-does-seo-take) gives realistic ranges."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "For general questions that apply to any SEO supplier, read our guide on [how to choose an SEO company](/insights/how-to-find-a-good-seo-company)."
+      },
+      {
+        "type": "h2",
+        "text": "Which agency suits which type of business?"
+      },
+      {
+        "type": "compare",
+        "title": "Matching the agency to the need",
+        "columns": [
+          {
+            "title": "Larger full-service teams",
+            "tone": "good",
+            "items": [
+              "Found, IDHL, Passion Digital and Push Group cover search, paid media and web in one place",
+              "Suit brands that want one agency across channels",
+              "Check that GEO has its own named service and reporting"
+            ]
+          },
+          {
+            "title": "Specialists in search and AI",
+            "tone": "good",
+            "items": [
+              "First Page Sage and Omniscient Digital focus on organic growth and authority for B2B and software",
+              "MAAI Agency focuses on local, niche and multi-location visibility with PR-led authority",
+              "NoGood blends AEO with content and social"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "If you sell to other businesses, our [B2B SEO strategy guide](/insights/seo-for-b2b-companies) shows what the buyer journey looks like, which helps you judge whether an agency understands it."
+      }
+    ],
+    "faq": [
+      {
+        "q": "What is a generative engine optimization agency?",
+        "a": "A generative engine optimization agency helps your brand get cited, recommended and described correctly in AI answers from tools such as ChatGPT, Gemini, Perplexity and Google AI Overviews. It combines content, technical SEO, digital PR and AI visibility tracking."
+      },
+      {
+        "q": "What is the best agency for generative engine optimization?",
+        "a": "It depends on your market and budget. First Page Sage and Omniscient Digital suit B2B and software, Found, Passion Digital and Push Group suit brands wanting a larger UK team, and MAAI Agency suits logistics, moving, storage and multi-location businesses. Ask each for dated case studies."
+      },
+      {
+        "q": "Is a GEO agency different from an SEO agency?",
+        "a": "The work overlaps. GEO adds AI visibility audits, citation tracking and mentions on other websites to the usual SEO foundations. Our comparison of GEO and SEO explains the difference."
+      },
+      {
+        "q": "What is an LLM optimisation agency?",
+        "a": "An LLM optimisation agency is another name for a GEO or AEO agency. It aims to get your brand named and linked in large language model answers."
+      },
+      {
+        "q": "How long does GEO take to work?",
+        "a": "Most businesses see early movement in AI mentions within a few months, and stronger results as content and mentions build up over six months or more. Results depend on your starting authority and market."
+      },
+      {
+        "q": "How much does a GEO agency cost?",
+        "a": "Most agencies on this list do not publish prices, so request a written quote and ask what is included each month. Compare scope and reporting, not only the monthly fee."
+      }
+    ]
+  },
+  {
     "slug": "real-estate-seo-keywords",
     "seoTitle": "Real Estate SEO Keywords 2027: Keyword List for Agents",
     "title": "Real Estate SEO Keywords in 2027: Keyword List for Agents, Realtors and Property Managers",
@@ -17988,6 +29196,659 @@ const ALL_POSTS = [
       { q: "Which platforms count as search now?", a: "Google Search, AI Overviews and AI Mode, ChatGPT, Perplexity and Gemini, as well as community and video platforms such as Reddit and YouTube for many topics." },
     ],
   },
+  {
+    "slug": "domain-authority-meaning",
+    "seoTitle": "What Is Domain Authority? DA vs DR Explained (2027)",
+    "title": "What Is Domain Authority in 2027? DA vs DR and What Actually Moves Rankings",
+    "description": "What is domain authority? Learn what DA means, how it differs from Ahrefs DR, what a good score is and what actually moves rankings in Google and AI search.",
+    "date": "2026-12-04",
+    "author": "team",
+    "topics": [
+      "SEO - Begins"
+    ],
+    "industries": [],
+    "image": "/insights/domain-authority-meaning-banner.jpg",
+    "intro": "Someone tells you your domain authority is 14 and a competitor's is 52. It sounds like a verdict. It is a number from a third-party tool, and Google does not use it. Domain authority is a score from 1 to 100, created by Moz, that estimates how likely a website is to rank in search compared with others. Ahrefs has a similar score called Domain Rating (DR), and Semrush calls its version Authority Score. This guide explains what domain authority means, how DA and DR differ, what counts as a good score, and what really moves rankings in Google and AI search.",
+    "tldr": [
+      "Domain authority (DA) is a Moz score from 1 to 100 that predicts how likely a site is to rank compared with competitors. It is not a Google ranking factor.",
+      "DA and Ahrefs Domain Rating (DR) both lean on backlinks, but they use different link indexes and different maths, so the two numbers never match.",
+      "There is no universal good score. Compare yours with the sites that rank for your keywords, and judge the trend over months.",
+      "The scale is logarithmic, so moving from 20 to 30 is much easier than moving from 70 to 80.",
+      "To grow your score, earn links from relevant, trusted sites. To grow your rankings, fix content, intent and technical basics first."
+    ],
+    "body": [
+      {
+        "type": "h2",
+        "text": "What is domain authority?"
+      },
+      {
+        "type": "p",
+        "text": "Domain authority is a search engine ranking score developed by Moz. It runs from 1 to 100 and predicts how likely a website is to rank in search results compared with other sites. Higher scores suggest a stronger ability to rank. New websites start at 1 and rise as they earn links from trusted sites."
+      },
+      {
+        "type": "callout",
+        "variant": "definition",
+        "title": "Domain authority in plain English",
+        "text": "Domain authority is a report card for how strong a website's link profile looks next to other sites. Moz calculates it. Google does not use it."
+      },
+      {
+        "type": "p",
+        "text": "Moz says plainly that Domain Authority is not a Google ranking factor and has no effect on search results. Google's own AI Overview for this search says the same thing, calling it a third-party comparative score. That is why we treat it as a benchmarking tool and never as a goal on its own."
+      },
+      {
+        "type": "image",
+        "src": "/insights/domain-authority-1.jpg",
+        "alt": "Google AI Overview for the search what is domain authority, defining it as a Moz ranking metric on a 1 to 100 scale and noting it is a third-party score, not a Google ranking factor",
+        "caption": "Google's AI Overview for \"what is domain authority\", searched on google.co.uk on 4 December 2026."
+      },
+      {
+        "type": "h2",
+        "text": "What does domain authority mean for your business?"
+      },
+      {
+        "type": "p",
+        "text": "For your business, domain authority means one practical thing: a rough read on how your link profile compares with the competitors you want to outrank. If their score is far higher, they probably have more links from more trusted sites. It does not tell you how good their content is, how well they match search intent or how many customers they win."
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Use it to compare.** Check your score against the five or six sites that rank for your main keywords.",
+          "**Use it to qualify link targets.** A site with a very low score may be new or thin, which is worth knowing before you spend time on outreach.",
+          "**Use it to track progress.** A steady rise over six months suggests your link-building and PR work is landing.",
+          "**Do not use it to predict rankings.** A page can rank above a higher-scoring site if it answers the query better."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "How is domain authority calculated?"
+      },
+      {
+        "type": "p",
+        "text": "Moz calculates domain authority with a machine-learning model that is trained to predict rankings. It looks mainly at backlink data: how many unique sites link to you (referring domains), how trusted those sites are and how strong their own links are. Moz says it uses dozens of factors, but the quality and quantity of links heavily influence the result."
+      },
+      {
+        "type": "p",
+        "text": "Two details matter if you want to read the number properly:"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**It is relative.** If a giant site such as Facebook earned a billion new links, every other site's score would fall slightly, because the scale is shared.",
+          "**It is logarithmic.** Growing from 20 to 30 takes far fewer new links than growing from 70 to 80. Early gains are fast and later gains are slow."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "What is the difference between DA and DR?"
+      },
+      {
+        "type": "p",
+        "text": "DA is Moz's score and DR (Domain Rating) is Ahrefs' score. Both run from 0 or 1 to 100 and both are built mainly on backlinks, but each tool has its own web crawl and its own formula. A site can show DA 30 and DR 45 on the same day. Neither number is wrong. They measure the same idea with different data."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Metric",
+          "Who makes it",
+          "Scale",
+          "What it is based on",
+          "Used by Google?"
+        ],
+        "rows": [
+          [
+            "Domain Authority (DA)",
+            "Moz",
+            "1 to 100",
+            "Link data from the Moz Link Explorer index, with a model trained to predict rankings",
+            "No"
+          ],
+          [
+            "Domain Rating (DR)",
+            "Ahrefs",
+            "0 to 100",
+            "The quality and quantity of a site's external backlinks in the Ahrefs index",
+            "No"
+          ],
+          [
+            "Authority Score",
+            "Semrush",
+            "0 to 100",
+            "Backlink data plus other signals in the Semrush index",
+            "No"
+          ],
+          [
+            "Trust Flow",
+            "Majestic",
+            "0 to 100",
+            "How close a site is to a set of trusted seed sites in the Majestic index",
+            "No"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Pick one tool and stick with it. Comparing your DA this month with your DR next month tells you nothing. Compare the same metric, from the same tool, across your competitors and across time."
+      },
+      {
+        "type": "p",
+        "text": "In the UK, people still search for the Moz term far more than the alternatives. Google Trends shows \"domain authority\" well ahead of \"domain rating\" and \"authority score\" over the last five years, which is why many marketers use DA as shorthand for all of them."
+      },
+      {
+        "type": "image",
+        "src": "/insights/domain-authority-4.jpg",
+        "alt": "Google Trends chart for the United Kingdom over five years comparing the searches domain authority, domain rating and authority score, with domain authority far higher than the other two",
+        "caption": "Google Trends, United Kingdom, past five years, for \"domain authority\", \"domain rating\" and \"authority score\". Read on 4 December 2026."
+      },
+      {
+        "type": "h2",
+        "text": "What is a good domain authority score?"
+      },
+      {
+        "type": "p",
+        "text": "A good domain authority score is one that matches or beats the sites that rank for your keywords. There is no universal good number. Moz says a DA of 30 can be excellent in one industry and low in another, and that smaller or local businesses often score lower because they have fewer inbound links."
+      },
+      {
+        "type": "p",
+        "text": "ChatGPT, with web search switched on, gave the same broad guidance when we asked it for a good score and top tips. It offered rough bands, then said the real benchmark is how you compare with your direct organic competitors."
+      },
+      {
+        "type": "image",
+        "src": "/insights/domain-authority-3.jpg",
+        "alt": "ChatGPT answer to the question what is a good domain authority score, listing rough score bands, three ways to improve it and a note that DA is a Moz metric and not a Google ranking factor",
+        "caption": "ChatGPT's answer with web search on, 4 December 2026. The answer is cropped to remove the question and account details."
+      },
+      {
+        "type": "p",
+        "text": "Here is a simple way to set your own target:"
+      },
+      {
+        "type": "steps",
+        "title": "Work out a good score for your site",
+        "items": [
+          {
+            "title": "List your real competitors",
+            "text": "Search your five most important keywords on Google and note the sites ranking on page one. Skip big brands, directories and marketplaces, which you will not compete with on links."
+          },
+          {
+            "title": "Check their scores",
+            "text": "Enter each domain into the same free authority checker, for example the Moz or Ahrefs free checkers, and write down the numbers.",
+            "path": "Free authority checker > enter domain"
+          },
+          {
+            "title": "Find the middle",
+            "text": "Take the typical score of the sites you could realistically beat. That is your first target, not the top score on the page."
+          },
+          {
+            "title": "Re-check every quarter",
+            "text": "Note your score and theirs in a sheet. A rising gap closing over several months is a healthy sign."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Is domain authority still relevant in 2027?"
+      },
+      {
+        "type": "p",
+        "text": "Yes, but only as a comparison tool. Domain authority is still the most searched of these scores, and it still helps you judge link quality and spot weak link targets. It stopped being a useful goal long ago, because Google never used it and because AI search now cares about brand mentions and clear answers as much as links."
+      },
+      {
+        "type": "p",
+        "text": "Ahrefs studies on AI Overviews, which we cover in our guide to [AI Overviews](/insights/how-to-rank-in-ai-overviews), found that most AI Overview citations come from pages that already rank in the top ten. So the order of work is the same as ever. Rank first, and the AI citations follow. A strong link profile helps you rank, but a high DA on its own does not."
+      },
+      {
+        "type": "p",
+        "text": "Google's People Also Ask box for this search shows what readers still wonder about: whether 30 or 40 is good, how to find their score and whether the metric is still relevant. We answer each of those in this guide."
+      },
+      {
+        "type": "image",
+        "src": "/insights/domain-authority-2.jpg",
+        "alt": "Google People Also Ask box for the search what is domain authority, listing questions such as is 30 domain authority good and is domain authority still relevant",
+        "caption": "People Also Ask for \"what is domain authority\" on google.co.uk, 4 December 2026."
+      },
+      {
+        "type": "h2",
+        "text": "What actually moves rankings if domain authority does not?"
+      },
+      {
+        "type": "p",
+        "text": "Search intent, content quality, technical health, internal links, links from relevant sites and brand mentions move rankings. Domain authority only reflects the link part. If your DA is high and your page does not answer the question people typed, it will not rank."
+      },
+      {
+        "type": "cards",
+        "title": "What to work on, in order",
+        "items": [
+          {
+            "title": "1. Intent and content",
+            "text": "Give searchers the format and answer the top results reward, then add something they miss."
+          },
+          {
+            "title": "2. Technical basics",
+            "text": "Make sure the page is indexable, fast and works on mobile."
+          },
+          {
+            "title": "3. Internal links",
+            "text": "Link to your key pages from related posts with descriptive anchor text. Our guide to [search engine positioning examples](/insights/search-engine-positioning-examples) shows how pages win top spots."
+          },
+          {
+            "title": "4. Relevant external links",
+            "text": "Earn links from sites your customers read. Relevance beats raw score."
+          },
+          {
+            "title": "5. Brand mentions",
+            "text": "Be named on trusted pages and in industry roundups. This feeds both Google and AI answers."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "How do you increase your domain authority?"
+      },
+      {
+        "type": "p",
+        "text": "You increase domain authority by earning links from more unique, trusted, relevant websites. Moz lists the same main levers: high-quality backlinks, link-worthy content, a clean link profile and sensible internal linking. Buying links or swapping them in bulk may lift a score briefly, but it risks a manual action from Google."
+      },
+      {
+        "type": "h3",
+        "text": "Earn links with original data and useful guides"
+      },
+      {
+        "type": "p",
+        "text": "Publish something other sites want to cite: your own numbers, a free tool, a clear explainer or an industry survey. Pitch it to the trade sites and newsletters your buyers read."
+      },
+      {
+        "type": "h3",
+        "text": "Use digital PR and expert comments"
+      },
+      {
+        "type": "p",
+        "text": "Respond to journalist requests, offer commentary on news in your field and share your data with local and trade press. One link from a respected publication is worth more than dozens from weak directories."
+      },
+      {
+        "type": "h3",
+        "text": "Reclaim and fix links you already have"
+      },
+      {
+        "type": "p",
+        "text": "Find mentions of your brand without a link and ask for one. Fix broken pages that still receive links by redirecting them. Our guide on [how to check the backlinks of any website](/insights/check-backlinks-of-a-website) walks through the free tools for this."
+      },
+      {
+        "type": "h3",
+        "text": "Look at the spread, not just the total"
+      },
+      {
+        "type": "p",
+        "text": "A healthy profile has many sites, not many links from a few. Our own Google Search Console Links report shows why this matters."
+      },
+      {
+        "type": "stats",
+        "title": "Our own link profile, read on 3 December 2026",
+        "items": [
+          {
+            "value": "22",
+            "label": "external links to maai.agency"
+          },
+          {
+            "value": "4",
+            "label": "sites those links come from"
+          },
+          {
+            "value": "12",
+            "label": "links from a single site, more than half"
+          }
+        ],
+        "source": {
+          "label": "Google Search Console, maai.agency property",
+          "note": "Links report, read 3 December 2026"
+        }
+      },
+      {
+        "type": "p",
+        "text": "Twenty-two links looks like a respectable number. Four sites is the honest number, and it explains why a young domain scores low. Growing the number of different referring sites is what lifts a score like DA."
+      },
+      {
+        "type": "h2",
+        "text": "How long does it take to raise domain authority?"
+      },
+      {
+        "type": "p",
+        "text": "It usually takes months, not weeks, because authority tools only update after they discover and process new links. Moz states that scores are not static and shift as the web changes. Expect to see a clear change after a quarter or two of steady link-building, and judge it against your competitors, whose scores also move."
+      },
+      {
+        "type": "h2",
+        "text": "How do you check your domain authority for free?"
+      },
+      {
+        "type": "p",
+        "text": "Use a free checker. Moz offers a free Domain Authority checker and the MozBar browser toolbar, which shows DA, backlinks and linking domains as you browse. Ahrefs and Semrush also offer free authority checkers for any domain, though they sometimes ask you to confirm you are human before showing results."
+      },
+      {
+        "type": "steps",
+        "title": "Check DA and DR in under five minutes",
+        "items": [
+          {
+            "title": "Open a free checker",
+            "text": "Choose the Moz free Domain Authority checker or the Ahrefs Website Authority Checker.",
+            "path": "Free SEO tools > Authority checker"
+          },
+          {
+            "title": "Enter your domain and a competitor",
+            "text": "Type the domain without extras, such as example.com, and run the check."
+          },
+          {
+            "title": "Record the score and the referring domains",
+            "text": "Note the score, the number of referring domains and the top links shown. Save them in a sheet with the date."
+          },
+          {
+            "title": "Compare, then act",
+            "text": "If a rival has far more referring domains, plan outreach, PR and content to earn links from similar sites. Use our guide to [free backlink checks](/insights/check-backlinks-of-a-website) for the next step."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "How does domain authority fit with your SEO and AI visibility?"
+      },
+      {
+        "type": "p",
+        "text": "Domain authority sits alongside your other measures. It is one input to judge link strength, next to rankings, clicks, enquiries and whether AI answers name your brand. Our guide to [SEO visibility score](/insights/seo-visibility-score) explains how to read those wider numbers, and the same tracking habits apply here."
+      },
+      {
+        "type": "callout",
+        "variant": "takeaway",
+        "title": "The takeaway",
+        "text": "Check your domain authority, compare it with real competitors and track the trend. Then spend your effort on the work that moves rankings: answering search intent, fixing the basics and earning links from relevant, trusted sites."
+      }
+    ],
+    "faq": [
+      {
+        "q": "What is domain authority?",
+        "a": "Domain authority is a Moz score from 1 to 100 that predicts how likely a website is to rank in search results compared with other sites. It is based mainly on backlink data, and Google does not use it as a ranking factor."
+      },
+      {
+        "q": "Is 30 domain authority good?",
+        "a": "It depends on your industry. A DA of 30 can be strong for a local business and low for a national publisher. Compare your score with the sites that rank for your keywords instead of chasing a fixed number."
+      },
+      {
+        "q": "What is the difference between DA and DR?",
+        "a": "DA is Moz's score and DR is Ahrefs' Domain Rating. Both are backlink-based scores out of 100, but each uses its own link index and formula, so the numbers differ for the same site."
+      },
+      {
+        "q": "Is domain authority a Google ranking factor?",
+        "a": "No. Moz says Domain Authority has no effect on search results and is not used by Google. It is a third-party estimate of how strong a link profile looks."
+      },
+      {
+        "q": "How do I find my domain authority?",
+        "a": "Enter your domain into a free checker such as the Moz Domain Authority checker, the MozBar toolbar or the Ahrefs Website Authority Checker. Use the same tool every time so you can compare scores over time."
+      },
+      {
+        "q": "How can I increase my domain authority?",
+        "a": "Earn links from more unique, relevant and trusted websites using original data, digital PR, expert comments and link reclamation. Support that with strong content and sensible internal links."
+      },
+      {
+        "q": "Why is my domain authority low?",
+        "a": "Most often the site is new or has few referring domains. A site starts at 1 and rises as trusted sites link to it, so low scores are normal for young or local businesses."
+      }
+    ]
+  },
+  {
+      "slug": "self-storage-seo-agency",
+      "seoTitle": "Self Storage SEO Agency: How to Choose One in 2027",
+      "title": "Self Storage SEO Agency: What to Look For Before You Hire in 2027",
+      "description": "How to choose a self storage SEO agency in 2027: seven checks, first-call questions, costs, warning signs and what GEO adds for AI answers today.",
+      "date": "2026-12-04",
+      "author": "team",
+      "topics": [
+          "SEO - Begins"
+      ],
+      "industries": [],
+      "image": "/insights/self-storage-seo-agency-banner.jpg",
+      "intro": "Most storage owners do not choose an agency because of a great pitch. They choose one because their phone has gone quiet, a competitor is on top of Google Maps and nobody can explain why. A self storage SEO agency can fix that, but only if it understands how renters search and how a click turns into a reservation. This guide gives you seven checks to run before you sign, the questions to ask on the first call, what the work should cost and the warning signs to watch for. It also covers GEO, the work that decides whether AI tools name your facilities.",
+      "tldr": [
+          "A good self storage SEO agency is judged on calls, reservations and move-ins, not on rankings alone.",
+          "Run seven checks: storage results, local SEO per site, renter-intent pages, booking software, move-in reporting, account ownership and realistic terms.",
+          "GEO (AI answers) is part of the job in 2027. Ask how an agency tests and improves it.",
+          "Prices vary by market. Compare the work included, not only the monthly fee.",
+          "Never pay for guaranteed rankings."
+      ],
+      "body": [
+          {
+              "type": "h2",
+              "text": "What should a self storage SEO agency do for you?"
+          },
+          {
+              "type": "p",
+              "text": "A self storage SEO agency should get more people to call, reserve and move in. Rankings and traffic matter only because they lead to rentals. Google's AI Overview for \"how to choose a self storage SEO agency\" says the same: pick a team with proven storage experience that focuses on map results, unit-size pages and actual move-ins rather than vanity traffic."
+          },
+          {
+              "type": "image",
+              "src": "/insights/ssag-2.jpg",
+              "alt": "Google AI Overview for the search how to choose a self storage SEO agency, listing storage track record, map pack focus, booking integration, renter-intent content and rental-first reporting",
+              "caption": "What Google's AI Overview tells storage owners to look for in an agency (Google UK, December 2026)."
+          },
+          {
+              "type": "p",
+              "text": "Before you speak to anyone, write down your goal in one line, for example \"more reservations at our three weakest sites\". Every question below comes back to that line."
+          },
+          {
+              "type": "h2",
+              "text": "What is a self storage SEO agency, and how is it different from a general SEO agency?"
+          },
+          {
+              "type": "p",
+              "text": "A self storage SEO agency is a marketing team that specialises in getting storage facilities found in Google, Google Maps and AI answers. The difference from a general agency is the work itself. Renters search close to home, compare a handful of nearby sites and decide fast, so the job is local visibility and a smooth path from search to reservation."
+          },
+          {
+              "type": "p",
+              "text": "That also changes what \"SEO\" covers. For a storage operator it includes your Google Business Profile for each site, one strong page per facility, pages for unit sizes and renter triggers (moving, downsizing, renovating), and tracking that links back to rentals. Our guide to [self storage marketing](/insights/self-storage-marketing) shows how these fit with the rest of your marketing."
+          },
+          {
+              "type": "h2",
+              "text": "What is a self storage GEO agency, and do you need one?"
+          },
+          {
+              "type": "p",
+              "text": "A self storage GEO agency, also called an AEO agency, helps your facilities get named in AI answers from tools such as ChatGPT, Gemini and Google's AI Overviews. You do not need a separate company for this. You do need to know whether your SEO agency covers it, because renters now ask these tools who to rent from."
+          },
+          {
+              "type": "p",
+              "text": "We tested this with a neutral prompt in ChatGPT: what a storage operator should look for when hiring an SEO agency. The answer was a five-point checklist covering storage experience, local SEO, facility pages, tracking and clear deliverables. It tells you what the tool considers good practice, and it is a useful way to check an agency's answers against."
+          },
+          {
+              "type": "image",
+              "src": "/insights/ssag-3.jpg",
+              "alt": "ChatGPT answer listing the top five checks when hiring a self storage SEO agency",
+              "caption": "A free AI assistant's answer to a neutral hiring prompt (ChatGPT, December 2026)."
+          },
+          {
+              "type": "p",
+              "text": "Ask any agency how they would measure your presence in AI answers and what they would change if your facilities were missing. Our guide on [AEO for self storage](/insights/aeo-for-self-storage) explains what the work involves, so you can judge the reply."
+          },
+          {
+              "type": "h2",
+              "text": "How do you choose a self storage SEO agency? 7 checks before you sign"
+          },
+          {
+              "type": "h3",
+              "text": "1. Can they show storage results from a similar operator?"
+          },
+          {
+              "type": "p",
+              "text": "Ask for a case study or reference from an operator of your size, either a single site or a multi-site group. Ask what the starting position was, what work they did and how enquiries or reservations changed. A clear answer names the work and the outcome. A vague answer talks about traffic."
+          },
+          {
+              "type": "h3",
+              "text": "2. Do they run local SEO for every facility?"
+          },
+          {
+              "type": "p",
+              "text": "Most storage searches are local, so each site needs its own Google Business Profile, its own page and consistent business details across directories. Ask who manages categories, photos, posts, Q&A and review replies, and how they would handle several sites without copying the same text. Our [Google My Business for self storage](/insights/google-my-business-self-storage) guide lists what a strong profile includes."
+          },
+          {
+              "type": "h3",
+              "text": "3. Will they build pages that match what renters search?"
+          },
+          {
+              "type": "p",
+              "text": "Renters search for unit sizes, price, access hours, security and climate control, and for moments such as moving house. An agency should plan pages for these questions and for each location, with answers a renter can use in a few seconds. Ask to see a page they built for another storage client and check that it answers a real question."
+          },
+          {
+              "type": "h3",
+              "text": "4. Do they connect your booking or management software?"
+          },
+          {
+              "type": "p",
+              "text": "Traffic only pays off if the path to reservation works. Ask which storage management and booking tools they have worked with, and how they track a click through to a reservation. If your platform limits what can be changed on the site, the agency should tell you before the work starts."
+          },
+          {
+              "type": "h3",
+              "text": "5. Will they report on enquiries and move-ins, not only rankings?"
+          },
+          {
+              "type": "p",
+              "text": "Rankings help, but the number to watch is rentals. Ask for monthly reports showing calls, form fills, reservations and move-ins by site, next to organic clicks and map results. Our [SEO report template](/insights/seo-report-template) shows what a useful monthly report contains, and our guide to [tracking AI traffic](/insights/track-ai-traffic) covers visits from AI tools."
+          },
+          {
+              "type": "h3",
+              "text": "6. Who does the work, and who owns the accounts?"
+          },
+          {
+              "type": "p",
+              "text": "Ask whether the people on the call do the work or whether it is outsourced. Confirm in writing that you own your website, Google Business Profiles, Search Console and analytics, so you can take everything with you if you leave. ChatGPT's checklist raised the same point about keeping ownership."
+          },
+          {
+              "type": "h3",
+              "text": "7. Are the contract and the promises realistic?"
+          },
+          {
+              "type": "p",
+              "text": "Check whether the contract is monthly or annual, what the fee covers and what notice you need to give. Be careful with guaranteed rankings, since no agency controls Google. A fair agency explains what it will do each month and how you will see progress."
+          },
+          {
+              "type": "image",
+              "src": "/insights/ssag-1.jpg",
+              "alt": "Google AI Overview for the search self storage SEO agency naming agencies that specialise in storage",
+              "caption": "Google's AI Overview for \"self storage SEO agency\" cites agency pages and a guide to what to look for (Google UK, December 2026)."
+          },
+          {
+              "type": "checklist",
+              "title": "Questions to ask on the first call",
+              "items": [
+                  "**Which storage operators have you worked with?** Ask for a reference you can call.",
+                  "**How will you handle our Google Business Profiles?** Look for a clear plan per site.",
+                  "**What pages will you build first, and why?** Expect pages tied to location, unit size and renter triggers.",
+                  "**How do you track a reservation back to search?** Ask which tools and which reports.",
+                  "**What will month one, month three and month six look like?** Look for specific work, not general promises.",
+                  "**Who owns the accounts and content?** The answer should be you.",
+                  "**How do you check whether AI tools name our sites?** Ask for the prompts they test and how often."
+              ]
+          },
+          {
+              "type": "h2",
+              "text": "What should you prepare before you talk to a self storage SEO agency?"
+          },
+          {
+              "type": "p",
+              "text": "Gather four things first: your Google Business Profile access for each site, your Search Console and analytics logins, a list of the pages and unit types that matter most, and your recent occupancy or reservation numbers. Agencies that ask for these early are planning real work. Having them ready also lets you compare quotes on the same facts."
+          },
+          {
+              "type": "h2",
+              "text": "What does a self storage SEO agency cost?"
+          },
+          {
+              "type": "p",
+              "text": "Prices vary by market size and competition. One US storage SEO agency publishes plans from $999 a month for a small town or rural market to $2,449 a month for high competition, as shown in Google's results for \"how much does self storage SEO cost\". Treat that as one example, not a UK benchmark. For the wider picture, see our guide to [SEO pricing in the UK](/insights/seo-pricing-uk)."
+          },
+          {
+              "type": "image",
+              "src": "/insights/ssag-4.jpg",
+              "alt": "Google results for how much does self storage SEO cost, showing a published price range and People Also Ask questions",
+              "caption": "Google results for \"how much does self storage SEO cost\", with the People Also Ask box (Google UK, December 2026)."
+          },
+          {
+              "type": "p",
+              "text": "When you compare quotes, compare the work, not only the fee: how many sites are covered, how many pages are built, whether local SEO and AI visibility are included, and what reporting you receive."
+          },
+          {
+              "type": "h2",
+              "text": "What are the warning signs when hiring a self storage SEO agency?"
+          },
+          {
+              "type": "compare",
+              "title": "Green flags and warning signs",
+              "columns": [
+                  {
+                      "title": "Green flags",
+                      "tone": "good",
+                      "items": [
+                          "Storage case studies with start and end points",
+                          "A plan for each facility's profile and page",
+                          "Reporting on enquiries and move-ins",
+                          "You own every account",
+                          "Clear monthly deliverables"
+                      ]
+                  },
+                  {
+                      "title": "Warning signs",
+                      "tone": "bad",
+                      "items": [
+                          "Guaranteed rankings",
+                          "Reports that show only keywords and traffic",
+                          "The same copy reused across clients' sites",
+                          "Unclear ownership of your accounts",
+                          "No answer on AI visibility"
+                      ]
+                  }
+              ]
+          },
+          {
+              "type": "p",
+              "text": "One missing item is not a dealbreaker. A pattern is. If an agency cannot show results, explain its plan per site or say who owns your accounts, keep looking."
+          },
+          {
+              "type": "h2",
+              "text": "How do you compare agencies side by side?"
+          },
+          {
+              "type": "p",
+              "text": "Score each agency from 1 to 5 on the seven checks above and add up the totals. Include a short note on how well they answered your first call questions. If two agencies score close, pick the one whose plan for your weakest site is the most specific. For a general framework that applies to any industry, read [how to find a good SEO company](/insights/how-to-find-a-good-seo-company), and for a shortlist of agencies that work with storage owners see our guide to the [best AI marketing agency for self storage](/insights/best-ai-marketing-agency-self-storage)."
+          },
+          {
+              "type": "h2",
+              "text": "How long before a self storage SEO agency shows results?"
+          },
+          {
+              "type": "p",
+              "text": "Local profile improvements can show within weeks, while new pages and organic growth usually take several months. Ask each agency for a month-by-month plan, and agree which numbers you will review after 90 days: profile views, calls, reservations and organic clicks by site."
+          }
+      ],
+      "faq": [
+          {
+              "q": "What does a self storage SEO agency do?",
+              "a": "It improves how your facilities appear in Google, Google Maps and AI answers, then tracks whether that leads to calls, reservations and move-ins. The work usually covers local profiles, facility pages, unit-size content and reporting."
+          },
+          {
+              "q": "How do I choose a self storage SEO agency?",
+              "a": "Check for storage case studies, local SEO for every site, pages built around renter searches, booking software knowledge, reporting on move-ins, clear account ownership and realistic contract terms."
+          },
+          {
+              "q": "Is a self storage GEO agency different from an SEO agency?",
+              "a": "GEO, or AEO, focuses on being named in AI answers such as ChatGPT and Google's AI Overviews. Many SEO agencies now cover it. Ask any agency how they test and improve your presence in AI answers."
+          },
+          {
+              "q": "How much does self storage SEO cost?",
+              "a": "It depends on competition and the number of sites. One US agency publishes plans from $999 to $2,449 a month. Compare the work included, not only the fee."
+          },
+          {
+              "q": "How long does self storage SEO take to work?",
+              "a": "Profile improvements can show within weeks. New pages and organic growth usually take several months, so review calls and reservations by site after 90 days."
+          },
+          {
+              "q": "Should I pay for guaranteed rankings?",
+              "a": "No. Nobody controls Google's results, so a guarantee is a warning sign. Look for an agency that commits to specific monthly work and open reporting."
+          }
+      ]
+  }
 ];
 
 export const POSTS = ALL_POSTS.filter((p) => !p.draft || process.env.INSIGHTS_PREVIEW_DRAFTS === "1");

@@ -137,7 +137,11 @@ function Block({ block }) {
         <Tag>
           {block.items.map((it, i) => (
             <li key={i}>
-              {it.lead && (it.href ? <Link href={it.href}><strong>{it.lead}</strong></Link> : <strong>{it.lead}</strong>)} <Rich text={it.text} />
+              {typeof it === "string" ? <Rich text={it} /> : (
+                <>
+                  {it.lead && (it.href ? <Link href={it.href}><strong>{it.lead}</strong></Link> : <strong>{it.lead}</strong>)} <Rich text={it.text} />
+                </>
+              )}
             </li>
           ))}
         </Tag>
