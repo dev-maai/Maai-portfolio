@@ -27,6 +27,448 @@ export const AUTHORS = {
    To preview drafts locally, run the dev server with INSIGHTS_PREVIEW_DRAFTS=1. */
 const ALL_POSTS = [
   {
+    "slug": "internal-linking",
+    "seoTitle": "Internal Linking for SEO in 2027: A Simple System",
+    "title": "Internal Linking for SEO in 2027: A Simple System That Lifts Rankings",
+    "description": "Internal linking explained: how many links a page needs, how to write anchor text and fix orphan pages, with our own data from 71 posts and a six-step system.",
+    "date": "2026-12-10",
+    "author": "team",
+    "topics": [
+      "SEO - Begins"
+    ],
+    "industries": [],
+    "image": "/insights/internal-linking-banner.jpg",
+    "intro": "A page with no links pointing to it is easy to lose, for readers and for Google. Internal linking fixes that, and it is one of the few SEO jobs you control completely, for free. This guide covers internal linking in 2027: what it is, how many links a page needs, how to write anchor text, how to find and fix orphan pages and how to measure the result. It also includes our own count of the links between 71 Insights posts, which showed us where we were missing links ourselves.",
+    "tldr": [
+      "Internal linking connects your own pages so visitors and crawlers can find them and understand how they relate.",
+      "Google sets no ideal number of links per page. For a blog post of 1,000 to 1,500 words, 3 to 8 relevant links is a sensible guide.",
+      "Our count of 71 Insights posts found 5.9 links per post on average, and 11 posts with no in-body link from any other post.",
+      "Use short, descriptive anchor text, and link from pages that already get visits to the pages you most want to rank.",
+      "Every time you publish, link from the new page to old ones and from old pages to the new one."
+    ],
+    "body": [
+      {
+        "type": "h2",
+        "text": "What is internal linking in SEO?"
+      },
+      {
+        "type": "callout",
+        "variant": "definition",
+        "title": "Definition",
+        "text": "Internal linking is the practice of linking from one page on your website to another page on the same website. The links show visitors where to go next and show Google, and the AI tools that read your site, how your pages relate to each other and which ones matter most."
+      },
+      {
+        "type": "p",
+        "text": "Every guide, service page and product page on your site is a destination. Internal links are the roads between them. A page with no road leading to it is hard for a visitor to find and hard for a crawler to discover, however good the content is."
+      },
+      {
+        "type": "p",
+        "text": "This guide covers internal links only: the links you control completely, on your own site. Links from other websites are a different job, and our guide to [B2B link building](/insights/b2b-link-building) covers that. For examples of pages that already hold top spots, see our breakdown of [search engine positioning examples](/insights/search-engine-positioning-examples)."
+      },
+      {
+        "type": "h2",
+        "text": "Why does internal linking matter for SEO and AI search?"
+      },
+      {
+        "type": "p",
+        "text": "Internal linking matters because Google uses links to find pages and to judge how they connect. Google Search Central says every page you care about should have a link from at least one other page on your site. A page that fails that test can be missed altogether."
+      },
+      {
+        "type": "image",
+        "src": "/insights/internal-linking-1.jpg",
+        "alt": "Google UK search results for internal linking showing an AI Overview that defines internal linking and lists why it matters for crawling, page importance and topic context",
+        "caption": "Google's AI Overview for \"internal linking\", checked on 10 December 2026, lists crawling, page importance and topic context as the reasons it matters."
+      },
+      {
+        "type": "p",
+        "text": "Three jobs make it worth the effort:"
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "lead": "Discovery.",
+            "text": "Crawlers follow links to find new and updated pages. A new page with no links in can wait a long time to be found."
+          },
+          {
+            "lead": "Emphasis.",
+            "text": "Pages that many relevant pages link to look more important than pages that few pages link to."
+          },
+          {
+            "lead": "Context.",
+            "text": "The words you use in a link tell Google and AI tools what the linked page is about."
+          },
+          {
+            "lead": "Journeys.",
+            "text": "Good links move a reader from a question to an answer to a next step, which is what you want from a visit."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "AI search leans on the same foundations. An AI answer tool that fetches pages still has to reach them through links, so a clear structure helps every crawler. Our guide on [how to rank in Google AI Overviews and AI Mode](/insights/how-to-rank-in-ai-overviews) covers the wider picture."
+      },
+      {
+        "type": "h2",
+        "text": "How many internal links should a page have?"
+      },
+      {
+        "type": "p",
+        "text": "There is no fixed number. Google says there is no magical ideal number of links a page should contain, and that if you think there are too many, there probably are. Relevance and usefulness set the limit, so add a link only when it helps the reader."
+      },
+      {
+        "type": "image",
+        "src": "/insights/internal-linking-4.jpg",
+        "alt": "ChatGPT answer to the question how many internal links should a blog post have, suggesting three to eight contextual internal links and noting Google sets no fixed number",
+        "caption": "ChatGPT's answer to a neutral prompt suggests 3 to 8 contextual links in a typical post, and adds that Google sets no fixed number."
+      },
+      {
+        "type": "p",
+        "text": "The ChatGPT answer above is a sensible rule of thumb for a blog post of 1,000 to 1,500 words, and it matches what we do. To check, we counted the links between our own Insights posts."
+      },
+      {
+        "type": "h2",
+        "text": "What does our own internal linking data show?"
+      },
+      {
+        "type": "p",
+        "text": "We counted every in-body link from one MAAI Insights post to another across the 71 posts live on 10 December 2026. We read the post text only, so navigation menus and the blog index are not included."
+      },
+      {
+        "type": "stats",
+        "items": [
+          {
+            "value": "71",
+            "label": "Insights posts checked"
+          },
+          {
+            "value": "5.9",
+            "label": "average links to other posts per post (median 6, range 2 to 12)"
+          },
+          {
+            "value": "11",
+            "label": "posts with no in-body link from any other post"
+          }
+        ],
+        "source": {
+          "label": "MAAI",
+          "note": "In-body links between Insights posts, counted from the post text on 10 December 2026"
+        }
+      },
+      {
+        "type": "p",
+        "text": "The first two numbers sit inside the range ChatGPT suggested. The third is the useful one. Eleven posts, about one in six, had no link to them from any other post. Most of them are among our newest posts, which is the usual pattern: when you publish something new, you link from it to older pages, but you forget to link back to it from the old ones."
+      },
+      {
+        "type": "hbar",
+        "title": "Posts that other Insights posts link to most",
+        "series": [
+          {
+            "name": "Posts linking to it",
+            "color": "#E62E6B"
+          }
+        ],
+        "unit": "",
+        "rows": [
+          {
+            "label": "How to track AI traffic",
+            "values": [
+              47
+            ]
+          },
+          {
+            "label": "How to rank in ChatGPT",
+            "values": [
+              39
+            ]
+          },
+          {
+            "label": "How to rank in Google AI Overviews",
+            "values": [
+              36
+            ]
+          },
+          {
+            "label": "Answer engine optimisation",
+            "values": [
+              34
+            ]
+          }
+        ],
+        "source": {
+          "label": "MAAI",
+          "note": "Number of other Insights posts that link in the body to each post, 10 December 2026"
+        }
+      },
+      {
+        "type": "p",
+        "text": "The most linked posts are the ones other posts keep needing to refer to, such as [how to track AI traffic](/insights/track-ai-traffic) and [how to rank in ChatGPT](/insights/how-to-rank-in-chatgpt). A page earns links by being the best answer to a question you raise often."
+      },
+      {
+        "type": "p",
+        "text": "Google Search Console shows the same picture from Google's side. Its Links report lists the pages on your site that receive the most internal links."
+      },
+      {
+        "type": "image",
+        "src": "/insights/internal-linking-3.jpg",
+        "alt": "Google Search Console Links report for maai.agency showing the top internally linked pages, led by the homepage with 48 links and the supply chain industry page with 47",
+        "caption": "The Links report in Google Search Console for maai.agency. The homepage and our main industry pages collect the most internal links."
+      },
+      {
+        "type": "h2",
+        "text": "How do you build an internal linking system?"
+      },
+      {
+        "type": "p",
+        "text": "Build an internal linking system by deciding which pages matter most, grouping pages into topics and then linking each topic's pages to each other with clear anchor text. Do it in six steps, and repeat step 4 every time you publish."
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "List your priority pages",
+            "text": "Write down the pages that earn money or enquiries: your main service, product and location pages. These are the pages that should receive the most links."
+          },
+          {
+            "title": "Group pages into topics",
+            "text": "Put every guide under the service or theme it supports. A broad guide becomes the hub, and narrower guides become its spokes. Our [B2B content marketing](/insights/b2b-content-marketing) guide explains how topic groups work."
+          },
+          {
+            "title": "Link spokes to the hub and back",
+            "text": "Each narrow page links up to its hub, and the hub links down to every narrow page. Add sideways links between spokes only where a reader would genuinely want the next page."
+          },
+          {
+            "title": "Link when you publish",
+            "text": "Add links from the new page to relevant old pages, then search your site for older pages that mention the new topic and link them to the new page. This second half is the one most teams skip.",
+            "path": "Google search: site:yourdomain.com \"your topic\""
+          },
+          {
+            "title": "Link from pages that already get visits",
+            "text": "A link from a page that people actually read passes more attention than a link from a page nobody opens. Check which pages get traffic first.",
+            "path": "Search Console > Performance > Pages"
+          },
+          {
+            "title": "Review every quarter",
+            "text": "Fix broken links, update links to pages you have merged or moved, and re-check that your priority pages still sit at the top of the Links report.",
+            "path": "Search Console > Links > Internal links > Top linked pages"
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "What is good anchor text for an internal link?"
+      },
+      {
+        "type": "p",
+        "text": "Good anchor text is the short, descriptive phrase that tells the reader and Google what the linked page covers. Write it so the link makes sense if you read it on its own, and keep it to a few words, as Google's own guidance recommends."
+      },
+      {
+        "type": "image",
+        "src": "/insights/internal-linking-2.jpg",
+        "alt": "Google Search Central documentation section on internal links, advising you to cross-reference your own content and noting there is no magical ideal number of links a page should contain",
+        "caption": "Google Search Central's guidance on internal links: link to your own related content in context, and do not worry about a magic number."
+      },
+      {
+        "type": "compare",
+        "title": "Anchor text that helps and anchor text that does not",
+        "columns": [
+          {
+            "title": "Weak anchor text",
+            "tone": "bad",
+            "items": [
+              "\"Click here\" or \"read more\"",
+              "A whole sentence turned into a link",
+              "Five links bunched together with no words between them",
+              "The same exact phrase forced into every link",
+              "An image link with no alt text"
+            ]
+          },
+          {
+            "title": "Strong anchor text",
+            "tone": "good",
+            "items": [
+              "\"schema markup for AI search\", which names the topic",
+              "Two to five words that fit the sentence naturally",
+              "Links spaced out with context around each one",
+              "Natural variations that describe the target page",
+              "An image link with descriptive alt text"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Here is a plain example. Instead of writing \"to learn more about this, click here\", write \"our guide to [schema markup for AI search](/insights/schema-markup-for-seo) shows which types to add\". The reader knows exactly what they will get before clicking."
+      },
+      {
+        "type": "h2",
+        "text": "How do you find and fix orphan pages?"
+      },
+      {
+        "type": "p",
+        "text": "An orphan page is a page with no internal links pointing to it. Find them by comparing a list of all your pages with the pages that receive links, then add a link from a relevant page that gets traffic."
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Get your full page list",
+            "text": "Export your sitemap URLs, or ask your developer or CMS for a list of every published page."
+          },
+          {
+            "title": "Get the list of linked pages",
+            "text": "Run a crawl with a free tool such as Screaming Frog, which crawls up to 500 URLs on its free version, and export the pages it reaches by following links.",
+            "path": "Screaming Frog > Crawl > Internal > Export"
+          },
+          {
+            "title": "Compare the two lists",
+            "text": "Any URL in your sitemap that the crawl did not reach is an orphan. Paste both lists into one spreadsheet and mark the duplicates."
+          },
+          {
+            "title": "Check which ones deserve a link",
+            "text": "Some orphans are old tests or duplicates that should be removed or redirected. Keep the ones that still answer a real question.",
+            "path": "Search Console > Indexing > Pages"
+          },
+          {
+            "title": "Add the links",
+            "text": "Pick two or three relevant pages that already get visits and link to each orphan with descriptive anchor text. Our [technical SEO audit checklist](/insights/technical-seo-audit) shows where this step fits in a wider audit."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Our own count shows why this matters. Pages like our guides on [warehouse marketing](/insights/warehouse-marketing) and [SEO for removal companies](/insights/seo-for-removal-companies) are valuable, but a visitor reading about a related topic only finds them if a nearby post points the way."
+      },
+      {
+        "type": "h2",
+        "text": "What internal linking mistakes hurt rankings?"
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "lead": "Links that crawlers cannot follow.",
+            "text": "Google can only follow links written as an anchor element with an href address. Buttons and menus that rely on scripts to move you between pages can hide pages from Google."
+          },
+          {
+            "lead": "Too many links in one place.",
+            "text": "A footer or sidebar with hundreds of links dilutes each one. Keep navigation focused on your priority pages."
+          },
+          {
+            "lead": "Linking only down to new pages.",
+            "text": "Every new page should also receive links from older, relevant pages."
+          },
+          {
+            "lead": "Broken or redirected links.",
+            "text": "Update links when you move or merge a page, so readers and crawlers go straight to the right destination."
+          },
+          {
+            "lead": "Cannibalising your own pages.",
+            "text": "If two pages target the same search, link clearly to the one you want to rank. Our guide to [search intent](/insights/search-intent) shows how to give each page a distinct job."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "How should internal linking differ by type of site?"
+      },
+      {
+        "type": "p",
+        "text": "The method stays the same, but the hub and the spokes change with the business model. Here is how it looks for four common types of site."
+      },
+      {
+        "type": "cards",
+        "title": "Internal linking by business model",
+        "items": [
+          {
+            "title": "Online shop",
+            "meta": "Category pages are the hubs",
+            "text": "Link products up to their category, categories to their best sellers, and buying guides to the products they recommend."
+          },
+          {
+            "title": "Accountancy or legal firm",
+            "meta": "Service pages are the hubs",
+            "text": "Link every guide on tax, contracts or disputes to the matching service page, and each service page to its guides."
+          },
+          {
+            "title": "Software company",
+            "meta": "Use cases are the hubs",
+            "text": "Link help articles and feature pages to the use case they support, and use case pages to pricing and the demo page."
+          },
+          {
+            "title": "Industrial supplier",
+            "meta": "Product ranges are the hubs",
+            "text": "Link technical guides to the range they apply to, as we describe in [SEO for manufacturers](/insights/seo-for-manufacturers)."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "How do you measure internal linking?"
+      },
+      {
+        "type": "p",
+        "text": "Measure internal linking by checking whether your priority pages receive more links, get crawled sooner and earn more clicks. Use free tools: Google Search Console and your analytics, and review them 4 to 8 weeks after each round of changes."
+      },
+      {
+        "type": "table",
+        "head": [
+          "What to check",
+          "Where to find it",
+          "What good looks like"
+        ],
+        "rows": [
+          [
+            "Links to priority pages",
+            "Search Console > Links > Internal links",
+            "Your key pages sit near the top of the list"
+          ],
+          [
+            "Orphan pages",
+            "Crawl compared with your sitemap",
+            "None left, or each one removed or redirected"
+          ],
+          [
+            "Clicks and impressions for linked pages",
+            "Search Console > Performance > Pages",
+            "Rising after you add links"
+          ],
+          [
+            "Visits that move to a second page",
+            "Google Analytics 4 engagement reports",
+            "More readers continue to a related page"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Add these checks to your monthly report. Our [SEO report template](/insights/seo-report-template) shows where they fit, and our [Google Search Console guide](/insights/google-search-console-guide) explains the reports step by step."
+      }
+    ],
+    "faq": [
+      {
+        "q": "What is internal linking?",
+        "a": "Internal linking means linking from one page on your website to another page on the same site. It helps visitors move around and helps Google and AI tools understand how your pages relate."
+      },
+      {
+        "q": "How many internal links should a page have?",
+        "a": "Google gives no fixed number. A blog post of 1,000 to 1,500 words usually works with 3 to 8 relevant links. Our own Insights posts average 5.9 links to other posts."
+      },
+      {
+        "q": "Do internal links help SEO?",
+        "a": "Yes. They help Google discover pages, show which pages matter most and give context through anchor text. They work best alongside strong content and a clear site structure."
+      },
+      {
+        "q": "What is the best anchor text for internal links?",
+        "a": "Short, descriptive text that names the topic of the linked page, such as \"technical SEO audit checklist\". Avoid \"click here\" and avoid repeating the same exact phrase everywhere."
+      },
+      {
+        "q": "What is an orphan page?",
+        "a": "An orphan page has no internal links pointing to it. Visitors and crawlers may never find it, so add a link from a relevant page that already gets traffic."
+      }
+    ]
+  },
+  {
     "slug": "property-management-marketing",
     "seoTitle": "Property Management Marketing in 2027: Win Blocks and Units",
     "title": "Property Management Marketing in 2027: How Managers Win More Landlords and Units",
