@@ -27,6 +27,359 @@ export const AUTHORS = {
    To preview drafts locally, run the dev server with INSIGHTS_PREVIEW_DRAFTS=1. */
 const ALL_POSTS = [
   {
+    "slug": "courier-marketing",
+    "seoTitle": "Courier Marketing in 2027: Win Regular Business Accounts",
+    "title": "Courier Company Marketing in 2027: How Couriers Win Regular Business Accounts",
+    "description": "Courier marketing for same-day and parcel couriers: who buys, what Google shows for courier searches and how to win accounts, with our own six-search check.",
+    "date": "2026-12-10",
+    "author": "team",
+    "topics": [
+      "Everything Marketing",
+      "B2B"
+    ],
+    "industries": [
+      "Logistics"
+    ],
+    "image": "/insights/courier-marketing-banner.jpg",
+    "intro": "A van and a driver can only earn while they are moving, so a courier needs work that comes back every week. Most small couriers fill the gaps with one-off jobs and word of mouth, which makes income uneven. Courier marketing fixes that by getting you found for the right searches and turning local businesses into regular accounts. This guide covers courier marketing in 2027 for same-day and parcel couriers: who buys, what Google and ChatGPT show today, how to win accounts and how to measure the result.",
+    "tldr": [
+      "Courier marketing is about winning regular business accounts, not one-off bookings.",
+      "Choose two or three niches with repeat deliveries, such as pharmacies, print firms, online sellers and law firms.",
+      "In our six UK courier searches, four showed a Google AI Overview, and the two broad searches were led by national brands.",
+      "Small couriers do best on local and niche searches, with a complete Google Business Profile and one page per niche and area.",
+      "Offer a simple account with a named contact and monthly invoicing, and measure new accounts and repeat bookings."
+    ],
+    "body": [
+      {
+        "type": "h2",
+        "text": "What is courier marketing?"
+      },
+      {
+        "type": "callout",
+        "variant": "definition",
+        "title": "Definition",
+        "text": "Courier marketing is the work that gets a same-day or parcel courier firm found by local businesses and turns them into regular accounts: the shops, labs, printers and online sellers that send deliveries every week, not once a year."
+      },
+      {
+        "type": "p",
+        "text": "A courier sells a promise: the parcel arrives when you said it would. Marketing makes that promise visible before a customer is in a hurry, and gives the right businesses a reason to open an account with you instead of booking a one-off job."
+      },
+      {
+        "type": "p",
+        "text": "This guide is for same-day, van and parcel couriers. If you run a freight or warehousing business instead, our guides to [logistics marketing](/insights/logistics-marketing), [logistics leads](/insights/logistics-leads) and [3PL marketing](/insights/third-party-logistics-marketing) fit better."
+      },
+      {
+        "type": "h2",
+        "text": "Which businesses buy from couriers, and what do they search for?"
+      },
+      {
+        "type": "p",
+        "text": "The best customers are businesses with a delivery need that comes back every week. A shop that books one urgent parcel a year will never fill your van, but a pharmacy, a print firm or a wholesaler can fill a route. Start by choosing two or three of these groups, then build pages and outreach for each."
+      },
+      {
+        "type": "image",
+        "src": "/insights/courier-marketing-3.jpg",
+        "alt": "ChatGPT answer to how small courier companies win regular business customers, with a table of businesses that need repeat deliveries such as print companies, pharmacies, wholesalers, manufacturers, florists and solicitors",
+        "caption": "ChatGPT's answer to a neutral prompt lists the kinds of business with a repeat delivery need, from pharmacies and print companies to solicitors."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Buyer",
+          "What they send",
+          "What they type into Google"
+        ],
+        "rows": [
+          [
+            "Pharmacies and clinics",
+            "Prescriptions, samples, supplies",
+            "medical courier, pharmacy delivery service"
+          ],
+          [
+            "Print and signage firms",
+            "Finished jobs to trade customers",
+            "print courier, same day delivery for printers"
+          ],
+          [
+            "Online sellers",
+            "Parcels to customers or to depots",
+            "parcel courier for ecommerce, daily collection"
+          ],
+          [
+            "Trade suppliers and wholesalers",
+            "Orders to garages, builders and shops",
+            "trade delivery service, van courier near me"
+          ],
+          [
+            "Law and accountancy firms",
+            "Signed documents and originals",
+            "document courier, urgent legal courier"
+          ],
+          [
+            "Event and exhibition teams",
+            "Stands, samples and last-minute kit",
+            "event courier, urgent van hire with driver"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Pick the groups that match your vehicles and hours. A single van and driver can serve pharmacies and printers well, but cannot serve a parcel-heavy online seller sending 300 items a day."
+      },
+      {
+        "type": "h2",
+        "text": "What does Google show when a business searches for a courier?"
+      },
+      {
+        "type": "p",
+        "text": "Google shows an AI Overview and a local map pack for the specific searches, and big national brands for the broad ones. To see this, we ran six UK searches on 10 December 2026 and recorded what appeared."
+      },
+      {
+        "type": "stats",
+        "items": [
+          {
+            "value": "6",
+            "label": "UK courier searches checked"
+          },
+          {
+            "value": "4",
+            "label": "showed a Google AI Overview"
+          },
+          {
+            "value": "2",
+            "label": "broad searches led by DHL, Royal Mail and Parcel2Go"
+          }
+        ],
+        "source": {
+          "label": "MAAI",
+          "note": "google.co.uk searches for courier marketing, same day courier Manchester, same day courier London, medical courier UK, courier for small business and parcel courier for ecommerce UK, run on 10 December 2026"
+        }
+      },
+      {
+        "type": "p",
+        "text": "The pattern is clear. The AI Overview and local results appeared for specific searches, such as a city plus \"same day courier\" or \"medical courier\". The two broad searches, \"courier for small business\" and \"parcel courier for ecommerce UK\", were led by national names. A small courier should aim at the specific searches."
+      },
+      {
+        "type": "image",
+        "src": "/insights/courier-marketing-2.jpg",
+        "alt": "Google UK AI Overview for same day courier Manchester, naming a local courier service with a 4.9 star rating and listing national and local couriers",
+        "caption": "Google's AI Overview for \"same day courier Manchester\" names a local courier with a 4.9 star rating from 137 reviews, next to national brands."
+      },
+      {
+        "type": "p",
+        "text": "In the London search, the map results showed three couriers open 24 hours, each with a customer review that mentioned speed. That tells you what buyers value and what to ask your own customers to mention in a review."
+      },
+      {
+        "type": "h2",
+        "text": "How much do people search for same day courier services?"
+      },
+      {
+        "type": "p",
+        "text": "Fewer people search for \"same day courier\" than for the plain \"courier service\", but the interest is steady. Google Trends, which scores interest out of 100, shows the broad term running several times higher on average over five years in the UK."
+      },
+      {
+        "type": "image",
+        "src": "/insights/courier-marketing-4.jpg",
+        "alt": "Google Trends chart for the United Kingdom over five years comparing the searches same day courier and courier service, with courier service running much higher and both showing one sharp spike",
+        "caption": "Google Trends, United Kingdom, past five years: \"courier service\" (red) against \"same day courier\" (blue)."
+      },
+      {
+        "type": "p",
+        "text": "That gap explains your strategy. The broad term is crowded and often a consumer search. The narrower terms are smaller, but the buyer is a business with an urgent need and a clear service in mind."
+      },
+      {
+        "type": "h2",
+        "text": "How do you get found for local and niche courier searches?"
+      },
+      {
+        "type": "p",
+        "text": "Make it easy for Google and AI tools to see exactly where you work, what you carry and how fast you move. Build one page for each niche and one for each area, and keep your Google Business Profile complete. Our [local SEO checklist](/insights/local-seo-checklist) covers the profile steps in detail."
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Complete your Google Business Profile",
+            "text": "Choose courier service as the main category, list your service area, add opening hours including out-of-hours cover and link to your booking or quote page.",
+            "path": "Google Business Profile > Edit profile > Business information"
+          },
+          {
+            "title": "Write one page per niche",
+            "text": "Create a page such as \"medical courier\" or \"print courier\", and say what you carry, the vehicle sizes, the response time and how a first booking works."
+          },
+          {
+            "title": "Write one page per area",
+            "text": "Name the towns and postcodes you cover and the usual journey times. Avoid copying the same text with a different place name."
+          },
+          {
+            "title": "Ask for reviews that mention speed",
+            "text": "After each delivery, ask the customer for a short review. Reviews that mention a collection time or a safe delivery are the ones buyers and AI answers pick up."
+          },
+          {
+            "title": "Add a quote form that answers fast",
+            "text": "Ask for pickup, drop-off, size and time, then reply quickly. Many buyers contact two or three couriers, and the first clear answer often wins."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "What do business buyers want before they open an account?"
+      },
+      {
+        "type": "p",
+        "text": "Business buyers want to know you are reliable, insured and easy to deal with. Put the answers on your site before they ask, so a new customer can move from a search to an account in a few minutes."
+      },
+      {
+        "type": "checklist",
+        "title": "Show these on your courier website",
+        "items": [
+          "**Proof of delivery.** Explain what the customer receives, such as a signature, photo or timed confirmation.",
+          "**Tracking.** Say how a customer follows a job and who they can call.",
+          "**Insurance.** State what goods in transit cover you hold and the limits.",
+          "**Vehicle sizes and weight limits.** A simple table of bike, car, small van and large van saves calls.",
+          "**Account terms.** Show how monthly invoicing and credit accounts work.",
+          "**Out-of-hours cover.** Say when a driver can collect, including early mornings and weekends."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "How do you win regular courier accounts instead of one-off jobs?"
+      },
+      {
+        "type": "p",
+        "text": "Offer a business a simple account that makes ordering easier than booking a stranger. Then ask for the first job and make it go perfectly. The account is the product, and the first delivery is the proof."
+      },
+      {
+        "type": "compare",
+        "title": "One-off booking and account offer",
+        "columns": [
+          {
+            "title": "One-off booking",
+            "tone": "bad",
+            "items": [
+              "Customer searches each time and picks the cheapest",
+              "Payment by card on every job",
+              "No named person to call",
+              "You compete on price and availability every time"
+            ]
+          },
+          {
+            "title": "Account offer",
+            "tone": "good",
+            "items": [
+              "Customer books direct and you appear in their routine",
+              "Monthly invoicing and a set price list",
+              "One named contact and a priority booking line",
+              "You compete on reliability and relationship"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "lead": "Write to ten local businesses a week.",
+            "text": "Choose the niches above, find businesses on Google Maps, and send a short, specific message that names their likely delivery need."
+          },
+          {
+            "lead": "Visit the places your drivers already pass.",
+            "text": "Print shops, pharmacies and trade counters on your regular routes are warm leads, because you already know the route works."
+          },
+          {
+            "lead": "Ask your best customers for an introduction.",
+            "text": "One happy account can introduce you to a neighbour in the same trade."
+          },
+          {
+            "lead": "Follow up after the first job.",
+            "text": "Ask how it went and offer the account terms. This one message turns a booking into a customer."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "How do you get a courier firm recommended by ChatGPT and AI Overviews?"
+      },
+      {
+        "type": "p",
+        "text": "AI answers name couriers that are clearly described, well reviewed and mentioned elsewhere on the web. Our medical courier search showed an AI Overview naming specific providers and the services each offers. That list rewards clear service pages, so describe what you do in plain words and keep the details consistent everywhere."
+      },
+      {
+        "type": "p",
+        "text": "Check the basics in our guide on [how to rank in ChatGPT](/insights/how-to-rank-in-chatgpt) and track what reaches your site with [how to track AI traffic](/insights/track-ai-traffic)."
+      },
+      {
+        "type": "h2",
+        "text": "How do you measure courier marketing?"
+      },
+      {
+        "type": "p",
+        "text": "Measure accounts, not clicks. A courier lives on repeat work, so the numbers that matter are how many businesses book again and how much of your revenue comes from regular customers."
+      },
+      {
+        "type": "table",
+        "head": [
+          "What to check",
+          "Where to find it",
+          "What good looks like"
+        ],
+        "rows": [
+          [
+            "Quote requests and calls from the profile",
+            "Google Business Profile performance",
+            "Rising month on month"
+          ],
+          [
+            "New business accounts opened",
+            "Your booking or invoicing system",
+            "A steady number each month"
+          ],
+          [
+            "Repeat bookings per account",
+            "Your booking or invoicing system",
+            "Accounts booking weekly or more"
+          ],
+          [
+            "Share of revenue from your top five customers",
+            "Your invoicing system",
+            "No single account above a level you could not lose"
+          ],
+          [
+            "Search visits to niche pages",
+            "Google Search Console > Performance > Pages",
+            "Rising for the niche pages you built"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Our [Google Search Console guide](/insights/google-search-console-guide) shows how to read the Pages report."
+      }
+    ],
+    "faq": [
+      {
+        "q": "What is courier marketing?",
+        "a": "Courier marketing is how a same-day or parcel courier gets found by local businesses and turns them into regular accounts, using local search, service pages, reviews and direct outreach."
+      },
+      {
+        "q": "How do couriers get more business customers?",
+        "a": "Choose two or three niches with repeat deliveries, such as pharmacies or print firms, build a page for each, keep your Google Business Profile complete and offer a simple account with named contact and monthly invoicing."
+      },
+      {
+        "q": "Is Google Business Profile important for a courier company?",
+        "a": "Yes. For local searches such as same day courier in a city, Google shows a map pack of couriers with ratings and review snippets. A complete, well-reviewed profile puts you in that list."
+      },
+      {
+        "q": "Should a small courier compete with DHL and Royal Mail?",
+        "a": "No. Broad searches for courier services are led by national brands. A small courier does better on local and niche searches, where reliability and a personal service count."
+      },
+      {
+        "q": "How long does courier marketing take to work?",
+        "a": "Profile and review improvements can show within weeks. New pages and outreach usually need two to three months before you can judge new accounts."
+      }
+    ]
+  },
+  {
     "slug": "internal-linking",
     "seoTitle": "Internal Linking for SEO in 2027: A Simple System",
     "title": "Internal Linking for SEO in 2027: A Simple System That Lifts Rankings",
