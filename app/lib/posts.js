@@ -30643,6 +30643,387 @@ const ALL_POSTS = [
               "a": "No. Nobody controls Google's results, so a guarantee is a warning sign. Look for an agency that commits to specific monthly work and open reporting."
           }
       ]
+  },
+  {
+    "slug": "e-e-a-t",
+    "seoTitle": "E-E-A-T in 2027: What It Is and How to Show It",
+    "title": "E-E-A-T in 2027: How Google and AI Search Judge Whether to Trust You",
+    "description": "E-E-A-T explained: what Experience, Expertise, Authoritativeness and Trust mean, whether it is a ranking factor, and how to show it to Google and AI search.",
+    "date": "2026-12-11",
+    "author": "team",
+    "topics": [
+      "SEO - Begins",
+      "AEO/GEO"
+    ],
+    "industries": [],
+    "image": "/insights/e-e-a-t-banner.jpg",
+    "intro": "A prospective client searches for an accountant, a solicitor or a software tool. Before they call, they check who is behind the page. Is the writer a real person? Has this business actually done the work? Can they trust what it says? Google's quality raters ask the same questions, and Google calls the answer E-E-A-T. This guide explains what E-E-A-T stands for, whether it is a ranking factor, how it applies to AI search, and how to show it on your own site.",
+    "tldr": [
+      "E-E-A-T stands for Experience, Expertise, Authoritativeness and Trustworthiness, and Google says trust is the most important of the four.",
+      "Google says E-E-A-T itself is not a specific ranking factor, but its systems look for signals that point to it and weigh it more for health, money and safety topics.",
+      "AI assistants favour sources that look reliable and name their evidence, and research on generative engines found citations, quotations and statistics lifted visibility by up to 40%.",
+      "You show E-E-A-T with named authors, first-hand proof, cited sources, easy trust details, genuine reviews and mentions from respected sites.",
+      "Measure it through outcomes: Search Console visibility, brand searches, AI mentions and enquiries, reviewed after 90 days."
+    ],
+    "body": [
+      {
+        "type": "h2",
+        "text": "What is E-E-A-T and what does it stand for?"
+      },
+      {
+        "type": "callout",
+        "variant": "definition",
+        "title": "Definition",
+        "text": "E-E-A-T stands for Experience, Expertise, Authoritativeness and Trustworthiness. It is the set of qualities Google uses to describe helpful, reliable content. Google's human quality raters use it to judge search results, and Google's systems look for signals that point to the same qualities."
+      },
+      {
+        "type": "p",
+        "text": "Google's own AI Overview for the search \"e-e-a-t\" gives the same definition and describes it as a framework that helps human reviewers judge content quality. Look at the sources it cites: Google's helpful content documentation comes first, then a Semrush guide and a Google community answer."
+      },
+      {
+        "type": "image",
+        "src": "/insights/eeat-1.jpg",
+        "alt": "Google UK AI Overview for the search e-e-a-t explaining that it stands for Experience, Expertise, Authoritativeness and Trustworthiness, with source cards from Google for Developers, Semrush and Google Help",
+        "caption": "Google UK's AI Overview for \"e-e-a-t\", 11 December 2026."
+      },
+      {
+        "type": "p",
+        "text": "The \"extra E\" is recent. Google added Experience to the old E-A-T idea in its quality rater guidelines in December 2022, because readers value content written by people who have actually done the thing. For your business, that means the question is no longer only \"do we know this subject?\" It is also \"can we show that we have done it?\""
+      },
+      {
+        "type": "h2",
+        "text": "Is E-E-A-T a Google ranking factor?"
+      },
+      {
+        "type": "p",
+        "text": "No, not as a single score. Google's helpful content documentation says E-E-A-T itself is not a specific ranking factor. Google's systems use a mix of factors that can identify content with good E-E-A-T, and they give even more weight to it for topics that could affect health, financial stability or safety."
+      },
+      {
+        "type": "image",
+        "src": "/insights/eeat-3.jpg",
+        "alt": "Google Search Central documentation section Get to know E-E-A-T and the quality rater guidelines, stating that trust is most important and that E-E-A-T itself is not a specific ranking factor",
+        "caption": "Google Search Central's page on creating helpful, reliable, people-first content, 11 December 2026."
+      },
+      {
+        "type": "p",
+        "text": "That wording matters. Nobody can open a tool and read your E-E-A-T score, and any \"E-E-A-T score checker\" is a third-party estimate. What you can do is make the qualities visible on your pages, so that raters, algorithms and AI assistants all find the same evidence."
+      },
+      {
+        "type": "p",
+        "text": "Searchers are asking exactly this. Google's People Also Ask box for \"e-e-a-t\" includes \"Is E-E-A-T important for SEO?\" and \"Is E-E-A-T still relevant in 2026?\", so each is answered in the FAQ below."
+      },
+      {
+        "type": "image",
+        "src": "/insights/eeat-2.jpg",
+        "alt": "Google UK People Also Ask box for the search e-e-a-t with questions about what it stands for, relevance and importance for SEO",
+        "caption": "The People Also Ask box for \"e-e-a-t\" on Google UK, 11 December 2026."
+      },
+      {
+        "type": "h2",
+        "text": "What are the 4 parts of E-E-A-T?"
+      },
+      {
+        "type": "p",
+        "text": "The four parts are Experience, Expertise, Authoritativeness and Trustworthiness. Google says trust is the most important of the four. The others contribute to trust, and a page does not need to show all of them to be helpful."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Part",
+          "What it means",
+          "Proof a reader can see"
+        ],
+        "rows": [
+          [
+            "Experience",
+            "You have done the thing first-hand",
+            "Original photos, screenshots, process notes, named case studies"
+          ],
+          [
+            "Expertise",
+            "You know the subject deeply and explain it accurately",
+            "Author bios, qualifications, detailed how-to content, expert review"
+          ],
+          [
+            "Authoritativeness",
+            "Others recognise you as a go-to source",
+            "Press mentions, industry links, awards, speaking, citations by others"
+          ],
+          [
+            "Trustworthiness",
+            "The page and business are honest, accurate and safe",
+            "Contact details, reviews, clear policies, sources, up-to-date facts"
+          ]
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "What is Experience in E-E-A-T?"
+      },
+      {
+        "type": "p",
+        "text": "Experience means first-hand involvement. A hotel guide written by someone who has stayed there, or a software review by someone who has used the product, carries it. Show it with your own photos, screenshots, numbers and the small details only a person who did the work would know."
+      },
+      {
+        "type": "h3",
+        "text": "What is Expertise in E-E-A-T?"
+      },
+      {
+        "type": "p",
+        "text": "Expertise is the depth and accuracy of your knowledge. For an accountancy firm it might be a partner's qualification and a clear explanation of a tax rule. Put the name, role and background of the writer on the page, and have a qualified person review anything technical."
+      },
+      {
+        "type": "h3",
+        "text": "What is Authoritativeness in E-E-A-T?"
+      },
+      {
+        "type": "p",
+        "text": "Authoritativeness is your reputation beyond your own website. It comes from other people mentioning, citing and linking to you: trade press, industry bodies, podcasts and respected peers. You cannot claim it yourself, so earn it with useful original work worth referencing."
+      },
+      {
+        "type": "h3",
+        "text": "What is Trustworthiness in E-E-A-T?"
+      },
+      {
+        "type": "p",
+        "text": "Trustworthiness covers whether the page, the author and the site are accurate, honest and safe to rely on. A secure site, real contact details, genuine reviews, transparent pricing and correct facts all add up. Every other signal fails if a reader cannot trust you."
+      },
+      {
+        "type": "h2",
+        "text": "Does E-E-A-T matter for AI search and AI Overviews?"
+      },
+      {
+        "type": "p",
+        "text": "Yes, and for the same reason. AI assistants choose which sources to quote, and they favour pages that look reliable and name their evidence. Research from Princeton, Georgia Tech, the Allen Institute for AI and IIT Delhi found that adding citations, quotations and statistics lifted a source's visibility in generative engine answers by up to 40%."
+      },
+      {
+        "type": "stats",
+        "title": "What evidence can do for visibility in AI answers",
+        "items": [
+          {
+            "value": "40%",
+            "label": "maximum visibility lift when sources add citations, quotations and statistics"
+          },
+          {
+            "value": "3",
+            "label": "source cards shown beside the AI Overview for \"e-e-a-t\" on 11 December 2026"
+          }
+        ],
+        "source": {
+          "label": "GEO: Generative Engine Optimization (Princeton, Georgia Tech, Allen Institute for AI, IIT Delhi); MAAI check of Google UK",
+          "note": "The 40% figure is the paper's upper bound, not a typical result. The second figure is one query, read on 11 December 2026."
+        }
+      },
+      {
+        "type": "p",
+        "text": "We asked Claude, with no mention of any business, how to show E-E-A-T on a business website. The answer grouped advice into the same areas: an About page with named people, author attribution, first-hand proof, credentials, press mentions and trust details."
+      },
+      {
+        "type": "image",
+        "src": "/insights/eeat-4.jpg",
+        "alt": "Claude's answer to how do I show E-E-A-T on a business website, listing About page, author attribution on content, experience and expertise actions",
+        "caption": "Claude's answer to \"how do I show E-E-A-T on a business website\", 11 December 2026."
+      },
+      {
+        "type": "p",
+        "text": "Read that as one assistant's summary of common advice, not as proof of how it ranks pages. It does show that the signals you build for Google are the ones AI tools talk about too. If you want to check whether those tools already name your brand, use our [AI brand visibility checklist](/insights/how-to-improve-brand-visibility-in-ai-search-engines)."
+      },
+      {
+        "type": "h2",
+        "text": "How do you show E-E-A-T on your website?"
+      },
+      {
+        "type": "p",
+        "text": "Start with the pages and people already on your site. Most businesses have the proof but do not show it. The steps below follow the order we use when we review a site."
+      },
+      {
+        "type": "steps",
+        "title": "How to add E-E-A-T signals to a website",
+        "items": [
+          {
+            "title": "Add named authors to every article",
+            "text": "Put a byline on each post that links to an author page with a short bio, role, qualifications and a list of that person's articles."
+          },
+          {
+            "title": "Rewrite your About page around people",
+            "text": "Name the founders and key staff, add photos, years of experience and professional profiles, plus your company number and address."
+          },
+          {
+            "title": "Show first-hand proof",
+            "text": "Replace stock images with your own photos, screenshots and data. Add case studies that state the problem, what you did and the measurable result."
+          },
+          {
+            "title": "Make trust details easy to find",
+            "text": "Add phone, email and address, a privacy policy, terms, and reviews with full names pulled from a real review platform."
+          },
+          {
+            "title": "Cite your sources",
+            "text": "Link to original research when you use a statistic and name the publisher. Add a \"last updated\" date and keep it honest."
+          },
+          {
+            "title": "Add structured data",
+            "text": "Mark up your organisation, authors and articles so machines can read who you are. Our guide to [schema markup for AI search](/insights/schema-markup-for-seo) covers which types help."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "title": "Author markup for an article (illustrative, replace the example details)",
+        "code": "<script type=\"application/ld+json\">\n{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"Article\",\n  \"headline\": \"How VAT works for new limited companies\",\n  \"datePublished\": \"2026-12-01\",\n  \"dateModified\": \"2026-12-11\",\n  \"author\": {\n    \"@type\": \"Person\",\n    \"name\": \"Asha Patel\",\n    \"jobTitle\": \"Chartered Accountant\",\n    \"url\": \"https://www.example.com/team/asha-patel\"\n  }\n}\n</script>"
+      },
+      {
+        "type": "p",
+        "text": "Markup does not create trust by itself. It makes the evidence on the page easier to read, so add it after the visible proof is in place."
+      },
+      {
+        "type": "h2",
+        "text": "How do you build E-E-A-T when you are a small business?"
+      },
+      {
+        "type": "p",
+        "text": "You do not need a famous brand. Small firms often have the strongest experience signals because the people who do the work are the people who write about it. Focus on what only you can show."
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "lead": "Document real jobs.",
+            "text": "A solicitor can publish anonymised, consented examples of how a process works. A hotel can show its own rooms, staff and local guides."
+          },
+          {
+            "lead": "Let your specialists write.",
+            "text": "A product lead at a software company explains a feature better than a generic writer. Give them a byline and a profile."
+          },
+          {
+            "lead": "Collect real reviews.",
+            "text": "Ask customers after each job and reply to every review. Genuine feedback on Google and trade sites is hard to fake and easy to see."
+          },
+          {
+            "lead": "Earn mentions.",
+            "text": "Share original data or a useful tool with trade press and local publications. A single relevant mention helps more than many weak links."
+          },
+          {
+            "lead": "Keep pages current.",
+            "text": "Review your most important pages every quarter, correct facts and update the date only when the content has really changed."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "What is E-E-A-T for YMYL topics?"
+      },
+      {
+        "type": "p",
+        "text": "YMYL means \"Your Money or Your Life\". These are topics where poor information could harm health, finances, safety or society, such as medical advice, tax guidance or legal information. Google says its systems give even more weight to strong E-E-A-T for them."
+      },
+      {
+        "type": "p",
+        "text": "If you publish in these areas, add a qualified reviewer, name their credentials and cite recognised sources. A travel blog can be playful and first-hand. A page about medication or investing needs a named professional and clear sourcing."
+      },
+      {
+        "type": "h2",
+        "text": "What are common E-E-A-T mistakes?"
+      },
+      {
+        "type": "compare",
+        "title": "Do this, not that, when you work on E-E-A-T",
+        "columns": [
+          {
+            "title": "Do",
+            "tone": "good",
+            "items": [
+              "Show real people with real credentials",
+              "Use your own photos and data",
+              "Cite the original source of every figure",
+              "Keep contact and policy pages easy to find",
+              "Update content when facts change"
+            ]
+          },
+          {
+            "title": "Avoid",
+            "tone": "bad",
+            "items": [
+              "Invented author names or fake reviews",
+              "Stock photos presented as your work",
+              "Claims with no source",
+              "Hiding who runs the business",
+              "Changing dates without changing content"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Fake authors and fabricated reviews are the fastest way to lose trust, and trust is the part Google says matters most. If something is missing, say less and prove it properly."
+      },
+      {
+        "type": "h2",
+        "text": "How do you measure E-E-A-T?"
+      },
+      {
+        "type": "p",
+        "text": "You cannot measure E-E-A-T with one number, so track the outcomes it should improve. Use Google Search Console for clicks, impressions and average position on your key pages, and compare them before and after you add author pages, proof and sources. Our [Google Search Console guide](/insights/google-search-console-guide) shows the reports to use."
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "lead": "Search visibility.",
+            "text": "Watch impressions and clicks for pages you improved over 8 to 12 weeks."
+          },
+          {
+            "lead": "Brand searches.",
+            "text": "A rise in searches for your name suggests growing recognition."
+          },
+          {
+            "lead": "AI mentions.",
+            "text": "Run the same set of buyer questions each month in Google and an AI assistant and note whether your brand is named and cited."
+          },
+          {
+            "lead": "Enquiries.",
+            "text": "Count calls and forms, and ask new customers where they first heard of you."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "If you are hiring help to do this work, read our guide on [how to choose an SEO company](/insights/how-to-find-a-good-seo-company) before you sign."
+      },
+      {
+        "type": "h2",
+        "text": "How long does it take for E-E-A-T improvements to work?"
+      },
+      {
+        "type": "p",
+        "text": "Expect months, not days. Changes to author pages, proof and sources can be picked up when Google next crawls the pages, but reputation builds slowly because it depends on other people mentioning you. Review progress after 90 days and keep adding evidence."
+      }
+    ],
+    "faq": [
+      {
+        "q": "What does E-E-A-T stand for?",
+        "a": "Experience, Expertise, Authoritativeness and Trustworthiness. It is the set of qualities Google uses to describe helpful, reliable content, and trust is the most important of the four."
+      },
+      {
+        "q": "Is E-E-A-T a ranking factor?",
+        "a": "Google says E-E-A-T itself is not a specific ranking factor. Its systems use a mix of signals that can identify content with good E-E-A-T, with more weight on topics that affect health, finances or safety."
+      },
+      {
+        "q": "Is E-E-A-T still relevant in 2027?",
+        "a": "Yes. Google still describes it in its helpful content guidance, and the same signals of evidence, named authors and trust help your content get cited in AI answers."
+      },
+      {
+        "q": "How do I improve E-E-A-T on my website?",
+        "a": "Add named authors with bios, show first-hand proof, cite sources, make contact and policy details easy to find, collect genuine reviews and earn mentions from respected sites."
+      },
+      {
+        "q": "Does E-E-A-T matter for AI Overviews and ChatGPT?",
+        "a": "The signals overlap. AI tools favour sources that look reliable and name their evidence, and research on generative engines found citations, quotations and statistics can lift visibility by up to 40%."
+      },
+      {
+        "q": "Is there an E-E-A-T score checker?",
+        "a": "No official one exists. Google does not publish an E-E-A-T score, so any checker is a third-party estimate. Review your pages against the four parts instead."
+      }
+    ]
   }
 ];
 
