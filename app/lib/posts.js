@@ -31024,6 +31024,344 @@ const ALL_POSTS = [
         "a": "No official one exists. Google does not publish an E-E-A-T score, so any checker is a third-party estimate. Review your pages against the four parts instead."
       }
     ]
+  },
+  {
+    "slug": "physiotherapy-marketing",
+    "seoTitle": "Physiotherapy Marketing in 2027: Get More Patients",
+    "title": "Physiotherapy Marketing in 2027: How Physios Fill Their Diaries",
+    "description": "Physiotherapy marketing explained: how UK physio clinics get found in Google and AI search, build trust, follow advertising rules and win booked patients.",
+    "date": "2026-12-11",
+    "author": "team",
+    "topics": [
+      "Everything Marketing",
+      "B2C"
+    ],
+    "industries": [],
+    "image": "/insights/physiotherapy-marketing-banner.jpg",
+    "intro": "Someone wakes up with a stiff back and types \"physio near me\" into their phone. In the next minute they will scan the map, compare star ratings, check who treats what and pick the clinic that looks easiest to book. If yours is not in that shortlist, the patient goes elsewhere. This guide explains physiotherapy marketing for UK clinic owners: how to be found in Google and AI search, what you can say in your advertising, how to build trust, and how to turn searches into booked appointments.",
+    "tldr": [
+      "Physiotherapy marketing works when you win the local search: a complete Google Business Profile, a page for each condition and a steady flow of recent reviews.",
+      "Google's AI Overview for \"physiotherapy marketing\" says local visibility, condition-specific pages and trust signals matter more than broad awareness campaigns.",
+      "The ASA and CAP say UK physios can likely claim to treat 14 listed conditions, including back pain and minor sports injuries, and need documentary evidence for other treatment claims.",
+      "BrightLocal's 2026 survey reports that 97% of consumers read reviews for local businesses, so a review routine is part of your marketing.",
+      "Measure booked first appointments by source, and review results after 90 days."
+    ],
+    "body": [
+      {
+        "type": "h2",
+        "text": "What is physiotherapy marketing?"
+      },
+      {
+        "type": "callout",
+        "variant": "definition",
+        "title": "Definition",
+        "text": "Physiotherapy marketing is everything a clinic does to be found, trusted and booked by people in pain: ranking in Google and on maps, building pages for each condition, collecting reviews, earning referrals and following up quickly. The goal is booked first appointments, not just visitors."
+      },
+      {
+        "type": "p",
+        "text": "Google's AI Overview for \"physiotherapy marketing\" gives the same picture. It says effective marketing centres on local visibility, condition-specific pages and trust signals, and that ranking on maps, collecting recent reviews and keeping claims within advertising rules matter more than broad awareness campaigns."
+      },
+      {
+        "type": "image",
+        "src": "/insights/physio-1.jpg",
+        "alt": "Google UK AI Overview for the search physiotherapy marketing, saying effective marketing centres on local visibility, condition-specific pages and trust signals",
+        "caption": "Google UK's AI Overview for \"physiotherapy marketing\", 11 December 2026."
+      },
+      {
+        "type": "p",
+        "text": "That matches how patients behave. Someone with a sore back or a swollen knee wants a clinic nearby, with a clear price, a named therapist and an appointment this week. Your marketing has to make that decision easy."
+      },
+      {
+        "type": "h2",
+        "text": "How do physios get more patients from Google?"
+      },
+      {
+        "type": "p",
+        "text": "Physios get more patients from Google by showing up for the searches people make when they hurt: \"physio near me\", \"lower back pain physio\" and \"sports injury physio\" plus a town name. That takes a strong Google Business Profile, one page per condition and service, and a steady flow of recent reviews."
+      },
+      {
+        "type": "p",
+        "text": "We asked Claude the same question with no mention of any business. Its answer put the Google Business Profile first, then reviews, then service and condition pages, and finished with measurement. The wording leans towards suburbs, so swap in your own town or postcode area."
+      },
+      {
+        "type": "image",
+        "src": "/insights/physio-3.jpg",
+        "alt": "Claude's answer to how can a physiotherapy clinic get more new patients from Google, starting with Google Business Profile and reviews",
+        "caption": "Claude's answer to \"how can a physiotherapy clinic get more new patients from Google\", 11 December 2026."
+      },
+      {
+        "type": "p",
+        "text": "For the full profile checklist, see our guides on [local SEO for doctors](/insights/local-seo-for-doctors) and the [local SEO checklist](/insights/local-seo-checklist). Everything below is specific to physiotherapy."
+      },
+      {
+        "type": "h3",
+        "text": "What should a physio's Google Business Profile say?"
+      },
+      {
+        "type": "p",
+        "text": "Choose \"Physiotherapist\" as the primary category and add each treatment you offer as its own service, such as back pain, sports injury and post-operative rehab. Link your booking page, upload real photos of the clinic and team, and answer the common questions yourself."
+      },
+      {
+        "type": "h3",
+        "text": "Which condition pages should a physio clinic build?"
+      },
+      {
+        "type": "p",
+        "text": "Build one page for each condition people search for, with the treating physio's name and registration, what the first appointment involves, how many sessions are typical, the price and a booking button. Keep every page genuinely different."
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "lead": "Back and neck pain.",
+            "text": "The highest-volume searches for most clinics, so give them separate pages."
+          },
+          {
+            "lead": "Sports injuries.",
+            "text": "Split by joint or activity, such as knee, ankle, runner's injuries and golf."
+          },
+          {
+            "lead": "Post-surgery rehab.",
+            "text": "Explain your protocols for knee, hip and shoulder surgery and how you work with surgeons."
+          },
+          {
+            "lead": "Specialist services.",
+            "text": "Women's health, vestibular rehab, dry needling or hydrotherapy, if you offer them."
+          }
+        ]
+      },
+      {
+        "type": "image",
+        "src": "/insights/physio-2.jpg",
+        "alt": "Google UK People Also Ask box for the search physiotherapy marketing with questions about promoting a physiotherapy business and the cost of physio",
+        "caption": "The People Also Ask box for \"physiotherapy marketing\" on Google UK, 11 December 2026."
+      },
+      {
+        "type": "p",
+        "text": "The questions in that box are worth answering on your own site: how to promote a physiotherapy business, what a session costs and what the 80/20 rule means. Put short, direct answers in your FAQ sections."
+      },
+      {
+        "type": "h2",
+        "text": "What can a physio claim in their advertising?"
+      },
+      {
+        "type": "p",
+        "text": "A UK physio can advertise treatment for aches and pains, back pain, joint pain, minor sports injuries and similar conditions, provided they hold evidence. The Advertising Standards Authority and CAP say these claims are likely to be accepted, while claims about other conditions need documentary evidence, usually clinical trials."
+      },
+      {
+        "type": "image",
+        "src": "/insights/physio-4.jpg",
+        "alt": "ASA and CAP advice page Health: Physiotherapy listing the medical conditions physiotherapists can claim to treat, including back pain, joint pains and minor sports injuries",
+        "caption": "The ASA and CAP's advice on physiotherapy advertising, 11 December 2026."
+      },
+      {
+        "type": "stats",
+        "title": "What the advice page lists",
+        "items": [
+          {
+            "value": "14",
+            "label": "conditions the ASA and CAP say physiotherapists can likely claim to treat"
+          },
+          {
+            "value": "12.1",
+            "label": "CAP Code rule that requires evidence for any other treatment claim"
+          }
+        ],
+        "source": {
+          "label": "ASA and CAP, Health: Physiotherapy advice online",
+          "note": "Read 11 December 2026. This advice does not bind the ASA and is not legal advice."
+        }
+      },
+      {
+        "type": "p",
+        "text": "Put that into practice. Keep headline claims to pain relief, movement and recovery, avoid promising cures, and be careful with testimonials, because factual claims inside them need the same support. Our guide to [healthcare advertising](/insights/healthcare-advertising) covers paid campaigns in more detail."
+      },
+      {
+        "type": "h2",
+        "text": "How do reviews help a physiotherapy clinic?"
+      },
+      {
+        "type": "p",
+        "text": "Reviews decide who gets the call. BrightLocal's 2026 Local Consumer Review Survey reports that 97% of consumers read reviews for local businesses. For a clinic, a patient choosing between three nearby physios will compare star ratings, recent comments and how you reply."
+      },
+      {
+        "type": "stats",
+        "title": "Reviews in local choice",
+        "items": [
+          {
+            "value": "97%",
+            "label": "of consumers read reviews for local businesses"
+          }
+        ],
+        "source": {
+          "label": "BrightLocal, Local Consumer Review Survey 2026",
+          "note": "All local businesses, not physiotherapy only."
+        }
+      },
+      {
+        "type": "steps",
+        "title": "A simple review routine for a clinic",
+        "items": [
+          {
+            "title": "Ask at the right moment",
+            "text": "Send the request by text the same day, once a patient reports improvement or finishes a course of treatment."
+          },
+          {
+            "title": "Make it one tap",
+            "text": "Use your Google review link so patients land straight on the review box."
+          },
+          {
+            "title": "Invite detail",
+            "text": "Suggest patients mention the condition they were treated for, in their own words. Never script or reward reviews."
+          },
+          {
+            "title": "Reply to every review",
+            "text": "Thank them by first name and keep clinical details out of your replies to protect privacy."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "How do you build trust for a physiotherapy clinic?"
+      },
+      {
+        "type": "p",
+        "text": "Trust is the deciding factor when someone is in pain and choosing a stranger to treat them. Show who will treat them, their qualifications and how they work. In the UK, \"physiotherapist\" is a protected title, so name each therapist's HCPC registration and any specialist training. Our guide on [E-E-A-T](/insights/e-e-a-t) explains how Google and AI tools judge trust."
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "lead": "Therapist profiles.",
+            "text": "A photo, a short bio, registration details and the conditions they treat."
+          },
+          {
+            "lead": "Clear pricing.",
+            "text": "State assessment and follow-up fees, or a range, so patients are not surprised."
+          },
+          {
+            "lead": "First-appointment walkthrough.",
+            "text": "Explain what happens, how long it takes and what to wear."
+          },
+          {
+            "lead": "Real photos.",
+            "text": "Show your own rooms, equipment and team instead of stock images."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "How do referrals and insurers send physios new patients?"
+      },
+      {
+        "type": "p",
+        "text": "Referrals and insurers send a steady flow of patients that search alone does not. Many private patients arrive through GPs, consultants, gyms, sports clubs and employers, or through a health insurer's list of recognised providers."
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "lead": "GPs and consultants.",
+            "text": "Send a short, clear letter or email after treatment and offer to take referrals."
+          },
+          {
+            "lead": "Gyms and sports clubs.",
+            "text": "Offer injury talks, screening days or a named contact for their members."
+          },
+          {
+            "lead": "Employers.",
+            "text": "Offer workplace posture and desk-ergonomics sessions that lead to bookings."
+          },
+          {
+            "lead": "Insurers.",
+            "text": "Check each insurer's recognition process, then list yourself as a provider so members can find you."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Should a physio clinic use Google Ads and social media?"
+      },
+      {
+        "type": "p",
+        "text": "Google Ads can fill gaps quickly, especially for high-intent searches such as \"physio near me\" or \"sports injury physio\" plus your area, with a clear booking button. Social media works best to build familiarity through exercises, patient stories you have permission to share and short clips from the clinic."
+      },
+      {
+        "type": "p",
+        "text": "Measure ads by booked appointments rather than clicks or form fills. If a campaign is not producing bookings within a few weeks, fix the landing page and booking steps before raising the budget."
+      },
+      {
+        "type": "h2",
+        "text": "How do you get recommended by AI assistants as a physiotherapy clinic?"
+      },
+      {
+        "type": "p",
+        "text": "AI assistants recommend clinics they can verify. Make your site easy to read: clear service pages, named practitioners with registration details, FAQs with direct answers and consistent name, address and phone details everywhere. Our guide to [digital marketing for doctors](/insights/digital-marketing-for-doctors) shows how clinics are checked, and our [AI brand visibility checklist](/insights/how-to-improve-brand-visibility-in-ai-search-engines) shows how to test whether assistants name you."
+      },
+      {
+        "type": "h2",
+        "text": "How do you measure physiotherapy marketing?"
+      },
+      {
+        "type": "p",
+        "text": "Measure booked first appointments by source, not traffic alone. Ask every new patient how they found you, and track calls, online bookings and direction requests from your Google Business Profile."
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "lead": "New patients by source.",
+            "text": "Google, maps, GP referral, insurer, gym, social or word of mouth."
+          },
+          {
+            "lead": "Calls and bookings.",
+            "text": "Track phone calls and online booking clicks from your profile and website."
+          },
+          {
+            "lead": "Conversion to a second visit.",
+            "text": "Count how many first appointments turn into a treatment plan."
+          },
+          {
+            "lead": "Review rate.",
+            "text": "Reviews gained each month and your average rating."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "How long does physiotherapy marketing take to work?"
+      },
+      {
+        "type": "p",
+        "text": "Profile and review improvements can show within weeks, while new condition pages and organic rankings usually take two to four months to build. Paid ads can produce bookings sooner, but stop when you stop paying. Review your numbers after 90 days and keep adding pages and reviews."
+      }
+    ],
+    "faq": [
+      {
+        "q": "What is physiotherapy marketing?",
+        "a": "It is everything a clinic does to be found, trusted and booked: Google and map rankings, condition pages, reviews, referrals, paid ads and follow-up, aiming for booked first appointments."
+      },
+      {
+        "q": "How can a physio get more patients?",
+        "a": "Set up a complete Google Business Profile, build a page for each condition, collect recent reviews, build referral links with GPs, gyms and insurers, and track bookings by source."
+      },
+      {
+        "q": "What can physiotherapists claim in advertising in the UK?",
+        "a": "The ASA and CAP are likely to accept claims that physios can treat aches and pains, back pain, joint pain and minor sports injuries, with evidence held. Other treatment claims need documentary evidence."
+      },
+      {
+        "q": "Is Google Ads worth it for a physiotherapy clinic?",
+        "a": "It can be, for high-intent searches with a clear booking page. Measure booked appointments, not clicks, and fix your landing page before raising the budget."
+      },
+      {
+        "q": "How long does physiotherapy marketing take?",
+        "a": "Profile and review work can show within weeks. New pages and rankings usually take two to four months, so review results after 90 days."
+      },
+      {
+        "q": "Do reviews matter for physiotherapy clinics?",
+        "a": "Yes. BrightLocal's 2026 survey reports that 97% of consumers read reviews for local businesses, so recent reviews and replies help patients choose you."
+      }
+    ]
   }
 ];
 
