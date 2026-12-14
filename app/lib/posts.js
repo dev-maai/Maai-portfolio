@@ -31879,6 +31879,466 @@ const ALL_POSTS = [
         "a": "The real user panel needs enough Chrome visits to report. If your page has too few, use the lab results to find problems and Search Console to watch for data as traffic grows."
       }
     ]
+  },
+  {
+    "slug": "self-storage-google-ads",
+    "seoTitle": "Google Ads for Self Storage in 2027: Fill More Units",
+    "title": "Google Ads for Self Storage in 2027: Campaigns That Fill Units Without Wasting Budget",
+    "description": "Google Ads for self storage explained: campaign structure, keywords, negatives, location targeting, UK price rules and how to track real move-ins.",
+    "date": "2026-12-14",
+    "author": "team",
+    "topics": [
+      "Everything Marketing",
+      "B2C"
+    ],
+    "industries": [],
+    "image": "/insights/self-storage-google-ads-banner.jpg",
+    "intro": "Someone is moving house on Friday, the new place is not ready and they need somewhere for the sofa. They search \"self storage near me\", tap one of the first results and book. Google Ads can put your facility in that moment, but it can just as easily spend your budget on job seekers, phone storage searches and people an hour's drive away. This guide shows you how to set up Google Ads for self storage so the money goes towards units you can actually fill.",
+    "tldr": [
+      "Google Ads works for self storage when campaigns follow your sites, unit types and real vacancies.",
+      "Set location targeting to people in or regularly in your area. Google's default also reaches people who are only interested in it.",
+      "Negative keywords for jobs, digital storage and DIY searches stop much of the wasted spend.",
+      "UK price claims such as \"from\" prices and introductory offers must follow the CAP Code.",
+      "Judge your ads on move-ins and cost per move-in, using call tracking and uploaded offline conversions."
+    ],
+    "body": [
+      {
+        "type": "h2",
+        "text": "Is Google Ads worth it for self storage?"
+      },
+      {
+        "type": "p",
+        "text": "Yes, when you have empty units to fill and you can track which enquiries turn into tenants. Renters search locally and often need space soon, so a search ad reaches them at the point of choosing. Without tracking, you pay for clicks and never learn which ones became rent."
+      },
+      {
+        "type": "p",
+        "text": "Google's AI Overview for \"google ads for self storage\" makes a similar point: the biggest lever is tracking real reservations and move-ins rather than raw clicks or calls from existing tenants."
+      },
+      {
+        "type": "image",
+        "src": "/insights/storage-ads-1.jpg",
+        "alt": "Google AI Overview for google ads for self storage, advising tight local targeting, separate campaigns by storage type, negative keywords and tracking move-ins",
+        "caption": "Google UK's AI Overview for \"google ads for self storage\", 14 December 2026."
+      },
+      {
+        "type": "p",
+        "text": "Paid search is one channel. It brings enquiries while you pay and stops when you stop, so run it beside your [self storage marketing](/insights/self-storage-marketing) and your [Google My Business listing](/insights/google-my-business-self-storage)."
+      },
+      {
+        "type": "h2",
+        "text": "Who are your ads trying to reach?"
+      },
+      {
+        "type": "p",
+        "text": "Mostly households, with a solid business share. The [Self Storage Association UK](https://ssauk.com/asset/35D359FD%2D31D9%2D4207%2D8E64AF5ED43B48E0/) and Cushman & Wakefield report that 76% of customers are domestic and 24% are businesses."
+      },
+      {
+        "type": "donut",
+        "title": "UK self storage customers",
+        "center": {
+          "value": "76%",
+          "label": "domestic"
+        },
+        "parts": [
+          {
+            "label": "Domestic",
+            "value": 76,
+            "color": "#E62E6B"
+          },
+          {
+            "label": "Business",
+            "value": 24,
+            "color": "#c9c9c9"
+          }
+        ],
+        "source": {
+          "label": "Self Storage Association UK and Cushman & Wakefield, 2026 annual report release, April 2026",
+          "href": "https://ssauk.com/asset/35D359FD%2D31D9%2D4207%2D8E64AF5ED43B48E0/"
+        }
+      },
+      {
+        "type": "p",
+        "text": "The two most common reasons for renting are a lack of room at home and moving house. Each deserves its own wording, because a family clearing a spare room and a mover between completion dates want different things."
+      },
+      {
+        "type": "hbar",
+        "title": "Top reasons people use self storage",
+        "unit": "%",
+        "max": 100,
+        "series": [
+          {
+            "name": "Customers",
+            "color": "#E62E6B"
+          }
+        ],
+        "rows": [
+          {
+            "label": "Lack of room at home",
+            "value": 27
+          },
+          {
+            "label": "Moving house",
+            "value": 22
+          }
+        ],
+        "source": {
+          "label": "Self Storage Association UK and Cushman & Wakefield, 2026 annual report release, April 2026",
+          "href": "https://ssauk.com/asset/35D359FD%2D31D9%2D4207%2D8E64AF5ED43B48E0/"
+        }
+      },
+      {
+        "type": "p",
+        "text": "There is also space to fill. The same research puts occupancy across all UK stores at 74.5%, and 79.6% at mature stores. Your own figure by site and unit size should decide where the budget goes."
+      },
+      {
+        "type": "h2",
+        "text": "How should you structure self storage Google Ads campaigns?"
+      },
+      {
+        "type": "p",
+        "text": "Start with a small number of campaigns that match how people search and how you sell. Give each site its own targeting, and only advertise the unit types you have free."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Campaign",
+          "Example searches",
+          "Send visitors to"
+        ],
+        "rows": [
+          [
+            "Your brand name",
+            "your company name plus storage",
+            "Homepage or site page"
+          ],
+          [
+            "Local storage",
+            "self storage near me, storage units plus town",
+            "The page for that site"
+          ],
+          [
+            "Type or use",
+            "container storage, student storage, furniture storage",
+            "A page for that type or use"
+          ],
+          [
+            "Business storage",
+            "business storage unit, stock storage plus town",
+            "A business storage page"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Keep your brand campaign separate, so its cheaper and warmer clicks do not hide how the other campaigns perform."
+      },
+      {
+        "type": "h3",
+        "text": "Which keyword match types should you use?"
+      },
+      {
+        "type": "p",
+        "text": "Begin with phrase and exact match. Exact match reaches searches with the same meaning, and phrase match reaches searches that include that meaning. Broad match reaches related searches too, and Google says it is critical to pair it with Smart Bidding, so add it once your conversion tracking is reliable."
+      },
+      {
+        "type": "h3",
+        "text": "Which negative keywords do self storage ads need?"
+      },
+      {
+        "type": "p",
+        "text": "Negative keywords stop your ad showing for searches you do not want. Storage has an unusual problem: the word also means phone, cloud and computer storage. We asked ChatGPT for a starter list in a temporary chat with personalisation off, and it grouped jobs, free and DIY searches, and digital storage."
+      },
+      {
+        "type": "image",
+        "src": "/insights/storage-ads-3.jpg",
+        "alt": "ChatGPT answer listing negative keywords for a UK self storage company, grouped by jobs and employment and by free and DIY searches",
+        "caption": "ChatGPT's starter list of negative keywords, 14 December 2026."
+      },
+      {
+        "type": "p",
+        "text": "Treat any starter list as a draft. Negative keywords do not match close variants, so add the plural and other forms you want to block, and check the search terms report every week."
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "lead": "Jobs.",
+            "text": "jobs, careers, vacancies, salary, apprenticeship."
+          },
+          {
+            "lead": "Digital storage.",
+            "text": "cloud, iCloud, Google Drive, hard drive, phone, data."
+          },
+          {
+            "lead": "Products to buy.",
+            "text": "boxes for sale, shelving, cabinet, containers for sale."
+          },
+          {
+            "lead": "Services you do not offer.",
+            "text": "caravan, boat or vehicle storage if you only have indoor units."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "How do you target only the people near your facility?"
+      },
+      {
+        "type": "p",
+        "text": "Draw a realistic catchment around each site and change the location option. By default, Google targets people in your area and people who have shown interest in it. The \"Presence\" option limits ads to people who are likely to be there, or are there regularly."
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Set the catchment",
+            "path": "Campaign settings > Locations",
+            "text": "Start with the distance your current tenants travel. Your address records will tell you more than a rule of thumb."
+          },
+          {
+            "title": "Choose Presence",
+            "path": "Campaign settings > Locations > Location options",
+            "text": "Keep a separate, smaller campaign for people moving in from elsewhere who search your town by name."
+          },
+          {
+            "title": "Link your listing",
+            "path": "Assets > Location",
+            "text": "Link your Google Business Profile so ads can show your address and a map."
+          },
+          {
+            "title": "Schedule calls",
+            "path": "Assets > Call",
+            "text": "Show the phone number when someone can answer it."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "If you plan to use call-only ads, change course. Google stopped new ones in February 2026, and existing ones stop showing in February 2027. Use responsive search ads with call assets instead."
+      },
+      {
+        "type": "h2",
+        "text": "What should a self storage ad say in the UK?"
+      },
+      {
+        "type": "p",
+        "text": "Say what you have, where it is and what it costs, in words you can prove. A named town, a unit size, a starting price, access hours and a clear next step beat general claims about quality."
+      },
+      {
+        "type": "p",
+        "text": "You can see what other advertisers run. Google's Ads Transparency Centre is public: search a company's website and it shows the ads that pointed there. Here is one large UK operator, with a weekly starting price and an introductory discount in view."
+      },
+      {
+        "type": "image",
+        "src": "/insights/storage-ads-2.jpg",
+        "alt": "Google Ads Transparency Centre showing Big Yellow Self Storage search ads with from-price headlines and an introductory discount",
+        "caption": "Public search ads for bigyellow.co.uk in the Ads Transparency Centre, 14 December 2026."
+      },
+      {
+        "type": "h3",
+        "text": "What rules apply to prices and offers?"
+      },
+      {
+        "type": "p",
+        "text": "The CAP Code applies to your ad text. In 2024 the [Advertising Standards Authority](https://www.asa.org.uk/rulings/pink-self-storage-ltd-a24-1231002-pink-self-storage-ltd.html) upheld a complaint about a storage advert that said there were no hidden fees while prices could rise later. Check these before you publish."
+      },
+      {
+        "type": "checklist",
+        "title": "Price claim checks",
+        "items": [
+          "A \"from\" price is available on a significant share of what the ad offers.",
+          "An introductory offer is labelled as introductory, with when it ends and what you pay afterwards.",
+          "Any condition needed to get something free, such as a minimum stay, is clear.",
+          "Compulsory charges and VAT are included where the customer has to pay them."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Where should your ads send people?"
+      },
+      {
+        "type": "p",
+        "text": "Send each ad to the page that matches the search. A person searching for storage in one town should land on that site's page, with sizes, prices, access hours, photos and a reserve button visible on a phone. Sending everyone to the homepage makes them start again."
+      },
+      {
+        "type": "p",
+        "text": "Our guide to [self storage website design](/insights/self-storage-website-design) covers what that page needs."
+      },
+      {
+        "type": "h2",
+        "text": "How do you track move-ins from Google Ads?"
+      },
+      {
+        "type": "p",
+        "text": "Track three things: online reservations, phone calls and the move-ins that follow. The first two can be measured in Google Ads. The third comes from your management software or a simple enquiry sheet, uploaded back into the account."
+      },
+      {
+        "type": "flow",
+        "title": "From click to tenant",
+        "steps": [
+          {
+            "label": "Click",
+            "text": "Google adds a click ID to the visit."
+          },
+          {
+            "label": "Enquiry",
+            "text": "Your form or booking system stores that ID with the lead."
+          },
+          {
+            "label": "Move-in",
+            "text": "Your team marks which leads became tenants."
+          },
+          {
+            "label": "Upload",
+            "text": "You send those move-ins back to Google Ads."
+          }
+        ]
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "lead": "Count real calls.",
+            "text": "Call conversions use a minimum length of 60 seconds by default. A tap on a phone number on your site is only a click."
+          },
+          {
+            "lead": "Upload promptly.",
+            "text": "Uploads using the click ID must be within 90 days of the click, and Google recommends at least daily uploads when bidding relies on them."
+          },
+          {
+            "lead": "Separate tenants.",
+            "text": "Keep calls from existing customers about gate codes and invoices out of your results."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "How much should you spend on self storage Google Ads?"
+      },
+      {
+        "type": "p",
+        "text": "Work backwards from what a tenant is worth to you. Multiply your average monthly rent by the average number of months people stay, then decide how much of that you can pay to win one. We found no reliable UK benchmark for storage click prices, so use your own account data after the first few weeks."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Step",
+          "Illustrative example only"
+        ],
+        "rows": [
+          [
+            "Monthly budget",
+            "£600"
+          ],
+          [
+            "Average cost per click",
+            "£1.50, giving 400 clicks"
+          ],
+          [
+            "Clicks that become enquiries",
+            "5%, giving 20 enquiries"
+          ],
+          [
+            "Enquiries that move in",
+            "30%, giving 6 move-ins"
+          ],
+          [
+            "Cost per move-in",
+            "£100"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "If a tenant pays £90 a month and stays eight months, that is £720 of rent for £100 of advertising, before your running costs. Replace every number above with your own."
+      },
+      {
+        "type": "h3",
+        "text": "Which bidding setting should you start with?"
+      },
+      {
+        "type": "p",
+        "text": "Smart Bidding can start without past conversions, but judge it on periods with at least 30 conversions before drawing conclusions. A single site may take weeks to reach that, so give changes time."
+      },
+      {
+        "type": "h2",
+        "text": "Should you use Performance Max or AI Max for self storage?"
+      },
+      {
+        "type": "p",
+        "text": "Add them after your search campaigns and tracking work. Performance Max runs one campaign across Search, Maps, YouTube, Display, Discover and Gmail. AI Max is an optional layer on search campaigns that widens search term matching and adapts ad text."
+      },
+      {
+        "type": "compare",
+        "columns": [
+          {
+            "title": "Try them when",
+            "tone": "do",
+            "items": [
+              "Move-ins are uploaded regularly",
+              "You have several sites with spare units",
+              "Someone checks search terms and placements"
+            ]
+          },
+          {
+            "title": "Wait when",
+            "tone": "avoid",
+            "items": [
+              "You only count clicks or page views",
+              "The budget barely covers local search",
+              "Your landing pages lack prices or booking"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "What should you do in the first 30 days?"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Days 1 to 7: tracking and pages",
+            "text": "Set up form and call conversions, store click IDs and check each site page on a phone."
+          },
+          {
+            "title": "Days 8 to 14: launch narrow",
+            "text": "Run brand and local search campaigns with Presence targeting and your negative list."
+          },
+          {
+            "title": "Days 15 to 21: clean up",
+            "text": "Review search terms, block the irrelevant ones and pause ads for unit sizes that are full."
+          },
+          {
+            "title": "Days 22 to 30: read the results",
+            "text": "Compare cost per enquiry and cost per move-in by site, then move budget to where units are empty."
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Is Google Ads good for self storage?",
+        "a": "It can be, when you have empty units and track move-ins. Search ads reach people who are already looking for space near them."
+      },
+      {
+        "q": "Can self storage companies use Local Services Ads in the UK?",
+        "a": "Self storage was not on Google's published UK list of Local Services Ads categories when we checked on 14 December 2026. Search ads with location and call assets are the usual route."
+      },
+      {
+        "q": "How far should self storage ads target?",
+        "a": "Use the distance your current tenants actually travel. Start there for each site and adjust once you can see which areas produce move-ins."
+      },
+      {
+        "q": "Should you bid on your own brand name?",
+        "a": "Often yes, in a separate low-budget campaign, especially if other advertisers appear when people search your name."
+      },
+      {
+        "q": "How do you advertise self storage without ads?",
+        "a": "Start with a complete Google My Business listing, reviews, a clear page for each site and local partnerships with movers and agents."
+      }
+    ]
   }
 ];
 
