@@ -33260,6 +33260,388 @@ const ALL_POSTS = [
         "a": "Outreach can start conversations within weeks. Orders often take longer, because industrial buying follows project and budget timings."
       }
     ]
+  },
+  {
+    "slug": "gemini-seo",
+    "seoTitle": "Gemini SEO: How to Rank in Google Gemini in 2027",
+    "title": "How to Rank in Google Gemini in 2027: A Step-by-Step Gemini SEO Guide for Businesses",
+    "description": "Gemini SEO explained: how to rank in Google Gemini with testing, Google-Extended access, clear service pages, listings, mentions and monthly tracking.",
+    "date": "2026-12-14",
+    "author": "team",
+    "topics": [
+      "AEO/GEO"
+    ],
+    "industries": [],
+    "image": "/insights/gemini-seo-banner.jpg",
+    "intro": "A buyer asks Gemini who can do the job near them, and three names come back. If yours is not one of them, you may never hear about that enquiry. Gemini SEO is how you improve your chance of being named and linked. This guide shows business owners how to rank in Google Gemini, step by step, and how to check whether it is working.",
+    "tldr": [
+      "Gemini SEO means earning mentions and links in Gemini app answers. There is no fixed number one spot.",
+      "Test the questions your buyers ask and record which businesses and pages appear.",
+      "Check robots.txt for Google-Extended, which affects Gemini but not Google Search.",
+      "Give each service and location a clear page, and keep your details consistent elsewhere.",
+      "Measure mentions, citations, accuracy and visits every month."
+    ],
+    "body": [
+      {
+        "type": "h2",
+        "text": "What is Gemini SEO?"
+      },
+      {
+        "type": "p",
+        "text": "**Gemini SEO is the work of getting your business named and linked in answers from the Google Gemini app.** It covers what your website says, whether Google can use it, and what other places on the web say about you."
+      },
+      {
+        "type": "p",
+        "text": "In plain English, someone asks Gemini for a supplier, a service or an explanation, and you want your business to be part of the reply. There is no fixed position one. Answers change with the wording, the person's location and the sources Gemini finds."
+      },
+      {
+        "type": "p",
+        "text": "This guide is about the Gemini app. Google Search has its own AI answers, covered in our guide to [ranking in AI Overviews](/insights/how-to-rank-in-ai-overviews). We also have separate guides for [ChatGPT](/insights/how-to-rank-in-chatgpt) and [Claude](/insights/how-to-rank-in-claude)."
+      },
+      {
+        "type": "h2",
+        "text": "Why does Gemini matter for your business?"
+      },
+      {
+        "type": "p",
+        "text": "**Gemini now has an audience large enough to affect how buyers find suppliers.** Alphabet's [second quarter 2026 results](https://www.sec.gov/Archives/edgar/data/0001652044/000165204426000066/googexhibit991q22026.htm) put the Gemini app at 950 million monthly active users, and its October 2026 results said the app had reached one billion users."
+      },
+      {
+        "type": "stats",
+        "title": "Gemini app reach",
+        "items": [
+          {
+            "value": "950m",
+            "label": "monthly active users of the Gemini app, reported in July 2026"
+          }
+        ],
+        "source": {
+          "label": "Alphabet, second quarter 2026 earnings release",
+          "href": "https://www.sec.gov/Archives/edgar/data/0001652044/000165204426000066/googexhibit991q22026.htm"
+        }
+      },
+      {
+        "type": "p",
+        "text": "Those users are not all buyers, and they are not all in your market. The practical step is to check what Gemini says when someone asks the questions your customers ask."
+      },
+      {
+        "type": "h2",
+        "text": "How does Gemini choose which businesses to show?"
+      },
+      {
+        "type": "p",
+        "text": "**Gemini can use live web results to support its answers, and it often shows the pages it relied on.** For local and buying questions, expect to see company websites, business listings, directories and articles."
+      },
+      {
+        "type": "image",
+        "src": "/insights/gemseo-1.jpg",
+        "alt": "Gemini app answer listing three office cleaning companies in Leeds with a source link under each one",
+        "caption": "A neutral test prompt in the Gemini app, 14 December 2026. The answer names three firms and links to each company's own page. It is one test, and your results may differ."
+      },
+      {
+        "type": "p",
+        "text": "In that test, each company had a page that clearly matched the request: the service, the city and what was included. That is a pattern worth copying, though one answer cannot prove why a firm was picked."
+      },
+      {
+        "type": "p",
+        "text": "Your own website carries weight. A study by [Yext](https://www.yext.com/research/articles/ai-citations-user-locations-query-context) of 6.8 million AI citations found that 52.15% of Gemini's citations came from websites that brands control. The data covered finance, food, healthcare and retail between July and August 2025."
+      },
+      {
+        "type": "donut",
+        "title": "Where Gemini citations came from",
+        "center": {
+          "value": "52%",
+          "label": "brand sites"
+        },
+        "parts": [
+          {
+            "label": "Brand-owned websites",
+            "value": 52.15,
+            "display": "52.15%",
+            "color": "#E62E6B"
+          },
+          {
+            "label": "All other sources",
+            "value": 47.85,
+            "display": "47.85%",
+            "color": "#d6d6d6"
+          }
+        ],
+        "source": {
+          "label": "Yext, analysis of 6.8 million AI citations, October 2025",
+          "href": "https://www.yext.com/research/articles/ai-citations-user-locations-query-context"
+        }
+      },
+      {
+        "type": "h2",
+        "text": "How do you rank in Google Gemini, step by step?"
+      },
+      {
+        "type": "p",
+        "text": "**Start by testing what Gemini says today, then fix access, pages, facts and mentions in that order.** Each step below builds on the one before."
+      },
+      {
+        "type": "steps",
+        "title": "The Gemini SEO routine",
+        "items": [
+          {
+            "title": "Write your test questions",
+            "text": "List 10 to 20 questions a buyer would ask, without your brand name. Add two or three that ask about your business directly."
+          },
+          {
+            "title": "Record the answers",
+            "text": "Note who is named, which pages are linked and anything wrong about you. Use a new chat each time."
+          },
+          {
+            "title": "Check access",
+            "text": "Make sure your key pages are indexed by Google and that your robots.txt does not block what you want Gemini to use."
+          },
+          {
+            "title": "Fix your service pages",
+            "text": "Give each service and location its own clear page with direct answers."
+          },
+          {
+            "title": "Correct your facts elsewhere",
+            "text": "Update listings, directories and profiles so they match your website."
+          },
+          {
+            "title": "Earn mentions",
+            "text": "Get included where buyers and journalists already look."
+          },
+          {
+            "title": "Test again",
+            "text": "Repeat the same questions each month and compare."
+          }
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "Does robots.txt affect Gemini?"
+      },
+      {
+        "type": "p",
+        "text": "Yes, through a setting called Google-Extended. Google says this robots.txt token controls whether your content may be used to train future Gemini models and to ground answers in products such as the Gemini app. Google also says it has no effect on inclusion or ranking in Google Search, and it does not control AI Overviews."
+      },
+      {
+        "type": "image",
+        "src": "/insights/gemseo-3.jpg",
+        "alt": "The maai.agency robots.txt file allowing all user agents except the api folder",
+        "caption": "Our own robots.txt. It has no rule against Google-Extended, so that token is allowed."
+      },
+      {
+        "type": "p",
+        "text": "Open yourdomain.com/robots.txt and look for these lines. If they are there and you want to appear in Gemini, discuss removing them with whoever manages your site."
+      },
+      {
+        "type": "code",
+        "title": "A rule that opts your whole site out",
+        "code": "User-agent: Google-Extended\nDisallow: /"
+      },
+      {
+        "type": "h3",
+        "text": "What should your pages say?"
+      },
+      {
+        "type": "p",
+        "text": "Write each page so a single paragraph makes sense on its own. Name your business, the service and the place, then give the facts a buyer would compare."
+      },
+      {
+        "type": "rewrite",
+        "title": "Make a passage easy to quote",
+        "before": "We pride ourselves on delivering tailored solutions that exceed expectations across the region.",
+        "after": "Our company cleans offices in Leeds on weekday evenings. Contracts include washrooms, kitchens and internal glass, with a named supervisor.",
+        "note": "An illustrative example."
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "lead": "Answer first.",
+            "text": "Put the direct answer under each heading, then the detail."
+          },
+          {
+            "lead": "Show the facts.",
+            "text": "Services, areas, prices or price ranges, accreditations and how to get in touch."
+          },
+          {
+            "lead": "Show who knows it.",
+            "text": "Name the people behind advice and say what experience they have."
+          },
+          {
+            "lead": "Keep it current.",
+            "text": "Update anything that has changed, and remove old offers."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Our guide to [E-E-A-T](/insights/e-e-a-t) explains how to show experience and trust."
+      },
+      {
+        "type": "h3",
+        "text": "Which sources outside your website help?"
+      },
+      {
+        "type": "p",
+        "text": "Look at the pages Gemini linked in your tests. Those are your first targets. They often include:"
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "lead": "Business listings.",
+            "text": "Your Google Business Profile, with accurate categories, hours and service areas."
+          },
+          {
+            "lead": "Trade directories and membership bodies.",
+            "text": "Listings buyers use to check a supplier."
+          },
+          {
+            "lead": "Comparison and best-of articles.",
+            "text": "Ask to be considered, and give the writer facts they can check."
+          },
+          {
+            "lead": "News and trade press.",
+            "text": "Original data or expert comment gives others a reason to name you."
+          },
+          {
+            "lead": "Reviews.",
+            "text": "Ask real customers, reply to them and never write your own."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "What should you not do for Gemini SEO?"
+      },
+      {
+        "type": "p",
+        "text": "**Do not look for a shortcut that only an AI is meant to see.** Hidden text, fake reviews and pages churned out for every possible question put your reputation and your Google rankings at risk."
+      },
+      {
+        "type": "compare",
+        "title": "Where to spend your time",
+        "columns": [
+          {
+            "title": "Worth doing",
+            "tone": "good",
+            "items": [
+              "One strong page per service and location",
+              "Consistent business details everywhere",
+              "Real reviews and real mentions",
+              "A monthly answer check"
+            ]
+          },
+          {
+            "title": "Skip",
+            "tone": "bad",
+            "items": [
+              "Hidden instructions aimed at AI",
+              "Dozens of near-identical city pages",
+              "Paid or invented reviews",
+              "Promises of a guaranteed position"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Structured data helps Google understand a page, so keep it accurate. It is not a switch that puts you into Gemini answers."
+      },
+      {
+        "type": "h2",
+        "text": "What are people asking about Gemini SEO?"
+      },
+      {
+        "type": "p",
+        "text": "**Google's People also ask box shows that many searchers want to know whether Gemini helps with SEO work at all.** That is a different question from appearing in Gemini's answers."
+      },
+      {
+        "type": "image",
+        "src": "/insights/gemseo-4.jpg",
+        "alt": "Google People also ask box for gemini seo with four questions",
+        "caption": "People also ask for \"gemini seo\" on Google UK."
+      },
+      {
+        "type": "p",
+        "text": "Gemini can help you draft outlines, group questions and spot gaps. Check every fact it gives you before publishing, and add what only your business knows."
+      },
+      {
+        "type": "image",
+        "src": "/insights/gemseo-2.jpg",
+        "alt": "Google AI Overview for how to rank in gemini advising technical SEO, indexing and answer-first content",
+        "caption": "Google's AI Overview for \"how to rank in gemini\" points to indexing and answer-first content."
+      },
+      {
+        "type": "h2",
+        "text": "How do you measure Gemini SEO results?"
+      },
+      {
+        "type": "p",
+        "text": "**Track three things: whether you are named, whether you are linked and whether visitors arrive.** A single answer can mislead, so look at the pattern across your question list."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Measure",
+          "How to check it",
+          "How often"
+        ],
+        "rows": [
+          [
+            "Mentions",
+            "Share of your test questions where your business is named",
+            "Monthly"
+          ],
+          [
+            "Citations",
+            "Share of answers that link to your pages",
+            "Monthly"
+          ],
+          [
+            "Accuracy",
+            "Wrong prices, services or locations in answers",
+            "Monthly"
+          ],
+          [
+            "Visits",
+            "Referrals from gemini.google.com in Google Analytics 4",
+            "Monthly"
+          ],
+          [
+            "Enquiries",
+            "Forms and calls from those visits, plus asking new customers",
+            "Ongoing"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Some visits arrive without a clear referrer, so analytics will undercount. Our guide to [tracking AI traffic](/insights/track-ai-traffic) shows how to set up the reports."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Can you pay to rank in Google Gemini?",
+        "a": "We know of no way to buy a place in Gemini's standard answers. Focus on clear pages, accurate listings and real mentions."
+      },
+      {
+        "q": "Is Gemini SEO different from normal SEO?",
+        "a": "It builds on normal SEO. You still need pages Google can index and trust, and you also check what the answers say and which sources they use."
+      },
+      {
+        "q": "How long does Gemini SEO take?",
+        "a": "Corrections to indexed pages can show up quite quickly, while earning mentions takes months. No timing is guaranteed."
+      },
+      {
+        "q": "Should you block Google-Extended?",
+        "a": "Block it if you do not want your content used to train or ground Gemini. If you want Gemini to be able to use your pages, leave it allowed."
+      },
+      {
+        "q": "Why does Gemini give different answers to the same question?",
+        "a": "Wording, location, earlier chat and the sources found can all change a reply. Use the same questions in new chats and compare over time."
+      }
+    ]
   }
 ];
 
