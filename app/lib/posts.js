@@ -32339,6 +32339,481 @@ const ALL_POSTS = [
         "a": "Start with a complete Google My Business listing, reviews, a clear page for each site and local partnerships with movers and agents."
       }
     ]
+  },
+  {
+    "slug": "topic-clusters",
+    "seoTitle": "Topic Clusters in 2027: Plan Pillar Pages That Rank",
+    "title": "Topic Clusters in 2027: How to Plan Pillar Pages That Rank in Google and AI Answers",
+    "description": "Topic clusters explained: choose a topic, map your pillar and cluster pages, link them well and measure results in Google and in AI search answers.",
+    "date": "2026-12-14",
+    "author": "team",
+    "topics": [
+      "SEO - Begins",
+      "B2B"
+    ],
+    "industries": [],
+    "image": "/insights/topic-clusters-banner.jpg",
+    "intro": "You have published dozens of posts, yet each one sits on its own and few of them rank. Topic clusters fix the structure behind that problem. You choose a subject, give it one strong pillar page, answer the related questions on their own pages and link them all together. This guide shows you how to plan topic clusters and site architecture that readers, Google and AI search can follow.",
+    "tldr": [
+      "Topic clusters are one pillar page plus focused pages on related questions, linked both ways.",
+      "AI search runs related queries, so covering follow-up questions gives your site more chances to be cited.",
+      "Choose a topic tied to revenue that splits into at least five separate questions.",
+      "Map every page, its question and its links before you write.",
+      "Measure the cluster as a group: visibility, overlap, AI citations and enquiries."
+    ],
+    "body": [
+      {
+        "type": "h2",
+        "text": "What are topic clusters?"
+      },
+      {
+        "type": "p",
+        "text": "**Topic clusters are groups of linked pages that cover one subject together.** A broad pillar page introduces the whole subject, and each cluster page answers one narrower question in detail. Every cluster page links to the pillar, and the pillar links back to every cluster page."
+      },
+      {
+        "type": "p",
+        "text": "In plain English, you stop publishing one-off posts and start building a small, organised library around each thing you sell. A reader can begin anywhere and find the next answer in one click."
+      },
+      {
+        "type": "image",
+        "src": "/insights/tclus-1.jpg",
+        "alt": "Google AI Overview defining topic clusters as interlinked pages around a core subject, with a pillar page and cluster pages",
+        "caption": "Google UK's AI Overview for \"what are topic clusters in seo\", 14 December 2026."
+      },
+      {
+        "type": "h3",
+        "text": "What is the difference between a pillar page and a topic cluster?"
+      },
+      {
+        "type": "p",
+        "text": "The pillar page is one page. The topic cluster is the pillar page plus all the supporting pages and the links between them."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Part",
+          "Job",
+          "How many"
+        ],
+        "rows": [
+          [
+            "Pillar page",
+            "Gives an overview of the whole subject and sends readers to the detail",
+            "One per cluster"
+          ],
+          [
+            "Cluster page",
+            "Answers one question or task in full",
+            "As many as buyers have separate questions"
+          ],
+          [
+            "Internal links",
+            "Connect the pages so people and crawlers can follow them",
+            "Both directions, plus useful side links"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Why do topic clusters help you rank in Google and AI answers?"
+      },
+      {
+        "type": "p",
+        "text": "**Topic clusters help because search now looks for answers to many related questions at once.** Google says AI Overviews and AI Mode may use query fan-out, which means running several related searches to build one answer. A site with a clear page for each of those questions has more chances to be picked."
+      },
+      {
+        "type": "p",
+        "text": "Research from [Surfer](https://surfer.ai/blog/query-fan-out/) points the same way. Among 10,000 keywords, pages ranking for the main query and at least one related fan-out query were 161% more likely to be cited in an AI Overview than pages ranking for the main query alone."
+      },
+      {
+        "type": "hbar",
+        "title": "Share of AI Overview cited pages that rank",
+        "unit": "%",
+        "max": 100,
+        "series": [
+          {
+            "name": "Cited pages",
+            "color": "#E62E6B"
+          }
+        ],
+        "rows": [
+          {
+            "label": "Ranks for the main query and a fan-out query",
+            "value": 51.2
+          },
+          {
+            "label": "Ranks for the main query only",
+            "value": 19.6
+          }
+        ],
+        "source": {
+          "label": "Surfer, study of 10,000 keywords, page updated 2 December 2026",
+          "href": "https://surfer.ai/blog/query-fan-out/"
+        }
+      },
+      {
+        "type": "p",
+        "text": "Ranking still matters, but it is no longer the whole story. [Ahrefs](https://ahrefs.com/blog/ai-overview-citations-top-10/) found that 37.9% of AI Overview citations came from the first ten results, 31.2% from positions 11 to 100 and 31% from beyond the top 100."
+      },
+      {
+        "type": "donut",
+        "title": "Where AI Overview citations rank",
+        "center": {
+          "value": "38%",
+          "label": "top 10"
+        },
+        "parts": [
+          {
+            "label": "Top 10",
+            "value": 37.9,
+            "display": "37.9%",
+            "color": "#E62E6B"
+          },
+          {
+            "label": "Positions 11 to 100",
+            "value": 31.2,
+            "display": "31.2%",
+            "color": "#8a8a8a"
+          },
+          {
+            "label": "Beyond 100",
+            "value": 31.0,
+            "display": "31%",
+            "color": "#d6d6d6"
+          }
+        ],
+        "source": {
+          "label": "Ahrefs, 863,000 keyword results and 4 million AI Overview URLs, March 2026",
+          "href": "https://ahrefs.com/blog/ai-overview-citations-top-10/"
+        }
+      },
+      {
+        "type": "p",
+        "text": "Both studies show patterns, and neither proves that building a cluster will get you cited. The practical takeaway: cover the follow-up questions properly, so your site has a strong page ready for each one."
+      },
+      {
+        "type": "h2",
+        "text": "How do you choose a topic for a cluster?"
+      },
+      {
+        "type": "p",
+        "text": "**Choose a subject that is tied to something you sell and is wide enough to hold several separate questions.** If it only has one real question, it is a single article. If it could fill a whole website, split it."
+      },
+      {
+        "type": "p",
+        "text": "Run your idea through these four tests before you plan any pages."
+      },
+      {
+        "type": "checklist",
+        "title": "Is this a good cluster topic?",
+        "items": [
+          "**It leads to revenue.** A reader of the pillar page could reasonably become a customer.",
+          "**It splits cleanly.** You can name at least five questions that need their own page.",
+          "**You know it first hand.** Someone in your business can add detail a general writer would not have.",
+          "**You can keep it current.** You have the time to review the pages when prices, rules or tools change."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "For example, an accounting firm might choose \"payroll for small businesses\". \"Accounting\" is far too wide, and \"how to read a payslip\" is one article inside the cluster."
+      },
+      {
+        "type": "h2",
+        "text": "How do you find the subtopics for a topic cluster?"
+      },
+      {
+        "type": "p",
+        "text": "**Start with the questions Google already connects to your topic, then add the ones your customers ask you.** Search your main phrase and note the People also ask box and the People also search for list at the foot of the page."
+      },
+      {
+        "type": "image",
+        "src": "/insights/tclus-2.jpg",
+        "alt": "Google People also ask box with three questions about topic clusters",
+        "caption": "People also ask on Google UK shows follow-up questions, each a possible section or cluster page."
+      },
+      {
+        "type": "image",
+        "src": "/insights/tclus-3.jpg",
+        "alt": "Google People also search for panel listing related topic cluster searches",
+        "caption": "People also search for shows the neighbouring searches around the same subject."
+      },
+      {
+        "type": "p",
+        "text": "Then collect questions from sales calls, support emails and the search box on your own site. For search volumes and buyer terms, follow our guide to [B2B keyword research](/insights/b2b-keyword-research)."
+      },
+      {
+        "type": "h3",
+        "text": "Should every keyword get its own page?"
+      },
+      {
+        "type": "p",
+        "text": "No. Give a question its own page only when the reader wants something different from what your other pages give. Two phrases that bring up the same kind of results belong on one page. Our guide to [search intent](/insights/search-intent) shows how to check that."
+      },
+      {
+        "type": "h2",
+        "text": "How do you plan a pillar page and its cluster pages?"
+      },
+      {
+        "type": "p",
+        "text": "**Plan the whole map before you write anything.** One sheet with every page, its question and its links will stop you writing the same article twice."
+      },
+      {
+        "type": "image",
+        "src": "/insights/tclus-4.jpg",
+        "alt": "Diagram of a topic cluster with a warehouse management system pillar page linked to six cluster pages",
+        "caption": "An illustrative cluster for a warehouse software company."
+      },
+      {
+        "type": "steps",
+        "title": "Build your cluster map",
+        "items": [
+          {
+            "title": "List what you already have",
+            "text": "Export your page list from your CMS or sitemap and mark every page that touches the topic."
+          },
+          {
+            "title": "Give each question one owner",
+            "text": "Put each question next to a single page. If two pages claim it, merge them or give one a different job."
+          },
+          {
+            "title": "Mark each page",
+            "text": "Label it keep, update, merge or write new. Redirect any page you merge to the one that remains."
+          },
+          {
+            "title": "Draft the pillar outline",
+            "text": "Use one H2 for each major subtopic, with a short direct answer and a link to the cluster page that goes further."
+          },
+          {
+            "title": "Set the publishing order",
+            "text": "Start with the pages closest to a buying decision, then fill in the earlier questions."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "A simple planning sheet needs only five columns. Here is how the first rows might look."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Page",
+          "Question it answers",
+          "Address",
+          "Status",
+          "Links to"
+        ],
+        "rows": [
+          [
+            "Pillar",
+            "What is a warehouse management system?",
+            "/warehouse-management-system",
+            "Write new",
+            "All cluster pages"
+          ],
+          [
+            "Cost",
+            "What does warehouse software cost?",
+            "/warehouse-software-cost",
+            "Update",
+            "Pillar, how to choose"
+          ],
+          [
+            "Comparison",
+            "WMS or ERP: which do you need?",
+            "/wms-vs-erp",
+            "Write new",
+            "Pillar, set-up"
+          ]
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "What should go on the pillar page?"
+      },
+      {
+        "type": "p",
+        "text": "The pillar page should answer the broad question near the top, then walk through each subtopic briefly. Keep each section short enough that the cluster page still has a job."
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "lead": "A direct definition.",
+            "text": "Answer the main question in the first 40 to 60 words."
+          },
+          {
+            "lead": "A contents list.",
+            "text": "Let readers jump to the part they need."
+          },
+          {
+            "lead": "One section per subtopic.",
+            "text": "A short answer, one useful detail and a link."
+          },
+          {
+            "lead": "A next step.",
+            "text": "Say what a ready buyer should do, such as book a demo or ask for a quote."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "A pillar page does not have to be very long. It has to be complete as an overview and easy to scan."
+      },
+      {
+        "type": "h2",
+        "text": "How should you link a topic cluster?"
+      },
+      {
+        "type": "p",
+        "text": "**Link every cluster page to its pillar, link the pillar to every cluster page, and add side links only where a reader would want them.** Use anchor text (the clickable words) that describes the page you are linking to."
+      },
+      {
+        "type": "compare",
+        "title": "Cluster links that help and links that do not",
+        "columns": [
+          {
+            "title": "Do",
+            "tone": "good",
+            "items": [
+              "Place the link inside the sentence where the question comes up",
+              "Use wording such as \"warehouse software cost\"",
+              "Add the pillar link early on each cluster page"
+            ]
+          },
+          {
+            "title": "Avoid",
+            "tone": "bad",
+            "items": [
+              "A long block of links at the foot of the page",
+              "Anchors such as \"click here\" or \"read more\"",
+              "Publishing a page that nothing links to"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Then check what Google can see. In Search Console, open **Links** and look at the internal links table. It shows which of your pages receive the most links from the rest of your site."
+      },
+      {
+        "type": "image",
+        "src": "/insights/tclus-5.jpg",
+        "alt": "Search Console internal links report for maai.agency listing top linked pages and their link counts",
+        "caption": "The internal links report for our own site, 14 December 2026."
+      },
+      {
+        "type": "p",
+        "text": "On our own report, menu pages sit near the top because every page links to them. Compare your pillar page with its cluster pages: if a pillar has very few links, it is being treated as just another post. Our [internal linking guide](/insights/internal-linking) covers the full method."
+      },
+      {
+        "type": "h2",
+        "text": "How should your URLs and site structure look?"
+      },
+      {
+        "type": "p",
+        "text": "**Use short, readable addresses and keep every cluster page within a few clicks of the home page.** You do not need folders that copy your cluster map, because the links are what connect the pages."
+      },
+      {
+        "type": "p",
+        "text": "If your site already uses folders, such as /guides/payroll/, stay consistent. Do not move pages that already rank just to make the addresses look tidy. If you must change one, set a permanent redirect and update the internal links."
+      },
+      {
+        "type": "p",
+        "text": "Before launch, make sure each page is indexable, appears in your sitemap and shows its links in the page HTML. Our [technical SEO audit checklist](/insights/technical-seo-audit) walks through those checks."
+      },
+      {
+        "type": "h2",
+        "text": "What do topic clusters look like for different businesses?"
+      },
+      {
+        "type": "p",
+        "text": "**The shape stays the same, but the pillar follows what your buyer is trying to get done.** Here are three illustrative examples."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Business",
+          "Pillar page",
+          "Cluster pages"
+        ],
+        "rows": [
+          [
+            "Dental practice",
+            "Dental implants",
+            "Cost, healing time, implants vs bridges, who is suitable, aftercare"
+          ],
+          [
+            "Property manager",
+            "Letting a flat",
+            "Landlord duties, deposits, tenant checks, repairs, ending a tenancy"
+          ],
+          [
+            "HR software firm",
+            "Employee onboarding",
+            "Checklist, first week plan, remote starters, documents, how to measure it"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "A local business may need only four or five cluster pages. A software firm with several buyer roles may need more, planned as part of a wider [B2B content marketing](/insights/b2b-content-marketing) programme."
+      },
+      {
+        "type": "h2",
+        "text": "How do you measure a topic cluster?"
+      },
+      {
+        "type": "p",
+        "text": "**Measure the cluster as one group.** A single page can dip while the group as a whole gains, so add the figures together before you judge."
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "lead": "Search visibility.",
+            "text": "In Search Console, filter Performance to the cluster's pages and record clicks, impressions and the queries they appear for."
+          },
+          {
+            "lead": "Overlap.",
+            "text": "If two of your pages keep swapping places for the same query, merge them or sharpen their jobs."
+          },
+          {
+            "lead": "AI answers.",
+            "text": "Ask a fixed list of buyer questions each month and note whether your pages are cited."
+          },
+          {
+            "lead": "Enquiries.",
+            "text": "Track forms, calls and demo requests that start on a cluster page."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Review the map every quarter. Add pages for new questions, refresh the facts and remove links that point to pages you have retired."
+      }
+    ],
+    "faq": [
+      {
+        "q": "How many cluster pages does a topic cluster need?",
+        "a": "There is no fixed number. Create one page for each question that needs its own answer. Many small business clusters work with five to ten pages."
+      },
+      {
+        "q": "Should you write the pillar page or the cluster pages first?",
+        "a": "Outline the pillar first so the map is clear. You can then publish the most valuable cluster pages while the pillar is being finished, and link them as soon as it goes live."
+      },
+      {
+        "q": "Can you build a topic cluster from old blog posts?",
+        "a": "Yes. Group the posts by question, merge the ones that repeat each other, update what is out of date and link them to a new or improved pillar page."
+      },
+      {
+        "q": "How long does a topic cluster take to work?",
+        "a": "It depends on your site and competition. Expect to judge it over several months, starting with whether the new pages are indexed and gaining impressions."
+      },
+      {
+        "q": "Do topic clusters work for small websites?",
+        "a": "Yes. One well-planned cluster around your most profitable service is usually a better start than many unrelated posts."
+      }
+    ]
   }
 ];
 
