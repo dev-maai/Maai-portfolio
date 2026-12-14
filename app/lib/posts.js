@@ -33642,6 +33642,544 @@ const ALL_POSTS = [
         "a": "Wording, location, earlier chat and the sources found can all change a reply. Use the same questions in new chats and compare over time."
       }
     ]
+  },
+  {
+    "slug": "healthcare-seo-keywords",
+    "seoTitle": "Healthcare SEO Keywords 2027: List for Clinics",
+    "title": "Healthcare SEO Keywords in 2027: Keyword List for Clinics, Dentists and Health Brands",
+    "description": "A list of healthcare SEO keywords with UK search volumes for dentists, private clinics, therapists and health brands, and how to turn them into pages.",
+    "date": "2026-12-14",
+    "author": "team",
+    "topics": [
+      "SEO - Begins",
+      "B2C"
+    ],
+    "industries": [],
+    "image": "/insights/healthcare-seo-keywords-banner.jpg",
+    "intro": "Patients rarely search the way clinicians speak. They type a worry, a treatment and a place, often with \"private\" or \"cost\" attached. The right healthcare SEO keywords help your pages meet those searches. This guide gives you a working list for clinics, dentists, therapists and health brands, with UK search volumes, and shows how to use it.",
+    "tldr": [
+      "Group healthcare SEO keywords by service and by what the patient wants to do.",
+      "In our December 2026 check, \"dentist near me\" had 135,000 UK searches a month.",
+      "Give each service one page and fold price and near me versions into it.",
+      "Do not build promotional pages around prescription-only medicine names.",
+      "Judge keywords by appointments booked as well as rankings."
+    ],
+    "body": [
+      {
+        "type": "h2",
+        "text": "What are healthcare SEO keywords?"
+      },
+      {
+        "type": "p",
+        "text": "**Healthcare SEO keywords are the words people type when they look for care, treatment or health products.** They include service names, symptoms, prices, places and questions. The useful ones match something you genuinely offer."
+      },
+      {
+        "type": "p",
+        "text": "In plain English, they are your patients' words, which are often simpler than clinical ones. Someone may search \"ear wax removal near me\" long before they search for the name of a procedure."
+      },
+      {
+        "type": "image",
+        "src": "/insights/hckw-1.jpg",
+        "alt": "Google AI Overview for healthcare seo keywords, advising grouping by patient intent and plain language",
+        "caption": "Google UK's AI Overview for \"healthcare seo keywords\", 14 December 2026."
+      },
+      {
+        "type": "h2",
+        "text": "Which healthcare SEO keywords get the most searches in the UK?"
+      },
+      {
+        "type": "p",
+        "text": "**Among the terms we checked, broad product and local searches are the largest.** \"Magnesium glycinate\" and \"dentist near me\" both pass 100,000 searches a month."
+      },
+      {
+        "type": "stats",
+        "title": "Monthly UK searches for four high-volume health terms",
+        "items": [
+          {
+            "value": "165,000",
+            "label": "magnesium glycinate"
+          },
+          {
+            "value": "135,000",
+            "label": "dentist near me"
+          },
+          {
+            "value": "74,000",
+            "label": "invisalign"
+          },
+          {
+            "value": "33,100",
+            "label": "chiropractor near me"
+          }
+        ],
+        "source": {
+          "label": "Semrush",
+          "note": "UK monthly search volume, checked by MAAI in December 2026"
+        }
+      },
+      {
+        "type": "p",
+        "text": "Volume is only a starting point. A smaller term such as \"private ultrasound scan\" can be worth more to a clinic that offers it than a huge term it cannot satisfy. All figures below come from the same Semrush check, and they change through the year."
+      },
+      {
+        "type": "h2",
+        "text": "What are the best SEO keywords for dentists?"
+      },
+      {
+        "type": "p",
+        "text": "**Dental practices should cover three kinds of search: finding a dentist, choosing a treatment and checking the price.** Build a page for each treatment you offer."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Keyword",
+          "UK searches a month",
+          "Page to build"
+        ],
+        "rows": [
+          [
+            "dentist near me",
+            "135,000",
+            "Practice page and Google Business Profile"
+          ],
+          [
+            "invisalign",
+            "74,000",
+            "Invisalign page"
+          ],
+          [
+            "teeth whitening",
+            "60,500",
+            "Whitening page"
+          ],
+          [
+            "dental implants",
+            "22,200",
+            "Implants page"
+          ],
+          [
+            "emergency dentist",
+            "18,100",
+            "Emergency appointments page"
+          ],
+          [
+            "private dentist",
+            "6,600",
+            "Private care and fees page"
+          ],
+          [
+            "dental implants cost",
+            "5,400",
+            "Implant prices section"
+          ],
+          [
+            "how much does invisalign cost",
+            "3,600",
+            "Invisalign prices section"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Interest changes over time, so look at the trend before you plan a campaign. Google Trends is free and shows relative interest, not search counts."
+      },
+      {
+        "type": "image",
+        "src": "/insights/hckw-3.jpg",
+        "alt": "Google Trends comparison of dental implants, invisalign and teeth whitening in the United Kingdom over five years",
+        "caption": "UK interest over five years on Google Trends. A short spike, such as the one for dental implants, is not a lasting rise in demand."
+      },
+      {
+        "type": "h2",
+        "text": "Which keywords work for private clinics and GPs?"
+      },
+      {
+        "type": "p",
+        "text": "**Private clinics should target the exact service, with \"private\", \"near me\", the town or the price.** These words show that the searcher is ready to compare providers."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Keyword",
+          "UK searches a month",
+          "Page to build"
+        ],
+        "rows": [
+          [
+            "ear wax removal near me",
+            "18,100",
+            "Ear wax removal page"
+          ],
+          [
+            "mole removal",
+            "12,100",
+            "Mole removal page"
+          ],
+          [
+            "private gp near me",
+            "6,600",
+            "Location page"
+          ],
+          [
+            "private gp",
+            "5,400",
+            "Private GP service page"
+          ],
+          [
+            "private blood test",
+            "3,600",
+            "Blood tests and prices page"
+          ],
+          [
+            "private dermatologist",
+            "3,600",
+            "Dermatology page"
+          ],
+          [
+            "private ultrasound scan",
+            "1,600",
+            "Scan types and prices page"
+          ],
+          [
+            "private health screening",
+            "1,300",
+            "Screening packages page"
+          ],
+          [
+            "private gp cost",
+            "590",
+            "Fees page"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Google's own suggestions show how people narrow a search. Type your service followed by a space and note the places and qualifiers that appear."
+      },
+      {
+        "type": "image",
+        "src": "/insights/hckw-2.jpg",
+        "alt": "Google search box suggestions for private gp showing London, Canary Wharf, near me, appointment, Birmingham, Leeds and Manchester",
+        "caption": "Suggestions for \"private gp\" on Google UK. Suggestions vary with the searcher's location."
+      },
+      {
+        "type": "h2",
+        "text": "Which keywords suit physiotherapy, therapy and allied health practices?"
+      },
+      {
+        "type": "p",
+        "text": "**Most of these searches are local, so your location pages and business listing do much of the work.**"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Keyword",
+          "UK searches a month",
+          "Page to build"
+        ],
+        "rows": [
+          [
+            "chiropractor near me",
+            "33,100",
+            "Practice page per location"
+          ],
+          [
+            "sports massage near me",
+            "18,100",
+            "Sports massage page"
+          ],
+          [
+            "podiatrist near me",
+            "14,800",
+            "Podiatry page"
+          ],
+          [
+            "physiotherapy near me",
+            "12,100",
+            "Physiotherapy location page"
+          ],
+          [
+            "optician near me",
+            "9,900",
+            "Practice page"
+          ],
+          [
+            "hearing test near me",
+            "6,600",
+            "Hearing test page"
+          ],
+          [
+            "osteopath near me",
+            "5,400",
+            "Osteopathy page"
+          ],
+          [
+            "private physiotherapy",
+            "3,600",
+            "Fees and booking page"
+          ],
+          [
+            "counselling near me",
+            "2,900",
+            "Counselling page"
+          ],
+          [
+            "private therapist",
+            "320",
+            "Section on the therapy page"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "For the listing and review side of \"near me\" searches, see our guide to [digital marketing for doctors](/insights/digital-marketing-for-doctors)."
+      },
+      {
+        "type": "h2",
+        "text": "Which keywords should health brands target?"
+      },
+      {
+        "type": "p",
+        "text": "**Health brands should pair ingredient and product terms with buying and safety questions.** These searches are national, and shoppers often compare forms and doses."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Keyword",
+          "UK searches a month",
+          "Page to build"
+        ],
+        "rows": [
+          [
+            "magnesium glycinate",
+            "165,000",
+            "Product page and ingredient guide"
+          ],
+          [
+            "collagen powder",
+            "60,500",
+            "Category page"
+          ],
+          [
+            "vitamin d supplements",
+            "8,100",
+            "Category page with a buying guide"
+          ],
+          [
+            "gut health supplements",
+            "4,400",
+            "Range page with plain explanations"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Check every claim before you publish it. In Great Britain, health claims about foods and supplements must be authorised ones, and a popular keyword does not change that."
+      },
+      {
+        "type": "h2",
+        "text": "Which question keywords do patients search?"
+      },
+      {
+        "type": "p",
+        "text": "**Question keywords show what a patient needs to know before booking.** They are good material for sections on service pages and for short articles, even when tools show little volume for them."
+      },
+      {
+        "type": "p",
+        "text": "Use these patterns with your own services, then check each one in Google to see whether real results exist."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Pattern",
+          "Example",
+          "Where to answer it"
+        ],
+        "rows": [
+          [
+            "How much does [treatment] cost",
+            "How much does a private ear wax removal cost",
+            "Price section on the service page"
+          ],
+          [
+            "Does [treatment] hurt",
+            "Does a dental implant hurt",
+            "Questions section"
+          ],
+          [
+            "How long does [treatment] take",
+            "How long does Invisalign take",
+            "Service page"
+          ],
+          [
+            "Do I need a referral for [service]",
+            "Do I need a referral for private physiotherapy",
+            "Booking or FAQ page"
+          ],
+          [
+            "[Treatment] or [treatment]",
+            "Implant or bridge",
+            "Comparison article"
+          ],
+          [
+            "When should I see a [clinician]",
+            "When should I see a podiatrist",
+            "Advice article reviewed by a clinician"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Answer each question in the first sentence or two, in plain words, and say when the answer depends on an examination. That helps the reader and makes the passage easier for search and AI tools to quote."
+      },
+      {
+        "type": "h2",
+        "text": "How do you choose which healthcare keywords to target first?"
+      },
+      {
+        "type": "p",
+        "text": "**Start with services you can deliver now, that patients pay for and where you have a real chance of being found.** A new clinic is unlikely to lead for a national head term, but it can compete for its own town."
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "lead": "Value.",
+            "text": "What is a new patient for this service worth over a year?"
+          },
+          {
+            "lead": "Capacity.",
+            "text": "Do you have the clinician time to take more bookings?"
+          },
+          {
+            "lead": "Intent.",
+            "text": "Is the person ready to book, comparing or just reading?"
+          },
+          {
+            "lead": "Competition.",
+            "text": "Who shows for the term now: clinics like yours, directories or national bodies?"
+          },
+          {
+            "lead": "Fit.",
+            "text": "Can you say something useful and specific that a general site cannot?"
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Score each service from one to three on these points and build the highest scores first. Review the scores when you add a clinician, a site or a new treatment."
+      },
+      {
+        "type": "h2",
+        "text": "How do you turn a keyword list into pages?"
+      },
+      {
+        "type": "p",
+        "text": "**Give each service one page, then fold close variations into it.** \"Private GP\" and \"private GP cost\" can usually share a page with a clear fees section."
+      },
+      {
+        "type": "steps",
+        "title": "From list to pages",
+        "items": [
+          {
+            "title": "Cross out what you do not offer",
+            "text": "Ranking for a treatment you cannot provide wastes the visit."
+          },
+          {
+            "title": "Group by service",
+            "text": "Put price, near me and question versions beside the service they belong to."
+          },
+          {
+            "title": "Check the results page",
+            "text": "Search each term. If Google shows a map, work on your listing. If it shows guides, write one."
+          },
+          {
+            "title": "Add your places",
+            "text": "Create location pages only where you see patients, with details unique to that site."
+          },
+          {
+            "title": "Get a clinical check",
+            "text": "Have a qualified person review medical content and name them on the page."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "For planning articles around these pages, see our guide to [healthcare content marketing](/insights/healthcare-content-marketing)."
+      },
+      {
+        "type": "h2",
+        "text": "Which healthcare keywords need care?"
+      },
+      {
+        "type": "p",
+        "text": "**Some terms carry advertising rules, and some searches involve people who are worried or unwell.** Check the rules before you build the page."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "Prescription-only medicines",
+        "text": "UK rules do not allow prescription-only medicines to be advertised to the public. That includes Botox, so a searched term such as \"botox near me\" is not a safe target for a promotional page. Ask the Advertising Standards Authority or your regulator what wording is allowed."
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "lead": "Avoid promises.",
+            "text": "Do not guarantee results or say a treatment is risk free."
+          },
+          {
+            "lead": "Handle reviews carefully.",
+            "text": "Follow your professional regulator's rules on testimonials."
+          },
+          {
+            "lead": "Protect privacy.",
+            "text": "Do not use patient details or photographs without proper consent."
+          },
+          {
+            "lead": "Signpost urgent help.",
+            "text": "Pages about serious symptoms should say when to call 999 or NHS 111."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "How do you check which keywords bring patients?"
+      },
+      {
+        "type": "p",
+        "text": "**Link each keyword group to bookings, not only to rankings.** Search Console shows the queries your pages appear for. Your booking system and call log show which visits became appointments."
+      },
+      {
+        "type": "checklist",
+        "title": "Monthly keyword check",
+        "items": [
+          "**Queries:** which searches showed each service page.",
+          "**Clicks:** whether the title and description are earning visits.",
+          "**Calls and forms:** which pages led to an enquiry.",
+          "**Appointments:** which enquiries were booked.",
+          "**Gaps:** questions patients ask that no page answers yet."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "How many keywords should a clinic target?",
+        "a": "Start with your main services, one page each, plus the questions patients ask about them. A short list that you cover well beats a long list of thin pages."
+      },
+      {
+        "q": "Are \"near me\" keywords worth targeting?",
+        "a": "Yes, though you do not need to repeat the phrase on your pages. Accurate location details, a complete Google Business Profile and genuine reviews help you appear."
+      },
+      {
+        "q": "Should you use medical terms or everyday words?",
+        "a": "Lead with the words patients use, then give the clinical name once so both searches are covered."
+      },
+      {
+        "q": "How often should you update a healthcare keyword list?",
+        "a": "Review it every quarter, and sooner when you add a service, open a site or notice new questions from patients."
+      }
+    ]
   }
 ];
 
