@@ -31362,6 +31362,523 @@ const ALL_POSTS = [
         "a": "Yes. BrightLocal's 2026 survey reports that 97% of consumers read reviews for local businesses, so recent reviews and replies help patients choose you."
       }
     ]
+  },
+  {
+    "slug": "core-web-vitals",
+    "seoTitle": "Core Web Vitals in 2027: Scores Explained and Fixed",
+    "title": "Core Web Vitals in 2027: What the Scores Mean and How to Fix Them",
+    "description": "Core Web Vitals explained for business owners: what good LCP, INP and CLS scores are, how to test your pages for free and how to fix each metric.",
+    "date": "2026-12-14",
+    "author": "team",
+    "topics": [
+      "SEO - Begins",
+      "Everything Marketing"
+    ],
+    "industries": [],
+    "image": "/insights/core-web-vitals-banner.jpg",
+    "intro": "You open a page on your phone, wait for it to appear, tap a button and nothing happens. Then an image loads and pushes the button somewhere else. Core Web Vitals are Google's way of measuring those three frustrations: how fast your main content loads, how quickly the page responds and how much it jumps around. This guide explains what each score means, how to test your own pages for free and what to ask your developer to fix first.",
+    "tldr": [
+      "Core Web Vitals are three measures of page experience: Largest Contentful Paint (loading), Interaction to Next Paint (response) and Cumulative Layout Shift (stability).",
+      "A good score is an LCP of 2.5 seconds or less, an INP of 200 milliseconds or less and a CLS of 0.1 or less, measured at the 75th percentile of real visits.",
+      "In 2025, 48% of websites had good Core Web Vitals on mobile and 56% on desktop, according to the HTTP Archive Web Almanac.",
+      "PageSpeed Insights and the Core Web Vitals report in Search Console are free, and they show different kinds of data.",
+      "Fix the failing metric on your most valuable page types first, then check the results again after 28 days of visits."
+    ],
+    "body": [
+      {
+        "type": "h2",
+        "text": "What are Core Web Vitals?"
+      },
+      {
+        "type": "callout",
+        "variant": "definition",
+        "title": "Definition",
+        "text": "Core Web Vitals are three metrics Google uses to measure the real experience of using a web page: Largest Contentful Paint (LCP) for loading, Interaction to Next Paint (INP) for responsiveness and Cumulative Layout Shift (CLS) for visual stability."
+      },
+      {
+        "type": "p",
+        "text": "Google's AI Overview for \"what are core web vitals\" describes the same three measures, and adds that INP replaced an older metric called First Input Delay in 2024. If a report or an agency still talks about First Input Delay, the advice is out of date."
+      },
+      {
+        "type": "image",
+        "src": "/insights/cwv-1.jpg",
+        "alt": "Google AI Overview for what are core web vitals, explaining Largest Contentful Paint, Interaction to Next Paint and Cumulative Layout Shift with their good scores",
+        "caption": "Google UK's AI Overview for \"what are core web vitals\", 14 December 2026."
+      },
+      {
+        "type": "h3",
+        "text": "What is a good Core Web Vitals score?"
+      },
+      {
+        "type": "p",
+        "text": "A good score means at least three out of four real visits meet the target for each metric. This is called the 75th percentile, and Google measures it separately for mobile and desktop. A page passes only when all three metrics are good."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Metric",
+          "What your visitor feels",
+          "Good",
+          "Needs improvement",
+          "Poor"
+        ],
+        "rows": [
+          [
+            "LCP (Largest Contentful Paint)",
+            "\"Is the page here yet?\"",
+            "2.5 seconds or less",
+            "2.5 to 4 seconds",
+            "Over 4 seconds"
+          ],
+          [
+            "INP (Interaction to Next Paint)",
+            "\"Did my tap work?\"",
+            "200 ms or less",
+            "200 to 500 ms",
+            "Over 500 ms"
+          ],
+          [
+            "CLS (Cumulative Layout Shift)",
+            "\"Why did the page jump?\"",
+            "0.1 or less",
+            "0.1 to 0.25",
+            "Over 0.25"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "LCP times the largest thing a visitor sees in the first screen, usually a main photo or a headline. INP times how long the page takes to show a reaction after a click, tap or key press. CLS is a score, with no unit, for how far content moves without warning."
+      },
+      {
+        "type": "h2",
+        "text": "Do Core Web Vitals affect SEO rankings?"
+      },
+      {
+        "type": "p",
+        "text": "Yes, as one part of page experience. Google highly recommends that site owners achieve good Core Web Vitals for success in Search, and says they align with what its core ranking systems seek to reward. Treat them as a supporting signal: a relevant, useful page still has to come first."
+      },
+      {
+        "type": "p",
+        "text": "The bigger gain is often with the people already on your site. A visitor who can see the price, tap the button and fill in the form without waiting is more likely to become an enquiry. For your business, that makes speed work a sales job as much as an SEO job."
+      },
+      {
+        "type": "p",
+        "text": "Core Web Vitals are one line in a wider health check. For crawling, indexing, redirects and the rest, use our [technical SEO audit checklist](/insights/technical-seo-audit). This guide stays with the three page experience metrics."
+      },
+      {
+        "type": "h2",
+        "text": "How many websites pass Core Web Vitals?"
+      },
+      {
+        "type": "p",
+        "text": "About half. The [HTTP Archive Web Almanac](https://almanac.httparchive.org/en/2025/performance) found that 48% of websites had good Core Web Vitals on mobile in 2025, up from 44% in 2024. On desktop the figure was 56%, up from 55%."
+      },
+      {
+        "type": "hbar",
+        "title": "Websites with good Core Web Vitals",
+        "unit": "%",
+        "max": 100,
+        "series": [
+          {
+            "name": "2024",
+            "color": "#c9c9c9"
+          },
+          {
+            "name": "2025",
+            "color": "#E62E6B"
+          }
+        ],
+        "rows": [
+          {
+            "label": "Mobile",
+            "values": [
+              44,
+              48
+            ]
+          },
+          {
+            "label": "Desktop",
+            "values": [
+              55,
+              56
+            ]
+          }
+        ],
+        "source": {
+          "label": "HTTP Archive Web Almanac 2025, Performance",
+          "href": "https://almanac.httparchive.org/en/2025/performance"
+        }
+      },
+      {
+        "type": "p",
+        "text": "The three metrics are not equally hard. On mobile, loading is where most sites struggle: 62% had a good LCP, against 77% for INP and 81% for CLS."
+      },
+      {
+        "type": "hbar",
+        "title": "Websites with a good score on mobile, 2025",
+        "unit": "%",
+        "max": 100,
+        "series": [
+          {
+            "name": "Mobile",
+            "color": "#E62E6B"
+          }
+        ],
+        "rows": [
+          {
+            "label": "LCP (loading)",
+            "value": 62
+          },
+          {
+            "label": "INP (response)",
+            "value": 77
+          },
+          {
+            "label": "CLS (stability)",
+            "value": 81
+          }
+        ],
+        "source": {
+          "label": "HTTP Archive Web Almanac 2025, Performance",
+          "href": "https://almanac.httparchive.org/en/2025/performance"
+        }
+      },
+      {
+        "type": "p",
+        "text": "That gap is your opportunity. If your pages load their main content quickly on a phone, you are already ahead of a large share of the web."
+      },
+      {
+        "type": "h2",
+        "text": "How do you check Core Web Vitals for free?"
+      },
+      {
+        "type": "p",
+        "text": "Start with PageSpeed Insights for a single page, then use Google Search Console for your whole site. Both are free. The questions Google shows under \"People also ask\" tell you what most owners want to know: how to pass the assessment and what the pass rate is."
+      },
+      {
+        "type": "image",
+        "src": "/insights/cwv-2.jpg",
+        "alt": "Google People Also Ask box for core web vitals with questions about passing the assessment, the pass rate and what LCP and CLS are",
+        "caption": "People Also Ask for \"core web vitals\" on Google UK, 14 December 2026."
+      },
+      {
+        "type": "h3",
+        "text": "How do you test a page in PageSpeed Insights?"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Test one important page",
+            "path": "pagespeed.web.dev > paste the URL > Analyze",
+            "text": "Choose a page that earns money, such as a service page or a quote form, rather than only the homepage."
+          },
+          {
+            "title": "Read the mobile tab first",
+            "text": "Mobile is usually the harder test, and it is where many of your buyers are."
+          },
+          {
+            "title": "Look at the real user panel",
+            "text": "\"Discover what your real users are experiencing\" shows the pass or fail result from actual Chrome visitors over the latest 28 days."
+          },
+          {
+            "title": "Then read the diagnostics",
+            "text": "The lower half runs a test load and lists likely causes, such as heavy images or files that block the page from drawing."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Here is the real user panel for a large public website. All three metrics are green, so the assessment reads Passed."
+      },
+      {
+        "type": "image",
+        "src": "/insights/cwv-3.jpg",
+        "alt": "PageSpeed Insights real user data for gov.uk on mobile showing Core Web Vitals Assessment passed with LCP 0.7 seconds, INP 105 milliseconds and CLS 0",
+        "caption": "PageSpeed Insights field data for gov.uk on mobile, 14 December 2026."
+      },
+      {
+        "type": "h3",
+        "text": "What is the difference between field data and lab data?"
+      },
+      {
+        "type": "p",
+        "text": "Field data comes from real visitors. Lab data comes from one simulated visit on a set device and network. Google's pass or fail decision rests on field data, while lab data helps your developer find the cause."
+      },
+      {
+        "type": "compare",
+        "columns": [
+          {
+            "title": "Field data",
+            "items": [
+              "Real Chrome visitors over 28 days",
+              "Includes INP",
+              "Needs enough traffic to appear",
+              "Use it to judge pass or fail"
+            ]
+          },
+          {
+            "title": "Lab data",
+            "items": [
+              "One test load on an emulated phone",
+              "Cannot measure INP, so it shows Total Blocking Time as a clue",
+              "Available for any public page",
+              "Use it to diagnose and test fixes"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "We ran our own homepage through the mobile test on 14 December 2026. There was no field data, which is normal for a smaller site. In the lab test the page scored 94 for performance with a CLS of 0, yet its LCP was 3.0 seconds, above the 2.5 second target."
+      },
+      {
+        "type": "image",
+        "src": "/insights/cwv-4.jpg",
+        "alt": "PageSpeed Insights lab results for the maai.agency homepage on mobile showing LCP 3.0 seconds, CLS 0 and Total Blocking Time 0 milliseconds",
+        "caption": "Our own homepage in the PageSpeed Insights mobile lab test, 14 December 2026."
+      },
+      {
+        "type": "p",
+        "text": "The lesson for you: a high overall score can sit beside a metric that still needs work. Read each metric on its own, and do not stop at the coloured circle."
+      },
+      {
+        "type": "h3",
+        "text": "How do you use the Core Web Vitals report in Search Console?"
+      },
+      {
+        "type": "p",
+        "text": "The Core Web Vitals report in Search Console groups similar pages and labels them Good, Need improvement or Poor, for mobile and desktop. Because pages built from one template tend to share the same fault, one fix can clear a whole group."
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "lead": "Open the report.",
+            "text": "In Search Console, choose Core Web Vitals in the left menu, then open the mobile report."
+          },
+          {
+            "lead": "Pick the biggest group.",
+            "text": "Start with the Poor issue that affects your most valuable pages."
+          },
+          {
+            "lead": "Validate after fixing.",
+            "text": "Select the validation button on the issue so Google tracks whether real visits improve."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "New to the tool? Our [Google Search Console guide](/insights/google-search-console-guide) walks through the reports that matter."
+      },
+      {
+        "type": "h2",
+        "text": "How do you fix Largest Contentful Paint (LCP)?"
+      },
+      {
+        "type": "p",
+        "text": "Get the largest item on the first screen to the visitor sooner. It is usually an image: on mobile, the LCP element was an image on 76.0% of pages in 2025, according to the Web Almanac. That makes your main photo the first place to look."
+      },
+      {
+        "type": "donut",
+        "title": "What the LCP element is on mobile pages, 2025",
+        "center": {
+          "value": "76%",
+          "label": "images"
+        },
+        "parts": [
+          {
+            "label": "Image",
+            "value": 76.0,
+            "color": "#E62E6B",
+            "display": "76.0%"
+          },
+          {
+            "label": "Text",
+            "value": 23.7,
+            "color": "#9a9a9a",
+            "display": "23.7%"
+          },
+          {
+            "label": "Inline image",
+            "value": 0.4,
+            "color": "#d9d9d9",
+            "display": "0.4%"
+          }
+        ],
+        "source": {
+          "label": "HTTP Archive Web Almanac 2025, Performance",
+          "href": "https://almanac.httparchive.org/en/2025/performance"
+        }
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "lead": "Compress the main image.",
+            "text": "Serve it at the size it is shown, in a modern format such as WebP or AVIF."
+          },
+          {
+            "lead": "Do not lazy-load it.",
+            "text": "The main image should load straight away. Lazy loading is for images further down."
+          },
+          {
+            "lead": "Make it easy to find.",
+            "text": "Put the image in the page's HTML and give it high fetch priority, so the browser does not discover it late."
+          },
+          {
+            "lead": "Clear the blockers.",
+            "text": "Trim or delay stylesheets and scripts that must load before anything can appear."
+          },
+          {
+            "lead": "Speed up the server.",
+            "text": "Use caching and a content delivery network, and remove unnecessary redirects."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "How do you improve Interaction to Next Paint (INP)?"
+      },
+      {
+        "type": "p",
+        "text": "Reduce the work your page does in the browser. A poor INP usually means JavaScript is busy when your visitor taps, so the page cannot respond. Menus, filters, quote calculators, chat widgets and booking forms are good places to test."
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "lead": "Remove unused scripts.",
+            "text": "Old tracking tags, abandoned plugins and duplicate widgets all compete for the phone's attention."
+          },
+          {
+            "lead": "Delay what can wait.",
+            "text": "Load chat, maps and social embeds after the page is usable, or when the visitor asks for them."
+          },
+          {
+            "lead": "Break up long tasks.",
+            "text": "Ask your developer to split heavy JavaScript into smaller pieces so the browser can respond in between."
+          },
+          {
+            "lead": "Show a reaction first.",
+            "text": "Update the button or open the menu at once, then finish the slower work."
+          },
+          {
+            "lead": "Keep pages lean.",
+            "text": "Very large pages with thousands of elements take longer to redraw."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "How do you fix Cumulative Layout Shift (CLS)?"
+      },
+      {
+        "type": "p",
+        "text": "Reserve space for everything before it arrives. Layout shift happens when images, adverts, banners or fonts load late and push content down. It is often the simplest of the three to fix."
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "lead": "Set image dimensions.",
+            "text": "Give every image and video a width and height so the browser holds the space."
+          },
+          {
+            "lead": "Hold room for embeds.",
+            "text": "Adverts, iframes and maps need a minimum height before they load."
+          },
+          {
+            "lead": "Place banners carefully.",
+            "text": "Do not insert cookie notices or offers above content the visitor is already reading."
+          },
+          {
+            "lead": "Tidy up fonts.",
+            "text": "Use a fallback font of a similar size and preload the main one."
+          },
+          {
+            "lead": "Animate without moving the layout.",
+            "text": "Ask for transform effects instead of changing height or position."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Which Core Web Vitals problem should you fix first?"
+      },
+      {
+        "type": "p",
+        "text": "Fix the Poor metric on the page type that brings the most enquiries or sales. A slow quote page matters more to your business than a slightly slow blog archive."
+      },
+      {
+        "type": "flow",
+        "title": "A simple order of work",
+        "steps": [
+          {
+            "label": "List your money pages",
+            "text": "Service, location, product and enquiry pages."
+          },
+          {
+            "label": "Find the failing metric",
+            "text": "Use Search Console for groups and PageSpeed Insights for one page."
+          },
+          {
+            "label": "Fix the template",
+            "text": "Change the shared layout so every page in the group benefits."
+          },
+          {
+            "label": "Check again",
+            "text": "Retest in the lab straight away, then watch field data over 28 days."
+          }
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "What should you send your developer?"
+      },
+      {
+        "type": "checklist",
+        "title": "A short brief that saves time",
+        "items": [
+          "The page URL and the page type it represents.",
+          "The failing metric and whether it fails on mobile, desktop or both.",
+          "The PageSpeed Insights report link and a screenshot of the diagnostics.",
+          "The action that matters on that page, such as calling, booking or requesting a quote.",
+          "A request to retest the same URL after release."
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "How long does it take to see the results?"
+      },
+      {
+        "type": "p",
+        "text": "Lab results change as soon as the fix is live. Field data is a rolling 28 day window, so expect about four weeks before the real visitor numbers fully reflect the work. Record the date of each release so you can match it to the change, and add the three metrics to your [monthly SEO report](/insights/seo-report-template)."
+      }
+    ],
+    "faq": [
+      {
+        "q": "What are the three Core Web Vitals?",
+        "a": "Largest Contentful Paint measures loading, Interaction to Next Paint measures how quickly the page responds, and Cumulative Layout Shift measures how much the content moves unexpectedly."
+      },
+      {
+        "q": "How do you pass the Core Web Vitals assessment?",
+        "a": "All three metrics need to be good at the 75th percentile of real visits: LCP of 2.5 seconds or less, INP of 200 milliseconds or less and CLS of 0.1 or less."
+      },
+      {
+        "q": "What is the pass rate for Core Web Vitals?",
+        "a": "In 2025, 48% of websites had good Core Web Vitals on mobile and 56% on desktop, according to the HTTP Archive Web Almanac."
+      },
+      {
+        "q": "What are LCP and CLS?",
+        "a": "LCP is the time it takes for the largest item on the first screen to appear. CLS is a score for how much the page shifts while someone is using it."
+      },
+      {
+        "q": "Why does PageSpeed Insights show no data for my site?",
+        "a": "The real user panel needs enough Chrome visits to report. If your page has too few, use the lab results to find problems and Search Console to watch for data as traffic grows."
+      }
+    ]
   }
 ];
 
