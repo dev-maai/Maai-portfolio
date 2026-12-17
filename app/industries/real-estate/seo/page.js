@@ -1,7 +1,7 @@
 import IndustryPage from "../../../components/IndustryPage";
 
 export const metadata = {
-  title: "Real Estate SEO Services | SEO for Estate Agents and Realtors | MAAI",
+  title: "SEO Agency for Estate Agents | Real Estate SEO | MAAI",
   description:
     "Real estate SEO services for estate agents, realtors, developers and property managers. Rank for buyer, seller and landlord searches in Google and AI search.",
   alternates: { canonical: "/industries/real-estate/seo" },

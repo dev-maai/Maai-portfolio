@@ -9,7 +9,7 @@ import ServicesConsole from "../../components/ServicesConsole";
 import WhyCards from "../../components/WhyCards";
 
 export const metadata = {
-  title: "SEO for Removals & Relocation Companies | MAAI",
+  title: "SEO for Removal Companies | Removals SEO Agency | MAAI",
   description:
     "SEO and AEO for removals and relocation firms. We win the local and corporate searches your customers run before they book, and get you cited by AI assistants.",
   alternates: { canonical: "/industries/removals-and-relocations" },

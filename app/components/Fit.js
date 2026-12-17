@@ -10,7 +10,7 @@ import { CONTACT_EMAIL } from "../lib/contact";
    Note: the .reveal classNames below must stay constant across renders — the
    scroll observer adds .in to them, and re-writing className would wipe it and
    re-hide the element. State is expressed with `hidden`, never with a class. */
-export default function Fit() {
+export default function Fit({ heading, lede, compact = false, idSuffix = "" } = {}) {
   const [state, setState] = useState("idle"); // idle | sending | done | error
   const [fallback, setFallback] = useState("");
 
@@ -51,14 +51,18 @@ export default function Fit() {
 
   return (
     <>
-      <section className="fit" id="fit-check">
-        <span className="sec-glow g-coral" aria-hidden="true" style={{ left: "-140px", top: "-120px" }}></span>
+      <section className={compact ? "fit fit-compact" : "fit"} id={`fit-check${idSuffix}`}>
+        {!compact && <span className="sec-glow g-coral" aria-hidden="true" style={{ left: "-140px", top: "-120px" }}></span>}
         <div className="wrap">
           <div className="fit-inner">
-            <h2 className="reveal">Not sure if SEO is the right fit for you?<br /><em>Take the 60-second fit check.</em></h2>
-            <p className="fit-lede reveal">Four quick questions. We'll tell you honestly whether organic is worth it for your business: what it would take, and when you'd see it. If it isn't a fit, we'll say so.</p>
+            {compact ? (
+              <p className="fit-compact-h">{heading || "Not sure if SEO is the right fit for you?"} <em>Take the 60-second fit check.</em></p>
+            ) : (
+              <h2 className="reveal">{heading || "Not sure if SEO is the right fit for you?"}<br /><em>Take the 60-second fit check.</em></h2>
+            )}
+            <p className={compact ? "fit-lede" : "fit-lede reveal"}>{lede || "Four quick questions. We'll tell you honestly whether organic is worth it for your business: what it would take, and when you'd see it. If it isn't a fit, we'll say so."}</p>
 
-            <form className="fit-form reveal" id="fitForm" onSubmit={onSubmit} hidden={state === "done"}>
+            <form className={compact ? "fit-form" : "fit-form reveal"} id={`fitForm${idSuffix}`} onSubmit={onSubmit} hidden={state === "done"}>
               <div className="fit-grid">
                 <label className="field sel">
                   <span>Company size</span>
@@ -121,7 +125,7 @@ export default function Fit() {
               <p className="fit-note">No pitch deck. No sales sequence. One honest answer.</p>
             </form>
 
-            <div className="fit-done" id="fitDone" hidden={state !== "done"}>
+            <div className="fit-done" id={`fitDone${idSuffix}`} hidden={state !== "done"}>
               <div className="ic">&check;</div>
               <h3>Thanks, your fit check is on its way.</h3>
               <p>We'll send a short, honest assessment within one business day. If organic isn't right for you, we'll tell you that too.</p>

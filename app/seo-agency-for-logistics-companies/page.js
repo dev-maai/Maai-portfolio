@@ -9,7 +9,7 @@ import ServicesConsole from "../components/ServicesConsole";
 import WhyCards from "../components/WhyCards";
 
 export const metadata = {
-  title: "SEO Agency for Logistics Companies | MAAI",
+  title: "Logistics SEO Agency | SEO and AEO for Logistics | MAAI",
   description:
     "SEO and AEO for logistics businesses. We build the search visibility that gets your company found by shippers and procurement teams before they contact anyone.",
   alternates: { canonical: "/seo-agency-for-logistics-companies" },

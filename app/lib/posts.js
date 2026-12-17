@@ -13196,7 +13196,8 @@ const ALL_POSTS = [
         "src": "/insights/what-is-geo-people-also-ask.jpg",
         "alt": "Google UK results for what is geo generative engine optimisation showing a Coursera result and a People Also Ask box with the questions Is GEO better than SEO, What is GEO vs SEO vs AIO, What is GEO and how does it work and What is the main goal of generative engine optimization",
         "caption": "The People Also Ask box for \"what is geo generative engine optimisation\" on Google UK, 24 November 2026. These questions shaped the FAQ below."
-      }
+      },
+      {"type": "p", "text": "If you are planning GEO work, see [how long GEO takes to show results](/insights/how-long-does-seo-take) before you set targets."}
     ],
     "faq": [
       {
@@ -16430,7 +16431,7 @@ const ALL_POSTS = [
   },
   {
     "slug": "how-long-does-seo-take",
-    "seoTitle": "How Long Does SEO Take? AEO, GEO and SEO Timeline 2027",
+    "seoTitle": "How Long Does AEO, GEO and SEO Take? Timeline 2027",
     "title": "How Long Does SEO Take? A Realistic AEO, GEO and AI SEO Timeline for 2027",
     "description": "How long does SEO take? A realistic month-by-month timeline for SEO, AEO and GEO, what speeds results up or slows them down, and how to tell it is working.",
     "date": "2026-11-19",
@@ -16552,6 +16553,33 @@ const ALL_POSTS = [
         ]
       },
       {
+        "type": "flow",
+        "title": "AEO and GEO timeline at a glance",
+        "steps": [
+          {
+            "label": "Month 1",
+            "text": "Answer-first rewrites, clear company and entity details, AI crawler access checked.",
+            "lever": "pages that answer one question in their first lines"
+          },
+          {
+            "label": "Months 2 to 3",
+            "text": "First mentions or citations become possible for narrow questions, mostly where you already rank.",
+            "lever": "long-tail questions with low competition"
+          },
+          {
+            "label": "Months 3 to 6",
+            "text": "Repeat citations grow as more pages rank and other sites mention your brand.",
+            "lever": "internal links and outside brand mentions"
+          },
+          {
+            "label": "Months 6 to 12",
+            "text": "Steadier visibility across ChatGPT, Gemini and Google AI Overviews as authority builds.",
+            "lever": "publishing and earning mentions every month"
+          }
+        ],
+        "caption": "Based on the timeline table above. Ranges, not guarantees: a site with existing authority moves faster."
+      },
+      {
         "type": "p",
         "text": "We asked ChatGPT the same question for a small UK business and it gave a very similar split: three to six months for early SEO results, six to twelve for consistent leads, and a less predictable path for AI visibility. It also said these are planning ranges, not promises."
       },
@@ -16563,7 +16591,7 @@ const ALL_POSTS = [
       },
       {
         "type": "h2",
-        "text": "How long does AEO and GEO take compared with SEO?"
+        "text": "How long does AEO and GEO take to show results compared with SEO?"
       },
       {
         "type": "p",
@@ -16704,6 +16732,14 @@ const ALL_POSTS = [
       }
     ],
     "faq": [
+      {
+        "q": "How long does it take to see results from GEO?",
+        "a": "Most businesses see the first citations in AI answers for narrow questions within two to three months, and steadier visibility after six months. GEO follows the same curve as SEO because AI tools mostly quote pages that already rank."
+      },
+      {
+        "q": "What is a realistic timeline for AEO success?",
+        "a": "Plan for three to six months before AI answers mention you regularly, and six to twelve months in a competitive market. Track citations and Search Console impressions monthly so you can see progress before enquiries arrive."
+      },
       {
         "q": "How long does SEO take to show results?",
         "a": "Most sites see measurable results in three to six months, with early signs such as indexing and impressions in the first weeks. Strong growth in competitive markets usually takes six to twelve months."
@@ -17543,8 +17579,9 @@ const ALL_POSTS = [
                   "**Match the budget to your market.** A local firm can start at £500 to £800 a month. A competitive national search needs £3,000 or more to compete.",
                   "**Agree what the money buys.** Get the monthly deliverables, the reporting and the contract terms in writing before you start."
               ]
-          }
-      ],
+          },
+      {"type": "p", "text": "Before you set a budget, check [how long SEO, AEO and GEO take](/insights/how-long-does-seo-take) so you know when to expect a return."}
+    ],
       "faq": [
           {
               "q": "How much does SEO cost per month in the UK?",
@@ -17920,8 +17957,9 @@ const ALL_POSTS = [
           {
               "type": "p",
               "text": "If you want the pages that already rank to start being quoted in AI answers too, we can help you plan it."
-          }
-      ],
+          },
+      {"type": "p", "text": "Both take time. Our guide to [how long AEO takes to show results](/insights/how-long-does-seo-take) gives a month-by-month timeline."}
+    ],
       "faq": [
           {
               "q": "What is the difference between AEO and SEO?",
@@ -29517,6 +29555,7 @@ const ALL_POSTS = [
       { type: "h3", text: "\"If AI answers the question, nobody visits your website\"" },
       { type: "p", text: "Fewer people click for simple facts, but buyers comparing suppliers still click through to check pricing, case studies and contact details. Those visits tend to be better informed and closer to buying. For the wider picture, read [will AI replace SEO?](/insights/will-ai-replace-seo)" },
       { type: "p", text: "Want to know what AI tools say about your business today? [Book a call with Team MAAI](/book)." },
+      {"type": "p", "text": "For a month-by-month view of results, see [how long AEO and GEO take to show results](/insights/how-long-does-seo-take)."}
     ],
   },
   {

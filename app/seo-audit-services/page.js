@@ -1,7 +1,7 @@
 import ServicePage from "../components/ServicePage";
 
 export const metadata = {
-  title: "SEO Audit Services | Technical, Content and Backlink Audits | MAAI",
+  title: "SEO Audit Services | AI and Technical SEO Audits | MAAI",
   description:
     "SEO audit services for B2B brands. A full website SEO audit covering technical health, content, backlinks, local and AI search, with a prioritised action plan.",
   alternates: { canonical: "/seo-audit-services" },
