@@ -9,7 +9,7 @@ import ServicesConsole from "../../components/ServicesConsole";
 import WhyCards from "../../components/WhyCards";
 
 export const metadata = {
-  title: "SEO & AEO for supply chain companies | MAAI",
+  title: "Supply Chain SEO Agency | SEO and AEO for Suppliers | MAAI",
   description:
     "Your buyers shortlist suppliers through Google and AI assistants before procurement contacts you. MAAI builds the search visibility that puts your company in those answers at the point the shortlist is formed.",
 };

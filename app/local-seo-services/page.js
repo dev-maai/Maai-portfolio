@@ -1,7 +1,7 @@
 import ServicePage from "../components/ServicePage";
 
 export const metadata = {
-  title: "Local SEO Services | GBP and GMB Optimisation | MAAI",
+  title: "Local SEO Agency | GBP and GMB Optimisation | MAAI",
   description:
     "Local SEO services and Google Business Profile optimisation for removals, self storage, real estate and multi-location brands. Rank in the map pack and win local enquiries.",
   alternates: { canonical: "/local-seo-services" },

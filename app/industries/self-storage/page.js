@@ -9,7 +9,7 @@ import ServicesConsole from "../../components/ServicesConsole";
 import WhyCards from "../../components/WhyCards";
 
 export const metadata = {
-  title: "SEO for Self Storage Companies | MAAI",
+  title: "Self Storage SEO Agency | SEO and AEO for Storage | MAAI",
   description:
     "SEO and AEO for self storage facilities. We get your site found when local customers search for units, compare prices, and ask AI assistants where to store.",
   alternates: { canonical: "/industries/self-storage" },
