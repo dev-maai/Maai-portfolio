@@ -287,3 +287,12 @@
   .ins-compare-grid{grid-template-columns:1fr !important}
   .ins-hbar-row{grid-template-columns:1fr;gap:6px}
 }
+
+/* In-article fit check (compact). Sits inside the post column, so no full-bleed padding. */
+.ins-article .fit.fit-compact{padding:28px 0;margin:36px 0;border-radius:18px;background:var(--panel)}
+.ins-article .fit-compact .wrap{padding:0 clamp(16px,3vw,28px)}
+.ins-article .fit-compact .fit-inner{max-width:none}
+.ins-article .fit-compact-h{font-size:clamp(20px,2.2vw,26px);line-height:1.2;font-weight:600;margin:0}
+.ins-article .fit-compact-h em{font-style:normal;color:var(--sage);display:block}
+.ins-article .fit-compact .fit-form{margin-top:22px}
+.ins-article .ins-service{margin:28px 0;padding:14px 18px;border-left:3px solid var(--pine);background:var(--panel);border-radius:10px}
