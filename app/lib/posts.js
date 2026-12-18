@@ -27,6 +27,340 @@ export const AUTHORS = {
    To preview drafts locally, run the dev server with INSIGHTS_PREVIEW_DRAFTS=1. */
 const ALL_POSTS = [
   {
+    "slug": "ai-seo-agency",
+    "seoTitle": "AI SEO Agency in 2027: What They Do and How to Choose",
+    "title": "AI SEO Agency in 2027: What to Expect and How to Choose One",
+    "description": "What an AI SEO agency does, a six-point scorecard to choose one, red flags, UK cost ranges and realistic results, with our own Google and ChatGPT checks.",
+    "date": "2026-12-18",
+    "author": "team",
+    "topics": [
+      "AEO/GEO",
+      "SEO - Begins"
+    ],
+    "industries": [],
+    "image": "/insights/ai-seo-agency-banner.jpg",
+    "intro": "Hiring an AI SEO agency is hard because the label is new and the services behind it vary a lot. Some agencies do real work on AI search. Others add the words to an ordinary SEO package. This guide explains what an AI SEO agency does, the questions to ask, a scorecard to compare agencies, the red flags and the results you can reasonably expect.",
+    "tldr": [
+      "An AI SEO agency gets your brand ranked, cited and recommended in Google and in AI answers.",
+      "76% of Google AI Overview citations in an Ahrefs study came from top 10 pages, so ordinary SEO strength still matters.",
+      "Score agencies on search fundamentals, AI method, content, authority, measurement and terms.",
+      "Treat guaranteed rankings or AI citations as a red flag.",
+      "Expect early progress in 90 days and real movement over several months."
+    ],
+    "body": [
+      {
+        "type": "h2",
+        "text": "What is an AI SEO agency?"
+      },
+      {
+        "type": "p",
+        "text": "**An AI SEO agency helps your brand get ranked, cited and recommended in traditional search results and in AI-generated answers.** That includes Google AI Overviews, ChatGPT, Gemini, Perplexity and Claude. Google's own AI Overview put it almost exactly this way when we searched \"ai seo agency\" on 18 December 2026."
+      },
+      {
+        "type": "image",
+        "src": "/insights/aisa-1.jpg",
+        "alt": "Google UK AI Overview for the search ai seo agency, defining it as getting a brand ranked, cited and recommended in search and AI answers",
+        "caption": "Google UK's AI Overview for \"ai seo agency\", 18 December 2026."
+      },
+      {
+        "type": "p",
+        "text": "In plain English, the agency does the usual SEO work (technical fixes, content, links) and adds the work that makes AI tools pick your business when someone asks a question. Many UK agencies bundle three labels under this heading: [generative engine optimisation](/insights/what-is-geo) (GEO), [answer engine optimisation](/insights/answer-engine-optimisation) (AEO) and LLM optimisation. If you want the full explanation of those terms first, start with our guide to [LLM SEO](/insights/llm-seo)."
+      },
+      {
+        "type": "p",
+        "text": "This page is a hiring guide. It covers what the work includes, how to score an agency, the red flags to watch for and what results are realistic. It does not rank agencies. If you want a shortlist, our list of the [best GEO and LLM optimisation agencies](/insights/generative-engine-optimization-agency) does that."
+      },
+      {
+        "type": "h2",
+        "text": "Why are businesses hiring an AI SEO agency now?"
+      },
+      {
+        "type": "p",
+        "text": "**Because buyers ask AI tools for recommendations before they ever visit a website, and ranking on Google alone no longer covers that journey.** Interest in the term itself is new. Google Trends shows almost no UK searches for \"ai seo agency\" until late 2025, and activity has been uneven since."
+      },
+      {
+        "type": "image",
+        "src": "/insights/aisa-3.jpg",
+        "alt": "Google Trends chart comparing UK interest in ai seo agency, aeo agency and geo agency over five years, flat until late 2025",
+        "caption": "UK interest in three agency terms over five years on Google Trends, checked 18 December 2026. Trends shows relative interest, not search counts."
+      },
+      {
+        "type": "p",
+        "text": "The overlap with normal search is large, which is good news. Ahrefs studied 1.9 million citations in Google AI Overviews and found that 76% came from pages that already ranked in the top 10 of Google. An agency that cannot improve ordinary rankings will struggle to win AI citations as well."
+      },
+      {
+        "type": "stats",
+        "title": "AI Overview citations that came from top 10 pages",
+        "items": [
+          {
+            "value": "76%",
+            "label": "of 1.9 million AI Overview citations came from pages in Google's top 10"
+          }
+        ],
+        "source": {
+          "label": "Ahrefs",
+          "note": "study of AI Overview citations"
+        }
+      },
+      {
+        "type": "h2",
+        "text": "What does an AI SEO agency actually do?"
+      },
+      {
+        "type": "p",
+        "text": "**A good AI SEO agency works on four areas: technical access, answer-ready content, off-site mentions and measurement.** Each one should appear in the proposal with named tasks, not general promises."
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "lead": "Technical access.",
+            "text": "Checking that search and AI crawlers can reach your pages, that key text is in the page source and not hidden behind scripts, and that schema matches what is on the page. We cover the checks in our [technical SEO audit checklist](/insights/technical-seo-audit)."
+          },
+          {
+            "lead": "Answer-ready content.",
+            "text": "Pages that answer a question in the first 40 to 60 words, then add detail. This means comparison pages, pricing explanations and original data, not thin AI-written filler."
+          },
+          {
+            "lead": "Off-site mentions.",
+            "text": "Digital PR, reviews, expert quotes and mentions on pages that AI tools already trust. Ahrefs found brand mentions correlate more strongly with appearing in AI Overviews than backlinks do, so this work matters."
+          },
+          {
+            "lead": "Measurement.",
+            "text": "Tracking which prompts mention you, which AI tools send visits and which of those visits become enquiries. See [how to track AI traffic for free](/insights/track-ai-traffic) for the set-up."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Ask which of these four the agency does itself and which it hands to a freelancer or software. That one question often reveals how deep the service really goes."
+      },
+      {
+        "type": "h2",
+        "text": "What questions should you ask before hiring an AI SEO agency?"
+      },
+      {
+        "type": "p",
+        "text": "**Ask how the agency would win you visibility in a specific AI tool, and how it would prove it worked.** We put the same question to ChatGPT with web search on, and its answer grouped the questions into three tests: technical competence, strategic competence and accountability."
+      },
+      {
+        "type": "image",
+        "src": "/insights/aisa-4.jpg",
+        "alt": "ChatGPT answer to what should I ask before hiring an AI SEO agency, grouping questions into strategy, execution and accountability",
+        "caption": "ChatGPT's answer to \"What should I ask before hiring an AI SEO agency?\", 18 December 2026. The prompt did not mention any company."
+      },
+      {
+        "type": "p",
+        "text": "Those three tests are a sound base. We would add the questions below, because they are the ones that separate a real service from a rebrand."
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "lead": "How will you choose the prompts and questions to target?",
+            "text": "A good answer starts with your buyers' real questions and sales calls, then checks search data."
+          },
+          {
+            "lead": "Which AI tools do you track, and how often?",
+            "text": "AI answers change between runs, so a single screenshot proves little."
+          },
+          {
+            "lead": "What will you do in the first 90 days?",
+            "text": "Expect an audit, a fix list, a content plan and a first set of published pages."
+          },
+          {
+            "lead": "Who writes the content, and how is it checked?",
+            "text": "Ask about fact-checking and human review of anything produced with AI."
+          },
+          {
+            "lead": "How do you build mentions outside our site?",
+            "text": "Look for named tactics, such as expert comment, data studies and relevant publications."
+          },
+          {
+            "lead": "How do you report leads?",
+            "text": "Reports should separate AI citations, referral visits and enquiries."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "How do you score and choose an AI SEO agency?"
+      },
+      {
+        "type": "p",
+        "text": "**Score each agency from 1 to 5 on the six criteria below and compare totals.** The table also shows the evidence to ask for, so you can check claims instead of trusting a pitch."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Criterion",
+          "What good looks like",
+          "Evidence to ask for"
+        ],
+        "rows": [
+          [
+            "Search fundamentals",
+            "Improves normal rankings as well as AI visibility",
+            "A traditional SEO result with dates and figures"
+          ],
+          [
+            "AI search method",
+            "Names the tools it targets and how it tests prompts",
+            "A sample prompt list and tracking report"
+          ],
+          [
+            "Content quality",
+            "Original data, expert input and human review",
+            "Two published pages you can read in full"
+          ],
+          [
+            "Authority building",
+            "Digital PR and mentions on trusted sources",
+            "Examples of earned coverage, not paid directories"
+          ],
+          [
+            "Measurement",
+            "Separates citations, visits and leads",
+            "A sample monthly report"
+          ],
+          [
+            "Fit and terms",
+            "Clear scope, notice period and named team",
+            "The contract and the people who will do the work"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "If you are also weighing a general SEO partner, our guide on [how to choose an SEO company](/insights/how-to-find-a-good-seo-company) covers the questions that apply to every agency. Use the scorecard above for the AI-specific layer."
+      },
+      {
+        "type": "h2",
+        "text": "What are the red flags when hiring an AI SEO agency?"
+      },
+      {
+        "type": "p",
+        "text": "**The biggest red flag is a guarantee of rankings or AI citations.** Nobody controls what Google or ChatGPT shows, and AI answers change from one prompt and one day to the next."
+      },
+      {
+        "type": "compare",
+        "title": "Promises to trust and promises to question",
+        "columns": [
+          {
+            "title": "Reasonable",
+            "tone": "good",
+            "items": [
+              "A named plan for the first 90 days",
+              "Reporting on citations, referral visits and enquiries",
+              "Honest limits on what AI tools allow them to influence",
+              "Human review of all content"
+            ]
+          },
+          {
+            "title": "Question these",
+            "tone": "bad",
+            "items": [
+              "Guaranteed number-one rankings or guaranteed AI mentions",
+              "One dashboard score presented as a fixed ranking",
+              "Mass-produced AI articles as the main deliverable",
+              "No named team and a long lock-in with no exit"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Be careful with schema promises too. Ahrefs compared 1,885 pages that added structured data with about 4,000 similar pages and found no meaningful rise in AI citations. Schema is good hygiene, but it should not be sold as the way to win AI answers."
+      },
+      {
+        "type": "h2",
+        "text": "How much does an AI SEO agency cost?"
+      },
+      {
+        "type": "p",
+        "text": "**UK pricing varies widely, from roughly £1,500 a month for entry-level retainers to £4,000 to £10,000 or more for broader programmes.** Those bands came from Google's AI Overview, which summarised UK agency roundups when we searched on 18 December 2026, so treat them as a guide and ask for a written quote."
+      },
+      {
+        "type": "image",
+        "src": "/insights/aisa-2.jpg",
+        "alt": "Google UK results for ai seo agency showing the People also ask box with four questions about AI doing SEO and what an AI SEO agency is",
+        "caption": "The People also ask box for \"ai seo agency\" on Google UK, 18 December 2026."
+      },
+      {
+        "type": "p",
+        "text": "Price should follow scope. A low fee can be fair for a small audit and a few pages, while a high fee should include content, digital PR and reporting. For a wider look at what SEO costs, read [how much SEO costs in the UK](/insights/seo-pricing-uk)."
+      },
+      {
+        "type": "h2",
+        "text": "What results should you expect from an AI SEO agency, and when?"
+      },
+      {
+        "type": "p",
+        "text": "**Expect early technical and content progress within the first three months, and meaningful movement in rankings and citations over several months after that.** Timing depends on your site's starting point and competition. Our guide on [how long AI SEO takes](/insights/how-long-does-seo-take) gives a realistic timeline."
+      },
+      {
+        "type": "steps",
+        "title": "A sensible first 90 days",
+        "items": [
+          {
+            "title": "Month 1: audit and baseline",
+            "text": "The agency checks crawl access, key pages and the prompts your buyers use, then records where you appear today."
+          },
+          {
+            "title": "Month 2: fix and publish",
+            "text": "Technical fixes go live and the first answer-ready pages are published or rewritten."
+          },
+          {
+            "title": "Month 3: build mentions and review",
+            "text": "Digital PR starts, tracking shows early citations and visits, and you agree the next quarter's plan."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Agree on measures before work starts: visits from AI tools, appearances for your target prompts and enquiries. Our list of [AI search monitoring tools](/insights/best-ai-search-monitoring-tools) helps you judge the reports you receive."
+      },
+      {
+        "type": "h2",
+        "text": "Should you hire an AI SEO agency or a general SEO agency?"
+      },
+      {
+        "type": "p",
+        "text": "**Choose a general SEO agency if it can show AI search results as well, and an AI SEO agency if it can show ordinary SEO results as well.** The overlap is so large that the label matters less than the evidence."
+      },
+      {
+        "type": "p",
+        "text": "If you compare the two approaches in more detail, [GEO vs SEO](/insights/geo-vs-seo) and [AEO vs SEO](/insights/aeo-vs-seo) explain where the work differs. If you want to see how we approach it, our [AI search optimisation](/ai-search-optimisation) service page sets out the work."
+      }
+    ],
+    "faq": [
+      {
+        "q": "What is an AI SEO agency?",
+        "a": "An AI SEO agency helps a business rank in search results and appear in AI-generated answers from tools such as Google AI Overviews, ChatGPT, Gemini and Perplexity. It combines technical SEO, content, digital PR and measurement."
+      },
+      {
+        "q": "Is an AI SEO agency different from a normal SEO agency?",
+        "a": "The work overlaps heavily. An AI SEO agency adds prompt research, AI answer tracking and a focus on being cited. A strong SEO agency can offer the same, so judge by evidence, not the label."
+      },
+      {
+        "q": "How much does an AI SEO agency cost in the UK?",
+        "a": "Google's AI Overview, summarising UK roundups, quoted about £1,500 a month for entry retainers and £4,000 to £10,000 or more for broader programmes. Always ask for a written scope and quote."
+      },
+      {
+        "q": "Can an agency guarantee AI citations?",
+        "a": "No. AI answers change by prompt and over time, and the agency does not control them. Treat any guarantee as a warning sign."
+      },
+      {
+        "q": "How long does an AI SEO agency take to show results?",
+        "a": "Technical and content progress usually shows in the first three months. Rankings and citations tend to move over several months, depending on your site and competition."
+      },
+      {
+        "q": "What should an AI SEO agency report on?",
+        "a": "Ask for separate figures for AI citations, referral visits from AI tools and enquiries or sales, plus the prompts being tracked."
+      }
+    ]
+  },
+  {
     "slug": "courier-marketing",
     "seoTitle": "Courier Marketing in 2027: Win Regular Business Accounts",
     "title": "Courier Company Marketing in 2027: How Couriers Win Regular Business Accounts",
