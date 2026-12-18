@@ -27,6 +27,340 @@ export const AUTHORS = {
    To preview drafts locally, run the dev server with INSIGHTS_PREVIEW_DRAFTS=1. */
 const ALL_POSTS = [
   {
+    "slug": "aeo-agency",
+    "seoTitle": "AEO Agency in 2027: What It Does and How to Choose",
+    "title": "AEO Agency in 2027: What It Does and How to Choose One",
+    "description": "What an AEO agency does, a six-test scorecard to choose one, questions to ask, red flags and UK checks, with our own Google and ChatGPT checks.",
+    "date": "2026-12-18",
+    "author": "team",
+    "topics": [
+      "AEO/GEO"
+    ],
+    "industries": [],
+    "image": "/insights/aeo-agency-banner.jpg",
+    "intro": "Choosing an AEO agency is difficult because the service is new and the label covers very different work. Some agencies track AI answers and earn third-party mentions. Others sell a normal SEO retainer with AEO added to the name. This guide explains what an AEO agency does, how to choose one with a scorecard, what to ask before signing and which red flags to avoid.",
+    "tldr": [
+      "An AEO agency helps your business get cited and recommended in AI answers, alongside traditional SEO.",
+      "It works on questions and answers: prompt research, answer-led pages, entity clarity, mentions and citation tracking.",
+      "Ahrefs found 44.2% of ChatGPT citations came from the first 30% of a page.",
+      "Score agencies on tracking, authority work, content, delivery team, honest limits and exit terms.",
+      "Guaranteed citations are a red flag, and UK buyers should ask for UK prompts and sources."
+    ],
+    "body": [
+      {
+        "type": "h2",
+        "text": "What is an AEO agency?"
+      },
+      {
+        "type": "p",
+        "text": "**An AEO agency helps your business get cited, recommended and linked inside AI answers, alongside traditional search results.** AEO stands for answer engine optimisation. Google's AI Overview described an AEO agency in almost these words when we searched \"aeo agency\" on Google UK on 18 December 2026."
+      },
+      {
+        "type": "image",
+        "src": "/insights/aeoa-1.jpg",
+        "alt": "Google UK AI Overview for the search aeo agency, describing an AEO agency as helping businesses get cited and recommended in AI search tools",
+        "caption": "Google UK's AI Overview for \"aeo agency\", 18 December 2026."
+      },
+      {
+        "type": "p",
+        "text": "In plain English, an AEO agency works on the answer itself. Its job is to make your business the sensible thing for ChatGPT, Gemini, Perplexity or Google to name when a buyer asks a question. For the full definition and method, read our guide to [answer engine optimisation](/insights/answer-engine-optimisation). This page is about hiring one."
+      },
+      {
+        "type": "p",
+        "text": "If you are still deciding between agency types, our [AI SEO agency hiring guide](/insights/ai-seo-agency) covers the wider category, and [AEO vs SEO](/insights/aeo-vs-seo) explains how the two disciplines differ."
+      },
+      {
+        "type": "h2",
+        "text": "What does an AEO agency do that a normal SEO agency does not?"
+      },
+      {
+        "type": "p",
+        "text": "**An AEO agency works at the level of individual questions and answers, then proves the result by checking what AI tools actually say.** A normal SEO agency usually works at the level of pages and keywords."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Area",
+          "What an AEO agency adds",
+          "What you should see"
+        ],
+        "rows": [
+          [
+            "Question research",
+            "Maps the questions buyers ask AI tools, not only keywords",
+            "A prompt list grouped by buying stage"
+          ],
+          [
+            "Answer structure",
+            "Rewrites pages so each section answers its heading in the first 40 to 60 words",
+            "Before and after versions of key pages"
+          ],
+          [
+            "Entity clarity",
+            "Keeps your brand, services and facts consistent across your site and profiles",
+            "A fact sheet and a list of fixes"
+          ],
+          [
+            "Third-party mentions",
+            "Earns mentions on pages AI tools already trust",
+            "Named publications and coverage"
+          ],
+          [
+            "Citation tracking",
+            "Checks AI answers on a schedule and records mentions and sources",
+            "A monthly report with the same prompts each time"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "The research backs the focus on questions. Ahrefs found that pages ranking for the related sub-queries behind a topic were 161% more likely to be cited by Google AI Overviews than pages ranking only for the main term. It also found that 44.2% of ChatGPT citations came from the first 30% of a page, so early, direct answers matter."
+      },
+      {
+        "type": "stats",
+        "title": "What Ahrefs found about AI citations",
+        "items": [
+          {
+            "value": "161%",
+            "label": "more likely to be cited if a page also ranks for related sub-queries"
+          },
+          {
+            "value": "44.2%",
+            "label": "of ChatGPT citations came from the first 30% of a page"
+          }
+        ],
+        "source": {
+          "label": "Ahrefs",
+          "note": "studies of Google AI Overview and ChatGPT citations"
+        }
+      },
+      {
+        "type": "h2",
+        "text": "How do you choose an AEO agency?"
+      },
+      {
+        "type": "p",
+        "text": "**Choose an AEO agency by checking for proof, not promises.** When we searched \"how to choose an aeo agency\", Google's AI Overview advised checking for reproducible AI-citation tracking, real off-site authority work, named specialists who do the delivery, and a bounded pilot or clear exit terms."
+      },
+      {
+        "type": "image",
+        "src": "/insights/aeoa-3.jpg",
+        "alt": "Google UK AI Overview for how to choose an aeo agency, advising reproducible citation tracking, off-site authority work and clear exit terms",
+        "caption": "Google UK's AI Overview for \"how to choose an aeo agency\", 18 December 2026."
+      },
+      {
+        "type": "p",
+        "text": "We turned that advice, and our own checks, into a scorecard. Give each agency 1 to 5 on every row and ask for the evidence in the last column."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Test",
+          "A strong answer sounds like",
+          "Evidence to request"
+        ],
+        "rows": [
+          [
+            "Repeatable tracking",
+            "Same prompts, run on a schedule, results recorded",
+            "A sample tracking report with dates"
+          ],
+          [
+            "Off-site authority",
+            "Specific publications and a method for earning mentions",
+            "Two examples of earned coverage"
+          ],
+          [
+            "Answer-led content",
+            "Pages built around real buyer questions",
+            "A page they rewrote, before and after"
+          ],
+          [
+            "Named delivery team",
+            "Tells you who writes, builds and reports",
+            "Names and roles on the proposal"
+          ],
+          [
+            "Honest limits",
+            "Explains what cannot be controlled",
+            "A proposal with no guaranteed citations"
+          ],
+          [
+            "Pilot or exit terms",
+            "A short first phase or a clear notice period",
+            "The contract terms in writing"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Our [best GEO and LLM optimisation agencies](/insights/generative-engine-optimization-agency) list is useful if you want a shortlist to score. This scorecard is the next step: it helps you compare whoever you shortlist."
+      },
+      {
+        "type": "h2",
+        "text": "What did ChatGPT say about choosing an AEO agency in the UK?"
+      },
+      {
+        "type": "p",
+        "text": "**ChatGPT's advice matched Google's: ask for an AI visibility audit first, then check content, authority work, technical skills, measurement and who does the implementation.** We asked \"What is an AEO agency and how do I choose one in the UK?\" with web search on. The prompt named no company."
+      },
+      {
+        "type": "image",
+        "src": "/insights/aeoa-4.jpg",
+        "alt": "ChatGPT answer to what is an AEO agency and how do I choose one in the UK, comparing SEO, AEO and GEO and listing what an agency does",
+        "caption": "ChatGPT's answer to our prompt about AEO agencies in the UK, 18 December 2026."
+      },
+      {
+        "type": "p",
+        "text": "One point from the answer is worth repeating. ChatGPT warned against agencies claiming that FAQ schema alone will get you cited, and it said being mentioned does not automatically mean traffic or revenue. Ask any agency how it separates mentions, citations, referral visits and enquiries. Our guide on [tracking AI traffic for free](/insights/track-ai-traffic) shows how to check the last two yourself."
+      },
+      {
+        "type": "h2",
+        "text": "What should you ask an AEO agency before signing?"
+      },
+      {
+        "type": "p",
+        "text": "**Ask questions that make the agency show its method.** These six separate real AEO work from a relabelled SEO retainer."
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "lead": "Which prompts will you track for us?",
+            "text": "Expect a draft list in the proposal, built from your customers' questions."
+          },
+          {
+            "lead": "How do you handle answers that change between runs?",
+            "text": "AI answers vary, so the agency should sample the same prompts several times."
+          },
+          {
+            "lead": "Which pages will you change first, and why?",
+            "text": "A good answer names pages and the question each one should answer."
+          },
+          {
+            "lead": "How will you earn mentions beyond our website?",
+            "text": "Look for named tactics such as expert comment, original data and relevant trade publications."
+          },
+          {
+            "lead": "What happens if nothing moves after three months?",
+            "text": "A fair agency has a review point and a way to adjust or stop."
+          },
+          {
+            "lead": "Who owns the content and the tracking data?",
+            "text": "You should keep both if the contract ends."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "What are the red flags when hiring an AEO agency?"
+      },
+      {
+        "type": "p",
+        "text": "**Guaranteed citations are the clearest red flag.** No agency controls what an AI tool says, and the same prompt can give different answers on different days."
+      },
+      {
+        "type": "compare",
+        "title": "Signs to trust and signs to question",
+        "columns": [
+          {
+            "title": "Good signs",
+            "tone": "good",
+            "items": [
+              "Shows tracking on the same prompts over time",
+              "Explains off-site work in specific terms",
+              "Puts honest limits in the proposal",
+              "Offers a short pilot or clear exit"
+            ]
+          },
+          {
+            "title": "Warning signs",
+            "tone": "bad",
+            "items": [
+              "Promises to get you into ChatGPT in 30 days",
+              "Sells FAQ schema as the whole service",
+              "Reports one score with no method",
+              "Refuses to say who does the work"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "How do you choose a GEO agency in the UK?"
+      },
+      {
+        "type": "p",
+        "text": "**Use the same scorecard, then add three UK checks.** Many people search \"geo agency uk\" and \"aeo agency uk\" interchangeably, and UK agencies sit in London, Manchester, Leeds, Glasgow and beyond, so location is rarely the deciding factor."
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "lead": "UK prompts.",
+            "text": "Ask whether the agency tests prompts in British English and with UK places and prices, such as an accountancy firm in Leeds, not a US default."
+          },
+          {
+            "lead": "UK sources.",
+            "text": "Ask which UK publications, directories and review sites it would target for mentions."
+          },
+          {
+            "lead": "UK Google results.",
+            "text": "Ask them to check Google UK with the language and region set to the UK, since AI Overviews differ by country."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "GEO is the wider label for the same goal, so most of what applies to AEO applies here too. Our explainer on [what GEO is](/insights/what-is-geo) covers the difference in more detail."
+      },
+      {
+        "type": "h2",
+        "text": "How long does an AEO agency take to show results?"
+      },
+      {
+        "type": "p",
+        "text": "**Expect early progress in the first three months and clearer movement over the following months.** The first phase should produce an audit, a prompt list, fixed pages and the start of mention-building."
+      },
+      {
+        "type": "image",
+        "src": "/insights/aeoa-2.jpg",
+        "alt": "Google UK results for aeo agency showing two agency websites and the People also ask box with questions such as what is an AEO agency and is AEO different than SEO",
+        "caption": "The People also ask box for \"aeo agency\" on Google UK, 18 December 2026."
+      },
+      {
+        "type": "p",
+        "text": "Those questions show what buyers want answered first: what an AEO agency is and whether AEO differs from SEO. If you want to see the visibility side, read [how to rank in ChatGPT](/insights/how-to-rank-in-chatgpt) and [how to rank in Google AI Overviews](/insights/how-to-rank-in-ai-overviews). To judge the reports an agency sends, compare them with our list of [AI search monitoring tools](/insights/best-ai-search-monitoring-tools). If you want to talk through your own situation, see our [AI search optimisation](/ai-search-optimisation) service."
+      }
+    ],
+    "faq": [
+      {
+        "q": "What is an AEO agency?",
+        "a": "An AEO agency helps a business get cited, recommended and linked in AI answers from tools such as ChatGPT, Gemini, Perplexity and Google AI Overviews, alongside traditional SEO."
+      },
+      {
+        "q": "How do you choose an AEO agency?",
+        "a": "Score agencies on repeatable citation tracking, off-site authority work, answer-led content, a named delivery team, honest limits and pilot or exit terms, and ask for evidence for each."
+      },
+      {
+        "q": "What is the difference between an AEO agency and a GEO agency?",
+        "a": "The labels overlap heavily. Both aim to get your brand mentioned and cited in AI answers. Judge the agency by its method and evidence, not the label."
+      },
+      {
+        "q": "Can an AEO agency guarantee citations in ChatGPT?",
+        "a": "No. AI answers change by prompt and by day. A trustworthy agency will not guarantee citations."
+      },
+      {
+        "q": "Is an AEO agency different from an SEO agency?",
+        "a": "An AEO agency adds question research, answer-level content, mention building and citation tracking. A good SEO agency may offer the same, so check the proof."
+      },
+      {
+        "q": "How long does AEO take to work?",
+        "a": "Early technical and content progress usually shows within three months, with clearer movement over the following months, depending on your site and competition."
+      }
+    ]
+  },
+  {
     "slug": "ai-seo-agency",
     "seoTitle": "AI SEO Agency in 2027: What They Do and How to Choose",
     "title": "AI SEO Agency in 2027: What to Expect and How to Choose One",
