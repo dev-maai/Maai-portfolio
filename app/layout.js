@@ -85,6 +85,23 @@ export default function RootLayout({ children }) {
       data-theme="light"
       className={`${sora.variable} ${inter.variable} ${spaceMono.variable} ${fraunces.variable}`}
     >
+      <head>
+        {/* Google tag (gtag.js) */}
+        <script
+          async
+          src="https://www.googletagmanager.com/gtag/js?id=G-11BVR3MJ43"
+        />
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-11BVR3MJ43');`,
+          }}
+        />
+      </head>
       <body>{children}</body>
     </html>
   );
