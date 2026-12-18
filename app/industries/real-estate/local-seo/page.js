@@ -1,7 +1,7 @@
 import ServicePage from "../../../components/ServicePage";
 
 export const metadata = {
-  title: "Local SEO for Real Estate Agents | GBP and GMB for Estate Agents | MAAI",
+  title: "Local SEO for Estate Agents | GBP Optimisation | MAAI",
   description:
     "Local SEO for real estate agents and estate agency branches. Google Business Profile (GBP and GMB) optimisation, area pages and reviews that win map pack rankings.",
   alternates: { canonical: "/industries/real-estate/local-seo" },

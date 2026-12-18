@@ -3,8 +3,10 @@ import { notFound } from "next/navigation";
 import Nav from "../../components/Nav";
 import Footer from "../../components/Footer";
 import SiteEffects from "../../components/SiteEffects";
+import Fit from "../../components/Fit";
 import { POSTS, AUTHORS, getPost, formatDate } from "../../lib/posts";
 import { CASES } from "../../lib/cases";
+import { SERVICE_LINKS } from "../../lib/serviceLinks";
 import { Rich, plain, slugify, Toc, Callout, Stats, HBar, Donut, Steps, Compare, Rewrite, Code, Flow, Checklist, Cards } from "../blocks";
 import "../insights.css";
 
@@ -22,6 +24,18 @@ export async function generateMetadata({ params }) {
     alternates: { canonical: `/insights/${post.slug}` },
     openGraph: { title: post.seoTitle || post.title, description: post.description, images: [post.image], type: "article" },
   };
+}
+
+/* Fit-check line matched to the post's subject, so the ask reads as the next step
+   from what the reader just learned. Industry first, then topic. */
+function fitHeading(post) {
+  const ind = post.industries || [];
+  const top = post.topics || [];
+  if (ind.includes("Logistics") || ind.includes("Supply chain")) return "Want more logistics enquiries from Google and AI search?";
+  if (ind.includes("Real estate")) return "Want more valuations and enquiries from search?";
+  if (ind.includes("Removals & Relocation")) return "Want more moving and storage enquiries from search?";
+  if (top.includes("AEO/GEO")) return "Want to know if AI search can recommend your business?";
+  return "Not sure if SEO is the right fit for you?";
 }
 
 /* Simple column chart: side-by-side columns per row, exact value on each column.
@@ -201,6 +215,15 @@ export default async function InsightPost({ params }) {
     })),
   ].slice(0, 3);
 
+  /* Link to the matching service page(s), placed just before the second H2 so it
+     reads as part of the post rather than a footer. */
+  const svc = SERVICE_LINKS[post.slug] || [];
+  const serviceLine = svc.length
+    ? `Need help putting this into practice? See our ${svc.map(([a, u]) => `[${a}](${u})`).join(" and ")}.`
+    : "";
+  const h2s = post.body.map((b, i) => (b.type === "h2" ? i : -1)).filter((i) => i >= 0);
+  const serviceAt = h2s[1] ?? h2s[0] ?? 0;
+
   const jsonLd = [
     {
       "@context": "https://schema.org",
@@ -259,8 +282,14 @@ export default async function InsightPost({ params }) {
               <ul>{post.tldr.map((t, i) => <li key={i}><Rich text={t} /></li>)}</ul>
             </aside>
           )}
+          <Fit compact heading={fitHeading(post)} idSuffix="-top" />
           <Toc body={post.body} />
-          {post.body.map((b, i) => <Block block={b} key={i} />)}
+          {post.body.map((b, i) => (
+            <span key={i} style={{ display: "contents" }}>
+              {i === serviceAt && serviceLine && <p className="ins-service"><Rich text={serviceLine} /></p>}
+              <Block block={b} />
+            </span>
+          ))}
 
           {post.faq?.length > 0 && (
             <>
@@ -275,6 +304,7 @@ export default async function InsightPost({ params }) {
               </div>
             </>
           )}
+          <Fit compact heading={fitHeading(post)} idSuffix="-end" />
         </article>
 
         <aside className="ins-side" aria-label="Case studies">

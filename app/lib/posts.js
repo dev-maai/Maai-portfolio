@@ -27,6 +27,1469 @@ export const AUTHORS = {
    To preview drafts locally, run the dev server with INSIGHTS_PREVIEW_DRAFTS=1. */
 const ALL_POSTS = [
   {
+    "slug": "aeo-agency",
+    "seoTitle": "AEO Agency in 2027: What It Does and How to Choose",
+    "title": "AEO Agency in 2027: What It Does and How to Choose One",
+    "description": "What an AEO agency does, a six-test scorecard to choose one, questions to ask, red flags and UK checks, with our own Google and ChatGPT checks.",
+    "date": "2026-12-18",
+    "author": "team",
+    "topics": [
+      "AEO/GEO"
+    ],
+    "industries": [],
+    "image": "/insights/aeo-agency-banner.jpg",
+    "intro": "Choosing an AEO agency is difficult because the service is new and the label covers very different work. Some agencies track AI answers and earn third-party mentions. Others sell a normal SEO retainer with AEO added to the name. This guide explains what an AEO agency does, how to choose one with a scorecard, what to ask before signing and which red flags to avoid.",
+    "tldr": [
+      "An AEO agency helps your business get cited and recommended in AI answers, alongside traditional SEO.",
+      "It works on questions and answers: prompt research, answer-led pages, entity clarity, mentions and citation tracking.",
+      "Ahrefs found 44.2% of ChatGPT citations came from the first 30% of a page.",
+      "Score agencies on tracking, authority work, content, delivery team, honest limits and exit terms.",
+      "Guaranteed citations are a red flag, and UK buyers should ask for UK prompts and sources."
+    ],
+    "body": [
+      {
+        "type": "h2",
+        "text": "What is an AEO agency?"
+      },
+      {
+        "type": "p",
+        "text": "**An AEO agency helps your business get cited, recommended and linked inside AI answers, alongside traditional search results.** AEO stands for answer engine optimisation. Google's AI Overview described an AEO agency in almost these words when we searched \"aeo agency\" on Google UK on 18 December 2026."
+      },
+      {
+        "type": "image",
+        "src": "/insights/aeoa-1.jpg",
+        "alt": "Google UK AI Overview for the search aeo agency, describing an AEO agency as helping businesses get cited and recommended in AI search tools",
+        "caption": "Google UK's AI Overview for \"aeo agency\", 18 December 2026."
+      },
+      {
+        "type": "p",
+        "text": "In plain English, an AEO agency works on the answer itself. Its job is to make your business the sensible thing for ChatGPT, Gemini, Perplexity or Google to name when a buyer asks a question. For the full definition and method, read our guide to [answer engine optimisation](/insights/answer-engine-optimisation). This page is about hiring one."
+      },
+      {
+        "type": "p",
+        "text": "If you are still deciding between agency types, our [AI SEO agency hiring guide](/insights/ai-seo-agency) covers the wider category, and [AEO vs SEO](/insights/aeo-vs-seo) explains how the two disciplines differ."
+      },
+      {
+        "type": "h2",
+        "text": "What does an AEO agency do that a normal SEO agency does not?"
+      },
+      {
+        "type": "p",
+        "text": "**An AEO agency works at the level of individual questions and answers, then proves the result by checking what AI tools actually say.** A normal SEO agency usually works at the level of pages and keywords."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Area",
+          "What an AEO agency adds",
+          "What you should see"
+        ],
+        "rows": [
+          [
+            "Question research",
+            "Maps the questions buyers ask AI tools, not only keywords",
+            "A prompt list grouped by buying stage"
+          ],
+          [
+            "Answer structure",
+            "Rewrites pages so each section answers its heading in the first 40 to 60 words",
+            "Before and after versions of key pages"
+          ],
+          [
+            "Entity clarity",
+            "Keeps your brand, services and facts consistent across your site and profiles",
+            "A fact sheet and a list of fixes"
+          ],
+          [
+            "Third-party mentions",
+            "Earns mentions on pages AI tools already trust",
+            "Named publications and coverage"
+          ],
+          [
+            "Citation tracking",
+            "Checks AI answers on a schedule and records mentions and sources",
+            "A monthly report with the same prompts each time"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "The research backs the focus on questions. Ahrefs found that pages ranking for the related sub-queries behind a topic were 161% more likely to be cited by Google AI Overviews than pages ranking only for the main term. It also found that 44.2% of ChatGPT citations came from the first 30% of a page, so early, direct answers matter."
+      },
+      {
+        "type": "stats",
+        "title": "What Ahrefs found about AI citations",
+        "items": [
+          {
+            "value": "161%",
+            "label": "more likely to be cited if a page also ranks for related sub-queries"
+          },
+          {
+            "value": "44.2%",
+            "label": "of ChatGPT citations came from the first 30% of a page"
+          }
+        ],
+        "source": {
+          "label": "Ahrefs",
+          "note": "studies of Google AI Overview and ChatGPT citations"
+        }
+      },
+      {
+        "type": "h2",
+        "text": "How do you choose an AEO agency?"
+      },
+      {
+        "type": "p",
+        "text": "**Choose an AEO agency by checking for proof, not promises.** When we searched \"how to choose an aeo agency\", Google's AI Overview advised checking for reproducible AI-citation tracking, real off-site authority work, named specialists who do the delivery, and a bounded pilot or clear exit terms."
+      },
+      {
+        "type": "image",
+        "src": "/insights/aeoa-3.jpg",
+        "alt": "Google UK AI Overview for how to choose an aeo agency, advising reproducible citation tracking, off-site authority work and clear exit terms",
+        "caption": "Google UK's AI Overview for \"how to choose an aeo agency\", 18 December 2026."
+      },
+      {
+        "type": "p",
+        "text": "We turned that advice, and our own checks, into a scorecard. Give each agency 1 to 5 on every row and ask for the evidence in the last column."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Test",
+          "A strong answer sounds like",
+          "Evidence to request"
+        ],
+        "rows": [
+          [
+            "Repeatable tracking",
+            "Same prompts, run on a schedule, results recorded",
+            "A sample tracking report with dates"
+          ],
+          [
+            "Off-site authority",
+            "Specific publications and a method for earning mentions",
+            "Two examples of earned coverage"
+          ],
+          [
+            "Answer-led content",
+            "Pages built around real buyer questions",
+            "A page they rewrote, before and after"
+          ],
+          [
+            "Named delivery team",
+            "Tells you who writes, builds and reports",
+            "Names and roles on the proposal"
+          ],
+          [
+            "Honest limits",
+            "Explains what cannot be controlled",
+            "A proposal with no guaranteed citations"
+          ],
+          [
+            "Pilot or exit terms",
+            "A short first phase or a clear notice period",
+            "The contract terms in writing"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Our [best GEO and LLM optimisation agencies](/insights/generative-engine-optimization-agency) list is useful if you want a shortlist to score. This scorecard is the next step: it helps you compare whoever you shortlist."
+      },
+      {
+        "type": "h2",
+        "text": "What did ChatGPT say about choosing an AEO agency in the UK?"
+      },
+      {
+        "type": "p",
+        "text": "**ChatGPT's advice matched Google's: ask for an AI visibility audit first, then check content, authority work, technical skills, measurement and who does the implementation.** We asked \"What is an AEO agency and how do I choose one in the UK?\" with web search on. The prompt named no company."
+      },
+      {
+        "type": "image",
+        "src": "/insights/aeoa-4.jpg",
+        "alt": "ChatGPT answer to what is an AEO agency and how do I choose one in the UK, comparing SEO, AEO and GEO and listing what an agency does",
+        "caption": "ChatGPT's answer to our prompt about AEO agencies in the UK, 18 December 2026."
+      },
+      {
+        "type": "p",
+        "text": "One point from the answer is worth repeating. ChatGPT warned against agencies claiming that FAQ schema alone will get you cited, and it said being mentioned does not automatically mean traffic or revenue. Ask any agency how it separates mentions, citations, referral visits and enquiries. Our guide on [tracking AI traffic for free](/insights/track-ai-traffic) shows how to check the last two yourself."
+      },
+      {
+        "type": "h2",
+        "text": "What should you ask an AEO agency before signing?"
+      },
+      {
+        "type": "p",
+        "text": "**Ask questions that make the agency show its method.** These six separate real AEO work from a relabelled SEO retainer."
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "lead": "Which prompts will you track for us?",
+            "text": "Expect a draft list in the proposal, built from your customers' questions."
+          },
+          {
+            "lead": "How do you handle answers that change between runs?",
+            "text": "AI answers vary, so the agency should sample the same prompts several times."
+          },
+          {
+            "lead": "Which pages will you change first, and why?",
+            "text": "A good answer names pages and the question each one should answer."
+          },
+          {
+            "lead": "How will you earn mentions beyond our website?",
+            "text": "Look for named tactics such as expert comment, original data and relevant trade publications."
+          },
+          {
+            "lead": "What happens if nothing moves after three months?",
+            "text": "A fair agency has a review point and a way to adjust or stop."
+          },
+          {
+            "lead": "Who owns the content and the tracking data?",
+            "text": "You should keep both if the contract ends."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "What are the red flags when hiring an AEO agency?"
+      },
+      {
+        "type": "p",
+        "text": "**Guaranteed citations are the clearest red flag.** No agency controls what an AI tool says, and the same prompt can give different answers on different days."
+      },
+      {
+        "type": "compare",
+        "title": "Signs to trust and signs to question",
+        "columns": [
+          {
+            "title": "Good signs",
+            "tone": "good",
+            "items": [
+              "Shows tracking on the same prompts over time",
+              "Explains off-site work in specific terms",
+              "Puts honest limits in the proposal",
+              "Offers a short pilot or clear exit"
+            ]
+          },
+          {
+            "title": "Warning signs",
+            "tone": "bad",
+            "items": [
+              "Promises to get you into ChatGPT in 30 days",
+              "Sells FAQ schema as the whole service",
+              "Reports one score with no method",
+              "Refuses to say who does the work"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "How do you choose a GEO agency in the UK?"
+      },
+      {
+        "type": "p",
+        "text": "**Use the same scorecard, then add three UK checks.** Many people search \"geo agency uk\" and \"aeo agency uk\" interchangeably, and UK agencies sit in London, Manchester, Leeds, Glasgow and beyond, so location is rarely the deciding factor."
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "lead": "UK prompts.",
+            "text": "Ask whether the agency tests prompts in British English and with UK places and prices, such as an accountancy firm in Leeds, not a US default."
+          },
+          {
+            "lead": "UK sources.",
+            "text": "Ask which UK publications, directories and review sites it would target for mentions."
+          },
+          {
+            "lead": "UK Google results.",
+            "text": "Ask them to check Google UK with the language and region set to the UK, since AI Overviews differ by country."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "GEO is the wider label for the same goal, so most of what applies to AEO applies here too. Our explainer on [what GEO is](/insights/what-is-geo) covers the difference in more detail."
+      },
+      {
+        "type": "h2",
+        "text": "How long does an AEO agency take to show results?"
+      },
+      {
+        "type": "p",
+        "text": "**Expect early progress in the first three months and clearer movement over the following months.** The first phase should produce an audit, a prompt list, fixed pages and the start of mention-building."
+      },
+      {
+        "type": "image",
+        "src": "/insights/aeoa-2.jpg",
+        "alt": "Google UK results for aeo agency showing two agency websites and the People also ask box with questions such as what is an AEO agency and is AEO different than SEO",
+        "caption": "The People also ask box for \"aeo agency\" on Google UK, 18 December 2026."
+      },
+      {
+        "type": "p",
+        "text": "Those questions show what buyers want answered first: what an AEO agency is and whether AEO differs from SEO. If you want to see the visibility side, read [how to rank in ChatGPT](/insights/how-to-rank-in-chatgpt) and [how to rank in Google AI Overviews](/insights/how-to-rank-in-ai-overviews). To judge the reports an agency sends, compare them with our list of [AI search monitoring tools](/insights/best-ai-search-monitoring-tools). If you want to talk through your own situation, see our [AI search optimisation](/ai-search-optimisation) service."
+      }
+    ],
+    "faq": [
+      {
+        "q": "What is an AEO agency?",
+        "a": "An AEO agency helps a business get cited, recommended and linked in AI answers from tools such as ChatGPT, Gemini, Perplexity and Google AI Overviews, alongside traditional SEO."
+      },
+      {
+        "q": "How do you choose an AEO agency?",
+        "a": "Score agencies on repeatable citation tracking, off-site authority work, answer-led content, a named delivery team, honest limits and pilot or exit terms, and ask for evidence for each."
+      },
+      {
+        "q": "What is the difference between an AEO agency and a GEO agency?",
+        "a": "The labels overlap heavily. Both aim to get your brand mentioned and cited in AI answers. Judge the agency by its method and evidence, not the label."
+      },
+      {
+        "q": "Can an AEO agency guarantee citations in ChatGPT?",
+        "a": "No. AI answers change by prompt and by day. A trustworthy agency will not guarantee citations."
+      },
+      {
+        "q": "Is an AEO agency different from an SEO agency?",
+        "a": "An AEO agency adds question research, answer-level content, mention building and citation tracking. A good SEO agency may offer the same, so check the proof."
+      },
+      {
+        "q": "How long does AEO take to work?",
+        "a": "Early technical and content progress usually shows within three months, with clearer movement over the following months, depending on your site and competition."
+      }
+    ]
+  },
+  {
+    "slug": "ai-seo-agency",
+    "seoTitle": "AI SEO Agency in 2027: What They Do and How to Choose",
+    "title": "AI SEO Agency in 2027: What to Expect and How to Choose One",
+    "description": "What an AI SEO agency does, a six-point scorecard to choose one, red flags, UK cost ranges and realistic results, with our own Google and ChatGPT checks.",
+    "date": "2026-12-18",
+    "author": "team",
+    "topics": [
+      "AEO/GEO",
+      "SEO - Begins"
+    ],
+    "industries": [],
+    "image": "/insights/ai-seo-agency-banner.jpg",
+    "intro": "Hiring an AI SEO agency is hard because the label is new and the services behind it vary a lot. Some agencies do real work on AI search. Others add the words to an ordinary SEO package. This guide explains what an AI SEO agency does, the questions to ask, a scorecard to compare agencies, the red flags and the results you can reasonably expect.",
+    "tldr": [
+      "An AI SEO agency gets your brand ranked, cited and recommended in Google and in AI answers.",
+      "76% of Google AI Overview citations in an Ahrefs study came from top 10 pages, so ordinary SEO strength still matters.",
+      "Score agencies on search fundamentals, AI method, content, authority, measurement and terms.",
+      "Treat guaranteed rankings or AI citations as a red flag.",
+      "Expect early progress in 90 days and real movement over several months."
+    ],
+    "body": [
+      {
+        "type": "h2",
+        "text": "What is an AI SEO agency?"
+      },
+      {
+        "type": "p",
+        "text": "**An AI SEO agency helps your brand get ranked, cited and recommended in traditional search results and in AI-generated answers.** That includes Google AI Overviews, ChatGPT, Gemini, Perplexity and Claude. Google's own AI Overview put it almost exactly this way when we searched \"ai seo agency\" on 18 December 2026."
+      },
+      {
+        "type": "image",
+        "src": "/insights/aisa-1.jpg",
+        "alt": "Google UK AI Overview for the search ai seo agency, defining it as getting a brand ranked, cited and recommended in search and AI answers",
+        "caption": "Google UK's AI Overview for \"ai seo agency\", 18 December 2026."
+      },
+      {
+        "type": "p",
+        "text": "In plain English, the agency does the usual SEO work (technical fixes, content, links) and adds the work that makes AI tools pick your business when someone asks a question. Many UK agencies bundle three labels under this heading: [generative engine optimisation](/insights/what-is-geo) (GEO), [answer engine optimisation](/insights/answer-engine-optimisation) (AEO) and LLM optimisation. If you want the full explanation of those terms first, start with our guide to [LLM SEO](/insights/llm-seo)."
+      },
+      {
+        "type": "p",
+        "text": "This page is a hiring guide. It covers what the work includes, how to score an agency, the red flags to watch for and what results are realistic. It does not rank agencies. If you want a shortlist, our list of the [best GEO and LLM optimisation agencies](/insights/generative-engine-optimization-agency) does that."
+      },
+      {
+        "type": "h2",
+        "text": "Why are businesses hiring an AI SEO agency now?"
+      },
+      {
+        "type": "p",
+        "text": "**Because buyers ask AI tools for recommendations before they ever visit a website, and ranking on Google alone no longer covers that journey.** Interest in the term itself is new. Google Trends shows almost no UK searches for \"ai seo agency\" until late 2025, and activity has been uneven since."
+      },
+      {
+        "type": "image",
+        "src": "/insights/aisa-3.jpg",
+        "alt": "Google Trends chart comparing UK interest in ai seo agency, aeo agency and geo agency over five years, flat until late 2025",
+        "caption": "UK interest in three agency terms over five years on Google Trends, checked 18 December 2026. Trends shows relative interest, not search counts."
+      },
+      {
+        "type": "p",
+        "text": "The overlap with normal search is large, which is good news. Ahrefs studied 1.9 million citations in Google AI Overviews and found that 76% came from pages that already ranked in the top 10 of Google. An agency that cannot improve ordinary rankings will struggle to win AI citations as well."
+      },
+      {
+        "type": "stats",
+        "title": "AI Overview citations that came from top 10 pages",
+        "items": [
+          {
+            "value": "76%",
+            "label": "of 1.9 million AI Overview citations came from pages in Google's top 10"
+          }
+        ],
+        "source": {
+          "label": "Ahrefs",
+          "note": "study of AI Overview citations"
+        }
+      },
+      {
+        "type": "h2",
+        "text": "What does an AI SEO agency actually do?"
+      },
+      {
+        "type": "p",
+        "text": "**A good AI SEO agency works on four areas: technical access, answer-ready content, off-site mentions and measurement.** Each one should appear in the proposal with named tasks, not general promises."
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "lead": "Technical access.",
+            "text": "Checking that search and AI crawlers can reach your pages, that key text is in the page source and not hidden behind scripts, and that schema matches what is on the page. We cover the checks in our [technical SEO audit checklist](/insights/technical-seo-audit)."
+          },
+          {
+            "lead": "Answer-ready content.",
+            "text": "Pages that answer a question in the first 40 to 60 words, then add detail. This means comparison pages, pricing explanations and original data, not thin AI-written filler."
+          },
+          {
+            "lead": "Off-site mentions.",
+            "text": "Digital PR, reviews, expert quotes and mentions on pages that AI tools already trust. Ahrefs found brand mentions correlate more strongly with appearing in AI Overviews than backlinks do, so this work matters."
+          },
+          {
+            "lead": "Measurement.",
+            "text": "Tracking which prompts mention you, which AI tools send visits and which of those visits become enquiries. See [how to track AI traffic for free](/insights/track-ai-traffic) for the set-up."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Ask which of these four the agency does itself and which it hands to a freelancer or software. That one question often reveals how deep the service really goes."
+      },
+      {
+        "type": "h2",
+        "text": "What questions should you ask before hiring an AI SEO agency?"
+      },
+      {
+        "type": "p",
+        "text": "**Ask how the agency would win you visibility in a specific AI tool, and how it would prove it worked.** We put the same question to ChatGPT with web search on, and its answer grouped the questions into three tests: technical competence, strategic competence and accountability."
+      },
+      {
+        "type": "image",
+        "src": "/insights/aisa-4.jpg",
+        "alt": "ChatGPT answer to what should I ask before hiring an AI SEO agency, grouping questions into strategy, execution and accountability",
+        "caption": "ChatGPT's answer to \"What should I ask before hiring an AI SEO agency?\", 18 December 2026. The prompt did not mention any company."
+      },
+      {
+        "type": "p",
+        "text": "Those three tests are a sound base. We would add the questions below, because they are the ones that separate a real service from a rebrand."
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "lead": "How will you choose the prompts and questions to target?",
+            "text": "A good answer starts with your buyers' real questions and sales calls, then checks search data."
+          },
+          {
+            "lead": "Which AI tools do you track, and how often?",
+            "text": "AI answers change between runs, so a single screenshot proves little."
+          },
+          {
+            "lead": "What will you do in the first 90 days?",
+            "text": "Expect an audit, a fix list, a content plan and a first set of published pages."
+          },
+          {
+            "lead": "Who writes the content, and how is it checked?",
+            "text": "Ask about fact-checking and human review of anything produced with AI."
+          },
+          {
+            "lead": "How do you build mentions outside our site?",
+            "text": "Look for named tactics, such as expert comment, data studies and relevant publications."
+          },
+          {
+            "lead": "How do you report leads?",
+            "text": "Reports should separate AI citations, referral visits and enquiries."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "How do you score and choose an AI SEO agency?"
+      },
+      {
+        "type": "p",
+        "text": "**Score each agency from 1 to 5 on the six criteria below and compare totals.** The table also shows the evidence to ask for, so you can check claims instead of trusting a pitch."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Criterion",
+          "What good looks like",
+          "Evidence to ask for"
+        ],
+        "rows": [
+          [
+            "Search fundamentals",
+            "Improves normal rankings as well as AI visibility",
+            "A traditional SEO result with dates and figures"
+          ],
+          [
+            "AI search method",
+            "Names the tools it targets and how it tests prompts",
+            "A sample prompt list and tracking report"
+          ],
+          [
+            "Content quality",
+            "Original data, expert input and human review",
+            "Two published pages you can read in full"
+          ],
+          [
+            "Authority building",
+            "Digital PR and mentions on trusted sources",
+            "Examples of earned coverage, not paid directories"
+          ],
+          [
+            "Measurement",
+            "Separates citations, visits and leads",
+            "A sample monthly report"
+          ],
+          [
+            "Fit and terms",
+            "Clear scope, notice period and named team",
+            "The contract and the people who will do the work"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "If you are also weighing a general SEO partner, our guide on [how to choose an SEO company](/insights/how-to-find-a-good-seo-company) covers the questions that apply to every agency. Use the scorecard above for the AI-specific layer."
+      },
+      {
+        "type": "h2",
+        "text": "What are the red flags when hiring an AI SEO agency?"
+      },
+      {
+        "type": "p",
+        "text": "**The biggest red flag is a guarantee of rankings or AI citations.** Nobody controls what Google or ChatGPT shows, and AI answers change from one prompt and one day to the next."
+      },
+      {
+        "type": "compare",
+        "title": "Promises to trust and promises to question",
+        "columns": [
+          {
+            "title": "Reasonable",
+            "tone": "good",
+            "items": [
+              "A named plan for the first 90 days",
+              "Reporting on citations, referral visits and enquiries",
+              "Honest limits on what AI tools allow them to influence",
+              "Human review of all content"
+            ]
+          },
+          {
+            "title": "Question these",
+            "tone": "bad",
+            "items": [
+              "Guaranteed number-one rankings or guaranteed AI mentions",
+              "One dashboard score presented as a fixed ranking",
+              "Mass-produced AI articles as the main deliverable",
+              "No named team and a long lock-in with no exit"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Be careful with schema promises too. Ahrefs compared 1,885 pages that added structured data with about 4,000 similar pages and found no meaningful rise in AI citations. Schema is good hygiene, but it should not be sold as the way to win AI answers."
+      },
+      {
+        "type": "h2",
+        "text": "How much does an AI SEO agency cost?"
+      },
+      {
+        "type": "p",
+        "text": "**UK pricing varies widely, from roughly £1,500 a month for entry-level retainers to £4,000 to £10,000 or more for broader programmes.** Those bands came from Google's AI Overview, which summarised UK agency roundups when we searched on 18 December 2026, so treat them as a guide and ask for a written quote."
+      },
+      {
+        "type": "image",
+        "src": "/insights/aisa-2.jpg",
+        "alt": "Google UK results for ai seo agency showing the People also ask box with four questions about AI doing SEO and what an AI SEO agency is",
+        "caption": "The People also ask box for \"ai seo agency\" on Google UK, 18 December 2026."
+      },
+      {
+        "type": "p",
+        "text": "Price should follow scope. A low fee can be fair for a small audit and a few pages, while a high fee should include content, digital PR and reporting. For a wider look at what SEO costs, read [how much SEO costs in the UK](/insights/seo-pricing-uk)."
+      },
+      {
+        "type": "h2",
+        "text": "What results should you expect from an AI SEO agency, and when?"
+      },
+      {
+        "type": "p",
+        "text": "**Expect early technical and content progress within the first three months, and meaningful movement in rankings and citations over several months after that.** Timing depends on your site's starting point and competition. Our guide on [how long AI SEO takes](/insights/how-long-does-seo-take) gives a realistic timeline."
+      },
+      {
+        "type": "steps",
+        "title": "A sensible first 90 days",
+        "items": [
+          {
+            "title": "Month 1: audit and baseline",
+            "text": "The agency checks crawl access, key pages and the prompts your buyers use, then records where you appear today."
+          },
+          {
+            "title": "Month 2: fix and publish",
+            "text": "Technical fixes go live and the first answer-ready pages are published or rewritten."
+          },
+          {
+            "title": "Month 3: build mentions and review",
+            "text": "Digital PR starts, tracking shows early citations and visits, and you agree the next quarter's plan."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Agree on measures before work starts: visits from AI tools, appearances for your target prompts and enquiries. Our list of [AI search monitoring tools](/insights/best-ai-search-monitoring-tools) helps you judge the reports you receive."
+      },
+      {
+        "type": "h2",
+        "text": "Should you hire an AI SEO agency or a general SEO agency?"
+      },
+      {
+        "type": "p",
+        "text": "**Choose a general SEO agency if it can show AI search results as well, and an AI SEO agency if it can show ordinary SEO results as well.** The overlap is so large that the label matters less than the evidence."
+      },
+      {
+        "type": "p",
+        "text": "If you compare the two approaches in more detail, [GEO vs SEO](/insights/geo-vs-seo) and [AEO vs SEO](/insights/aeo-vs-seo) explain where the work differs. If you want to see how we approach it, our [AI search optimisation](/ai-search-optimisation) service page sets out the work."
+      }
+    ],
+    "faq": [
+      {
+        "q": "What is an AI SEO agency?",
+        "a": "An AI SEO agency helps a business rank in search results and appear in AI-generated answers from tools such as Google AI Overviews, ChatGPT, Gemini and Perplexity. It combines technical SEO, content, digital PR and measurement."
+      },
+      {
+        "q": "Is an AI SEO agency different from a normal SEO agency?",
+        "a": "The work overlaps heavily. An AI SEO agency adds prompt research, AI answer tracking and a focus on being cited. A strong SEO agency can offer the same, so judge by evidence, not the label."
+      },
+      {
+        "q": "How much does an AI SEO agency cost in the UK?",
+        "a": "Google's AI Overview, summarising UK roundups, quoted about £1,500 a month for entry retainers and £4,000 to £10,000 or more for broader programmes. Always ask for a written scope and quote."
+      },
+      {
+        "q": "Can an agency guarantee AI citations?",
+        "a": "No. AI answers change by prompt and over time, and the agency does not control them. Treat any guarantee as a warning sign."
+      },
+      {
+        "q": "How long does an AI SEO agency take to show results?",
+        "a": "Technical and content progress usually shows in the first three months. Rankings and citations tend to move over several months, depending on your site and competition."
+      },
+      {
+        "q": "What should an AI SEO agency report on?",
+        "a": "Ask for separate figures for AI citations, referral visits from AI tools and enquiries or sales, plus the prompts being tracked."
+      }
+    ]
+  },
+  {
+    "slug": "courier-marketing",
+    "seoTitle": "Courier Marketing in 2027: Win Regular Business Accounts",
+    "title": "Courier Company Marketing in 2027: How Couriers Win Regular Business Accounts",
+    "description": "Courier marketing for same-day and parcel couriers: who buys, what Google shows for courier searches and how to win accounts, with our own six-search check.",
+    "date": "2026-12-10",
+    "author": "team",
+    "topics": [
+      "Everything Marketing",
+      "B2B"
+    ],
+    "industries": [
+      "Logistics"
+    ],
+    "image": "/insights/courier-marketing-banner.jpg",
+    "intro": "A van and a driver can only earn while they are moving, so a courier needs work that comes back every week. Most small couriers fill the gaps with one-off jobs and word of mouth, which makes income uneven. Courier marketing fixes that by getting you found for the right searches and turning local businesses into regular accounts. This guide covers courier marketing in 2027 for same-day and parcel couriers: who buys, what Google and ChatGPT show today, how to win accounts and how to measure the result.",
+    "tldr": [
+      "Courier marketing is about winning regular business accounts, not one-off bookings.",
+      "Choose two or three niches with repeat deliveries, such as pharmacies, print firms, online sellers and law firms.",
+      "In our six UK courier searches, four showed a Google AI Overview, and the two broad searches were led by national brands.",
+      "Small couriers do best on local and niche searches, with a complete Google Business Profile and one page per niche and area.",
+      "Offer a simple account with a named contact and monthly invoicing, and measure new accounts and repeat bookings."
+    ],
+    "body": [
+      {
+        "type": "h2",
+        "text": "What is courier marketing?"
+      },
+      {
+        "type": "callout",
+        "variant": "definition",
+        "title": "Definition",
+        "text": "Courier marketing is the work that gets a same-day or parcel courier firm found by local businesses and turns them into regular accounts: the shops, labs, printers and online sellers that send deliveries every week, not once a year."
+      },
+      {
+        "type": "p",
+        "text": "A courier sells a promise: the parcel arrives when you said it would. Marketing makes that promise visible before a customer is in a hurry, and gives the right businesses a reason to open an account with you instead of booking a one-off job."
+      },
+      {
+        "type": "p",
+        "text": "This guide is for same-day, van and parcel couriers. If you run a freight or warehousing business instead, our guides to [logistics marketing](/insights/logistics-marketing), [logistics leads](/insights/logistics-leads) and [3PL marketing](/insights/third-party-logistics-marketing) fit better."
+      },
+      {
+        "type": "h2",
+        "text": "Which businesses buy from couriers, and what do they search for?"
+      },
+      {
+        "type": "p",
+        "text": "The best customers are businesses with a delivery need that comes back every week. A shop that books one urgent parcel a year will never fill your van, but a pharmacy, a print firm or a wholesaler can fill a route. Start by choosing two or three of these groups, then build pages and outreach for each."
+      },
+      {
+        "type": "image",
+        "src": "/insights/courier-marketing-3.jpg",
+        "alt": "ChatGPT answer to how small courier companies win regular business customers, with a table of businesses that need repeat deliveries such as print companies, pharmacies, wholesalers, manufacturers, florists and solicitors",
+        "caption": "ChatGPT's answer to a neutral prompt lists the kinds of business with a repeat delivery need, from pharmacies and print companies to solicitors."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Buyer",
+          "What they send",
+          "What they type into Google"
+        ],
+        "rows": [
+          [
+            "Pharmacies and clinics",
+            "Prescriptions, samples, supplies",
+            "medical courier, pharmacy delivery service"
+          ],
+          [
+            "Print and signage firms",
+            "Finished jobs to trade customers",
+            "print courier, same day delivery for printers"
+          ],
+          [
+            "Online sellers",
+            "Parcels to customers or to depots",
+            "parcel courier for ecommerce, daily collection"
+          ],
+          [
+            "Trade suppliers and wholesalers",
+            "Orders to garages, builders and shops",
+            "trade delivery service, van courier near me"
+          ],
+          [
+            "Law and accountancy firms",
+            "Signed documents and originals",
+            "document courier, urgent legal courier"
+          ],
+          [
+            "Event and exhibition teams",
+            "Stands, samples and last-minute kit",
+            "event courier, urgent van hire with driver"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Pick the groups that match your vehicles and hours. A single van and driver can serve pharmacies and printers well, but cannot serve a parcel-heavy online seller sending 300 items a day."
+      },
+      {
+        "type": "h2",
+        "text": "What does Google show when a business searches for a courier?"
+      },
+      {
+        "type": "p",
+        "text": "Google shows an AI Overview and a local map pack for the specific searches, and big national brands for the broad ones. To see this, we ran six UK searches on 10 December 2026 and recorded what appeared."
+      },
+      {
+        "type": "stats",
+        "items": [
+          {
+            "value": "6",
+            "label": "UK courier searches checked"
+          },
+          {
+            "value": "4",
+            "label": "showed a Google AI Overview"
+          },
+          {
+            "value": "2",
+            "label": "broad searches led by DHL, Royal Mail and Parcel2Go"
+          }
+        ],
+        "source": {
+          "label": "MAAI",
+          "note": "google.co.uk searches for courier marketing, same day courier Manchester, same day courier London, medical courier UK, courier for small business and parcel courier for ecommerce UK, run on 10 December 2026"
+        }
+      },
+      {
+        "type": "p",
+        "text": "The pattern is clear. The AI Overview and local results appeared for specific searches, such as a city plus \"same day courier\" or \"medical courier\". The two broad searches, \"courier for small business\" and \"parcel courier for ecommerce UK\", were led by national names. A small courier should aim at the specific searches."
+      },
+      {
+        "type": "image",
+        "src": "/insights/courier-marketing-2.jpg",
+        "alt": "Google UK AI Overview for same day courier Manchester, naming a local courier service with a 4.9 star rating and listing national and local couriers",
+        "caption": "Google's AI Overview for \"same day courier Manchester\" names a local courier with a 4.9 star rating from 137 reviews, next to national brands."
+      },
+      {
+        "type": "p",
+        "text": "In the London search, the map results showed three couriers open 24 hours, each with a customer review that mentioned speed. That tells you what buyers value and what to ask your own customers to mention in a review."
+      },
+      {
+        "type": "h2",
+        "text": "How much do people search for same day courier services?"
+      },
+      {
+        "type": "p",
+        "text": "Fewer people search for \"same day courier\" than for the plain \"courier service\", but the interest is steady. Google Trends, which scores interest out of 100, shows the broad term running several times higher on average over five years in the UK."
+      },
+      {
+        "type": "image",
+        "src": "/insights/courier-marketing-4.jpg",
+        "alt": "Google Trends chart for the United Kingdom over five years comparing the searches same day courier and courier service, with courier service running much higher and both showing one sharp spike",
+        "caption": "Google Trends, United Kingdom, past five years: \"courier service\" (red) against \"same day courier\" (blue)."
+      },
+      {
+        "type": "p",
+        "text": "That gap explains your strategy. The broad term is crowded and often a consumer search. The narrower terms are smaller, but the buyer is a business with an urgent need and a clear service in mind."
+      },
+      {
+        "type": "h2",
+        "text": "How do you get found for local and niche courier searches?"
+      },
+      {
+        "type": "p",
+        "text": "Make it easy for Google and AI tools to see exactly where you work, what you carry and how fast you move. Build one page for each niche and one for each area, and keep your Google Business Profile complete. Our [local SEO checklist](/insights/local-seo-checklist) covers the profile steps in detail."
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Complete your Google Business Profile",
+            "text": "Choose courier service as the main category, list your service area, add opening hours including out-of-hours cover and link to your booking or quote page.",
+            "path": "Google Business Profile > Edit profile > Business information"
+          },
+          {
+            "title": "Write one page per niche",
+            "text": "Create a page such as \"medical courier\" or \"print courier\", and say what you carry, the vehicle sizes, the response time and how a first booking works."
+          },
+          {
+            "title": "Write one page per area",
+            "text": "Name the towns and postcodes you cover and the usual journey times. Avoid copying the same text with a different place name."
+          },
+          {
+            "title": "Ask for reviews that mention speed",
+            "text": "After each delivery, ask the customer for a short review. Reviews that mention a collection time or a safe delivery are the ones buyers and AI answers pick up."
+          },
+          {
+            "title": "Add a quote form that answers fast",
+            "text": "Ask for pickup, drop-off, size and time, then reply quickly. Many buyers contact two or three couriers, and the first clear answer often wins."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "What do business buyers want before they open an account?"
+      },
+      {
+        "type": "p",
+        "text": "Business buyers want to know you are reliable, insured and easy to deal with. Put the answers on your site before they ask, so a new customer can move from a search to an account in a few minutes."
+      },
+      {
+        "type": "checklist",
+        "title": "Show these on your courier website",
+        "items": [
+          "**Proof of delivery.** Explain what the customer receives, such as a signature, photo or timed confirmation.",
+          "**Tracking.** Say how a customer follows a job and who they can call.",
+          "**Insurance.** State what goods in transit cover you hold and the limits.",
+          "**Vehicle sizes and weight limits.** A simple table of bike, car, small van and large van saves calls.",
+          "**Account terms.** Show how monthly invoicing and credit accounts work.",
+          "**Out-of-hours cover.** Say when a driver can collect, including early mornings and weekends."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "How do you win regular courier accounts instead of one-off jobs?"
+      },
+      {
+        "type": "p",
+        "text": "Offer a business a simple account that makes ordering easier than booking a stranger. Then ask for the first job and make it go perfectly. The account is the product, and the first delivery is the proof."
+      },
+      {
+        "type": "compare",
+        "title": "One-off booking and account offer",
+        "columns": [
+          {
+            "title": "One-off booking",
+            "tone": "bad",
+            "items": [
+              "Customer searches each time and picks the cheapest",
+              "Payment by card on every job",
+              "No named person to call",
+              "You compete on price and availability every time"
+            ]
+          },
+          {
+            "title": "Account offer",
+            "tone": "good",
+            "items": [
+              "Customer books direct and you appear in their routine",
+              "Monthly invoicing and a set price list",
+              "One named contact and a priority booking line",
+              "You compete on reliability and relationship"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "lead": "Write to ten local businesses a week.",
+            "text": "Choose the niches above, find businesses on Google Maps, and send a short, specific message that names their likely delivery need."
+          },
+          {
+            "lead": "Visit the places your drivers already pass.",
+            "text": "Print shops, pharmacies and trade counters on your regular routes are warm leads, because you already know the route works."
+          },
+          {
+            "lead": "Ask your best customers for an introduction.",
+            "text": "One happy account can introduce you to a neighbour in the same trade."
+          },
+          {
+            "lead": "Follow up after the first job.",
+            "text": "Ask how it went and offer the account terms. This one message turns a booking into a customer."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "How do you get a courier firm recommended by ChatGPT and AI Overviews?"
+      },
+      {
+        "type": "p",
+        "text": "AI answers name couriers that are clearly described, well reviewed and mentioned elsewhere on the web. Our medical courier search showed an AI Overview naming specific providers and the services each offers. That list rewards clear service pages, so describe what you do in plain words and keep the details consistent everywhere."
+      },
+      {
+        "type": "p",
+        "text": "Check the basics in our guide on [how to rank in ChatGPT](/insights/how-to-rank-in-chatgpt) and track what reaches your site with [how to track AI traffic](/insights/track-ai-traffic)."
+      },
+      {
+        "type": "h2",
+        "text": "How do you measure courier marketing?"
+      },
+      {
+        "type": "p",
+        "text": "Measure accounts, not clicks. A courier lives on repeat work, so the numbers that matter are how many businesses book again and how much of your revenue comes from regular customers."
+      },
+      {
+        "type": "table",
+        "head": [
+          "What to check",
+          "Where to find it",
+          "What good looks like"
+        ],
+        "rows": [
+          [
+            "Quote requests and calls from the profile",
+            "Google Business Profile performance",
+            "Rising month on month"
+          ],
+          [
+            "New business accounts opened",
+            "Your booking or invoicing system",
+            "A steady number each month"
+          ],
+          [
+            "Repeat bookings per account",
+            "Your booking or invoicing system",
+            "Accounts booking weekly or more"
+          ],
+          [
+            "Share of revenue from your top five customers",
+            "Your invoicing system",
+            "No single account above a level you could not lose"
+          ],
+          [
+            "Search visits to niche pages",
+            "Google Search Console > Performance > Pages",
+            "Rising for the niche pages you built"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Our [Google Search Console guide](/insights/google-search-console-guide) shows how to read the Pages report."
+      }
+    ],
+    "faq": [
+      {
+        "q": "What is courier marketing?",
+        "a": "Courier marketing is how a same-day or parcel courier gets found by local businesses and turns them into regular accounts, using local search, service pages, reviews and direct outreach."
+      },
+      {
+        "q": "How do couriers get more business customers?",
+        "a": "Choose two or three niches with repeat deliveries, such as pharmacies or print firms, build a page for each, keep your Google Business Profile complete and offer a simple account with named contact and monthly invoicing."
+      },
+      {
+        "q": "Is Google Business Profile important for a courier company?",
+        "a": "Yes. For local searches such as same day courier in a city, Google shows a map pack of couriers with ratings and review snippets. A complete, well-reviewed profile puts you in that list."
+      },
+      {
+        "q": "Should a small courier compete with DHL and Royal Mail?",
+        "a": "No. Broad searches for courier services are led by national brands. A small courier does better on local and niche searches, where reliability and a personal service count."
+      },
+      {
+        "q": "How long does courier marketing take to work?",
+        "a": "Profile and review improvements can show within weeks. New pages and outreach usually need two to three months before you can judge new accounts."
+      }
+    ]
+  },
+  {
+    "slug": "internal-linking",
+    "seoTitle": "Internal Linking for SEO in 2027: A Simple System",
+    "title": "Internal Linking for SEO in 2027: A Simple System That Lifts Rankings",
+    "description": "Internal linking explained: how many links a page needs, how to write anchor text and fix orphan pages, with our own data from 71 posts and a six-step system.",
+    "date": "2026-12-10",
+    "author": "team",
+    "topics": [
+      "SEO - Begins"
+    ],
+    "industries": [],
+    "image": "/insights/internal-linking-banner.jpg",
+    "intro": "A page with no links pointing to it is easy to lose, for readers and for Google. Internal linking fixes that, and it is one of the few SEO jobs you control completely, for free. This guide covers internal linking in 2027: what it is, how many links a page needs, how to write anchor text, how to find and fix orphan pages and how to measure the result. It also includes our own count of the links between 71 Insights posts, which showed us where we were missing links ourselves.",
+    "tldr": [
+      "Internal linking connects your own pages so visitors and crawlers can find them and understand how they relate.",
+      "Google sets no ideal number of links per page. For a blog post of 1,000 to 1,500 words, 3 to 8 relevant links is a sensible guide.",
+      "Our count of 71 Insights posts found 5.9 links per post on average, and 11 posts with no in-body link from any other post.",
+      "Use short, descriptive anchor text, and link from pages that already get visits to the pages you most want to rank.",
+      "Every time you publish, link from the new page to old ones and from old pages to the new one."
+    ],
+    "body": [
+      {
+        "type": "h2",
+        "text": "What is internal linking in SEO?"
+      },
+      {
+        "type": "callout",
+        "variant": "definition",
+        "title": "Definition",
+        "text": "Internal linking is the practice of linking from one page on your website to another page on the same website. The links show visitors where to go next and show Google, and the AI tools that read your site, how your pages relate to each other and which ones matter most."
+      },
+      {
+        "type": "p",
+        "text": "Every guide, service page and product page on your site is a destination. Internal links are the roads between them. A page with no road leading to it is hard for a visitor to find and hard for a crawler to discover, however good the content is."
+      },
+      {
+        "type": "p",
+        "text": "This guide covers internal links only: the links you control completely, on your own site. Links from other websites are a different job, and our guide to [B2B link building](/insights/b2b-link-building) covers that. For examples of pages that already hold top spots, see our breakdown of [search engine positioning examples](/insights/search-engine-positioning-examples)."
+      },
+      {
+        "type": "h2",
+        "text": "Why does internal linking matter for SEO and AI search?"
+      },
+      {
+        "type": "p",
+        "text": "Internal linking matters because Google uses links to find pages and to judge how they connect. Google Search Central says every page you care about should have a link from at least one other page on your site. A page that fails that test can be missed altogether."
+      },
+      {
+        "type": "image",
+        "src": "/insights/internal-linking-1.jpg",
+        "alt": "Google UK search results for internal linking showing an AI Overview that defines internal linking and lists why it matters for crawling, page importance and topic context",
+        "caption": "Google's AI Overview for \"internal linking\", checked on 10 December 2026, lists crawling, page importance and topic context as the reasons it matters."
+      },
+      {
+        "type": "p",
+        "text": "Three jobs make it worth the effort:"
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "lead": "Discovery.",
+            "text": "Crawlers follow links to find new and updated pages. A new page with no links in can wait a long time to be found."
+          },
+          {
+            "lead": "Emphasis.",
+            "text": "Pages that many relevant pages link to look more important than pages that few pages link to."
+          },
+          {
+            "lead": "Context.",
+            "text": "The words you use in a link tell Google and AI tools what the linked page is about."
+          },
+          {
+            "lead": "Journeys.",
+            "text": "Good links move a reader from a question to an answer to a next step, which is what you want from a visit."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "AI search leans on the same foundations. An AI answer tool that fetches pages still has to reach them through links, so a clear structure helps every crawler. Our guide on [how to rank in Google AI Overviews and AI Mode](/insights/how-to-rank-in-ai-overviews) covers the wider picture."
+      },
+      {
+        "type": "h2",
+        "text": "How many internal links should a page have?"
+      },
+      {
+        "type": "p",
+        "text": "There is no fixed number. Google says there is no magical ideal number of links a page should contain, and that if you think there are too many, there probably are. Relevance and usefulness set the limit, so add a link only when it helps the reader."
+      },
+      {
+        "type": "image",
+        "src": "/insights/internal-linking-4.jpg",
+        "alt": "ChatGPT answer to the question how many internal links should a blog post have, suggesting three to eight contextual internal links and noting Google sets no fixed number",
+        "caption": "ChatGPT's answer to a neutral prompt suggests 3 to 8 contextual links in a typical post, and adds that Google sets no fixed number."
+      },
+      {
+        "type": "p",
+        "text": "The ChatGPT answer above is a sensible rule of thumb for a blog post of 1,000 to 1,500 words, and it matches what we do. To check, we counted the links between our own Insights posts."
+      },
+      {
+        "type": "h2",
+        "text": "What does our own internal linking data show?"
+      },
+      {
+        "type": "p",
+        "text": "We counted every in-body link from one MAAI Insights post to another across the 71 posts live on 10 December 2026. We read the post text only, so navigation menus and the blog index are not included."
+      },
+      {
+        "type": "stats",
+        "items": [
+          {
+            "value": "71",
+            "label": "Insights posts checked"
+          },
+          {
+            "value": "5.9",
+            "label": "average links to other posts per post (median 6, range 2 to 12)"
+          },
+          {
+            "value": "11",
+            "label": "posts with no in-body link from any other post"
+          }
+        ],
+        "source": {
+          "label": "MAAI",
+          "note": "In-body links between Insights posts, counted from the post text on 10 December 2026"
+        }
+      },
+      {
+        "type": "p",
+        "text": "The first two numbers sit inside the range ChatGPT suggested. The third is the useful one. Eleven posts, about one in six, had no link to them from any other post. Most of them are among our newest posts, which is the usual pattern: when you publish something new, you link from it to older pages, but you forget to link back to it from the old ones."
+      },
+      {
+        "type": "hbar",
+        "title": "Posts that other Insights posts link to most",
+        "series": [
+          {
+            "name": "Posts linking to it",
+            "color": "#E62E6B"
+          }
+        ],
+        "unit": "",
+        "rows": [
+          {
+            "label": "How to track AI traffic",
+            "values": [
+              47
+            ]
+          },
+          {
+            "label": "How to rank in ChatGPT",
+            "values": [
+              39
+            ]
+          },
+          {
+            "label": "How to rank in Google AI Overviews",
+            "values": [
+              36
+            ]
+          },
+          {
+            "label": "Answer engine optimisation",
+            "values": [
+              34
+            ]
+          }
+        ],
+        "source": {
+          "label": "MAAI",
+          "note": "Number of other Insights posts that link in the body to each post, 10 December 2026"
+        }
+      },
+      {
+        "type": "p",
+        "text": "The most linked posts are the ones other posts keep needing to refer to, such as [how to track AI traffic](/insights/track-ai-traffic) and [how to rank in ChatGPT](/insights/how-to-rank-in-chatgpt). A page earns links by being the best answer to a question you raise often."
+      },
+      {
+        "type": "p",
+        "text": "Google Search Console shows the same picture from Google's side. Its Links report lists the pages on your site that receive the most internal links."
+      },
+      {
+        "type": "image",
+        "src": "/insights/internal-linking-3.jpg",
+        "alt": "Google Search Console Links report for maai.agency showing the top internally linked pages, led by the homepage with 48 links and the supply chain industry page with 47",
+        "caption": "The Links report in Google Search Console for maai.agency. The homepage and our main industry pages collect the most internal links."
+      },
+      {
+        "type": "h2",
+        "text": "How do you build an internal linking system?"
+      },
+      {
+        "type": "p",
+        "text": "Build an internal linking system by deciding which pages matter most, grouping pages into topics and then linking each topic's pages to each other with clear anchor text. Do it in six steps, and repeat step 4 every time you publish."
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "List your priority pages",
+            "text": "Write down the pages that earn money or enquiries: your main service, product and location pages. These are the pages that should receive the most links."
+          },
+          {
+            "title": "Group pages into topics",
+            "text": "Put every guide under the service or theme it supports. A broad guide becomes the hub, and narrower guides become its spokes. Our [B2B content marketing](/insights/b2b-content-marketing) guide explains how topic groups work."
+          },
+          {
+            "title": "Link spokes to the hub and back",
+            "text": "Each narrow page links up to its hub, and the hub links down to every narrow page. Add sideways links between spokes only where a reader would genuinely want the next page."
+          },
+          {
+            "title": "Link when you publish",
+            "text": "Add links from the new page to relevant old pages, then search your site for older pages that mention the new topic and link them to the new page. This second half is the one most teams skip.",
+            "path": "Google search: site:yourdomain.com \"your topic\""
+          },
+          {
+            "title": "Link from pages that already get visits",
+            "text": "A link from a page that people actually read passes more attention than a link from a page nobody opens. Check which pages get traffic first.",
+            "path": "Search Console > Performance > Pages"
+          },
+          {
+            "title": "Review every quarter",
+            "text": "Fix broken links, update links to pages you have merged or moved, and re-check that your priority pages still sit at the top of the Links report.",
+            "path": "Search Console > Links > Internal links > Top linked pages"
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "What is good anchor text for an internal link?"
+      },
+      {
+        "type": "p",
+        "text": "Good anchor text is the short, descriptive phrase that tells the reader and Google what the linked page covers. Write it so the link makes sense if you read it on its own, and keep it to a few words, as Google's own guidance recommends."
+      },
+      {
+        "type": "image",
+        "src": "/insights/internal-linking-2.jpg",
+        "alt": "Google Search Central documentation section on internal links, advising you to cross-reference your own content and noting there is no magical ideal number of links a page should contain",
+        "caption": "Google Search Central's guidance on internal links: link to your own related content in context, and do not worry about a magic number."
+      },
+      {
+        "type": "compare",
+        "title": "Anchor text that helps and anchor text that does not",
+        "columns": [
+          {
+            "title": "Weak anchor text",
+            "tone": "bad",
+            "items": [
+              "\"Click here\" or \"read more\"",
+              "A whole sentence turned into a link",
+              "Five links bunched together with no words between them",
+              "The same exact phrase forced into every link",
+              "An image link with no alt text"
+            ]
+          },
+          {
+            "title": "Strong anchor text",
+            "tone": "good",
+            "items": [
+              "\"schema markup for AI search\", which names the topic",
+              "Two to five words that fit the sentence naturally",
+              "Links spaced out with context around each one",
+              "Natural variations that describe the target page",
+              "An image link with descriptive alt text"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Here is a plain example. Instead of writing \"to learn more about this, click here\", write \"our guide to [schema markup for AI search](/insights/schema-markup-for-seo) shows which types to add\". The reader knows exactly what they will get before clicking."
+      },
+      {
+        "type": "h2",
+        "text": "How do you find and fix orphan pages?"
+      },
+      {
+        "type": "p",
+        "text": "An orphan page is a page with no internal links pointing to it. Find them by comparing a list of all your pages with the pages that receive links, then add a link from a relevant page that gets traffic."
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Get your full page list",
+            "text": "Export your sitemap URLs, or ask your developer or CMS for a list of every published page."
+          },
+          {
+            "title": "Get the list of linked pages",
+            "text": "Run a crawl with a free tool such as Screaming Frog, which crawls up to 500 URLs on its free version, and export the pages it reaches by following links.",
+            "path": "Screaming Frog > Crawl > Internal > Export"
+          },
+          {
+            "title": "Compare the two lists",
+            "text": "Any URL in your sitemap that the crawl did not reach is an orphan. Paste both lists into one spreadsheet and mark the duplicates."
+          },
+          {
+            "title": "Check which ones deserve a link",
+            "text": "Some orphans are old tests or duplicates that should be removed or redirected. Keep the ones that still answer a real question.",
+            "path": "Search Console > Indexing > Pages"
+          },
+          {
+            "title": "Add the links",
+            "text": "Pick two or three relevant pages that already get visits and link to each orphan with descriptive anchor text. Our [technical SEO audit checklist](/insights/technical-seo-audit) shows where this step fits in a wider audit."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Our own count shows why this matters. Pages like our guides on [warehouse marketing](/insights/warehouse-marketing) and [SEO for removal companies](/insights/seo-for-removal-companies) are valuable, but a visitor reading about a related topic only finds them if a nearby post points the way."
+      },
+      {
+        "type": "h2",
+        "text": "What internal linking mistakes hurt rankings?"
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "lead": "Links that crawlers cannot follow.",
+            "text": "Google can only follow links written as an anchor element with an href address. Buttons and menus that rely on scripts to move you between pages can hide pages from Google."
+          },
+          {
+            "lead": "Too many links in one place.",
+            "text": "A footer or sidebar with hundreds of links dilutes each one. Keep navigation focused on your priority pages."
+          },
+          {
+            "lead": "Linking only down to new pages.",
+            "text": "Every new page should also receive links from older, relevant pages."
+          },
+          {
+            "lead": "Broken or redirected links.",
+            "text": "Update links when you move or merge a page, so readers and crawlers go straight to the right destination."
+          },
+          {
+            "lead": "Cannibalising your own pages.",
+            "text": "If two pages target the same search, link clearly to the one you want to rank. Our guide to [search intent](/insights/search-intent) shows how to give each page a distinct job."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "How should internal linking differ by type of site?"
+      },
+      {
+        "type": "p",
+        "text": "The method stays the same, but the hub and the spokes change with the business model. Here is how it looks for four common types of site."
+      },
+      {
+        "type": "cards",
+        "title": "Internal linking by business model",
+        "items": [
+          {
+            "title": "Online shop",
+            "meta": "Category pages are the hubs",
+            "text": "Link products up to their category, categories to their best sellers, and buying guides to the products they recommend."
+          },
+          {
+            "title": "Accountancy or legal firm",
+            "meta": "Service pages are the hubs",
+            "text": "Link every guide on tax, contracts or disputes to the matching service page, and each service page to its guides."
+          },
+          {
+            "title": "Software company",
+            "meta": "Use cases are the hubs",
+            "text": "Link help articles and feature pages to the use case they support, and use case pages to pricing and the demo page."
+          },
+          {
+            "title": "Industrial supplier",
+            "meta": "Product ranges are the hubs",
+            "text": "Link technical guides to the range they apply to, as we describe in [SEO for manufacturers](/insights/seo-for-manufacturers)."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "How do you measure internal linking?"
+      },
+      {
+        "type": "p",
+        "text": "Measure internal linking by checking whether your priority pages receive more links, get crawled sooner and earn more clicks. Use free tools: Google Search Console and your analytics, and review them 4 to 8 weeks after each round of changes."
+      },
+      {
+        "type": "table",
+        "head": [
+          "What to check",
+          "Where to find it",
+          "What good looks like"
+        ],
+        "rows": [
+          [
+            "Links to priority pages",
+            "Search Console > Links > Internal links",
+            "Your key pages sit near the top of the list"
+          ],
+          [
+            "Orphan pages",
+            "Crawl compared with your sitemap",
+            "None left, or each one removed or redirected"
+          ],
+          [
+            "Clicks and impressions for linked pages",
+            "Search Console > Performance > Pages",
+            "Rising after you add links"
+          ],
+          [
+            "Visits that move to a second page",
+            "Google Analytics 4 engagement reports",
+            "More readers continue to a related page"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Add these checks to your monthly report. Our [SEO report template](/insights/seo-report-template) shows where they fit, and our [Google Search Console guide](/insights/google-search-console-guide) explains the reports step by step."
+      }
+    ],
+    "faq": [
+      {
+        "q": "What is internal linking?",
+        "a": "Internal linking means linking from one page on your website to another page on the same site. It helps visitors move around and helps Google and AI tools understand how your pages relate."
+      },
+      {
+        "q": "How many internal links should a page have?",
+        "a": "Google gives no fixed number. A blog post of 1,000 to 1,500 words usually works with 3 to 8 relevant links. Our own Insights posts average 5.9 links to other posts."
+      },
+      {
+        "q": "Do internal links help SEO?",
+        "a": "Yes. They help Google discover pages, show which pages matter most and give context through anchor text. They work best alongside strong content and a clear site structure."
+      },
+      {
+        "q": "What is the best anchor text for internal links?",
+        "a": "Short, descriptive text that names the topic of the linked page, such as \"technical SEO audit checklist\". Avoid \"click here\" and avoid repeating the same exact phrase everywhere."
+      },
+      {
+        "q": "What is an orphan page?",
+        "a": "An orphan page has no internal links pointing to it. Visitors and crawlers may never find it, so add a link from a relevant page that already gets traffic."
+      }
+    ]
+  },
+  {
     "slug": "property-management-marketing",
     "seoTitle": "Property Management Marketing in 2027: Win Blocks and Units",
     "title": "Property Management Marketing in 2027: How Managers Win More Landlords and Units",
@@ -12401,7 +13864,8 @@ const ALL_POSTS = [
         "src": "/insights/what-is-geo-people-also-ask.jpg",
         "alt": "Google UK results for what is geo generative engine optimisation showing a Coursera result and a People Also Ask box with the questions Is GEO better than SEO, What is GEO vs SEO vs AIO, What is GEO and how does it work and What is the main goal of generative engine optimization",
         "caption": "The People Also Ask box for \"what is geo generative engine optimisation\" on Google UK, 24 November 2026. These questions shaped the FAQ below."
-      }
+      },
+      {"type": "p", "text": "If you are planning GEO work, see [how long GEO takes to show results](/insights/how-long-does-seo-take) before you set targets."}
     ],
     "faq": [
       {
@@ -15635,7 +17099,7 @@ const ALL_POSTS = [
   },
   {
     "slug": "how-long-does-seo-take",
-    "seoTitle": "How Long Does SEO Take? AEO, GEO and SEO Timeline 2027",
+    "seoTitle": "How Long Does AEO, GEO and SEO Take? Timeline 2027",
     "title": "How Long Does SEO Take? A Realistic AEO, GEO and AI SEO Timeline for 2027",
     "description": "How long does SEO take? A realistic month-by-month timeline for SEO, AEO and GEO, what speeds results up or slows them down, and how to tell it is working.",
     "date": "2026-11-19",
@@ -15757,6 +17221,33 @@ const ALL_POSTS = [
         ]
       },
       {
+        "type": "flow",
+        "title": "AEO and GEO timeline at a glance",
+        "steps": [
+          {
+            "label": "Month 1",
+            "text": "Answer-first rewrites, clear company and entity details, AI crawler access checked.",
+            "lever": "pages that answer one question in their first lines"
+          },
+          {
+            "label": "Months 2 to 3",
+            "text": "First mentions or citations become possible for narrow questions, mostly where you already rank.",
+            "lever": "long-tail questions with low competition"
+          },
+          {
+            "label": "Months 3 to 6",
+            "text": "Repeat citations grow as more pages rank and other sites mention your brand.",
+            "lever": "internal links and outside brand mentions"
+          },
+          {
+            "label": "Months 6 to 12",
+            "text": "Steadier visibility across ChatGPT, Gemini and Google AI Overviews as authority builds.",
+            "lever": "publishing and earning mentions every month"
+          }
+        ],
+        "caption": "Based on the timeline table above. Ranges, not guarantees: a site with existing authority moves faster."
+      },
+      {
         "type": "p",
         "text": "We asked ChatGPT the same question for a small UK business and it gave a very similar split: three to six months for early SEO results, six to twelve for consistent leads, and a less predictable path for AI visibility. It also said these are planning ranges, not promises."
       },
@@ -15768,7 +17259,7 @@ const ALL_POSTS = [
       },
       {
         "type": "h2",
-        "text": "How long does AEO and GEO take compared with SEO?"
+        "text": "How long does AEO and GEO take to show results compared with SEO?"
       },
       {
         "type": "p",
@@ -15909,6 +17400,14 @@ const ALL_POSTS = [
       }
     ],
     "faq": [
+      {
+        "q": "How long does it take to see results from GEO?",
+        "a": "Most businesses see the first citations in AI answers for narrow questions within two to three months, and steadier visibility after six months. GEO follows the same curve as SEO because AI tools mostly quote pages that already rank."
+      },
+      {
+        "q": "What is a realistic timeline for AEO success?",
+        "a": "Plan for three to six months before AI answers mention you regularly, and six to twelve months in a competitive market. Track citations and Search Console impressions monthly so you can see progress before enquiries arrive."
+      },
       {
         "q": "How long does SEO take to show results?",
         "a": "Most sites see measurable results in three to six months, with early signs such as indexing and impressions in the first weeks. Strong growth in competitive markets usually takes six to twelve months."
@@ -16748,8 +18247,9 @@ const ALL_POSTS = [
                   "**Match the budget to your market.** A local firm can start at £500 to £800 a month. A competitive national search needs £3,000 or more to compete.",
                   "**Agree what the money buys.** Get the monthly deliverables, the reporting and the contract terms in writing before you start."
               ]
-          }
-      ],
+          },
+      {"type": "p", "text": "Before you set a budget, check [how long SEO, AEO and GEO take](/insights/how-long-does-seo-take) so you know when to expect a return."}
+    ],
       "faq": [
           {
               "q": "How much does SEO cost per month in the UK?",
@@ -17125,8 +18625,9 @@ const ALL_POSTS = [
           {
               "type": "p",
               "text": "If you want the pages that already rank to start being quoted in AI answers too, we can help you plan it."
-          }
-      ],
+          },
+      {"type": "p", "text": "Both take time. Our guide to [how long AEO takes to show results](/insights/how-long-does-seo-take) gives a month-by-month timeline."}
+    ],
       "faq": [
           {
               "q": "What is the difference between AEO and SEO?",
@@ -28722,6 +30223,7 @@ const ALL_POSTS = [
       { type: "h3", text: "\"If AI answers the question, nobody visits your website\"" },
       { type: "p", text: "Fewer people click for simple facts, but buyers comparing suppliers still click through to check pricing, case studies and contact details. Those visits tend to be better informed and closer to buying. For the wider picture, read [will AI replace SEO?](/insights/will-ai-replace-seo)" },
       { type: "p", text: "Want to know what AI tools say about your business today? [Book a call with Team MAAI](/book)." },
+      {"type": "p", "text": "For a month-by-month view of results, see [how long AEO and GEO take to show results](/insights/how-long-does-seo-take)."}
     ],
   },
   {
@@ -29848,6 +31350,3543 @@ const ALL_POSTS = [
               "a": "No. Nobody controls Google's results, so a guarantee is a warning sign. Look for an agency that commits to specific monthly work and open reporting."
           }
       ]
+  },
+  {
+    "slug": "e-e-a-t",
+    "seoTitle": "E-E-A-T in 2027: What It Is and How to Show It",
+    "title": "E-E-A-T in 2027: How Google and AI Search Judge Whether to Trust You",
+    "description": "E-E-A-T explained: what Experience, Expertise, Authoritativeness and Trust mean, whether it is a ranking factor, and how to show it to Google and AI search.",
+    "date": "2026-12-11",
+    "author": "team",
+    "topics": [
+      "SEO - Begins",
+      "AEO/GEO"
+    ],
+    "industries": [],
+    "image": "/insights/e-e-a-t-banner.jpg",
+    "intro": "A prospective client searches for an accountant, a solicitor or a software tool. Before they call, they check who is behind the page. Is the writer a real person? Has this business actually done the work? Can they trust what it says? Google's quality raters ask the same questions, and Google calls the answer E-E-A-T. This guide explains what E-E-A-T stands for, whether it is a ranking factor, how it applies to AI search, and how to show it on your own site.",
+    "tldr": [
+      "E-E-A-T stands for Experience, Expertise, Authoritativeness and Trustworthiness, and Google says trust is the most important of the four.",
+      "Google says E-E-A-T itself is not a specific ranking factor, but its systems look for signals that point to it and weigh it more for health, money and safety topics.",
+      "AI assistants favour sources that look reliable and name their evidence, and research on generative engines found citations, quotations and statistics lifted visibility by up to 40%.",
+      "You show E-E-A-T with named authors, first-hand proof, cited sources, easy trust details, genuine reviews and mentions from respected sites.",
+      "Measure it through outcomes: Search Console visibility, brand searches, AI mentions and enquiries, reviewed after 90 days."
+    ],
+    "body": [
+      {
+        "type": "h2",
+        "text": "What is E-E-A-T and what does it stand for?"
+      },
+      {
+        "type": "callout",
+        "variant": "definition",
+        "title": "Definition",
+        "text": "E-E-A-T stands for Experience, Expertise, Authoritativeness and Trustworthiness. It is the set of qualities Google uses to describe helpful, reliable content. Google's human quality raters use it to judge search results, and Google's systems look for signals that point to the same qualities."
+      },
+      {
+        "type": "p",
+        "text": "Google's own AI Overview for the search \"e-e-a-t\" gives the same definition and describes it as a framework that helps human reviewers judge content quality. Look at the sources it cites: Google's helpful content documentation comes first, then a Semrush guide and a Google community answer."
+      },
+      {
+        "type": "image",
+        "src": "/insights/eeat-1.jpg",
+        "alt": "Google UK AI Overview for the search e-e-a-t explaining that it stands for Experience, Expertise, Authoritativeness and Trustworthiness, with source cards from Google for Developers, Semrush and Google Help",
+        "caption": "Google UK's AI Overview for \"e-e-a-t\", 11 December 2026."
+      },
+      {
+        "type": "p",
+        "text": "The \"extra E\" is recent. Google added Experience to the old E-A-T idea in its quality rater guidelines in December 2022, because readers value content written by people who have actually done the thing. For your business, that means the question is no longer only \"do we know this subject?\" It is also \"can we show that we have done it?\""
+      },
+      {
+        "type": "h2",
+        "text": "Is E-E-A-T a Google ranking factor?"
+      },
+      {
+        "type": "p",
+        "text": "No, not as a single score. Google's helpful content documentation says E-E-A-T itself is not a specific ranking factor. Google's systems use a mix of factors that can identify content with good E-E-A-T, and they give even more weight to it for topics that could affect health, financial stability or safety."
+      },
+      {
+        "type": "image",
+        "src": "/insights/eeat-3.jpg",
+        "alt": "Google Search Central documentation section Get to know E-E-A-T and the quality rater guidelines, stating that trust is most important and that E-E-A-T itself is not a specific ranking factor",
+        "caption": "Google Search Central's page on creating helpful, reliable, people-first content, 11 December 2026."
+      },
+      {
+        "type": "p",
+        "text": "That wording matters. Nobody can open a tool and read your E-E-A-T score, and any \"E-E-A-T score checker\" is a third-party estimate. What you can do is make the qualities visible on your pages, so that raters, algorithms and AI assistants all find the same evidence."
+      },
+      {
+        "type": "p",
+        "text": "Searchers are asking exactly this. Google's People Also Ask box for \"e-e-a-t\" includes \"Is E-E-A-T important for SEO?\" and \"Is E-E-A-T still relevant in 2026?\", so each is answered in the FAQ below."
+      },
+      {
+        "type": "image",
+        "src": "/insights/eeat-2.jpg",
+        "alt": "Google UK People Also Ask box for the search e-e-a-t with questions about what it stands for, relevance and importance for SEO",
+        "caption": "The People Also Ask box for \"e-e-a-t\" on Google UK, 11 December 2026."
+      },
+      {
+        "type": "h2",
+        "text": "What are the 4 parts of E-E-A-T?"
+      },
+      {
+        "type": "p",
+        "text": "The four parts are Experience, Expertise, Authoritativeness and Trustworthiness. Google says trust is the most important of the four. The others contribute to trust, and a page does not need to show all of them to be helpful."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Part",
+          "What it means",
+          "Proof a reader can see"
+        ],
+        "rows": [
+          [
+            "Experience",
+            "You have done the thing first-hand",
+            "Original photos, screenshots, process notes, named case studies"
+          ],
+          [
+            "Expertise",
+            "You know the subject deeply and explain it accurately",
+            "Author bios, qualifications, detailed how-to content, expert review"
+          ],
+          [
+            "Authoritativeness",
+            "Others recognise you as a go-to source",
+            "Press mentions, industry links, awards, speaking, citations by others"
+          ],
+          [
+            "Trustworthiness",
+            "The page and business are honest, accurate and safe",
+            "Contact details, reviews, clear policies, sources, up-to-date facts"
+          ]
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "What is Experience in E-E-A-T?"
+      },
+      {
+        "type": "p",
+        "text": "Experience means first-hand involvement. A hotel guide written by someone who has stayed there, or a software review by someone who has used the product, carries it. Show it with your own photos, screenshots, numbers and the small details only a person who did the work would know."
+      },
+      {
+        "type": "h3",
+        "text": "What is Expertise in E-E-A-T?"
+      },
+      {
+        "type": "p",
+        "text": "Expertise is the depth and accuracy of your knowledge. For an accountancy firm it might be a partner's qualification and a clear explanation of a tax rule. Put the name, role and background of the writer on the page, and have a qualified person review anything technical."
+      },
+      {
+        "type": "h3",
+        "text": "What is Authoritativeness in E-E-A-T?"
+      },
+      {
+        "type": "p",
+        "text": "Authoritativeness is your reputation beyond your own website. It comes from other people mentioning, citing and linking to you: trade press, industry bodies, podcasts and respected peers. You cannot claim it yourself, so earn it with useful original work worth referencing."
+      },
+      {
+        "type": "h3",
+        "text": "What is Trustworthiness in E-E-A-T?"
+      },
+      {
+        "type": "p",
+        "text": "Trustworthiness covers whether the page, the author and the site are accurate, honest and safe to rely on. A secure site, real contact details, genuine reviews, transparent pricing and correct facts all add up. Every other signal fails if a reader cannot trust you."
+      },
+      {
+        "type": "h2",
+        "text": "Does E-E-A-T matter for AI search and AI Overviews?"
+      },
+      {
+        "type": "p",
+        "text": "Yes, and for the same reason. AI assistants choose which sources to quote, and they favour pages that look reliable and name their evidence. Research from Princeton, Georgia Tech, the Allen Institute for AI and IIT Delhi found that adding citations, quotations and statistics lifted a source's visibility in generative engine answers by up to 40%."
+      },
+      {
+        "type": "stats",
+        "title": "What evidence can do for visibility in AI answers",
+        "items": [
+          {
+            "value": "40%",
+            "label": "maximum visibility lift when sources add citations, quotations and statistics"
+          },
+          {
+            "value": "3",
+            "label": "source cards shown beside the AI Overview for \"e-e-a-t\" on 11 December 2026"
+          }
+        ],
+        "source": {
+          "label": "GEO: Generative Engine Optimization (Princeton, Georgia Tech, Allen Institute for AI, IIT Delhi); MAAI check of Google UK",
+          "note": "The 40% figure is the paper's upper bound, not a typical result. The second figure is one query, read on 11 December 2026."
+        }
+      },
+      {
+        "type": "p",
+        "text": "We asked Claude, with no mention of any business, how to show E-E-A-T on a business website. The answer grouped advice into the same areas: an About page with named people, author attribution, first-hand proof, credentials, press mentions and trust details."
+      },
+      {
+        "type": "image",
+        "src": "/insights/eeat-4.jpg",
+        "alt": "Claude's answer to how do I show E-E-A-T on a business website, listing About page, author attribution on content, experience and expertise actions",
+        "caption": "Claude's answer to \"how do I show E-E-A-T on a business website\", 11 December 2026."
+      },
+      {
+        "type": "p",
+        "text": "Read that as one assistant's summary of common advice, not as proof of how it ranks pages. It does show that the signals you build for Google are the ones AI tools talk about too. If you want to check whether those tools already name your brand, use our [AI brand visibility checklist](/insights/how-to-improve-brand-visibility-in-ai-search-engines)."
+      },
+      {
+        "type": "h2",
+        "text": "How do you show E-E-A-T on your website?"
+      },
+      {
+        "type": "p",
+        "text": "Start with the pages and people already on your site. Most businesses have the proof but do not show it. The steps below follow the order we use when we review a site."
+      },
+      {
+        "type": "steps",
+        "title": "How to add E-E-A-T signals to a website",
+        "items": [
+          {
+            "title": "Add named authors to every article",
+            "text": "Put a byline on each post that links to an author page with a short bio, role, qualifications and a list of that person's articles."
+          },
+          {
+            "title": "Rewrite your About page around people",
+            "text": "Name the founders and key staff, add photos, years of experience and professional profiles, plus your company number and address."
+          },
+          {
+            "title": "Show first-hand proof",
+            "text": "Replace stock images with your own photos, screenshots and data. Add case studies that state the problem, what you did and the measurable result."
+          },
+          {
+            "title": "Make trust details easy to find",
+            "text": "Add phone, email and address, a privacy policy, terms, and reviews with full names pulled from a real review platform."
+          },
+          {
+            "title": "Cite your sources",
+            "text": "Link to original research when you use a statistic and name the publisher. Add a \"last updated\" date and keep it honest."
+          },
+          {
+            "title": "Add structured data",
+            "text": "Mark up your organisation, authors and articles so machines can read who you are. Our guide to [schema markup for AI search](/insights/schema-markup-for-seo) covers which types help."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "title": "Author markup for an article (illustrative, replace the example details)",
+        "code": "<script type=\"application/ld+json\">\n{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"Article\",\n  \"headline\": \"How VAT works for new limited companies\",\n  \"datePublished\": \"2026-12-01\",\n  \"dateModified\": \"2026-12-11\",\n  \"author\": {\n    \"@type\": \"Person\",\n    \"name\": \"Asha Patel\",\n    \"jobTitle\": \"Chartered Accountant\",\n    \"url\": \"https://www.example.com/team/asha-patel\"\n  }\n}\n</script>"
+      },
+      {
+        "type": "p",
+        "text": "Markup does not create trust by itself. It makes the evidence on the page easier to read, so add it after the visible proof is in place."
+      },
+      {
+        "type": "h2",
+        "text": "How do you build E-E-A-T when you are a small business?"
+      },
+      {
+        "type": "p",
+        "text": "You do not need a famous brand. Small firms often have the strongest experience signals because the people who do the work are the people who write about it. Focus on what only you can show."
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "lead": "Document real jobs.",
+            "text": "A solicitor can publish anonymised, consented examples of how a process works. A hotel can show its own rooms, staff and local guides."
+          },
+          {
+            "lead": "Let your specialists write.",
+            "text": "A product lead at a software company explains a feature better than a generic writer. Give them a byline and a profile."
+          },
+          {
+            "lead": "Collect real reviews.",
+            "text": "Ask customers after each job and reply to every review. Genuine feedback on Google and trade sites is hard to fake and easy to see."
+          },
+          {
+            "lead": "Earn mentions.",
+            "text": "Share original data or a useful tool with trade press and local publications. A single relevant mention helps more than many weak links."
+          },
+          {
+            "lead": "Keep pages current.",
+            "text": "Review your most important pages every quarter, correct facts and update the date only when the content has really changed."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "What is E-E-A-T for YMYL topics?"
+      },
+      {
+        "type": "p",
+        "text": "YMYL means \"Your Money or Your Life\". These are topics where poor information could harm health, finances, safety or society, such as medical advice, tax guidance or legal information. Google says its systems give even more weight to strong E-E-A-T for them."
+      },
+      {
+        "type": "p",
+        "text": "If you publish in these areas, add a qualified reviewer, name their credentials and cite recognised sources. A travel blog can be playful and first-hand. A page about medication or investing needs a named professional and clear sourcing."
+      },
+      {
+        "type": "h2",
+        "text": "What are common E-E-A-T mistakes?"
+      },
+      {
+        "type": "compare",
+        "title": "Do this, not that, when you work on E-E-A-T",
+        "columns": [
+          {
+            "title": "Do",
+            "tone": "good",
+            "items": [
+              "Show real people with real credentials",
+              "Use your own photos and data",
+              "Cite the original source of every figure",
+              "Keep contact and policy pages easy to find",
+              "Update content when facts change"
+            ]
+          },
+          {
+            "title": "Avoid",
+            "tone": "bad",
+            "items": [
+              "Invented author names or fake reviews",
+              "Stock photos presented as your work",
+              "Claims with no source",
+              "Hiding who runs the business",
+              "Changing dates without changing content"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Fake authors and fabricated reviews are the fastest way to lose trust, and trust is the part Google says matters most. If something is missing, say less and prove it properly."
+      },
+      {
+        "type": "h2",
+        "text": "How do you measure E-E-A-T?"
+      },
+      {
+        "type": "p",
+        "text": "You cannot measure E-E-A-T with one number, so track the outcomes it should improve. Use Google Search Console for clicks, impressions and average position on your key pages, and compare them before and after you add author pages, proof and sources. Our [Google Search Console guide](/insights/google-search-console-guide) shows the reports to use."
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "lead": "Search visibility.",
+            "text": "Watch impressions and clicks for pages you improved over 8 to 12 weeks."
+          },
+          {
+            "lead": "Brand searches.",
+            "text": "A rise in searches for your name suggests growing recognition."
+          },
+          {
+            "lead": "AI mentions.",
+            "text": "Run the same set of buyer questions each month in Google and an AI assistant and note whether your brand is named and cited."
+          },
+          {
+            "lead": "Enquiries.",
+            "text": "Count calls and forms, and ask new customers where they first heard of you."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "If you are hiring help to do this work, read our guide on [how to choose an SEO company](/insights/how-to-find-a-good-seo-company) before you sign."
+      },
+      {
+        "type": "h2",
+        "text": "How long does it take for E-E-A-T improvements to work?"
+      },
+      {
+        "type": "p",
+        "text": "Expect months, not days. Changes to author pages, proof and sources can be picked up when Google next crawls the pages, but reputation builds slowly because it depends on other people mentioning you. Review progress after 90 days and keep adding evidence."
+      }
+    ],
+    "faq": [
+      {
+        "q": "What does E-E-A-T stand for?",
+        "a": "Experience, Expertise, Authoritativeness and Trustworthiness. It is the set of qualities Google uses to describe helpful, reliable content, and trust is the most important of the four."
+      },
+      {
+        "q": "Is E-E-A-T a ranking factor?",
+        "a": "Google says E-E-A-T itself is not a specific ranking factor. Its systems use a mix of signals that can identify content with good E-E-A-T, with more weight on topics that affect health, finances or safety."
+      },
+      {
+        "q": "Is E-E-A-T still relevant in 2027?",
+        "a": "Yes. Google still describes it in its helpful content guidance, and the same signals of evidence, named authors and trust help your content get cited in AI answers."
+      },
+      {
+        "q": "How do I improve E-E-A-T on my website?",
+        "a": "Add named authors with bios, show first-hand proof, cite sources, make contact and policy details easy to find, collect genuine reviews and earn mentions from respected sites."
+      },
+      {
+        "q": "Does E-E-A-T matter for AI Overviews and ChatGPT?",
+        "a": "The signals overlap. AI tools favour sources that look reliable and name their evidence, and research on generative engines found citations, quotations and statistics can lift visibility by up to 40%."
+      },
+      {
+        "q": "Is there an E-E-A-T score checker?",
+        "a": "No official one exists. Google does not publish an E-E-A-T score, so any checker is a third-party estimate. Review your pages against the four parts instead."
+      }
+    ]
+  },
+  {
+    "slug": "physiotherapy-marketing",
+    "seoTitle": "Physiotherapy Marketing in 2027: Get More Patients",
+    "title": "Physiotherapy Marketing in 2027: How Physios Fill Their Diaries",
+    "description": "Physiotherapy marketing explained: how UK physio clinics get found in Google and AI search, build trust, follow advertising rules and win booked patients.",
+    "date": "2026-12-11",
+    "author": "team",
+    "topics": [
+      "Everything Marketing",
+      "B2C"
+    ],
+    "industries": [],
+    "image": "/insights/physiotherapy-marketing-banner.jpg",
+    "intro": "Someone wakes up with a stiff back and types \"physio near me\" into their phone. In the next minute they will scan the map, compare star ratings, check who treats what and pick the clinic that looks easiest to book. If yours is not in that shortlist, the patient goes elsewhere. This guide explains physiotherapy marketing for UK clinic owners: how to be found in Google and AI search, what you can say in your advertising, how to build trust, and how to turn searches into booked appointments.",
+    "tldr": [
+      "Physiotherapy marketing works when you win the local search: a complete Google Business Profile, a page for each condition and a steady flow of recent reviews.",
+      "Google's AI Overview for \"physiotherapy marketing\" says local visibility, condition-specific pages and trust signals matter more than broad awareness campaigns.",
+      "The ASA and CAP say UK physios can likely claim to treat 14 listed conditions, including back pain and minor sports injuries, and need documentary evidence for other treatment claims.",
+      "BrightLocal's 2026 survey reports that 97% of consumers read reviews for local businesses, so a review routine is part of your marketing.",
+      "Measure booked first appointments by source, and review results after 90 days."
+    ],
+    "body": [
+      {
+        "type": "h2",
+        "text": "What is physiotherapy marketing?"
+      },
+      {
+        "type": "callout",
+        "variant": "definition",
+        "title": "Definition",
+        "text": "Physiotherapy marketing is everything a clinic does to be found, trusted and booked by people in pain: ranking in Google and on maps, building pages for each condition, collecting reviews, earning referrals and following up quickly. The goal is booked first appointments, not just visitors."
+      },
+      {
+        "type": "p",
+        "text": "Google's AI Overview for \"physiotherapy marketing\" gives the same picture. It says effective marketing centres on local visibility, condition-specific pages and trust signals, and that ranking on maps, collecting recent reviews and keeping claims within advertising rules matter more than broad awareness campaigns."
+      },
+      {
+        "type": "image",
+        "src": "/insights/physio-1.jpg",
+        "alt": "Google UK AI Overview for the search physiotherapy marketing, saying effective marketing centres on local visibility, condition-specific pages and trust signals",
+        "caption": "Google UK's AI Overview for \"physiotherapy marketing\", 11 December 2026."
+      },
+      {
+        "type": "p",
+        "text": "That matches how patients behave. Someone with a sore back or a swollen knee wants a clinic nearby, with a clear price, a named therapist and an appointment this week. Your marketing has to make that decision easy."
+      },
+      {
+        "type": "h2",
+        "text": "How do physios get more patients from Google?"
+      },
+      {
+        "type": "p",
+        "text": "Physios get more patients from Google by showing up for the searches people make when they hurt: \"physio near me\", \"lower back pain physio\" and \"sports injury physio\" plus a town name. That takes a strong Google Business Profile, one page per condition and service, and a steady flow of recent reviews."
+      },
+      {
+        "type": "p",
+        "text": "We asked Claude the same question with no mention of any business. Its answer put the Google Business Profile first, then reviews, then service and condition pages, and finished with measurement. The wording leans towards suburbs, so swap in your own town or postcode area."
+      },
+      {
+        "type": "image",
+        "src": "/insights/physio-3.jpg",
+        "alt": "Claude's answer to how can a physiotherapy clinic get more new patients from Google, starting with Google Business Profile and reviews",
+        "caption": "Claude's answer to \"how can a physiotherapy clinic get more new patients from Google\", 11 December 2026."
+      },
+      {
+        "type": "p",
+        "text": "For the full profile checklist, see our guides on [local SEO for doctors](/insights/local-seo-for-doctors) and the [local SEO checklist](/insights/local-seo-checklist). Everything below is specific to physiotherapy."
+      },
+      {
+        "type": "h3",
+        "text": "What should a physio's Google Business Profile say?"
+      },
+      {
+        "type": "p",
+        "text": "Choose \"Physiotherapist\" as the primary category and add each treatment you offer as its own service, such as back pain, sports injury and post-operative rehab. Link your booking page, upload real photos of the clinic and team, and answer the common questions yourself."
+      },
+      {
+        "type": "h3",
+        "text": "Which condition pages should a physio clinic build?"
+      },
+      {
+        "type": "p",
+        "text": "Build one page for each condition people search for, with the treating physio's name and registration, what the first appointment involves, how many sessions are typical, the price and a booking button. Keep every page genuinely different."
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "lead": "Back and neck pain.",
+            "text": "The highest-volume searches for most clinics, so give them separate pages."
+          },
+          {
+            "lead": "Sports injuries.",
+            "text": "Split by joint or activity, such as knee, ankle, runner's injuries and golf."
+          },
+          {
+            "lead": "Post-surgery rehab.",
+            "text": "Explain your protocols for knee, hip and shoulder surgery and how you work with surgeons."
+          },
+          {
+            "lead": "Specialist services.",
+            "text": "Women's health, vestibular rehab, dry needling or hydrotherapy, if you offer them."
+          }
+        ]
+      },
+      {
+        "type": "image",
+        "src": "/insights/physio-2.jpg",
+        "alt": "Google UK People Also Ask box for the search physiotherapy marketing with questions about promoting a physiotherapy business and the cost of physio",
+        "caption": "The People Also Ask box for \"physiotherapy marketing\" on Google UK, 11 December 2026."
+      },
+      {
+        "type": "p",
+        "text": "The questions in that box are worth answering on your own site: how to promote a physiotherapy business, what a session costs and what the 80/20 rule means. Put short, direct answers in your FAQ sections."
+      },
+      {
+        "type": "h2",
+        "text": "What can a physio claim in their advertising?"
+      },
+      {
+        "type": "p",
+        "text": "A UK physio can advertise treatment for aches and pains, back pain, joint pain, minor sports injuries and similar conditions, provided they hold evidence. The Advertising Standards Authority and CAP say these claims are likely to be accepted, while claims about other conditions need documentary evidence, usually clinical trials."
+      },
+      {
+        "type": "image",
+        "src": "/insights/physio-4.jpg",
+        "alt": "ASA and CAP advice page Health: Physiotherapy listing the medical conditions physiotherapists can claim to treat, including back pain, joint pains and minor sports injuries",
+        "caption": "The ASA and CAP's advice on physiotherapy advertising, 11 December 2026."
+      },
+      {
+        "type": "stats",
+        "title": "What the advice page lists",
+        "items": [
+          {
+            "value": "14",
+            "label": "conditions the ASA and CAP say physiotherapists can likely claim to treat"
+          },
+          {
+            "value": "12.1",
+            "label": "CAP Code rule that requires evidence for any other treatment claim"
+          }
+        ],
+        "source": {
+          "label": "ASA and CAP, Health: Physiotherapy advice online",
+          "note": "Read 11 December 2026. This advice does not bind the ASA and is not legal advice."
+        }
+      },
+      {
+        "type": "p",
+        "text": "Put that into practice. Keep headline claims to pain relief, movement and recovery, avoid promising cures, and be careful with testimonials, because factual claims inside them need the same support. Our guide to [healthcare advertising](/insights/healthcare-advertising) covers paid campaigns in more detail."
+      },
+      {
+        "type": "h2",
+        "text": "How do reviews help a physiotherapy clinic?"
+      },
+      {
+        "type": "p",
+        "text": "Reviews decide who gets the call. BrightLocal's 2026 Local Consumer Review Survey reports that 97% of consumers read reviews for local businesses. For a clinic, a patient choosing between three nearby physios will compare star ratings, recent comments and how you reply."
+      },
+      {
+        "type": "stats",
+        "title": "Reviews in local choice",
+        "items": [
+          {
+            "value": "97%",
+            "label": "of consumers read reviews for local businesses"
+          }
+        ],
+        "source": {
+          "label": "BrightLocal, Local Consumer Review Survey 2026",
+          "note": "All local businesses, not physiotherapy only."
+        }
+      },
+      {
+        "type": "steps",
+        "title": "A simple review routine for a clinic",
+        "items": [
+          {
+            "title": "Ask at the right moment",
+            "text": "Send the request by text the same day, once a patient reports improvement or finishes a course of treatment."
+          },
+          {
+            "title": "Make it one tap",
+            "text": "Use your Google review link so patients land straight on the review box."
+          },
+          {
+            "title": "Invite detail",
+            "text": "Suggest patients mention the condition they were treated for, in their own words. Never script or reward reviews."
+          },
+          {
+            "title": "Reply to every review",
+            "text": "Thank them by first name and keep clinical details out of your replies to protect privacy."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "How do you build trust for a physiotherapy clinic?"
+      },
+      {
+        "type": "p",
+        "text": "Trust is the deciding factor when someone is in pain and choosing a stranger to treat them. Show who will treat them, their qualifications and how they work. In the UK, \"physiotherapist\" is a protected title, so name each therapist's HCPC registration and any specialist training. Our guide on [E-E-A-T](/insights/e-e-a-t) explains how Google and AI tools judge trust."
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "lead": "Therapist profiles.",
+            "text": "A photo, a short bio, registration details and the conditions they treat."
+          },
+          {
+            "lead": "Clear pricing.",
+            "text": "State assessment and follow-up fees, or a range, so patients are not surprised."
+          },
+          {
+            "lead": "First-appointment walkthrough.",
+            "text": "Explain what happens, how long it takes and what to wear."
+          },
+          {
+            "lead": "Real photos.",
+            "text": "Show your own rooms, equipment and team instead of stock images."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "How do referrals and insurers send physios new patients?"
+      },
+      {
+        "type": "p",
+        "text": "Referrals and insurers send a steady flow of patients that search alone does not. Many private patients arrive through GPs, consultants, gyms, sports clubs and employers, or through a health insurer's list of recognised providers."
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "lead": "GPs and consultants.",
+            "text": "Send a short, clear letter or email after treatment and offer to take referrals."
+          },
+          {
+            "lead": "Gyms and sports clubs.",
+            "text": "Offer injury talks, screening days or a named contact for their members."
+          },
+          {
+            "lead": "Employers.",
+            "text": "Offer workplace posture and desk-ergonomics sessions that lead to bookings."
+          },
+          {
+            "lead": "Insurers.",
+            "text": "Check each insurer's recognition process, then list yourself as a provider so members can find you."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Should a physio clinic use Google Ads and social media?"
+      },
+      {
+        "type": "p",
+        "text": "Google Ads can fill gaps quickly, especially for high-intent searches such as \"physio near me\" or \"sports injury physio\" plus your area, with a clear booking button. Social media works best to build familiarity through exercises, patient stories you have permission to share and short clips from the clinic."
+      },
+      {
+        "type": "p",
+        "text": "Measure ads by booked appointments rather than clicks or form fills. If a campaign is not producing bookings within a few weeks, fix the landing page and booking steps before raising the budget."
+      },
+      {
+        "type": "h2",
+        "text": "How do you get recommended by AI assistants as a physiotherapy clinic?"
+      },
+      {
+        "type": "p",
+        "text": "AI assistants recommend clinics they can verify. Make your site easy to read: clear service pages, named practitioners with registration details, FAQs with direct answers and consistent name, address and phone details everywhere. Our guide to [digital marketing for doctors](/insights/digital-marketing-for-doctors) shows how clinics are checked, and our [AI brand visibility checklist](/insights/how-to-improve-brand-visibility-in-ai-search-engines) shows how to test whether assistants name you."
+      },
+      {
+        "type": "h2",
+        "text": "How do you measure physiotherapy marketing?"
+      },
+      {
+        "type": "p",
+        "text": "Measure booked first appointments by source, not traffic alone. Ask every new patient how they found you, and track calls, online bookings and direction requests from your Google Business Profile."
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "lead": "New patients by source.",
+            "text": "Google, maps, GP referral, insurer, gym, social or word of mouth."
+          },
+          {
+            "lead": "Calls and bookings.",
+            "text": "Track phone calls and online booking clicks from your profile and website."
+          },
+          {
+            "lead": "Conversion to a second visit.",
+            "text": "Count how many first appointments turn into a treatment plan."
+          },
+          {
+            "lead": "Review rate.",
+            "text": "Reviews gained each month and your average rating."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "How long does physiotherapy marketing take to work?"
+      },
+      {
+        "type": "p",
+        "text": "Profile and review improvements can show within weeks, while new condition pages and organic rankings usually take two to four months to build. Paid ads can produce bookings sooner, but stop when you stop paying. Review your numbers after 90 days and keep adding pages and reviews."
+      }
+    ],
+    "faq": [
+      {
+        "q": "What is physiotherapy marketing?",
+        "a": "It is everything a clinic does to be found, trusted and booked: Google and map rankings, condition pages, reviews, referrals, paid ads and follow-up, aiming for booked first appointments."
+      },
+      {
+        "q": "How can a physio get more patients?",
+        "a": "Set up a complete Google Business Profile, build a page for each condition, collect recent reviews, build referral links with GPs, gyms and insurers, and track bookings by source."
+      },
+      {
+        "q": "What can physiotherapists claim in advertising in the UK?",
+        "a": "The ASA and CAP are likely to accept claims that physios can treat aches and pains, back pain, joint pain and minor sports injuries, with evidence held. Other treatment claims need documentary evidence."
+      },
+      {
+        "q": "Is Google Ads worth it for a physiotherapy clinic?",
+        "a": "It can be, for high-intent searches with a clear booking page. Measure booked appointments, not clicks, and fix your landing page before raising the budget."
+      },
+      {
+        "q": "How long does physiotherapy marketing take?",
+        "a": "Profile and review work can show within weeks. New pages and rankings usually take two to four months, so review results after 90 days."
+      },
+      {
+        "q": "Do reviews matter for physiotherapy clinics?",
+        "a": "Yes. BrightLocal's 2026 survey reports that 97% of consumers read reviews for local businesses, so recent reviews and replies help patients choose you."
+      }
+    ]
+  },
+  {
+    "slug": "core-web-vitals",
+    "seoTitle": "Core Web Vitals in 2027: Scores Explained and Fixed",
+    "title": "Core Web Vitals in 2027: What the Scores Mean and How to Fix Them",
+    "description": "Core Web Vitals explained for business owners: what good LCP, INP and CLS scores are, how to test your pages for free and how to fix each metric.",
+    "date": "2026-12-14",
+    "author": "team",
+    "topics": [
+      "SEO - Begins",
+      "Everything Marketing"
+    ],
+    "industries": [],
+    "image": "/insights/core-web-vitals-banner.jpg",
+    "intro": "You open a page on your phone, wait for it to appear, tap a button and nothing happens. Then an image loads and pushes the button somewhere else. Core Web Vitals are Google's way of measuring those three frustrations: how fast your main content loads, how quickly the page responds and how much it jumps around. This guide explains what each score means, how to test your own pages for free and what to ask your developer to fix first.",
+    "tldr": [
+      "Core Web Vitals are three measures of page experience: Largest Contentful Paint (loading), Interaction to Next Paint (response) and Cumulative Layout Shift (stability).",
+      "A good score is an LCP of 2.5 seconds or less, an INP of 200 milliseconds or less and a CLS of 0.1 or less, measured at the 75th percentile of real visits.",
+      "In 2025, 48% of websites had good Core Web Vitals on mobile and 56% on desktop, according to the HTTP Archive Web Almanac.",
+      "PageSpeed Insights and the Core Web Vitals report in Search Console are free, and they show different kinds of data.",
+      "Fix the failing metric on your most valuable page types first, then check the results again after 28 days of visits."
+    ],
+    "body": [
+      {
+        "type": "h2",
+        "text": "What are Core Web Vitals?"
+      },
+      {
+        "type": "callout",
+        "variant": "definition",
+        "title": "Definition",
+        "text": "Core Web Vitals are three metrics Google uses to measure the real experience of using a web page: Largest Contentful Paint (LCP) for loading, Interaction to Next Paint (INP) for responsiveness and Cumulative Layout Shift (CLS) for visual stability."
+      },
+      {
+        "type": "p",
+        "text": "Google's AI Overview for \"what are core web vitals\" describes the same three measures, and adds that INP replaced an older metric called First Input Delay in 2024. If a report or an agency still talks about First Input Delay, the advice is out of date."
+      },
+      {
+        "type": "image",
+        "src": "/insights/cwv-1.jpg",
+        "alt": "Google AI Overview for what are core web vitals, explaining Largest Contentful Paint, Interaction to Next Paint and Cumulative Layout Shift with their good scores",
+        "caption": "Google UK's AI Overview for \"what are core web vitals\", 14 December 2026."
+      },
+      {
+        "type": "h3",
+        "text": "What is a good Core Web Vitals score?"
+      },
+      {
+        "type": "p",
+        "text": "A good score means at least three out of four real visits meet the target for each metric. This is called the 75th percentile, and Google measures it separately for mobile and desktop. A page passes only when all three metrics are good."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Metric",
+          "What your visitor feels",
+          "Good",
+          "Needs improvement",
+          "Poor"
+        ],
+        "rows": [
+          [
+            "LCP (Largest Contentful Paint)",
+            "\"Is the page here yet?\"",
+            "2.5 seconds or less",
+            "2.5 to 4 seconds",
+            "Over 4 seconds"
+          ],
+          [
+            "INP (Interaction to Next Paint)",
+            "\"Did my tap work?\"",
+            "200 ms or less",
+            "200 to 500 ms",
+            "Over 500 ms"
+          ],
+          [
+            "CLS (Cumulative Layout Shift)",
+            "\"Why did the page jump?\"",
+            "0.1 or less",
+            "0.1 to 0.25",
+            "Over 0.25"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "LCP times the largest thing a visitor sees in the first screen, usually a main photo or a headline. INP times how long the page takes to show a reaction after a click, tap or key press. CLS is a score, with no unit, for how far content moves without warning."
+      },
+      {
+        "type": "h2",
+        "text": "Do Core Web Vitals affect SEO rankings?"
+      },
+      {
+        "type": "p",
+        "text": "Yes, as one part of page experience. Google highly recommends that site owners achieve good Core Web Vitals for success in Search, and says they align with what its core ranking systems seek to reward. Treat them as a supporting signal: a relevant, useful page still has to come first."
+      },
+      {
+        "type": "p",
+        "text": "The bigger gain is often with the people already on your site. A visitor who can see the price, tap the button and fill in the form without waiting is more likely to become an enquiry. For your business, that makes speed work a sales job as much as an SEO job."
+      },
+      {
+        "type": "p",
+        "text": "Core Web Vitals are one line in a wider health check. For crawling, indexing, redirects and the rest, use our [technical SEO audit checklist](/insights/technical-seo-audit). This guide stays with the three page experience metrics."
+      },
+      {
+        "type": "h2",
+        "text": "How many websites pass Core Web Vitals?"
+      },
+      {
+        "type": "p",
+        "text": "About half. The [HTTP Archive Web Almanac](https://almanac.httparchive.org/en/2025/performance) found that 48% of websites had good Core Web Vitals on mobile in 2025, up from 44% in 2024. On desktop the figure was 56%, up from 55%."
+      },
+      {
+        "type": "hbar",
+        "title": "Websites with good Core Web Vitals",
+        "unit": "%",
+        "max": 100,
+        "series": [
+          {
+            "name": "2024",
+            "color": "#c9c9c9"
+          },
+          {
+            "name": "2025",
+            "color": "#E62E6B"
+          }
+        ],
+        "rows": [
+          {
+            "label": "Mobile",
+            "values": [
+              44,
+              48
+            ]
+          },
+          {
+            "label": "Desktop",
+            "values": [
+              55,
+              56
+            ]
+          }
+        ],
+        "source": {
+          "label": "HTTP Archive Web Almanac 2025, Performance",
+          "href": "https://almanac.httparchive.org/en/2025/performance"
+        }
+      },
+      {
+        "type": "p",
+        "text": "The three metrics are not equally hard. On mobile, loading is where most sites struggle: 62% had a good LCP, against 77% for INP and 81% for CLS."
+      },
+      {
+        "type": "hbar",
+        "title": "Websites with a good score on mobile, 2025",
+        "unit": "%",
+        "max": 100,
+        "series": [
+          {
+            "name": "Mobile",
+            "color": "#E62E6B"
+          }
+        ],
+        "rows": [
+          {
+            "label": "LCP (loading)",
+            "value": 62
+          },
+          {
+            "label": "INP (response)",
+            "value": 77
+          },
+          {
+            "label": "CLS (stability)",
+            "value": 81
+          }
+        ],
+        "source": {
+          "label": "HTTP Archive Web Almanac 2025, Performance",
+          "href": "https://almanac.httparchive.org/en/2025/performance"
+        }
+      },
+      {
+        "type": "p",
+        "text": "That gap is your opportunity. If your pages load their main content quickly on a phone, you are already ahead of a large share of the web."
+      },
+      {
+        "type": "h2",
+        "text": "How do you check Core Web Vitals for free?"
+      },
+      {
+        "type": "p",
+        "text": "Start with PageSpeed Insights for a single page, then use Google Search Console for your whole site. Both are free. The questions Google shows under \"People also ask\" tell you what most owners want to know: how to pass the assessment and what the pass rate is."
+      },
+      {
+        "type": "image",
+        "src": "/insights/cwv-2.jpg",
+        "alt": "Google People Also Ask box for core web vitals with questions about passing the assessment, the pass rate and what LCP and CLS are",
+        "caption": "People Also Ask for \"core web vitals\" on Google UK, 14 December 2026."
+      },
+      {
+        "type": "h3",
+        "text": "How do you test a page in PageSpeed Insights?"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Test one important page",
+            "path": "pagespeed.web.dev > paste the URL > Analyze",
+            "text": "Choose a page that earns money, such as a service page or a quote form, rather than only the homepage."
+          },
+          {
+            "title": "Read the mobile tab first",
+            "text": "Mobile is usually the harder test, and it is where many of your buyers are."
+          },
+          {
+            "title": "Look at the real user panel",
+            "text": "\"Discover what your real users are experiencing\" shows the pass or fail result from actual Chrome visitors over the latest 28 days."
+          },
+          {
+            "title": "Then read the diagnostics",
+            "text": "The lower half runs a test load and lists likely causes, such as heavy images or files that block the page from drawing."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Here is the real user panel for a large public website. All three metrics are green, so the assessment reads Passed."
+      },
+      {
+        "type": "image",
+        "src": "/insights/cwv-3.jpg",
+        "alt": "PageSpeed Insights real user data for gov.uk on mobile showing Core Web Vitals Assessment passed with LCP 0.7 seconds, INP 105 milliseconds and CLS 0",
+        "caption": "PageSpeed Insights field data for gov.uk on mobile, 14 December 2026."
+      },
+      {
+        "type": "h3",
+        "text": "What is the difference between field data and lab data?"
+      },
+      {
+        "type": "p",
+        "text": "Field data comes from real visitors. Lab data comes from one simulated visit on a set device and network. Google's pass or fail decision rests on field data, while lab data helps your developer find the cause."
+      },
+      {
+        "type": "compare",
+        "columns": [
+          {
+            "title": "Field data",
+            "items": [
+              "Real Chrome visitors over 28 days",
+              "Includes INP",
+              "Needs enough traffic to appear",
+              "Use it to judge pass or fail"
+            ]
+          },
+          {
+            "title": "Lab data",
+            "items": [
+              "One test load on an emulated phone",
+              "Cannot measure INP, so it shows Total Blocking Time as a clue",
+              "Available for any public page",
+              "Use it to diagnose and test fixes"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "We ran our own homepage through the mobile test on 14 December 2026. There was no field data, which is normal for a smaller site. In the lab test the page scored 94 for performance with a CLS of 0, yet its LCP was 3.0 seconds, above the 2.5 second target."
+      },
+      {
+        "type": "image",
+        "src": "/insights/cwv-4.jpg",
+        "alt": "PageSpeed Insights lab results for the maai.agency homepage on mobile showing LCP 3.0 seconds, CLS 0 and Total Blocking Time 0 milliseconds",
+        "caption": "Our own homepage in the PageSpeed Insights mobile lab test, 14 December 2026."
+      },
+      {
+        "type": "p",
+        "text": "The lesson for you: a high overall score can sit beside a metric that still needs work. Read each metric on its own, and do not stop at the coloured circle."
+      },
+      {
+        "type": "h3",
+        "text": "How do you use the Core Web Vitals report in Search Console?"
+      },
+      {
+        "type": "p",
+        "text": "The Core Web Vitals report in Search Console groups similar pages and labels them Good, Need improvement or Poor, for mobile and desktop. Because pages built from one template tend to share the same fault, one fix can clear a whole group."
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "lead": "Open the report.",
+            "text": "In Search Console, choose Core Web Vitals in the left menu, then open the mobile report."
+          },
+          {
+            "lead": "Pick the biggest group.",
+            "text": "Start with the Poor issue that affects your most valuable pages."
+          },
+          {
+            "lead": "Validate after fixing.",
+            "text": "Select the validation button on the issue so Google tracks whether real visits improve."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "New to the tool? Our [Google Search Console guide](/insights/google-search-console-guide) walks through the reports that matter."
+      },
+      {
+        "type": "h2",
+        "text": "How do you fix Largest Contentful Paint (LCP)?"
+      },
+      {
+        "type": "p",
+        "text": "Get the largest item on the first screen to the visitor sooner. It is usually an image: on mobile, the LCP element was an image on 76.0% of pages in 2025, according to the Web Almanac. That makes your main photo the first place to look."
+      },
+      {
+        "type": "donut",
+        "title": "What the LCP element is on mobile pages, 2025",
+        "center": {
+          "value": "76%",
+          "label": "images"
+        },
+        "parts": [
+          {
+            "label": "Image",
+            "value": 76.0,
+            "color": "#E62E6B",
+            "display": "76.0%"
+          },
+          {
+            "label": "Text",
+            "value": 23.7,
+            "color": "#9a9a9a",
+            "display": "23.7%"
+          },
+          {
+            "label": "Inline image",
+            "value": 0.4,
+            "color": "#d9d9d9",
+            "display": "0.4%"
+          }
+        ],
+        "source": {
+          "label": "HTTP Archive Web Almanac 2025, Performance",
+          "href": "https://almanac.httparchive.org/en/2025/performance"
+        }
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "lead": "Compress the main image.",
+            "text": "Serve it at the size it is shown, in a modern format such as WebP or AVIF."
+          },
+          {
+            "lead": "Do not lazy-load it.",
+            "text": "The main image should load straight away. Lazy loading is for images further down."
+          },
+          {
+            "lead": "Make it easy to find.",
+            "text": "Put the image in the page's HTML and give it high fetch priority, so the browser does not discover it late."
+          },
+          {
+            "lead": "Clear the blockers.",
+            "text": "Trim or delay stylesheets and scripts that must load before anything can appear."
+          },
+          {
+            "lead": "Speed up the server.",
+            "text": "Use caching and a content delivery network, and remove unnecessary redirects."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "How do you improve Interaction to Next Paint (INP)?"
+      },
+      {
+        "type": "p",
+        "text": "Reduce the work your page does in the browser. A poor INP usually means JavaScript is busy when your visitor taps, so the page cannot respond. Menus, filters, quote calculators, chat widgets and booking forms are good places to test."
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "lead": "Remove unused scripts.",
+            "text": "Old tracking tags, abandoned plugins and duplicate widgets all compete for the phone's attention."
+          },
+          {
+            "lead": "Delay what can wait.",
+            "text": "Load chat, maps and social embeds after the page is usable, or when the visitor asks for them."
+          },
+          {
+            "lead": "Break up long tasks.",
+            "text": "Ask your developer to split heavy JavaScript into smaller pieces so the browser can respond in between."
+          },
+          {
+            "lead": "Show a reaction first.",
+            "text": "Update the button or open the menu at once, then finish the slower work."
+          },
+          {
+            "lead": "Keep pages lean.",
+            "text": "Very large pages with thousands of elements take longer to redraw."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "How do you fix Cumulative Layout Shift (CLS)?"
+      },
+      {
+        "type": "p",
+        "text": "Reserve space for everything before it arrives. Layout shift happens when images, adverts, banners or fonts load late and push content down. It is often the simplest of the three to fix."
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "lead": "Set image dimensions.",
+            "text": "Give every image and video a width and height so the browser holds the space."
+          },
+          {
+            "lead": "Hold room for embeds.",
+            "text": "Adverts, iframes and maps need a minimum height before they load."
+          },
+          {
+            "lead": "Place banners carefully.",
+            "text": "Do not insert cookie notices or offers above content the visitor is already reading."
+          },
+          {
+            "lead": "Tidy up fonts.",
+            "text": "Use a fallback font of a similar size and preload the main one."
+          },
+          {
+            "lead": "Animate without moving the layout.",
+            "text": "Ask for transform effects instead of changing height or position."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Which Core Web Vitals problem should you fix first?"
+      },
+      {
+        "type": "p",
+        "text": "Fix the Poor metric on the page type that brings the most enquiries or sales. A slow quote page matters more to your business than a slightly slow blog archive."
+      },
+      {
+        "type": "flow",
+        "title": "A simple order of work",
+        "steps": [
+          {
+            "label": "List your money pages",
+            "text": "Service, location, product and enquiry pages."
+          },
+          {
+            "label": "Find the failing metric",
+            "text": "Use Search Console for groups and PageSpeed Insights for one page."
+          },
+          {
+            "label": "Fix the template",
+            "text": "Change the shared layout so every page in the group benefits."
+          },
+          {
+            "label": "Check again",
+            "text": "Retest in the lab straight away, then watch field data over 28 days."
+          }
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "What should you send your developer?"
+      },
+      {
+        "type": "checklist",
+        "title": "A short brief that saves time",
+        "items": [
+          "The page URL and the page type it represents.",
+          "The failing metric and whether it fails on mobile, desktop or both.",
+          "The PageSpeed Insights report link and a screenshot of the diagnostics.",
+          "The action that matters on that page, such as calling, booking or requesting a quote.",
+          "A request to retest the same URL after release."
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "How long does it take to see the results?"
+      },
+      {
+        "type": "p",
+        "text": "Lab results change as soon as the fix is live. Field data is a rolling 28 day window, so expect about four weeks before the real visitor numbers fully reflect the work. Record the date of each release so you can match it to the change, and add the three metrics to your [monthly SEO report](/insights/seo-report-template)."
+      }
+    ],
+    "faq": [
+      {
+        "q": "What are the three Core Web Vitals?",
+        "a": "Largest Contentful Paint measures loading, Interaction to Next Paint measures how quickly the page responds, and Cumulative Layout Shift measures how much the content moves unexpectedly."
+      },
+      {
+        "q": "How do you pass the Core Web Vitals assessment?",
+        "a": "All three metrics need to be good at the 75th percentile of real visits: LCP of 2.5 seconds or less, INP of 200 milliseconds or less and CLS of 0.1 or less."
+      },
+      {
+        "q": "What is the pass rate for Core Web Vitals?",
+        "a": "In 2025, 48% of websites had good Core Web Vitals on mobile and 56% on desktop, according to the HTTP Archive Web Almanac."
+      },
+      {
+        "q": "What are LCP and CLS?",
+        "a": "LCP is the time it takes for the largest item on the first screen to appear. CLS is a score for how much the page shifts while someone is using it."
+      },
+      {
+        "q": "Why does PageSpeed Insights show no data for my site?",
+        "a": "The real user panel needs enough Chrome visits to report. If your page has too few, use the lab results to find problems and Search Console to watch for data as traffic grows."
+      }
+    ]
+  },
+  {
+    "slug": "self-storage-google-ads",
+    "seoTitle": "Google Ads for Self Storage in 2027: Fill More Units",
+    "title": "Google Ads for Self Storage in 2027: Campaigns That Fill Units Without Wasting Budget",
+    "description": "Google Ads for self storage explained: campaign structure, keywords, negatives, location targeting, UK price rules and how to track real move-ins.",
+    "date": "2026-12-14",
+    "author": "team",
+    "topics": [
+      "Everything Marketing",
+      "B2C"
+    ],
+    "industries": [],
+    "image": "/insights/self-storage-google-ads-banner.jpg",
+    "intro": "Someone is moving house on Friday, the new place is not ready and they need somewhere for the sofa. They search \"self storage near me\", tap one of the first results and book. Google Ads can put your facility in that moment, but it can just as easily spend your budget on job seekers, phone storage searches and people an hour's drive away. This guide shows you how to set up Google Ads for self storage so the money goes towards units you can actually fill.",
+    "tldr": [
+      "Google Ads works for self storage when campaigns follow your sites, unit types and real vacancies.",
+      "Set location targeting to people in or regularly in your area. Google's default also reaches people who are only interested in it.",
+      "Negative keywords for jobs, digital storage and DIY searches stop much of the wasted spend.",
+      "UK price claims such as \"from\" prices and introductory offers must follow the CAP Code.",
+      "Judge your ads on move-ins and cost per move-in, using call tracking and uploaded offline conversions."
+    ],
+    "body": [
+      {
+        "type": "h2",
+        "text": "Is Google Ads worth it for self storage?"
+      },
+      {
+        "type": "p",
+        "text": "Yes, when you have empty units to fill and you can track which enquiries turn into tenants. Renters search locally and often need space soon, so a search ad reaches them at the point of choosing. Without tracking, you pay for clicks and never learn which ones became rent."
+      },
+      {
+        "type": "p",
+        "text": "Google's AI Overview for \"google ads for self storage\" makes a similar point: the biggest lever is tracking real reservations and move-ins rather than raw clicks or calls from existing tenants."
+      },
+      {
+        "type": "image",
+        "src": "/insights/storage-ads-1.jpg",
+        "alt": "Google AI Overview for google ads for self storage, advising tight local targeting, separate campaigns by storage type, negative keywords and tracking move-ins",
+        "caption": "Google UK's AI Overview for \"google ads for self storage\", 14 December 2026."
+      },
+      {
+        "type": "p",
+        "text": "Paid search is one channel. It brings enquiries while you pay and stops when you stop, so run it beside your [self storage marketing](/insights/self-storage-marketing) and your [Google My Business listing](/insights/google-my-business-self-storage)."
+      },
+      {
+        "type": "h2",
+        "text": "Who are your ads trying to reach?"
+      },
+      {
+        "type": "p",
+        "text": "Mostly households, with a solid business share. The [Self Storage Association UK](https://ssauk.com/asset/35D359FD%2D31D9%2D4207%2D8E64AF5ED43B48E0/) and Cushman & Wakefield report that 76% of customers are domestic and 24% are businesses."
+      },
+      {
+        "type": "donut",
+        "title": "UK self storage customers",
+        "center": {
+          "value": "76%",
+          "label": "domestic"
+        },
+        "parts": [
+          {
+            "label": "Domestic",
+            "value": 76,
+            "color": "#E62E6B"
+          },
+          {
+            "label": "Business",
+            "value": 24,
+            "color": "#c9c9c9"
+          }
+        ],
+        "source": {
+          "label": "Self Storage Association UK and Cushman & Wakefield, 2026 annual report release, April 2026",
+          "href": "https://ssauk.com/asset/35D359FD%2D31D9%2D4207%2D8E64AF5ED43B48E0/"
+        }
+      },
+      {
+        "type": "p",
+        "text": "The two most common reasons for renting are a lack of room at home and moving house. Each deserves its own wording, because a family clearing a spare room and a mover between completion dates want different things."
+      },
+      {
+        "type": "hbar",
+        "title": "Top reasons people use self storage",
+        "unit": "%",
+        "max": 100,
+        "series": [
+          {
+            "name": "Customers",
+            "color": "#E62E6B"
+          }
+        ],
+        "rows": [
+          {
+            "label": "Lack of room at home",
+            "value": 27
+          },
+          {
+            "label": "Moving house",
+            "value": 22
+          }
+        ],
+        "source": {
+          "label": "Self Storage Association UK and Cushman & Wakefield, 2026 annual report release, April 2026",
+          "href": "https://ssauk.com/asset/35D359FD%2D31D9%2D4207%2D8E64AF5ED43B48E0/"
+        }
+      },
+      {
+        "type": "p",
+        "text": "There is also space to fill. The same research puts occupancy across all UK stores at 74.5%, and 79.6% at mature stores. Your own figure by site and unit size should decide where the budget goes."
+      },
+      {
+        "type": "h2",
+        "text": "How should you structure self storage Google Ads campaigns?"
+      },
+      {
+        "type": "p",
+        "text": "Start with a small number of campaigns that match how people search and how you sell. Give each site its own targeting, and only advertise the unit types you have free."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Campaign",
+          "Example searches",
+          "Send visitors to"
+        ],
+        "rows": [
+          [
+            "Your brand name",
+            "your company name plus storage",
+            "Homepage or site page"
+          ],
+          [
+            "Local storage",
+            "self storage near me, storage units plus town",
+            "The page for that site"
+          ],
+          [
+            "Type or use",
+            "container storage, student storage, furniture storage",
+            "A page for that type or use"
+          ],
+          [
+            "Business storage",
+            "business storage unit, stock storage plus town",
+            "A business storage page"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Keep your brand campaign separate, so its cheaper and warmer clicks do not hide how the other campaigns perform."
+      },
+      {
+        "type": "h3",
+        "text": "Which keyword match types should you use?"
+      },
+      {
+        "type": "p",
+        "text": "Begin with phrase and exact match. Exact match reaches searches with the same meaning, and phrase match reaches searches that include that meaning. Broad match reaches related searches too, and Google says it is critical to pair it with Smart Bidding, so add it once your conversion tracking is reliable."
+      },
+      {
+        "type": "h3",
+        "text": "Which negative keywords do self storage ads need?"
+      },
+      {
+        "type": "p",
+        "text": "Negative keywords stop your ad showing for searches you do not want. Storage has an unusual problem: the word also means phone, cloud and computer storage. We asked ChatGPT for a starter list in a temporary chat with personalisation off, and it grouped jobs, free and DIY searches, and digital storage."
+      },
+      {
+        "type": "image",
+        "src": "/insights/storage-ads-3.jpg",
+        "alt": "ChatGPT answer listing negative keywords for a UK self storage company, grouped by jobs and employment and by free and DIY searches",
+        "caption": "ChatGPT's starter list of negative keywords, 14 December 2026."
+      },
+      {
+        "type": "p",
+        "text": "Treat any starter list as a draft. Negative keywords do not match close variants, so add the plural and other forms you want to block, and check the search terms report every week."
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "lead": "Jobs.",
+            "text": "jobs, careers, vacancies, salary, apprenticeship."
+          },
+          {
+            "lead": "Digital storage.",
+            "text": "cloud, iCloud, Google Drive, hard drive, phone, data."
+          },
+          {
+            "lead": "Products to buy.",
+            "text": "boxes for sale, shelving, cabinet, containers for sale."
+          },
+          {
+            "lead": "Services you do not offer.",
+            "text": "caravan, boat or vehicle storage if you only have indoor units."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "How do you target only the people near your facility?"
+      },
+      {
+        "type": "p",
+        "text": "Draw a realistic catchment around each site and change the location option. By default, Google targets people in your area and people who have shown interest in it. The \"Presence\" option limits ads to people who are likely to be there, or are there regularly."
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Set the catchment",
+            "path": "Campaign settings > Locations",
+            "text": "Start with the distance your current tenants travel. Your address records will tell you more than a rule of thumb."
+          },
+          {
+            "title": "Choose Presence",
+            "path": "Campaign settings > Locations > Location options",
+            "text": "Keep a separate, smaller campaign for people moving in from elsewhere who search your town by name."
+          },
+          {
+            "title": "Link your listing",
+            "path": "Assets > Location",
+            "text": "Link your Google Business Profile so ads can show your address and a map."
+          },
+          {
+            "title": "Schedule calls",
+            "path": "Assets > Call",
+            "text": "Show the phone number when someone can answer it."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "If you plan to use call-only ads, change course. Google stopped new ones in February 2026, and existing ones stop showing in February 2027. Use responsive search ads with call assets instead."
+      },
+      {
+        "type": "h2",
+        "text": "What should a self storage ad say in the UK?"
+      },
+      {
+        "type": "p",
+        "text": "Say what you have, where it is and what it costs, in words you can prove. A named town, a unit size, a starting price, access hours and a clear next step beat general claims about quality."
+      },
+      {
+        "type": "p",
+        "text": "You can see what other advertisers run. Google's Ads Transparency Centre is public: search a company's website and it shows the ads that pointed there. Here is one large UK operator, with a weekly starting price and an introductory discount in view."
+      },
+      {
+        "type": "image",
+        "src": "/insights/storage-ads-2.jpg",
+        "alt": "Google Ads Transparency Centre showing Big Yellow Self Storage search ads with from-price headlines and an introductory discount",
+        "caption": "Public search ads for bigyellow.co.uk in the Ads Transparency Centre, 14 December 2026."
+      },
+      {
+        "type": "h3",
+        "text": "What rules apply to prices and offers?"
+      },
+      {
+        "type": "p",
+        "text": "The CAP Code applies to your ad text. In 2024 the [Advertising Standards Authority](https://www.asa.org.uk/rulings/pink-self-storage-ltd-a24-1231002-pink-self-storage-ltd.html) upheld a complaint about a storage advert that said there were no hidden fees while prices could rise later. Check these before you publish."
+      },
+      {
+        "type": "checklist",
+        "title": "Price claim checks",
+        "items": [
+          "A \"from\" price is available on a significant share of what the ad offers.",
+          "An introductory offer is labelled as introductory, with when it ends and what you pay afterwards.",
+          "Any condition needed to get something free, such as a minimum stay, is clear.",
+          "Compulsory charges and VAT are included where the customer has to pay them."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Where should your ads send people?"
+      },
+      {
+        "type": "p",
+        "text": "Send each ad to the page that matches the search. A person searching for storage in one town should land on that site's page, with sizes, prices, access hours, photos and a reserve button visible on a phone. Sending everyone to the homepage makes them start again."
+      },
+      {
+        "type": "p",
+        "text": "Our guide to [self storage website design](/insights/self-storage-website-design) covers what that page needs."
+      },
+      {
+        "type": "h2",
+        "text": "How do you track move-ins from Google Ads?"
+      },
+      {
+        "type": "p",
+        "text": "Track three things: online reservations, phone calls and the move-ins that follow. The first two can be measured in Google Ads. The third comes from your management software or a simple enquiry sheet, uploaded back into the account."
+      },
+      {
+        "type": "flow",
+        "title": "From click to tenant",
+        "steps": [
+          {
+            "label": "Click",
+            "text": "Google adds a click ID to the visit."
+          },
+          {
+            "label": "Enquiry",
+            "text": "Your form or booking system stores that ID with the lead."
+          },
+          {
+            "label": "Move-in",
+            "text": "Your team marks which leads became tenants."
+          },
+          {
+            "label": "Upload",
+            "text": "You send those move-ins back to Google Ads."
+          }
+        ]
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "lead": "Count real calls.",
+            "text": "Call conversions use a minimum length of 60 seconds by default. A tap on a phone number on your site is only a click."
+          },
+          {
+            "lead": "Upload promptly.",
+            "text": "Uploads using the click ID must be within 90 days of the click, and Google recommends at least daily uploads when bidding relies on them."
+          },
+          {
+            "lead": "Separate tenants.",
+            "text": "Keep calls from existing customers about gate codes and invoices out of your results."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "How much should you spend on self storage Google Ads?"
+      },
+      {
+        "type": "p",
+        "text": "Work backwards from what a tenant is worth to you. Multiply your average monthly rent by the average number of months people stay, then decide how much of that you can pay to win one. We found no reliable UK benchmark for storage click prices, so use your own account data after the first few weeks."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Step",
+          "Illustrative example only"
+        ],
+        "rows": [
+          [
+            "Monthly budget",
+            "£600"
+          ],
+          [
+            "Average cost per click",
+            "£1.50, giving 400 clicks"
+          ],
+          [
+            "Clicks that become enquiries",
+            "5%, giving 20 enquiries"
+          ],
+          [
+            "Enquiries that move in",
+            "30%, giving 6 move-ins"
+          ],
+          [
+            "Cost per move-in",
+            "£100"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "If a tenant pays £90 a month and stays eight months, that is £720 of rent for £100 of advertising, before your running costs. Replace every number above with your own."
+      },
+      {
+        "type": "h3",
+        "text": "Which bidding setting should you start with?"
+      },
+      {
+        "type": "p",
+        "text": "Smart Bidding can start without past conversions, but judge it on periods with at least 30 conversions before drawing conclusions. A single site may take weeks to reach that, so give changes time."
+      },
+      {
+        "type": "h2",
+        "text": "Should you use Performance Max or AI Max for self storage?"
+      },
+      {
+        "type": "p",
+        "text": "Add them after your search campaigns and tracking work. Performance Max runs one campaign across Search, Maps, YouTube, Display, Discover and Gmail. AI Max is an optional layer on search campaigns that widens search term matching and adapts ad text."
+      },
+      {
+        "type": "compare",
+        "columns": [
+          {
+            "title": "Try them when",
+            "tone": "do",
+            "items": [
+              "Move-ins are uploaded regularly",
+              "You have several sites with spare units",
+              "Someone checks search terms and placements"
+            ]
+          },
+          {
+            "title": "Wait when",
+            "tone": "avoid",
+            "items": [
+              "You only count clicks or page views",
+              "The budget barely covers local search",
+              "Your landing pages lack prices or booking"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "What should you do in the first 30 days?"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Days 1 to 7: tracking and pages",
+            "text": "Set up form and call conversions, store click IDs and check each site page on a phone."
+          },
+          {
+            "title": "Days 8 to 14: launch narrow",
+            "text": "Run brand and local search campaigns with Presence targeting and your negative list."
+          },
+          {
+            "title": "Days 15 to 21: clean up",
+            "text": "Review search terms, block the irrelevant ones and pause ads for unit sizes that are full."
+          },
+          {
+            "title": "Days 22 to 30: read the results",
+            "text": "Compare cost per enquiry and cost per move-in by site, then move budget to where units are empty."
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Is Google Ads good for self storage?",
+        "a": "It can be, when you have empty units and track move-ins. Search ads reach people who are already looking for space near them."
+      },
+      {
+        "q": "Can self storage companies use Local Services Ads in the UK?",
+        "a": "Self storage was not on Google's published UK list of Local Services Ads categories when we checked on 14 December 2026. Search ads with location and call assets are the usual route."
+      },
+      {
+        "q": "How far should self storage ads target?",
+        "a": "Use the distance your current tenants actually travel. Start there for each site and adjust once you can see which areas produce move-ins."
+      },
+      {
+        "q": "Should you bid on your own brand name?",
+        "a": "Often yes, in a separate low-budget campaign, especially if other advertisers appear when people search your name."
+      },
+      {
+        "q": "How do you advertise self storage without ads?",
+        "a": "Start with a complete Google My Business listing, reviews, a clear page for each site and local partnerships with movers and agents."
+      }
+    ]
+  },
+  {
+    "slug": "topic-clusters",
+    "seoTitle": "Topic Clusters in 2027: Plan Pillar Pages That Rank",
+    "title": "Topic Clusters in 2027: How to Plan Pillar Pages That Rank in Google and AI Answers",
+    "description": "Topic clusters explained: choose a topic, map your pillar and cluster pages, link them well and measure results in Google and in AI search answers.",
+    "date": "2026-12-14",
+    "author": "team",
+    "topics": [
+      "SEO - Begins",
+      "B2B"
+    ],
+    "industries": [],
+    "image": "/insights/topic-clusters-banner.jpg",
+    "intro": "You have published dozens of posts, yet each one sits on its own and few of them rank. Topic clusters fix the structure behind that problem. You choose a subject, give it one strong pillar page, answer the related questions on their own pages and link them all together. This guide shows you how to plan topic clusters and site architecture that readers, Google and AI search can follow.",
+    "tldr": [
+      "Topic clusters are one pillar page plus focused pages on related questions, linked both ways.",
+      "AI search runs related queries, so covering follow-up questions gives your site more chances to be cited.",
+      "Choose a topic tied to revenue that splits into at least five separate questions.",
+      "Map every page, its question and its links before you write.",
+      "Measure the cluster as a group: visibility, overlap, AI citations and enquiries."
+    ],
+    "body": [
+      {
+        "type": "h2",
+        "text": "What are topic clusters?"
+      },
+      {
+        "type": "p",
+        "text": "**Topic clusters are groups of linked pages that cover one subject together.** A broad pillar page introduces the whole subject, and each cluster page answers one narrower question in detail. Every cluster page links to the pillar, and the pillar links back to every cluster page."
+      },
+      {
+        "type": "p",
+        "text": "In plain English, you stop publishing one-off posts and start building a small, organised library around each thing you sell. A reader can begin anywhere and find the next answer in one click."
+      },
+      {
+        "type": "image",
+        "src": "/insights/tclus-1.jpg",
+        "alt": "Google AI Overview defining topic clusters as interlinked pages around a core subject, with a pillar page and cluster pages",
+        "caption": "Google UK's AI Overview for \"what are topic clusters in seo\", 14 December 2026."
+      },
+      {
+        "type": "h3",
+        "text": "What is the difference between a pillar page and a topic cluster?"
+      },
+      {
+        "type": "p",
+        "text": "The pillar page is one page. The topic cluster is the pillar page plus all the supporting pages and the links between them."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Part",
+          "Job",
+          "How many"
+        ],
+        "rows": [
+          [
+            "Pillar page",
+            "Gives an overview of the whole subject and sends readers to the detail",
+            "One per cluster"
+          ],
+          [
+            "Cluster page",
+            "Answers one question or task in full",
+            "As many as buyers have separate questions"
+          ],
+          [
+            "Internal links",
+            "Connect the pages so people and crawlers can follow them",
+            "Both directions, plus useful side links"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Why do topic clusters help you rank in Google and AI answers?"
+      },
+      {
+        "type": "p",
+        "text": "**Topic clusters help because search now looks for answers to many related questions at once.** Google says AI Overviews and AI Mode may use query fan-out, which means running several related searches to build one answer. A site with a clear page for each of those questions has more chances to be picked."
+      },
+      {
+        "type": "p",
+        "text": "Research from [Surfer](https://surfer.ai/blog/query-fan-out/) points the same way. Among 10,000 keywords, pages ranking for the main query and at least one related fan-out query were 161% more likely to be cited in an AI Overview than pages ranking for the main query alone."
+      },
+      {
+        "type": "hbar",
+        "title": "Share of AI Overview cited pages that rank",
+        "unit": "%",
+        "max": 100,
+        "series": [
+          {
+            "name": "Cited pages",
+            "color": "#E62E6B"
+          }
+        ],
+        "rows": [
+          {
+            "label": "Ranks for the main query and a fan-out query",
+            "value": 51.2
+          },
+          {
+            "label": "Ranks for the main query only",
+            "value": 19.6
+          }
+        ],
+        "source": {
+          "label": "Surfer, study of 10,000 keywords, page updated 2 December 2026",
+          "href": "https://surfer.ai/blog/query-fan-out/"
+        }
+      },
+      {
+        "type": "p",
+        "text": "Ranking still matters, but it is no longer the whole story. [Ahrefs](https://ahrefs.com/blog/ai-overview-citations-top-10/) found that 37.9% of AI Overview citations came from the first ten results, 31.2% from positions 11 to 100 and 31% from beyond the top 100."
+      },
+      {
+        "type": "donut",
+        "title": "Where AI Overview citations rank",
+        "center": {
+          "value": "38%",
+          "label": "top 10"
+        },
+        "parts": [
+          {
+            "label": "Top 10",
+            "value": 37.9,
+            "display": "37.9%",
+            "color": "#E62E6B"
+          },
+          {
+            "label": "Positions 11 to 100",
+            "value": 31.2,
+            "display": "31.2%",
+            "color": "#8a8a8a"
+          },
+          {
+            "label": "Beyond 100",
+            "value": 31.0,
+            "display": "31%",
+            "color": "#d6d6d6"
+          }
+        ],
+        "source": {
+          "label": "Ahrefs, 863,000 keyword results and 4 million AI Overview URLs, March 2026",
+          "href": "https://ahrefs.com/blog/ai-overview-citations-top-10/"
+        }
+      },
+      {
+        "type": "p",
+        "text": "Both studies show patterns, and neither proves that building a cluster will get you cited. The practical takeaway: cover the follow-up questions properly, so your site has a strong page ready for each one."
+      },
+      {
+        "type": "h2",
+        "text": "How do you choose a topic for a cluster?"
+      },
+      {
+        "type": "p",
+        "text": "**Choose a subject that is tied to something you sell and is wide enough to hold several separate questions.** If it only has one real question, it is a single article. If it could fill a whole website, split it."
+      },
+      {
+        "type": "p",
+        "text": "Run your idea through these four tests before you plan any pages."
+      },
+      {
+        "type": "checklist",
+        "title": "Is this a good cluster topic?",
+        "items": [
+          "**It leads to revenue.** A reader of the pillar page could reasonably become a customer.",
+          "**It splits cleanly.** You can name at least five questions that need their own page.",
+          "**You know it first hand.** Someone in your business can add detail a general writer would not have.",
+          "**You can keep it current.** You have the time to review the pages when prices, rules or tools change."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "For example, an accounting firm might choose \"payroll for small businesses\". \"Accounting\" is far too wide, and \"how to read a payslip\" is one article inside the cluster."
+      },
+      {
+        "type": "h2",
+        "text": "How do you find the subtopics for a topic cluster?"
+      },
+      {
+        "type": "p",
+        "text": "**Start with the questions Google already connects to your topic, then add the ones your customers ask you.** Search your main phrase and note the People also ask box and the People also search for list at the foot of the page."
+      },
+      {
+        "type": "image",
+        "src": "/insights/tclus-2.jpg",
+        "alt": "Google People also ask box with three questions about topic clusters",
+        "caption": "People also ask on Google UK shows follow-up questions, each a possible section or cluster page."
+      },
+      {
+        "type": "image",
+        "src": "/insights/tclus-3.jpg",
+        "alt": "Google People also search for panel listing related topic cluster searches",
+        "caption": "People also search for shows the neighbouring searches around the same subject."
+      },
+      {
+        "type": "p",
+        "text": "Then collect questions from sales calls, support emails and the search box on your own site. For search volumes and buyer terms, follow our guide to [B2B keyword research](/insights/b2b-keyword-research)."
+      },
+      {
+        "type": "h3",
+        "text": "Should every keyword get its own page?"
+      },
+      {
+        "type": "p",
+        "text": "No. Give a question its own page only when the reader wants something different from what your other pages give. Two phrases that bring up the same kind of results belong on one page. Our guide to [search intent](/insights/search-intent) shows how to check that."
+      },
+      {
+        "type": "h2",
+        "text": "How do you plan a pillar page and its cluster pages?"
+      },
+      {
+        "type": "p",
+        "text": "**Plan the whole map before you write anything.** One sheet with every page, its question and its links will stop you writing the same article twice."
+      },
+      {
+        "type": "image",
+        "src": "/insights/tclus-4.jpg",
+        "alt": "Diagram of a topic cluster with a warehouse management system pillar page linked to six cluster pages",
+        "caption": "An illustrative cluster for a warehouse software company."
+      },
+      {
+        "type": "steps",
+        "title": "Build your cluster map",
+        "items": [
+          {
+            "title": "List what you already have",
+            "text": "Export your page list from your CMS or sitemap and mark every page that touches the topic."
+          },
+          {
+            "title": "Give each question one owner",
+            "text": "Put each question next to a single page. If two pages claim it, merge them or give one a different job."
+          },
+          {
+            "title": "Mark each page",
+            "text": "Label it keep, update, merge or write new. Redirect any page you merge to the one that remains."
+          },
+          {
+            "title": "Draft the pillar outline",
+            "text": "Use one H2 for each major subtopic, with a short direct answer and a link to the cluster page that goes further."
+          },
+          {
+            "title": "Set the publishing order",
+            "text": "Start with the pages closest to a buying decision, then fill in the earlier questions."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "A simple planning sheet needs only five columns. Here is how the first rows might look."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Page",
+          "Question it answers",
+          "Address",
+          "Status",
+          "Links to"
+        ],
+        "rows": [
+          [
+            "Pillar",
+            "What is a warehouse management system?",
+            "/warehouse-management-system",
+            "Write new",
+            "All cluster pages"
+          ],
+          [
+            "Cost",
+            "What does warehouse software cost?",
+            "/warehouse-software-cost",
+            "Update",
+            "Pillar, how to choose"
+          ],
+          [
+            "Comparison",
+            "WMS or ERP: which do you need?",
+            "/wms-vs-erp",
+            "Write new",
+            "Pillar, set-up"
+          ]
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "What should go on the pillar page?"
+      },
+      {
+        "type": "p",
+        "text": "The pillar page should answer the broad question near the top, then walk through each subtopic briefly. Keep each section short enough that the cluster page still has a job."
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "lead": "A direct definition.",
+            "text": "Answer the main question in the first 40 to 60 words."
+          },
+          {
+            "lead": "A contents list.",
+            "text": "Let readers jump to the part they need."
+          },
+          {
+            "lead": "One section per subtopic.",
+            "text": "A short answer, one useful detail and a link."
+          },
+          {
+            "lead": "A next step.",
+            "text": "Say what a ready buyer should do, such as book a demo or ask for a quote."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "A pillar page does not have to be very long. It has to be complete as an overview and easy to scan."
+      },
+      {
+        "type": "h2",
+        "text": "How should you link a topic cluster?"
+      },
+      {
+        "type": "p",
+        "text": "**Link every cluster page to its pillar, link the pillar to every cluster page, and add side links only where a reader would want them.** Use anchor text (the clickable words) that describes the page you are linking to."
+      },
+      {
+        "type": "compare",
+        "title": "Cluster links that help and links that do not",
+        "columns": [
+          {
+            "title": "Do",
+            "tone": "good",
+            "items": [
+              "Place the link inside the sentence where the question comes up",
+              "Use wording such as \"warehouse software cost\"",
+              "Add the pillar link early on each cluster page"
+            ]
+          },
+          {
+            "title": "Avoid",
+            "tone": "bad",
+            "items": [
+              "A long block of links at the foot of the page",
+              "Anchors such as \"click here\" or \"read more\"",
+              "Publishing a page that nothing links to"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Then check what Google can see. In Search Console, open **Links** and look at the internal links table. It shows which of your pages receive the most links from the rest of your site."
+      },
+      {
+        "type": "image",
+        "src": "/insights/tclus-5.jpg",
+        "alt": "Search Console internal links report for maai.agency listing top linked pages and their link counts",
+        "caption": "The internal links report for our own site, 14 December 2026."
+      },
+      {
+        "type": "p",
+        "text": "On our own report, menu pages sit near the top because every page links to them. Compare your pillar page with its cluster pages: if a pillar has very few links, it is being treated as just another post. Our [internal linking guide](/insights/internal-linking) covers the full method."
+      },
+      {
+        "type": "h2",
+        "text": "How should your URLs and site structure look?"
+      },
+      {
+        "type": "p",
+        "text": "**Use short, readable addresses and keep every cluster page within a few clicks of the home page.** You do not need folders that copy your cluster map, because the links are what connect the pages."
+      },
+      {
+        "type": "p",
+        "text": "If your site already uses folders, such as /guides/payroll/, stay consistent. Do not move pages that already rank just to make the addresses look tidy. If you must change one, set a permanent redirect and update the internal links."
+      },
+      {
+        "type": "p",
+        "text": "Before launch, make sure each page is indexable, appears in your sitemap and shows its links in the page HTML. Our [technical SEO audit checklist](/insights/technical-seo-audit) walks through those checks."
+      },
+      {
+        "type": "h2",
+        "text": "What do topic clusters look like for different businesses?"
+      },
+      {
+        "type": "p",
+        "text": "**The shape stays the same, but the pillar follows what your buyer is trying to get done.** Here are three illustrative examples."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Business",
+          "Pillar page",
+          "Cluster pages"
+        ],
+        "rows": [
+          [
+            "Dental practice",
+            "Dental implants",
+            "Cost, healing time, implants vs bridges, who is suitable, aftercare"
+          ],
+          [
+            "Property manager",
+            "Letting a flat",
+            "Landlord duties, deposits, tenant checks, repairs, ending a tenancy"
+          ],
+          [
+            "HR software firm",
+            "Employee onboarding",
+            "Checklist, first week plan, remote starters, documents, how to measure it"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "A local business may need only four or five cluster pages. A software firm with several buyer roles may need more, planned as part of a wider [B2B content marketing](/insights/b2b-content-marketing) programme."
+      },
+      {
+        "type": "h2",
+        "text": "How do you measure a topic cluster?"
+      },
+      {
+        "type": "p",
+        "text": "**Measure the cluster as one group.** A single page can dip while the group as a whole gains, so add the figures together before you judge."
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "lead": "Search visibility.",
+            "text": "In Search Console, filter Performance to the cluster's pages and record clicks, impressions and the queries they appear for."
+          },
+          {
+            "lead": "Overlap.",
+            "text": "If two of your pages keep swapping places for the same query, merge them or sharpen their jobs."
+          },
+          {
+            "lead": "AI answers.",
+            "text": "Ask a fixed list of buyer questions each month and note whether your pages are cited."
+          },
+          {
+            "lead": "Enquiries.",
+            "text": "Track forms, calls and demo requests that start on a cluster page."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Review the map every quarter. Add pages for new questions, refresh the facts and remove links that point to pages you have retired."
+      }
+    ],
+    "faq": [
+      {
+        "q": "How many cluster pages does a topic cluster need?",
+        "a": "There is no fixed number. Create one page for each question that needs its own answer. Many small business clusters work with five to ten pages."
+      },
+      {
+        "q": "Should you write the pillar page or the cluster pages first?",
+        "a": "Outline the pillar first so the map is clear. You can then publish the most valuable cluster pages while the pillar is being finished, and link them as soon as it goes live."
+      },
+      {
+        "q": "Can you build a topic cluster from old blog posts?",
+        "a": "Yes. Group the posts by question, merge the ones that repeat each other, update what is out of date and link them to a new or improved pillar page."
+      },
+      {
+        "q": "How long does a topic cluster take to work?",
+        "a": "It depends on your site and competition. Expect to judge it over several months, starting with whether the new pages are indexed and gaining impressions."
+      },
+      {
+        "q": "Do topic clusters work for small websites?",
+        "a": "Yes. One well-planned cluster around your most profitable service is usually a better start than many unrelated posts."
+      }
+    ]
+  },
+  {
+    "slug": "manufacturing-lead-generation",
+    "seoTitle": "Manufacturing Lead Generation in 2027: Fill the Pipeline",
+    "title": "Manufacturing Lead Generation in 2027: How Industrial Firms Fill the Sales Pipeline",
+    "description": "Manufacturing lead generation explained: target accounts, RFQ forms, trade channels, UK outreach rules, follow-up and the numbers that show what works.",
+    "date": "2026-12-14",
+    "author": "team",
+    "topics": [
+      "B2B",
+      "Everything Marketing"
+    ],
+    "industries": [],
+    "image": "/insights/manufacturing-lead-generation-banner.jpg",
+    "intro": "The order book looks fine until one large customer pauses, and suddenly there is nothing behind it. Manufacturing lead generation gives you a steady flow of the right enquiries, so your sales team is not waiting for referrals. This guide shows industrial firms how to choose target accounts, capture requests for quote, use trade channels and follow up so that fewer opportunities go cold.",
+    "tldr": [
+      "Define the work you want and what counts as a qualified lead before you spend anything.",
+      "Technical buyers do much of their research online before they speak to a supplier.",
+      "Give researchers open information and give ready buyers a short RFQ form with file upload.",
+      "Combine trade channels with focused outreach to a short list of accounts.",
+      "Acknowledge enquiries the same working day and measure quotes and orders by source."
+    ],
+    "body": [
+      {
+        "type": "h2",
+        "text": "What is manufacturing lead generation?"
+      },
+      {
+        "type": "p",
+        "text": "**Manufacturing lead generation is the work of finding companies that need what you make, getting them to raise their hand, and passing them to sales with enough detail to quote.** A lead might be a request for quote (RFQ), a drawing upload, a sample request, a call or a meeting booked at a trade show."
+      },
+      {
+        "type": "p",
+        "text": "In plain English, it is the system that turns \"someone might need this part\" into \"we have a quote to send\". It covers where buyers find you, what they can do on your website, how you contact target accounts and what happens after the first enquiry."
+      },
+      {
+        "type": "image",
+        "src": "/insights/mlead-1.jpg",
+        "alt": "Google AI Overview for manufacturing lead generation, recommending targeted outreach combined with inbound channels that capture requests for quote",
+        "caption": "Google UK's AI Overview for \"manufacturing lead generation\", 14 December 2026."
+      },
+      {
+        "type": "p",
+        "text": "Search is one important source of enquiries and has its own method. We cover it in [SEO for manufacturers](/insights/seo-for-manufacturers). This guide is about the rest of the pipeline: capture, trade channels, outreach and follow-up."
+      },
+      {
+        "type": "h2",
+        "text": "Why do industrial leads arrive so late in the buying process?"
+      },
+      {
+        "type": "p",
+        "text": "**Technical buyers do most of their checking before they speak to you.** Research from [GlobalSpec and TREW Marketing](https://advertising.globalspec.com/state-of-marketing-to-engineers-research-report/) puts 62% of the buying process online before buyers choose to talk to someone at a company."
+      },
+      {
+        "type": "stats",
+        "title": "Before the first sales conversation",
+        "items": [
+          {
+            "value": "62%",
+            "label": "of the technical buying process happens online before buyers speak to the company"
+          },
+          {
+            "value": "70%",
+            "label": "are likely to choose the better known brand when two solutions are technically similar"
+          }
+        ],
+        "source": {
+          "label": "GlobalSpec and TREW Marketing, 2026 State of Marketing to Engineers",
+          "href": "https://advertising.globalspec.com/state-of-marketing-to-engineers-research-report/"
+        }
+      },
+      {
+        "type": "p",
+        "text": "The share is a little higher among younger buyers, as the same survey shows."
+      },
+      {
+        "type": "hbar",
+        "title": "Share of the buying process done online, by age",
+        "unit": "%",
+        "max": 100,
+        "series": [
+          {
+            "name": "Online share",
+            "color": "#E62E6B"
+          }
+        ],
+        "rows": [
+          {
+            "label": "Aged 35 and under",
+            "value": 66
+          },
+          {
+            "label": "Aged 36 to 55",
+            "value": 63
+          },
+          {
+            "label": "Aged 56 and older",
+            "value": 62
+          }
+        ],
+        "source": {
+          "label": "GlobalSpec and TREW Marketing, 2026 State of Marketing to Engineers",
+          "href": "https://advertising.globalspec.com/state-of-marketing-to-engineers-research-report/"
+        }
+      },
+      {
+        "type": "image",
+        "src": "/insights/mlead-3.jpg",
+        "alt": "GlobalSpec research page showing 62 per cent of the technical buyer journey happening online before contacting a vendor",
+        "caption": "The finding as published by GlobalSpec. The survey covers engineers and technical buyers worldwide."
+      },
+      {
+        "type": "p",
+        "text": "For your business, that means two jobs. Give buyers what they need to judge you without a call, and make sure they have heard of you before the shortlist is written."
+      },
+      {
+        "type": "h2",
+        "text": "What should you decide before generating manufacturing leads?"
+      },
+      {
+        "type": "p",
+        "text": "**Decide which work you want more of, who buys it and what counts as a real lead.** Without that, you collect enquiries for jobs you cannot make profitably."
+      },
+      {
+        "type": "p",
+        "text": "Agree these points with sales and production in one meeting."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Decision",
+          "Example for a sheet metal fabricator"
+        ],
+        "rows": [
+          [
+            "Work you want",
+            "Repeat batches of enclosures, not one-off repairs"
+          ],
+          [
+            "Target industries",
+            "Rail, medical equipment, energy storage"
+          ],
+          [
+            "Buying group",
+            "Design engineer, buyer, operations manager, finance"
+          ],
+          [
+            "Qualified lead",
+            "Drawing or specification, quantity, material and date needed"
+          ],
+          [
+            "Not a fit",
+            "Single items, processes you do not offer, delivery areas you cannot serve"
+          ]
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "How do you build a target account list?"
+      },
+      {
+        "type": "p",
+        "text": "Start with your best current customers and look for companies that resemble them. In the UK, the free Companies House advanced search lets you filter active companies by industry code (SIC code) and registered address, and download the results."
+      },
+      {
+        "type": "image",
+        "src": "/insights/mlead-4.jpg",
+        "alt": "Companies House advanced company search showing 59 results for one industry code in Sheffield with a download results button",
+        "caption": "A Companies House search for one industry code in Sheffield, 14 December 2026."
+      },
+      {
+        "type": "p",
+        "text": "Treat the download as a starting point. A registered address is not always the factory, so check each company's website before adding it to your list."
+      },
+      {
+        "type": "h2",
+        "text": "How do you capture RFQs and enquiries on your website?"
+      },
+      {
+        "type": "p",
+        "text": "**Offer a clear next step for each stage of buying, and ask only for what you need to take that step.** A buyer checking tolerances is not ready for the same form as a buyer with a finished drawing."
+      },
+      {
+        "type": "compare",
+        "title": "Match the ask to the buyer",
+        "columns": [
+          {
+            "title": "Still researching",
+            "items": [
+              "Downloadable capability sheet",
+              "Material and tolerance guide",
+              "No sales call required"
+            ]
+          },
+          {
+            "title": "Comparing suppliers",
+            "items": [
+              "Sample or test piece request",
+              "Design for manufacture review",
+              "Factory visit or video call"
+            ]
+          },
+          {
+            "title": "Ready to buy",
+            "items": [
+              "RFQ form with drawing upload",
+              "Direct email and phone to estimating",
+              "Stated reply time"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "What should an RFQ form ask for?"
+      },
+      {
+        "type": "p",
+        "text": "Keep the first form short. Ask for what an estimator needs to say yes, no or \"tell us more\"."
+      },
+      {
+        "type": "checklist",
+        "title": "A practical RFQ form",
+        "items": [
+          "**Name, company and work email.**",
+          "**What you need made**, in a free text box.",
+          "**File upload** for drawings or CAD files, with accepted formats listed.",
+          "**Quantity and how often** you will order.",
+          "**Date needed.**",
+          "**A plain line on confidentiality**, and whether you sign non-disclosure agreements."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Test the form on a phone, send a real file through it and check who receives it. A broken upload or an unwatched inbox loses work you never hear about."
+      },
+      {
+        "type": "h2",
+        "text": "Which trade channels bring manufacturers leads?"
+      },
+      {
+        "type": "p",
+        "text": "**The best channels are the places your buyers already use to find and check suppliers.** Pick two or three you can run properly instead of listing yourself everywhere."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Channel",
+          "Good for",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "Trade shows",
+            "Meeting engineers and buyers in person",
+            "Book meetings before the show and record every conversation the same day"
+          ],
+          [
+            "Supplier directories",
+            "Buyers building a shortlist",
+            "Complete the profile with processes, materials and certificates"
+          ],
+          [
+            "Trade publications",
+            "Being known before the shortlist",
+            "Offer an engineer's article on a problem you solve"
+          ],
+          [
+            "Distributors and agents",
+            "New regions and sectors",
+            "Give them datasheets, samples and a clear rule on who follows up"
+          ],
+          [
+            "Supplier portals and tenders",
+            "Larger and public sector buyers",
+            "Keep registrations, certificates and insurance up to date"
+          ],
+          [
+            "Customer referrals",
+            "Warm introductions",
+            "Ask after a delivery that went well"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Give each channel its own tracking: a separate landing page, a source field in your customer records, or simply the question \"where did you hear about us?\""
+      },
+      {
+        "type": "h2",
+        "text": "How does outbound lead generation work for industrial firms?"
+      },
+      {
+        "type": "p",
+        "text": "**Outbound works when you contact a short list of well-chosen companies with a reason that matters to them.** A generic brochure sent to thousands of addresses is easy to ignore."
+      },
+      {
+        "type": "steps",
+        "title": "A simple account outreach routine",
+        "items": [
+          {
+            "title": "Pick 25 to 50 accounts",
+            "text": "Choose from your target list, with a reason for each, such as a new product line or a part you can make well."
+          },
+          {
+            "title": "Find the people",
+            "text": "Note who specifies, who buys and who manages supplier quality."
+          },
+          {
+            "title": "Send something useful",
+            "text": "Share a short design note, a sample or an example of a similar part, with no confidential customer detail."
+          },
+          {
+            "title": "Follow up by email and phone",
+            "text": "Space the contacts out, record replies and stop when someone says no."
+          },
+          {
+            "title": "Review each month",
+            "text": "Count replies, conversations and quotes, then change the list or the message."
+          }
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "What are the UK rules for B2B outreach?"
+      },
+      {
+        "type": "p",
+        "text": "The Information Commissioner's Office (ICO) says the electronic marketing email rule under PECR does not apply to corporate bodies such as limited companies. Sole traders and some partnerships are treated like individuals, so they usually need consent. UK data protection law still applies when you hold a named person's details."
+      },
+      {
+        "type": "p",
+        "text": "Say who you are, make opting out easy and keep a do-not-contact list. Marketing calls have their own rules, so check the Telephone Preference Service registers before calling."
+      },
+      {
+        "type": "h2",
+        "text": "How quickly should you follow up a manufacturing lead?"
+      },
+      {
+        "type": "p",
+        "text": "**Acknowledge every enquiry the same working day, and give a date for the quote.** You may not be able to price a complex job quickly, but you can confirm it has arrived and ask any missing questions."
+      },
+      {
+        "type": "flow",
+        "title": "From enquiry to order",
+        "steps": [
+          {
+            "label": "Acknowledge",
+            "text": "Same working day, with a named contact"
+          },
+          {
+            "label": "Qualify",
+            "text": "Check fit, drawing, quantity and date"
+          },
+          {
+            "label": "Quote",
+            "text": "By the date you gave"
+          },
+          {
+            "label": "Follow up",
+            "text": "Ask what would stop them ordering"
+          },
+          {
+            "label": "Keep in touch",
+            "text": "Useful updates until the next project"
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Many industrial projects stall for reasons unrelated to you, such as budget timing or a design change. Record why each quote was lost or delayed, and set a reminder to return."
+      },
+      {
+        "type": "h2",
+        "text": "What do buyers ask about manufacturing lead generation?"
+      },
+      {
+        "type": "p",
+        "text": "**Google's People also ask box mixes questions about job roles, AI tools and agencies.** It is a reminder to say clearly what you mean: here, a lead is a sales opportunity."
+      },
+      {
+        "type": "image",
+        "src": "/insights/mlead-2.jpg",
+        "alt": "Google People also ask box for manufacturing lead generation with four questions",
+        "caption": "People also ask for \"manufacturing lead generation\" on Google UK."
+      },
+      {
+        "type": "h2",
+        "text": "How do you measure manufacturing lead generation?"
+      },
+      {
+        "type": "p",
+        "text": "**Measure how many leads become quotes and orders, by source.** Website visits and raw form fills do not tell you which channel pays for itself."
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "lead": "Qualified leads.",
+            "text": "Enquiries that meet your agreed definition."
+          },
+          {
+            "lead": "Quote rate.",
+            "text": "The share of qualified leads you quote."
+          },
+          {
+            "lead": "Win rate and order value.",
+            "text": "What you won and what it was worth."
+          },
+          {
+            "lead": "Time to reply and time to quote.",
+            "text": "Where enquiries wait."
+          },
+          {
+            "lead": "Source.",
+            "text": "Search, referral, show, directory, distributor or outreach."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Review these monthly with sales. If one channel brings many enquiries and few quotes, tighten the targeting or the form before spending more."
+      }
+    ],
+    "faq": [
+      {
+        "q": "What is a good lead for a manufacturer?",
+        "a": "A company that needs something you make, with enough detail to quote: a drawing or specification, quantity, material and date. Agree the definition with your sales team."
+      },
+      {
+        "q": "Are trade shows still worth it for manufacturers?",
+        "a": "They can be, when your buyers attend and you book meetings in advance. Compare the full cost with the quotes and orders that came from the show."
+      },
+      {
+        "q": "Should you gate datasheets behind a form?",
+        "a": "Keep basic datasheets and specifications open, because buyers use them to shortlist you. A form makes more sense for a tool, sample or detailed design guide."
+      },
+      {
+        "q": "Can you email manufacturers you have never spoken to?",
+        "a": "In the UK you can generally send marketing email to corporate bodies, with an easy opt-out and in line with data protection law. Sole traders and some partnerships are treated differently."
+      },
+      {
+        "q": "How long does manufacturing lead generation take?",
+        "a": "Outreach can start conversations within weeks. Orders often take longer, because industrial buying follows project and budget timings."
+      }
+    ]
+  },
+  {
+    "slug": "gemini-seo",
+    "seoTitle": "Gemini SEO: How to Rank in Google Gemini in 2027",
+    "title": "How to Rank in Google Gemini in 2027: A Step-by-Step Gemini SEO Guide for Businesses",
+    "description": "Gemini SEO explained: how to rank in Google Gemini with testing, Google-Extended access, clear service pages, listings, mentions and monthly tracking.",
+    "date": "2026-12-14",
+    "author": "team",
+    "topics": [
+      "AEO/GEO"
+    ],
+    "industries": [],
+    "image": "/insights/gemini-seo-banner.jpg",
+    "intro": "A buyer asks Gemini who can do the job near them, and three names come back. If yours is not one of them, you may never hear about that enquiry. Gemini SEO is how you improve your chance of being named and linked. This guide shows business owners how to rank in Google Gemini, step by step, and how to check whether it is working.",
+    "tldr": [
+      "Gemini SEO means earning mentions and links in Gemini app answers. There is no fixed number one spot.",
+      "Test the questions your buyers ask and record which businesses and pages appear.",
+      "Check robots.txt for Google-Extended, which affects Gemini but not Google Search.",
+      "Give each service and location a clear page, and keep your details consistent elsewhere.",
+      "Measure mentions, citations, accuracy and visits every month."
+    ],
+    "body": [
+      {
+        "type": "h2",
+        "text": "What is Gemini SEO?"
+      },
+      {
+        "type": "p",
+        "text": "**Gemini SEO is the work of getting your business named and linked in answers from the Google Gemini app.** It covers what your website says, whether Google can use it, and what other places on the web say about you."
+      },
+      {
+        "type": "p",
+        "text": "In plain English, someone asks Gemini for a supplier, a service or an explanation, and you want your business to be part of the reply. There is no fixed position one. Answers change with the wording, the person's location and the sources Gemini finds."
+      },
+      {
+        "type": "p",
+        "text": "This guide is about the Gemini app. Google Search has its own AI answers, covered in our guide to [ranking in AI Overviews](/insights/how-to-rank-in-ai-overviews). We also have separate guides for [ChatGPT](/insights/how-to-rank-in-chatgpt) and [Claude](/insights/how-to-rank-in-claude)."
+      },
+      {
+        "type": "h2",
+        "text": "Why does Gemini matter for your business?"
+      },
+      {
+        "type": "p",
+        "text": "**Gemini now has an audience large enough to affect how buyers find suppliers.** Alphabet's [second quarter 2026 results](https://www.sec.gov/Archives/edgar/data/0001652044/000165204426000066/googexhibit991q22026.htm) put the Gemini app at 950 million monthly active users, and its October 2026 results said the app had reached one billion users."
+      },
+      {
+        "type": "stats",
+        "title": "Gemini app reach",
+        "items": [
+          {
+            "value": "950m",
+            "label": "monthly active users of the Gemini app, reported in July 2026"
+          }
+        ],
+        "source": {
+          "label": "Alphabet, second quarter 2026 earnings release",
+          "href": "https://www.sec.gov/Archives/edgar/data/0001652044/000165204426000066/googexhibit991q22026.htm"
+        }
+      },
+      {
+        "type": "p",
+        "text": "Those users are not all buyers, and they are not all in your market. The practical step is to check what Gemini says when someone asks the questions your customers ask."
+      },
+      {
+        "type": "h2",
+        "text": "How does Gemini choose which businesses to show?"
+      },
+      {
+        "type": "p",
+        "text": "**Gemini can use live web results to support its answers, and it often shows the pages it relied on.** For local and buying questions, expect to see company websites, business listings, directories and articles."
+      },
+      {
+        "type": "image",
+        "src": "/insights/gemseo-1.jpg",
+        "alt": "Gemini app answer listing three office cleaning companies in Leeds with a source link under each one",
+        "caption": "A neutral test prompt in the Gemini app, 14 December 2026. The answer names three firms and links to each company's own page. It is one test, and your results may differ."
+      },
+      {
+        "type": "p",
+        "text": "In that test, each company had a page that clearly matched the request: the service, the city and what was included. That is a pattern worth copying, though one answer cannot prove why a firm was picked."
+      },
+      {
+        "type": "p",
+        "text": "Your own website carries weight. A study by [Yext](https://www.yext.com/research/articles/ai-citations-user-locations-query-context) of 6.8 million AI citations found that 52.15% of Gemini's citations came from websites that brands control. The data covered finance, food, healthcare and retail between July and August 2025."
+      },
+      {
+        "type": "donut",
+        "title": "Where Gemini citations came from",
+        "center": {
+          "value": "52%",
+          "label": "brand sites"
+        },
+        "parts": [
+          {
+            "label": "Brand-owned websites",
+            "value": 52.15,
+            "display": "52.15%",
+            "color": "#E62E6B"
+          },
+          {
+            "label": "All other sources",
+            "value": 47.85,
+            "display": "47.85%",
+            "color": "#d6d6d6"
+          }
+        ],
+        "source": {
+          "label": "Yext, analysis of 6.8 million AI citations, October 2025",
+          "href": "https://www.yext.com/research/articles/ai-citations-user-locations-query-context"
+        }
+      },
+      {
+        "type": "h2",
+        "text": "How do you rank in Google Gemini, step by step?"
+      },
+      {
+        "type": "p",
+        "text": "**Start by testing what Gemini says today, then fix access, pages, facts and mentions in that order.** Each step below builds on the one before."
+      },
+      {
+        "type": "steps",
+        "title": "The Gemini SEO routine",
+        "items": [
+          {
+            "title": "Write your test questions",
+            "text": "List 10 to 20 questions a buyer would ask, without your brand name. Add two or three that ask about your business directly."
+          },
+          {
+            "title": "Record the answers",
+            "text": "Note who is named, which pages are linked and anything wrong about you. Use a new chat each time."
+          },
+          {
+            "title": "Check access",
+            "text": "Make sure your key pages are indexed by Google and that your robots.txt does not block what you want Gemini to use."
+          },
+          {
+            "title": "Fix your service pages",
+            "text": "Give each service and location its own clear page with direct answers."
+          },
+          {
+            "title": "Correct your facts elsewhere",
+            "text": "Update listings, directories and profiles so they match your website."
+          },
+          {
+            "title": "Earn mentions",
+            "text": "Get included where buyers and journalists already look."
+          },
+          {
+            "title": "Test again",
+            "text": "Repeat the same questions each month and compare."
+          }
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "Does robots.txt affect Gemini?"
+      },
+      {
+        "type": "p",
+        "text": "Yes, through a setting called Google-Extended. Google says this robots.txt token controls whether your content may be used to train future Gemini models and to ground answers in products such as the Gemini app. Google also says it has no effect on inclusion or ranking in Google Search, and it does not control AI Overviews."
+      },
+      {
+        "type": "image",
+        "src": "/insights/gemseo-3.jpg",
+        "alt": "The maai.agency robots.txt file allowing all user agents except the api folder",
+        "caption": "Our own robots.txt. It has no rule against Google-Extended, so that token is allowed."
+      },
+      {
+        "type": "p",
+        "text": "Open yourdomain.com/robots.txt and look for these lines. If they are there and you want to appear in Gemini, discuss removing them with whoever manages your site."
+      },
+      {
+        "type": "code",
+        "title": "A rule that opts your whole site out",
+        "code": "User-agent: Google-Extended\nDisallow: /"
+      },
+      {
+        "type": "h3",
+        "text": "What should your pages say?"
+      },
+      {
+        "type": "p",
+        "text": "Write each page so a single paragraph makes sense on its own. Name your business, the service and the place, then give the facts a buyer would compare."
+      },
+      {
+        "type": "rewrite",
+        "title": "Make a passage easy to quote",
+        "before": "We pride ourselves on delivering tailored solutions that exceed expectations across the region.",
+        "after": "Our company cleans offices in Leeds on weekday evenings. Contracts include washrooms, kitchens and internal glass, with a named supervisor.",
+        "note": "An illustrative example."
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "lead": "Answer first.",
+            "text": "Put the direct answer under each heading, then the detail."
+          },
+          {
+            "lead": "Show the facts.",
+            "text": "Services, areas, prices or price ranges, accreditations and how to get in touch."
+          },
+          {
+            "lead": "Show who knows it.",
+            "text": "Name the people behind advice and say what experience they have."
+          },
+          {
+            "lead": "Keep it current.",
+            "text": "Update anything that has changed, and remove old offers."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Our guide to [E-E-A-T](/insights/e-e-a-t) explains how to show experience and trust."
+      },
+      {
+        "type": "h3",
+        "text": "Which sources outside your website help?"
+      },
+      {
+        "type": "p",
+        "text": "Look at the pages Gemini linked in your tests. Those are your first targets. They often include:"
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "lead": "Business listings.",
+            "text": "Your Google Business Profile, with accurate categories, hours and service areas."
+          },
+          {
+            "lead": "Trade directories and membership bodies.",
+            "text": "Listings buyers use to check a supplier."
+          },
+          {
+            "lead": "Comparison and best-of articles.",
+            "text": "Ask to be considered, and give the writer facts they can check."
+          },
+          {
+            "lead": "News and trade press.",
+            "text": "Original data or expert comment gives others a reason to name you."
+          },
+          {
+            "lead": "Reviews.",
+            "text": "Ask real customers, reply to them and never write your own."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "What should you not do for Gemini SEO?"
+      },
+      {
+        "type": "p",
+        "text": "**Do not look for a shortcut that only an AI is meant to see.** Hidden text, fake reviews and pages churned out for every possible question put your reputation and your Google rankings at risk."
+      },
+      {
+        "type": "compare",
+        "title": "Where to spend your time",
+        "columns": [
+          {
+            "title": "Worth doing",
+            "tone": "good",
+            "items": [
+              "One strong page per service and location",
+              "Consistent business details everywhere",
+              "Real reviews and real mentions",
+              "A monthly answer check"
+            ]
+          },
+          {
+            "title": "Skip",
+            "tone": "bad",
+            "items": [
+              "Hidden instructions aimed at AI",
+              "Dozens of near-identical city pages",
+              "Paid or invented reviews",
+              "Promises of a guaranteed position"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Structured data helps Google understand a page, so keep it accurate. It is not a switch that puts you into Gemini answers."
+      },
+      {
+        "type": "h2",
+        "text": "What are people asking about Gemini SEO?"
+      },
+      {
+        "type": "p",
+        "text": "**Google's People also ask box shows that many searchers want to know whether Gemini helps with SEO work at all.** That is a different question from appearing in Gemini's answers."
+      },
+      {
+        "type": "image",
+        "src": "/insights/gemseo-4.jpg",
+        "alt": "Google People also ask box for gemini seo with four questions",
+        "caption": "People also ask for \"gemini seo\" on Google UK."
+      },
+      {
+        "type": "p",
+        "text": "Gemini can help you draft outlines, group questions and spot gaps. Check every fact it gives you before publishing, and add what only your business knows."
+      },
+      {
+        "type": "image",
+        "src": "/insights/gemseo-2.jpg",
+        "alt": "Google AI Overview for how to rank in gemini advising technical SEO, indexing and answer-first content",
+        "caption": "Google's AI Overview for \"how to rank in gemini\" points to indexing and answer-first content."
+      },
+      {
+        "type": "h2",
+        "text": "How do you measure Gemini SEO results?"
+      },
+      {
+        "type": "p",
+        "text": "**Track three things: whether you are named, whether you are linked and whether visitors arrive.** A single answer can mislead, so look at the pattern across your question list."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Measure",
+          "How to check it",
+          "How often"
+        ],
+        "rows": [
+          [
+            "Mentions",
+            "Share of your test questions where your business is named",
+            "Monthly"
+          ],
+          [
+            "Citations",
+            "Share of answers that link to your pages",
+            "Monthly"
+          ],
+          [
+            "Accuracy",
+            "Wrong prices, services or locations in answers",
+            "Monthly"
+          ],
+          [
+            "Visits",
+            "Referrals from gemini.google.com in Google Analytics 4",
+            "Monthly"
+          ],
+          [
+            "Enquiries",
+            "Forms and calls from those visits, plus asking new customers",
+            "Ongoing"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Some visits arrive without a clear referrer, so analytics will undercount. Our guide to [tracking AI traffic](/insights/track-ai-traffic) shows how to set up the reports."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Can you pay to rank in Google Gemini?",
+        "a": "We know of no way to buy a place in Gemini's standard answers. Focus on clear pages, accurate listings and real mentions."
+      },
+      {
+        "q": "Is Gemini SEO different from normal SEO?",
+        "a": "It builds on normal SEO. You still need pages Google can index and trust, and you also check what the answers say and which sources they use."
+      },
+      {
+        "q": "How long does Gemini SEO take?",
+        "a": "Corrections to indexed pages can show up quite quickly, while earning mentions takes months. No timing is guaranteed."
+      },
+      {
+        "q": "Should you block Google-Extended?",
+        "a": "Block it if you do not want your content used to train or ground Gemini. If you want Gemini to be able to use your pages, leave it allowed."
+      },
+      {
+        "q": "Why does Gemini give different answers to the same question?",
+        "a": "Wording, location, earlier chat and the sources found can all change a reply. Use the same questions in new chats and compare over time."
+      }
+    ]
+  },
+  {
+    "slug": "healthcare-seo-keywords",
+    "seoTitle": "Healthcare SEO Keywords 2027: List for Clinics",
+    "title": "Healthcare SEO Keywords in 2027: Keyword List for Clinics, Dentists and Health Brands",
+    "description": "A list of healthcare SEO keywords with UK search volumes for dentists, private clinics, therapists and health brands, and how to turn them into pages.",
+    "date": "2026-12-14",
+    "author": "team",
+    "topics": [
+      "SEO - Begins",
+      "B2C"
+    ],
+    "industries": [],
+    "image": "/insights/healthcare-seo-keywords-banner.jpg",
+    "intro": "Patients rarely search the way clinicians speak. They type a worry, a treatment and a place, often with \"private\" or \"cost\" attached. The right healthcare SEO keywords help your pages meet those searches. This guide gives you a working list for clinics, dentists, therapists and health brands, with UK search volumes, and shows how to use it.",
+    "tldr": [
+      "Group healthcare SEO keywords by service and by what the patient wants to do.",
+      "In our December 2026 check, \"dentist near me\" had 135,000 UK searches a month.",
+      "Give each service one page and fold price and near me versions into it.",
+      "Do not build promotional pages around prescription-only medicine names.",
+      "Judge keywords by appointments booked as well as rankings."
+    ],
+    "body": [
+      {
+        "type": "h2",
+        "text": "What are healthcare SEO keywords?"
+      },
+      {
+        "type": "p",
+        "text": "**Healthcare SEO keywords are the words people type when they look for care, treatment or health products.** They include service names, symptoms, prices, places and questions. The useful ones match something you genuinely offer."
+      },
+      {
+        "type": "p",
+        "text": "In plain English, they are your patients' words, which are often simpler than clinical ones. Someone may search \"ear wax removal near me\" long before they search for the name of a procedure."
+      },
+      {
+        "type": "image",
+        "src": "/insights/hckw-1.jpg",
+        "alt": "Google AI Overview for healthcare seo keywords, advising grouping by patient intent and plain language",
+        "caption": "Google UK's AI Overview for \"healthcare seo keywords\", 14 December 2026."
+      },
+      {
+        "type": "h2",
+        "text": "Which healthcare SEO keywords get the most searches in the UK?"
+      },
+      {
+        "type": "p",
+        "text": "**Among the terms we checked, broad product and local searches are the largest.** \"Magnesium glycinate\" and \"dentist near me\" both pass 100,000 searches a month."
+      },
+      {
+        "type": "stats",
+        "title": "Monthly UK searches for four high-volume health terms",
+        "items": [
+          {
+            "value": "165,000",
+            "label": "magnesium glycinate"
+          },
+          {
+            "value": "135,000",
+            "label": "dentist near me"
+          },
+          {
+            "value": "74,000",
+            "label": "invisalign"
+          },
+          {
+            "value": "33,100",
+            "label": "chiropractor near me"
+          }
+        ],
+        "source": {
+          "label": "Semrush",
+          "note": "UK monthly search volume, checked by MAAI in December 2026"
+        }
+      },
+      {
+        "type": "p",
+        "text": "Volume is only a starting point. A smaller term such as \"private ultrasound scan\" can be worth more to a clinic that offers it than a huge term it cannot satisfy. All figures below come from the same Semrush check, and they change through the year."
+      },
+      {
+        "type": "h2",
+        "text": "What are the best SEO keywords for dentists?"
+      },
+      {
+        "type": "p",
+        "text": "**Dental practices should cover three kinds of search: finding a dentist, choosing a treatment and checking the price.** Build a page for each treatment you offer."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Keyword",
+          "UK searches a month",
+          "Page to build"
+        ],
+        "rows": [
+          [
+            "dentist near me",
+            "135,000",
+            "Practice page and Google Business Profile"
+          ],
+          [
+            "invisalign",
+            "74,000",
+            "Invisalign page"
+          ],
+          [
+            "teeth whitening",
+            "60,500",
+            "Whitening page"
+          ],
+          [
+            "dental implants",
+            "22,200",
+            "Implants page"
+          ],
+          [
+            "emergency dentist",
+            "18,100",
+            "Emergency appointments page"
+          ],
+          [
+            "private dentist",
+            "6,600",
+            "Private care and fees page"
+          ],
+          [
+            "dental implants cost",
+            "5,400",
+            "Implant prices section"
+          ],
+          [
+            "how much does invisalign cost",
+            "3,600",
+            "Invisalign prices section"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Interest changes over time, so look at the trend before you plan a campaign. Google Trends is free and shows relative interest, not search counts."
+      },
+      {
+        "type": "image",
+        "src": "/insights/hckw-3.jpg",
+        "alt": "Google Trends comparison of dental implants, invisalign and teeth whitening in the United Kingdom over five years",
+        "caption": "UK interest over five years on Google Trends. A short spike, such as the one for dental implants, is not a lasting rise in demand."
+      },
+      {
+        "type": "h2",
+        "text": "Which keywords work for private clinics and GPs?"
+      },
+      {
+        "type": "p",
+        "text": "**Private clinics should target the exact service, with \"private\", \"near me\", the town or the price.** These words show that the searcher is ready to compare providers."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Keyword",
+          "UK searches a month",
+          "Page to build"
+        ],
+        "rows": [
+          [
+            "ear wax removal near me",
+            "18,100",
+            "Ear wax removal page"
+          ],
+          [
+            "mole removal",
+            "12,100",
+            "Mole removal page"
+          ],
+          [
+            "private gp near me",
+            "6,600",
+            "Location page"
+          ],
+          [
+            "private gp",
+            "5,400",
+            "Private GP service page"
+          ],
+          [
+            "private blood test",
+            "3,600",
+            "Blood tests and prices page"
+          ],
+          [
+            "private dermatologist",
+            "3,600",
+            "Dermatology page"
+          ],
+          [
+            "private ultrasound scan",
+            "1,600",
+            "Scan types and prices page"
+          ],
+          [
+            "private health screening",
+            "1,300",
+            "Screening packages page"
+          ],
+          [
+            "private gp cost",
+            "590",
+            "Fees page"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Google's own suggestions show how people narrow a search. Type your service followed by a space and note the places and qualifiers that appear."
+      },
+      {
+        "type": "image",
+        "src": "/insights/hckw-2.jpg",
+        "alt": "Google search box suggestions for private gp showing London, Canary Wharf, near me, appointment, Birmingham, Leeds and Manchester",
+        "caption": "Suggestions for \"private gp\" on Google UK. Suggestions vary with the searcher's location."
+      },
+      {
+        "type": "h2",
+        "text": "Which keywords suit physiotherapy, therapy and allied health practices?"
+      },
+      {
+        "type": "p",
+        "text": "**Most of these searches are local, so your location pages and business listing do much of the work.**"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Keyword",
+          "UK searches a month",
+          "Page to build"
+        ],
+        "rows": [
+          [
+            "chiropractor near me",
+            "33,100",
+            "Practice page per location"
+          ],
+          [
+            "sports massage near me",
+            "18,100",
+            "Sports massage page"
+          ],
+          [
+            "podiatrist near me",
+            "14,800",
+            "Podiatry page"
+          ],
+          [
+            "physiotherapy near me",
+            "12,100",
+            "Physiotherapy location page"
+          ],
+          [
+            "optician near me",
+            "9,900",
+            "Practice page"
+          ],
+          [
+            "hearing test near me",
+            "6,600",
+            "Hearing test page"
+          ],
+          [
+            "osteopath near me",
+            "5,400",
+            "Osteopathy page"
+          ],
+          [
+            "private physiotherapy",
+            "3,600",
+            "Fees and booking page"
+          ],
+          [
+            "counselling near me",
+            "2,900",
+            "Counselling page"
+          ],
+          [
+            "private therapist",
+            "320",
+            "Section on the therapy page"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "For the listing and review side of \"near me\" searches, see our guide to [digital marketing for doctors](/insights/digital-marketing-for-doctors)."
+      },
+      {
+        "type": "h2",
+        "text": "Which keywords should health brands target?"
+      },
+      {
+        "type": "p",
+        "text": "**Health brands should pair ingredient and product terms with buying and safety questions.** These searches are national, and shoppers often compare forms and doses."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Keyword",
+          "UK searches a month",
+          "Page to build"
+        ],
+        "rows": [
+          [
+            "magnesium glycinate",
+            "165,000",
+            "Product page and ingredient guide"
+          ],
+          [
+            "collagen powder",
+            "60,500",
+            "Category page"
+          ],
+          [
+            "vitamin d supplements",
+            "8,100",
+            "Category page with a buying guide"
+          ],
+          [
+            "gut health supplements",
+            "4,400",
+            "Range page with plain explanations"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Check every claim before you publish it. In Great Britain, health claims about foods and supplements must be authorised ones, and a popular keyword does not change that."
+      },
+      {
+        "type": "h2",
+        "text": "Which question keywords do patients search?"
+      },
+      {
+        "type": "p",
+        "text": "**Question keywords show what a patient needs to know before booking.** They are good material for sections on service pages and for short articles, even when tools show little volume for them."
+      },
+      {
+        "type": "p",
+        "text": "Use these patterns with your own services, then check each one in Google to see whether real results exist."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Pattern",
+          "Example",
+          "Where to answer it"
+        ],
+        "rows": [
+          [
+            "How much does [treatment] cost",
+            "How much does a private ear wax removal cost",
+            "Price section on the service page"
+          ],
+          [
+            "Does [treatment] hurt",
+            "Does a dental implant hurt",
+            "Questions section"
+          ],
+          [
+            "How long does [treatment] take",
+            "How long does Invisalign take",
+            "Service page"
+          ],
+          [
+            "Do I need a referral for [service]",
+            "Do I need a referral for private physiotherapy",
+            "Booking or FAQ page"
+          ],
+          [
+            "[Treatment] or [treatment]",
+            "Implant or bridge",
+            "Comparison article"
+          ],
+          [
+            "When should I see a [clinician]",
+            "When should I see a podiatrist",
+            "Advice article reviewed by a clinician"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Answer each question in the first sentence or two, in plain words, and say when the answer depends on an examination. That helps the reader and makes the passage easier for search and AI tools to quote."
+      },
+      {
+        "type": "h2",
+        "text": "How do you choose which healthcare keywords to target first?"
+      },
+      {
+        "type": "p",
+        "text": "**Start with services you can deliver now, that patients pay for and where you have a real chance of being found.** A new clinic is unlikely to lead for a national head term, but it can compete for its own town."
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "lead": "Value.",
+            "text": "What is a new patient for this service worth over a year?"
+          },
+          {
+            "lead": "Capacity.",
+            "text": "Do you have the clinician time to take more bookings?"
+          },
+          {
+            "lead": "Intent.",
+            "text": "Is the person ready to book, comparing or just reading?"
+          },
+          {
+            "lead": "Competition.",
+            "text": "Who shows for the term now: clinics like yours, directories or national bodies?"
+          },
+          {
+            "lead": "Fit.",
+            "text": "Can you say something useful and specific that a general site cannot?"
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Score each service from one to three on these points and build the highest scores first. Review the scores when you add a clinician, a site or a new treatment."
+      },
+      {
+        "type": "h2",
+        "text": "How do you turn a keyword list into pages?"
+      },
+      {
+        "type": "p",
+        "text": "**Give each service one page, then fold close variations into it.** \"Private GP\" and \"private GP cost\" can usually share a page with a clear fees section."
+      },
+      {
+        "type": "steps",
+        "title": "From list to pages",
+        "items": [
+          {
+            "title": "Cross out what you do not offer",
+            "text": "Ranking for a treatment you cannot provide wastes the visit."
+          },
+          {
+            "title": "Group by service",
+            "text": "Put price, near me and question versions beside the service they belong to."
+          },
+          {
+            "title": "Check the results page",
+            "text": "Search each term. If Google shows a map, work on your listing. If it shows guides, write one."
+          },
+          {
+            "title": "Add your places",
+            "text": "Create location pages only where you see patients, with details unique to that site."
+          },
+          {
+            "title": "Get a clinical check",
+            "text": "Have a qualified person review medical content and name them on the page."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "For planning articles around these pages, see our guide to [healthcare content marketing](/insights/healthcare-content-marketing)."
+      },
+      {
+        "type": "h2",
+        "text": "Which healthcare keywords need care?"
+      },
+      {
+        "type": "p",
+        "text": "**Some terms carry advertising rules, and some searches involve people who are worried or unwell.** Check the rules before you build the page."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "Prescription-only medicines",
+        "text": "UK rules do not allow prescription-only medicines to be advertised to the public. That includes Botox, so a searched term such as \"botox near me\" is not a safe target for a promotional page. Ask the Advertising Standards Authority or your regulator what wording is allowed."
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "lead": "Avoid promises.",
+            "text": "Do not guarantee results or say a treatment is risk free."
+          },
+          {
+            "lead": "Handle reviews carefully.",
+            "text": "Follow your professional regulator's rules on testimonials."
+          },
+          {
+            "lead": "Protect privacy.",
+            "text": "Do not use patient details or photographs without proper consent."
+          },
+          {
+            "lead": "Signpost urgent help.",
+            "text": "Pages about serious symptoms should say when to call 999 or NHS 111."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "How do you check which keywords bring patients?"
+      },
+      {
+        "type": "p",
+        "text": "**Link each keyword group to bookings, not only to rankings.** Search Console shows the queries your pages appear for. Your booking system and call log show which visits became appointments."
+      },
+      {
+        "type": "checklist",
+        "title": "Monthly keyword check",
+        "items": [
+          "**Queries:** which searches showed each service page.",
+          "**Clicks:** whether the title and description are earning visits.",
+          "**Calls and forms:** which pages led to an enquiry.",
+          "**Appointments:** which enquiries were booked.",
+          "**Gaps:** questions patients ask that no page answers yet."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "How many keywords should a clinic target?",
+        "a": "Start with your main services, one page each, plus the questions patients ask about them. A short list that you cover well beats a long list of thin pages."
+      },
+      {
+        "q": "Are \"near me\" keywords worth targeting?",
+        "a": "Yes, though you do not need to repeat the phrase on your pages. Accurate location details, a complete Google Business Profile and genuine reviews help you appear."
+      },
+      {
+        "q": "Should you use medical terms or everyday words?",
+        "a": "Lead with the words patients use, then give the clinical name once so both searches are covered."
+      },
+      {
+        "q": "How often should you update a healthcare keyword list?",
+        "a": "Review it every quarter, and sooner when you add a service, open a site or notice new questions from patients."
+      }
+    ]
   }
 ];
 
