@@ -36701,6 +36701,380 @@ const ALL_POSTS = [
         "a": "No. Nobody controls AI answers. A good agency improves your chances with better pages, mentions and measurement, and reports what changed."
       }
     ]
+  },
+  {
+    "slug": "seo-package-services",
+    "seoTitle": "SEO Packages: What's Included at Each Level in 2027",
+    "title": "SEO Packages in 2027: What's Included at Each Level",
+    "description": "What an SEO package includes at starter, growth and advanced levels: audit, technical, content, links, AI search and reporting, plus what to check in a quote.",
+    "date": "2026-12-21",
+    "author": "team",
+    "topics": [
+      "SEO - Begins"
+    ],
+    "industries": [],
+    "image": "/insights/seo-package-services-banner.jpg",
+    "intro": "Two SEO package services can look identical on a pricing page and deliver very different work. One includes a monthly audit and a report, the other includes new content, outreach and AI search work. This guide leaves price aside and looks only at inclusions: what an SEO package should contain, what changes from a starter to a growth to an advanced level, and what to check before you sign.",
+    "tldr": [
+      "Most SEO packages bundle an audit, keyword research, technical fixes, on-page work, content, link building and monthly reporting, according to Google UK's AI Overview.",
+      "A starter package covers foundations, a growth package adds regular content and link building, and an advanced package adds digital PR and scale for large or complex sites.",
+      "AI search optimisation is increasingly folded into packages, and some agencies list it as a standard part of every package.",
+      "Website design and SEO packages are bundles, so check that the build is SEO-ready and that ongoing SEO is a separate, named deliverable.",
+      "Ask for each deliverable by name, how often it happens and who owns your analytics and Search Console accounts."
+    ],
+    "body": [
+      {
+        "type": "h2",
+        "text": "What is included in an SEO package?"
+      },
+      {
+        "type": "p",
+        "text": "**An SEO package usually bundles audits, keyword research, technical fixes, on-page optimisation, content creation, off-page link building and monthly reporting.** We searched \"what is included in an seo package\" on Google UK on 21 December 2026, and its AI Overview gave that list, adding that AI search optimisation is increasingly folded in."
+      },
+      {
+        "type": "image",
+        "src": "/insights/seop-1.jpg",
+        "alt": "Google UK AI Overview for what is included in an seo package, listing audits and benchmarking, keyword and competitor research, technical SEO and schema, and on-page optimisation as core deliverables",
+        "caption": "Google UK's AI Overview for \"what is included in an seo package\", 21 December 2026. AI Overviews can contain mistakes."
+      },
+      {
+        "type": "p",
+        "text": "The overview then listed the core deliverables in more detail. We have grouped them below into the eight items to look for in any quote."
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "lead": "Audit and benchmarking.",
+            "text": "A check of crawl errors, indexation and site structure, with baseline rankings and traffic. Our [technical SEO audit checklist](/insights/technical-seo-audit) shows what a thorough one covers."
+          },
+          {
+            "lead": "Keyword and competitor research.",
+            "text": "Mapping search terms and customer questions to your service, product or blog pages."
+          },
+          {
+            "lead": "Technical SEO and schema.",
+            "text": "Fixes for speed, mobile issues and redirects, plus structured data."
+          },
+          {
+            "lead": "On-page optimisation.",
+            "text": "Titles, headings, internal links, images and conversion paths. Our guide to [internal linking](/insights/internal-linking) explains the link side."
+          },
+          {
+            "lead": "Content.",
+            "text": "New pages, guides and blogs, and refreshes of older ones."
+          },
+          {
+            "lead": "Off-page authority.",
+            "text": "Editorial links, citations and digital PR. Our guide to [B2B link building](/insights/b2b-link-building) covers tactics that still work."
+          },
+          {
+            "lead": "AI search.",
+            "text": "Structuring content and tracking mentions in AI answers."
+          },
+          {
+            "lead": "Reporting.",
+            "text": "Plain-English updates on work done, rankings, AI citations and leads. See our [SEO report template](/insights/seo-report-template)."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "What does an SEO package include at each level?"
+      },
+      {
+        "type": "p",
+        "text": "**Higher levels do not repeat the same work with a bigger number. They add new kinds of work.** The table below is our view of what to expect at three common levels, built from the components above. Names differ by agency, so match the contents and not the label."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Inclusion",
+          "Starter",
+          "Growth",
+          "Advanced"
+        ],
+        "rows": [
+          [
+            "Audit and benchmarking",
+            "Initial audit",
+            "Initial audit plus regular re-checks",
+            "Full audit, log and architecture review for large sites"
+          ],
+          [
+            "Keyword research",
+            "Core services",
+            "Full keyword map and competitor gaps",
+            "Market-wide research across sections and regions"
+          ],
+          [
+            "Technical fixes",
+            "Basic fixes",
+            "Ongoing monitoring and fixes",
+            "Dedicated technical work and migrations support"
+          ],
+          [
+            "On-page work",
+            "A few key pages",
+            "A rolling programme across more pages",
+            "Template-level and large-scale optimisation"
+          ],
+          [
+            "Content",
+            "Little or none",
+            "Regular new and refreshed pages",
+            "Pillar and topic-cluster programmes"
+          ],
+          [
+            "Links and PR",
+            "Usually none",
+            "Some link building",
+            "Digital PR and editorial links"
+          ],
+          [
+            "AI search",
+            "Basic checks",
+            "Content shaped for AI answers and mention tracking",
+            "Prompt tracking and entity work"
+          ],
+          [
+            "Reporting",
+            "Monthly basics",
+            "Monthly with competitor tracking",
+            "Monthly plus leadership summaries"
+          ]
+        ]
+      },
+      {
+        "type": "image",
+        "src": "/insights/seop-3.jpg",
+        "alt": "ChatGPT answer showing a starter SEO package for a small business with an SEO audit, keyword research, on-page SEO, basic technical SEO, local SEO and monthly reporting",
+        "caption": "ChatGPT's example of a starter SEO package, from the prompt \"What should a small business SEO package include at a starter level and at a growth level?\", 21 December 2026, with web search on."
+      },
+      {
+        "type": "p",
+        "text": "ChatGPT, with web search on, described the same pattern: starter is foundations, growth adds ongoing optimisation, content and link building. Its page and article counts are one AI's example, so we have not copied them."
+      },
+      {
+        "type": "h2",
+        "text": "What does a starter SEO package include?"
+      },
+      {
+        "type": "p",
+        "text": "**A starter SEO package gets the website ready for search: an audit, keyword research, fixes to the biggest technical and on-page issues, and a monthly report.** It suits a new site or a business with little SEO work behind it, and it does not promise fast growth."
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "lead": "Initial audit.",
+            "text": "Crawl, indexation and on-page issues, ranked by importance."
+          },
+          {
+            "lead": "Keyword research and mapping.",
+            "text": "One main search per key page. The SEO Works lists keyword research and mapping as a core part of any package."
+          },
+          {
+            "lead": "Basic fixes.",
+            "text": "Metadata, broken links, indexing problems and site structure."
+          },
+          {
+            "lead": "Local SEO where relevant.",
+            "text": "Google Business Profile set-up for businesses that win customers in one area. Our [local SEO checklist](/insights/local-seo-checklist) covers the steps."
+          },
+          {
+            "lead": "Monthly report.",
+            "text": "Rankings, organic traffic and work completed, ideally from Search Console and Analytics data."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "What does a growth SEO package include?"
+      },
+      {
+        "type": "p",
+        "text": "**A growth SEO package adds regular content, ongoing technical work and link building to the foundations.** This is the level where a business starts to build topical authority and more qualified enquiries."
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "lead": "Strategy and competitor analysis.",
+            "text": "A keyword map tied to commercial pages, with gaps against rivals."
+          },
+          {
+            "lead": "Rolling on-page work.",
+            "text": "Optimisation of more pages each month, not a one-off pass."
+          },
+          {
+            "lead": "Content.",
+            "text": "New articles, guides and service pages, plus refreshes of ageing posts."
+          },
+          {
+            "lead": "Link building.",
+            "text": "Relevant backlinks and mentions, not bought links."
+          },
+          {
+            "lead": "Ongoing technical monitoring.",
+            "text": "Regular checks so new problems are caught early."
+          },
+          {
+            "lead": "Richer reporting.",
+            "text": "Keyword and competitor tracking, with enquiries where they can be measured."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "What does an advanced or enterprise SEO package include?"
+      },
+      {
+        "type": "p",
+        "text": "**Advanced packages add digital PR, scale and specialist time for large or complex websites.** The SEO Works, for example, describes its Growth level as the point where digital PR is added, and its Enterprise level as SEO for large businesses with complex websites."
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "lead": "Digital PR.",
+            "text": "Original data, expert comment and editorial links that earn coverage on authoritative sites."
+          },
+          {
+            "lead": "Large-site architecture.",
+            "text": "Pillar hubs, template-level optimisation and regular crawl reviews."
+          },
+          {
+            "lead": "Migrations and releases.",
+            "text": "SEO support for redesigns, platform changes and large content launches."
+          },
+          {
+            "lead": "Leadership reporting.",
+            "text": "Summaries linking SEO to leads and revenue, not just rankings."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Does an SEO package include AI search optimisation?"
+      },
+      {
+        "type": "p",
+        "text": "**Increasingly, yes, but check that it is named in the quote.** Google's AI Overview said AI search optimisation is increasingly folded into packages. Dandy Marketing, a UK agency, lists AI search among the parts of its small business SEO work, next to on-page, technical, local, content, links and monthly reports."
+      },
+      {
+        "type": "p",
+        "text": "In practice, AI search work means content structured for direct answers, tracking mentions in ChatGPT, Gemini and Google AI Overviews, and building mentions on other sites. Our guide to [what GEO services include](/insights/generative-engine-optimization-services) shows what a standalone service covers."
+      },
+      {
+        "type": "h2",
+        "text": "What do website design and SEO packages include?"
+      },
+      {
+        "type": "p",
+        "text": "**Website design and SEO packages combine a new or redesigned site with SEO work, so you need to check both halves.** DLR Media, for instance, describes a package that bundles SEO, Google Ads, Meta Ads and a custom website. Semrush shows about 720 US searches a month for \"website design and seo packages\", so many buyers look for this bundle."
+      },
+      {
+        "type": "checklist",
+        "title": "Check in a website and SEO bundle",
+        "items": [
+          "**SEO-ready build:** clean URLs, fast pages, mobile layouts, redirects from old pages and structured data.",
+          "**Keyword plan before design:** pages planned around the searches you want to win.",
+          "**Ongoing SEO:** named monthly work after launch, not only the build.",
+          "**Ownership:** you own the site, domain, analytics and Search Console accounts.",
+          "**Contract:** what happens to the site if you stop the SEO plan."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "What is not included in most SEO packages?"
+      },
+      {
+        "type": "p",
+        "text": "**Most packages do not include paid advertising, and none should include guaranteed rankings or agency control of your accounts.** Google's AI Overview listed guaranteed number-one rankings, bought links, vague hours-only retainers and agencies that keep control of your analytics, Search Console or business profiles as red flags."
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "lead": "Paid ads.",
+            "text": "Usually a separate service unless the bundle names it."
+          },
+          {
+            "lead": "Large site rebuilds.",
+            "text": "Often quoted separately from monthly SEO."
+          },
+          {
+            "lead": "Unlimited content.",
+            "text": "Packages state a number of pieces, so ask how many."
+          },
+          {
+            "lead": "Guarantees.",
+            "text": "No one controls Google's or AI tools' results."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "How do you compare SEO packages?"
+      },
+      {
+        "type": "p",
+        "text": "**Compare deliverables line by line, not package names.** A \"gold\" package at one agency can match a \"starter\" at another. Our guide to [choosing an SEO company](/insights/how-to-find-a-good-seo-company) covers the wider questions, and our guide to [how much SEO costs in the UK](/insights/seo-pricing-uk) covers prices. For AI search pricing, see our [GEO agency pricing guide](/insights/geo-agency-pricing)."
+      },
+      {
+        "type": "checklist",
+        "title": "Questions to ask about any SEO package",
+        "items": [
+          "**What exactly is delivered each month?** Pages, fixes, links and reports, by number.",
+          "**Which inclusions change as the package level rises?** The table above is a starting point.",
+          "**Is AI search named?** Ask how mentions are tracked and reported.",
+          "**What will the report show?** Look for queries, clicks and enquiries from your own accounts.",
+          "**Who owns the accounts?** You should own Analytics, Search Console and your Business Profile.",
+          "**What is the minimum term?** Ask about notice periods before you sign."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Are people searching for SEO packages?"
+      },
+      {
+        "type": "p",
+        "text": "**Yes, though most buyers search for the service and not the package.** Semrush shows about 590 US searches a month for \"seo package services\". In the UK, Google Trends shows \"seo services\" far ahead of \"seo packages\" over the past 12 months, and \"website design and seo\" barely registers."
+      },
+      {
+        "type": "image",
+        "src": "/insights/seop-2.jpg",
+        "alt": "Google Trends chart for the United Kingdom over 12 months comparing seo packages, seo services and website design and seo, with seo services far higher",
+        "caption": "Google Trends, United Kingdom, past 12 months to 21 December 2026. Trends shows relative interest, not search counts."
+      },
+      {
+        "type": "p",
+        "text": "That is why a package page should also answer the broader \"SEO services\" questions: what is included, how long it takes and what you will see in reports. Our guide to [Google Search Console for beginners](/insights/google-search-console-guide) helps you check the results yourself."
+      }
+    ],
+    "faq": [
+      {
+        "q": "What is included in an SEO package?",
+        "a": "Most packages include an audit, keyword research, technical fixes, on-page optimisation, content, link building and monthly reporting, with AI search increasingly included."
+      },
+      {
+        "q": "What is the difference between starter and growth SEO packages?",
+        "a": "A starter package covers foundations such as an audit, keyword research and basic fixes. A growth package adds regular content, ongoing technical work and link building."
+      },
+      {
+        "q": "Do SEO packages include content writing?",
+        "a": "Often at the growth level and above, and rarely at a starter level. Ask how many pieces are included each month and who writes and edits them."
+      },
+      {
+        "q": "Do SEO packages include AI search optimisation?",
+        "a": "Increasingly. Google UK's AI Overview said it is being folded in, and some UK agencies list it as a standard part of their packages. Check it is named in your quote."
+      },
+      {
+        "q": "What should a website design and SEO package include?",
+        "a": "An SEO-ready build, a keyword plan made before design, named ongoing SEO after launch, and clear ownership of your site and accounts."
+      }
+    ]
   }
 ];
 
