@@ -34887,6 +34887,424 @@ const ALL_POSTS = [
         "a": "Review it every quarter, and sooner when you add a service, open a site or notice new questions from patients."
       }
     ]
+  },
+  {
+    "slug": "generative-engine-optimization-services",
+    "seoTitle": "Generative Engine Optimization Services: What's Included",
+    "title": "GEO Services in 2027: What a Generative Engine Optimisation Service Includes",
+    "description": "Generative engine optimization services explained: the six parts of a GEO service, what an audit covers, the reporting to expect and the warning signs.",
+    "date": "2026-12-21",
+    "author": "team",
+    "topics": [
+      "AEO/GEO"
+    ],
+    "industries": [],
+    "image": "/insights/generative-engine-optimization-services-banner.jpg",
+    "intro": "Ask a business owner what they are buying when they hire for GEO and many cannot say. The proposal lists \"AI visibility\", a monthly report and a retainer, with little between the three. This guide sets out what generative engine optimization services include, deliverable by deliverable, so you can read a proposal, spot the gaps and judge whether each line earns its fee.",
+    "tldr": [
+      "Generative engine optimization services improve how often AI answers such as ChatGPT, Gemini and Google AI Overviews find, cite and correctly describe your brand.",
+      "A full service has six parts: audit, technical access, content, entity and citation building, monitoring and reporting, and a refresh cycle.",
+      "Google UK's AI Overview, ChatGPT and published GEO audit guides list the same core pieces, which makes a proposal easy to check.",
+      "No provider can guarantee a citation. Ask for prompt-level reporting tied to enquiries instead.",
+      "Start with the audit and the technical fixes, then add authority work once your pages are ready to be cited."
+    ],
+    "body": [
+      {
+        "type": "h2",
+        "text": "What are generative engine optimization services?"
+      },
+      {
+        "type": "p",
+        "text": "**Generative engine optimization services are the work a provider does to help AI answer engines find, trust, cite and correctly describe your business.** The answer engines include ChatGPT, Gemini, Claude, Perplexity, Google AI Overviews and AI Mode. The same work is also sold as AEO, LLM SEO and AI SEO, so judge a proposal by its deliverables, not its label."
+      },
+      {
+        "type": "p",
+        "text": "Google UK describes it the same way. We searched \"generative engine optimization services\" on 21 December 2026, and its AI Overview said they help brands get discovered, accurately described and cited in AI-generated answers. It also quoted retainers of about $3,000 to $15,000 a month. That range comes from an AI summary, so treat it as a rough guide and ask providers for a written quote. For the background, read our guides to [what GEO is](/insights/what-is-geo) and [LLM SEO](/insights/llm-seo). This post covers the service itself."
+      },
+      {
+        "type": "image",
+        "src": "/insights/geos-1.jpg",
+        "alt": "Google UK AI Overview for generative engine optimization services, listing AI visibility audits, technical and semantic readiness, authority and citation building, and ongoing monitoring as typical inclusions",
+        "caption": "Google UK's AI Overview for \"generative engine optimization services\", 21 December 2026."
+      },
+      {
+        "type": "h2",
+        "text": "What does a generative engine optimization service include?"
+      },
+      {
+        "type": "p",
+        "text": "**A complete service has six parts, and each should appear in a proposal as a named deliverable.** We built this list by comparing three sources: Google UK's AI Overview for the service, Google's AI Overview for a GEO audit and a ChatGPT answer to the same question. The pieces they share are below."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Service part",
+          "What you should receive",
+          "How to check it was done"
+        ],
+        "rows": [
+          [
+            "AI visibility audit",
+            "A baseline of how AI answers describe you and your competitors for your buying prompts",
+            "A prompt list and dated results you can read"
+          ],
+          [
+            "Technical access",
+            "Fixes that let AI crawlers and search engines reach and read your key pages",
+            "A crawl report and a before and after list of fixes"
+          ],
+          [
+            "Content for citations",
+            "New and rewritten pages that answer buyer questions directly",
+            "A page list showing the question each page answers"
+          ],
+          [
+            "Entity and citation work",
+            "Consistent brand facts and mentions on third-party sites that AI tools trust",
+            "Mentions secured, with links to the pages"
+          ],
+          [
+            "Monitoring and reporting",
+            "Monthly tracking of mentions, citations, accuracy and AI referrals",
+            "A report that repeats the same prompts each month"
+          ],
+          [
+            "Refresh cycle",
+            "Scheduled updates to pages, facts and prompts as answers change",
+            "A calendar of updates"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "In plain English: audit first, fix access, write for answers, build trust elsewhere, measure, then repeat. If a proposal leaves out two or more of these, ask why."
+      },
+      {
+        "type": "stats",
+        "title": "Why all six parts matter",
+        "items": [
+          {
+            "value": "76%",
+            "label": "of 1.9 million AI Overview citations came from pages in the top 10"
+          },
+          {
+            "value": "0.664",
+            "label": "correlation between branded web mentions and brand appearance in AI Overviews"
+          },
+          {
+            "value": "44.2%",
+            "label": "of ChatGPT citations came from the first 30% of a page"
+          }
+        ],
+        "source": {
+          "label": "Ahrefs",
+          "note": "Ahrefs studies of AI Overview and ChatGPT citations"
+        }
+      },
+      {
+        "type": "p",
+        "text": "These Ahrefs figures show why the parts depend on each other. Pages that already rank are the ones AI Overviews draw on, mentions on other sites correlate with brand appearance, and answer-first pages are the ones quoted. A service that offers only one of them leaves the others to chance."
+      },
+      {
+        "type": "h2",
+        "text": "What happens in a GEO audit?"
+      },
+      {
+        "type": "p",
+        "text": "**A GEO audit tests how AI engines currently treat your brand, then checks the pages and sources behind those answers.** It is the first deliverable and the baseline for everything that follows. Google's AI Overview for \"what does a geo audit include\" lists the same checks we run."
+      },
+      {
+        "type": "image",
+        "src": "/insights/geos-2.jpg",
+        "alt": "Google UK AI Overview for what does a geo audit include, describing a prompt and visibility baseline and competitor share of voice, with source cards on the right",
+        "caption": "Google UK's AI Overview for \"what does a geo audit include\", 21 December 2026."
+      },
+      {
+        "type": "checklist",
+        "title": "Seven checks in a GEO audit",
+        "items": [
+          "**Prompt baseline:** a fixed set of buyer questions, run on each AI engine and repeated, to measure how often you appear and how you are described.",
+          "**Competitor share of voice:** the same prompts run for named rivals, so you see where you win, lose or are left out.",
+          "**Citation mapping:** which of your pages and which third-party pages feed the answers.",
+          "**Crawler access:** robots.txt, headers, canonicals, sitemaps and index status.",
+          "**Machine readability:** key text that loads without JavaScript, clean headings and accurate structured data.",
+          "**Entity clarity:** the same business name, description and facts on every page and profile.",
+          "**Action plan:** a ranked list of fixes with the page, the owner and a check that each fix worked."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Ask to see the prompt list before the audit starts. A good provider uses your real buyer questions, such as \"best [service] for [type of customer]\", rather than your brand name. Our [technical SEO audit checklist](/insights/technical-seo-audit) covers the crawl side in detail."
+      },
+      {
+        "type": "h2",
+        "text": "What technical work does a GEO service cover?"
+      },
+      {
+        "type": "p",
+        "text": "**Technical GEO work makes sure AI crawlers can reach, render and understand your key pages.** Most of it is classic technical SEO with a few additions for AI crawlers."
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "lead": "Crawler access.",
+            "text": "Check that robots.txt and your firewall settings do not block search crawlers such as OAI-SearchBot, which OpenAI uses for ChatGPT search, or Bingbot. Some CDN settings block bots by default, so businesses are sometimes shut out without knowing."
+          },
+          {
+            "lead": "Bing index.",
+            "text": "Confirm your pages are in Bing's index, which feeds ChatGPT-linked discovery. Our guide to [Bing Webmaster Tools](/insights/bing-webmaster-tools) shows the set-up."
+          },
+          {
+            "lead": "Rendering.",
+            "text": "Key copy and tables should sit in the page's HTML, not appear only after JavaScript runs."
+          },
+          {
+            "lead": "Structured data.",
+            "text": "Accurate Organization, Article and FAQ markup helps search engines understand a page. Ahrefs studied 1,885 pages that added schema and found no meaningful citation uplift in AI answers, so no provider should sell schema as a citation switch. See our guide to [schema markup for AI search](/insights/schema-markup-for-seo)."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "title": "A robots.txt rule that lets OpenAI's search crawler in",
+        "code": "User-agent: OAI-SearchBot\nAllow: /"
+      },
+      {
+        "type": "p",
+        "text": "Check current crawler names with each AI company before you change anything, because they change."
+      },
+      {
+        "type": "h2",
+        "text": "What content work is part of a GEO service?"
+      },
+      {
+        "type": "p",
+        "text": "**Content work turns your service pages and guides into answers an AI tool can lift out and quote.** That means answer-first sections, question headings and facts a reader can verify."
+      },
+      {
+        "type": "steps",
+        "title": "How a provider should work on each page",
+        "items": [
+          {
+            "title": "Pick the buyer question",
+            "text": "Choose one real question a customer asks before buying and use it as the page's H2."
+          },
+          {
+            "title": "Answer in the first 40 to 60 words",
+            "text": "State the answer plainly and name your business, product and place instead of writing \"it\" or \"this\"."
+          },
+          {
+            "title": "Add proof",
+            "text": "Include a sourced figure, a specific example or a named expert with a date."
+          },
+          {
+            "title": "Cover the related questions",
+            "text": "AI tools split a prompt into sub-questions. Ahrefs found that pages ranking for those related queries were 161% more likely to be cited than pages ranking only for the main term."
+          },
+          {
+            "title": "Refresh on a schedule",
+            "text": "Update figures and facts so the page stays current."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Ask for a page list before work begins, showing each page, the question it answers and whether it is new or rewritten. Original data helps most, because it gives other sites something to cite. Our guide to [E-E-A-T](/insights/e-e-a-t) explains how to show experience on the page."
+      },
+      {
+        "type": "h2",
+        "text": "What are entity and citation building services?"
+      },
+      {
+        "type": "p",
+        "text": "**Entity and citation work builds the mentions and consistent facts that make AI tools trust your brand.** An entity is simply a clearly identified brand, person or product. Ahrefs found branded web mentions correlated with AI Overview brand appearance at 0.664, stronger than backlinks."
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "lead": "Consistent facts.",
+            "text": "The same name, description, address and services on your site, social profiles and directories."
+          },
+          {
+            "lead": "Digital PR.",
+            "text": "Expert comments, original research and news mentions on reputable sites. See our guide to [B2B link building](/insights/b2b-link-building)."
+          },
+          {
+            "lead": "Best-of and comparison pages.",
+            "text": "Honest inclusion on the lists AI tools cite often. Ahrefs found that best-of and comparison lists make up about 49% of AI Overview citations."
+          },
+          {
+            "lead": "Reviews and profiles.",
+            "text": "Real reviews and complete profiles on the platforms your buyers use."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Never pay for fake reviews or hidden text aimed at AI tools. It puts your rankings and reputation at risk."
+      },
+      {
+        "type": "h2",
+        "text": "What should GEO reporting include?"
+      },
+      {
+        "type": "p",
+        "text": "**GEO reporting should repeat the same prompts every month and show mentions, citations, accuracy, share of voice, AI referrals and conversions.** ChatGPT gave us the same list when we asked what a monthly report should measure."
+      },
+      {
+        "type": "image",
+        "src": "/insights/geos-4.jpg",
+        "alt": "ChatGPT answer listing the top three things a GEO service should include, with a table of metrics for a monthly GEO report: AI mention frequency, AI citation frequency, share of voice, brand accuracy, AI referral traffic and conversions",
+        "caption": "ChatGPT's answer to \"What should a generative engine optimization service include?\", 21 December 2026, with web search on."
+      },
+      {
+        "type": "p",
+        "text": "Mentions alone are a weak measure. Ask for AI referral visits in Google Analytics 4 and for the enquiries those visits produced. Our guide to [tracking AI traffic for free](/insights/track-ai-traffic) shows the set-up, and our comparison of [AI search monitoring tools](/insights/best-ai-search-monitoring-tools) covers software for automatic prompt tracking."
+      },
+      {
+        "type": "h2",
+        "text": "How long do GEO services take to show results?"
+      },
+      {
+        "type": "p",
+        "text": "**Expect the audit and fixes within the first month or two, and measurable movement over several months.** No provider controls AI answers, so treat any fixed date as a plan, not a promise. This is the order we usually follow. It is illustrative and varies by site and market."
+      },
+      {
+        "type": "steps",
+        "title": "A typical GEO service plan (illustrative)",
+        "items": [
+          {
+            "title": "Month 1: audit and baseline",
+            "text": "Prompt baseline, competitor comparison and the action plan."
+          },
+          {
+            "title": "Months 1 to 2: technical fixes",
+            "text": "Crawler access, rendering, index checks and consistent brand facts."
+          },
+          {
+            "title": "Months 2 to 4: content and mentions",
+            "text": "Answer-first pages go live while outreach and digital PR begin."
+          },
+          {
+            "title": "Month 3 onwards: measure and refresh",
+            "text": "Repeat the prompts monthly, compare with the baseline and update pages."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "For timing across search as a whole, see our guide on [how long AI SEO takes](/insights/how-long-does-seo-take)."
+      },
+      {
+        "type": "h2",
+        "text": "Are businesses searching for GEO services?"
+      },
+      {
+        "type": "p",
+        "text": "**Yes, but the vocabulary is still settling.** Semrush shows about 590 US searches a month for \"generative engine optimization services\". In the UK, Google Trends shows interest in the full phrase \"generative engine optimization\" well ahead of \"geo agency\" and \"aeo agency\" over the past 12 months, and both agency terms are much smaller."
+      },
+      {
+        "type": "image",
+        "src": "/insights/geos-3.jpg",
+        "alt": "Google Trends chart for the United Kingdom over 12 months comparing generative engine optimization, geo agency and aeo agency, with the full phrase highest",
+        "caption": "Google Trends, United Kingdom, past 12 months to 21 December 2026. Trends shows relative interest, not search counts."
+      },
+      {
+        "type": "p",
+        "text": "Buyers use several names, so a good provider writes for all of them. Our guide to [AEO agencies](/insights/aeo-agency) covers the same work under that label, and our list of [GEO agencies](/insights/generative-engine-optimization-agency) shows who sells it."
+      },
+      {
+        "type": "h2",
+        "text": "Which GEO services should you buy first?"
+      },
+      {
+        "type": "p",
+        "text": "**Buy the audit and the technical fixes first, then add content and authority work.** Fixing crawler access costs little and unblocks everything else."
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "lead": "First: audit and technical access.",
+            "text": "It shows where you stand and removes blockers."
+          },
+          {
+            "lead": "Second: content for your best pages.",
+            "text": "Rewrite the pages that sell your core service before you write new ones."
+          },
+          {
+            "lead": "Third: entity and citation building.",
+            "text": "It works best once your pages are worth citing."
+          },
+          {
+            "lead": "Always: reporting.",
+            "text": "Monthly prompt checks keep the work honest."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "What should a GEO service not promise?"
+      },
+      {
+        "type": "p",
+        "text": "**No honest provider guarantees a citation, a position in ChatGPT or a fixed number of mentions.** Google's AI Overview on this topic gives the same advice: skip citation guarantees and ask for prompt-level reporting tied to leads."
+      },
+      {
+        "type": "compare",
+        "title": "A good proposal and the warning signs",
+        "columns": [
+          {
+            "title": "A good proposal",
+            "tone": "good",
+            "items": [
+              "A named list of the six service parts",
+              "A prompt-level baseline and monthly reporting",
+              "Fixes and pages listed by URL",
+              "Honest limits on what it can promise"
+            ]
+          },
+          {
+            "title": "Warning signs",
+            "tone": "bad",
+            "items": [
+              "Guaranteed AI citations",
+              "One \"AI score\" with no prompt list",
+              "Hidden text, fake reviews or mass-produced pages",
+              "No SEO foundations in the plan"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "To compare providers rather than services, use our checklist for [choosing an SEO company](/insights/how-to-find-a-good-seo-company). For classic SEO pricing, see [how much SEO costs in the UK](/insights/seo-pricing-uk). If you want this work done for you, our [generative engine optimisation service](/generative-engine-optimisation) follows these six parts."
+      }
+    ],
+    "faq": [
+      {
+        "q": "What do generative engine optimization services include?",
+        "a": "A full service includes an AI visibility audit, technical access fixes, content for citations, entity and citation building, monitoring and reporting, and a refresh cycle."
+      },
+      {
+        "q": "How much do GEO services cost?",
+        "a": "Google UK's AI Overview quoted retainers of about $3,000 to $15,000 a month in December 2026. Prices vary by scope and market, so ask for a written quote that lists each deliverable."
+      },
+      {
+        "q": "Can a GEO service guarantee ChatGPT citations?",
+        "a": "No. Nobody controls AI answers. A service can improve your chances by fixing access, publishing answer-first pages and earning mentions, then report what changed."
+      },
+      {
+        "q": "Is a GEO service different from SEO services?",
+        "a": "They overlap. AI answers draw on pages that already rank, so a GEO service builds on SEO and adds prompt testing, entity work and AI-specific reporting."
+      },
+      {
+        "q": "Do I need a GEO audit before anything else?",
+        "a": "Yes. The audit sets the baseline and shows which fixes should come first."
+      }
+    ]
   }
 ];
 
