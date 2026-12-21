@@ -35305,6 +35305,404 @@ const ALL_POSTS = [
         "a": "Yes. The audit sets the baseline and shows which fixes should come first."
       }
     ]
+  },
+  {
+    "slug": "seo-content-company",
+    "seoTitle": "SEO Content Company: How to Choose One in 2027",
+    "title": "SEO Content Company in 2027: How to Choose One for Google and AI Search",
+    "description": "How to choose an SEO content company: what it should deliver, the questions to ask, a sample content brief and the quality checks that matter for AI citations.",
+    "date": "2026-12-21",
+    "author": "team",
+    "topics": [
+      "SEO - Begins"
+    ],
+    "industries": [],
+    "image": "/insights/seo-content-company-banner.jpg",
+    "intro": "It is easy to hire an SEO content company the way you hire a printer: send a topic, receive a draft, hope it ranks. Then the articles go live, traffic stays flat and nobody can say why. The better route is to hire for process, because a good partner shows you how it picks topics, briefs writers, checks facts and measures results. This guide covers what to ask, what a good brief looks like and how to check the work for both Google and AI search.",
+    "tldr": [
+      "An SEO content company plans, writes, optimises and refreshes content so pages rank and bring in customers, according to Google UK's AI Overview.",
+      "Hire on process. Ask to see a sample brief, a sample article and a sample report before you sign.",
+      "AI search rewards answer-first pages: Ahrefs found 44.2% of ChatGPT citations came from the first 30% of a page.",
+      "Test the company with a small paid pilot of two or three pages and score it against a checklist.",
+      "Measure non-brand clicks, enquiries and AI referral visits, not word counts or impressions alone."
+    ],
+    "body": [
+      {
+        "type": "h2",
+        "text": "What does an SEO content company do?"
+      },
+      {
+        "type": "p",
+        "text": "**An SEO content company plans, creates, optimises and updates website content so your pages rank in search and bring in customers.** We searched \"what does an seo content agency do\" on Google UK on 21 December 2026, and its AI Overview described exactly that, adding that the aim is customers and not just traffic."
+      },
+      {
+        "type": "image",
+        "src": "/insights/seoc-1.jpg",
+        "alt": "Google UK AI Overview for what does an seo content agency do, listing keyword and topic research, content strategy and briefs, writing and editing, on-page optimization and content refreshes as core deliverables",
+        "caption": "Google UK's AI Overview for \"what does an seo content agency do\", 21 December 2026."
+      },
+      {
+        "type": "p",
+        "text": "The overview lists six deliverables. Use them as the scope of any proposal you receive."
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "lead": "Keyword and topic research.",
+            "text": "Finding what your audience searches for and which topics match buying intent."
+          },
+          {
+            "lead": "Content strategy and briefs.",
+            "text": "Deciding which pages to build and what questions each must answer."
+          },
+          {
+            "lead": "Writing and editing.",
+            "text": "Search-focused copy in your brand voice that adds original insight and stays accurate."
+          },
+          {
+            "lead": "On-page optimisation.",
+            "text": "Titles, meta descriptions, headings, internal links, image alt text and schema markup."
+          },
+          {
+            "lead": "Refreshes and pruning.",
+            "text": "Updating decaying articles and consolidating overlapping pages."
+          },
+          {
+            "lead": "Distribution and link support.",
+            "text": "Digital PR, backlinks or repurposing, which varies by company."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "This post is about hiring the partner. For the strategy behind the content, see our guides to [B2B content marketing](/insights/b2b-content-marketing) and [topic clusters](/insights/topic-clusters)."
+      },
+      {
+        "type": "h2",
+        "text": "How is an SEO content company different from a freelancer or a full-service agency?"
+      },
+      {
+        "type": "p",
+        "text": "**A freelancer writes from a brief you own, a technical SEO agency fixes your site, and an SEO content company owns the whole content process.** Google's AI Overview draws the same lines. The right choice depends on who in your business can brief, edit and measure the work."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Option",
+          "What you get",
+          "Best suited to"
+        ],
+        "rows": [
+          [
+            "Freelance writer",
+            "Drafts from a brief you provide",
+            "Teams with an in-house SEO lead who writes briefs and edits"
+          ],
+          [
+            "Technical SEO agency",
+            "Crawl, speed, indexing and site structure fixes",
+            "Sites with technical problems that block content from ranking"
+          ],
+          [
+            "SEO content company",
+            "Research, briefs, writing, optimisation and refreshes",
+            "Businesses that want the content process run for them"
+          ],
+          [
+            "Full-service marketing agency",
+            "Content bundled with paid ads, social, email and creative",
+            "Brands that want one supplier across several channels"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "What should you ask an SEO content company before you hire?"
+      },
+      {
+        "type": "p",
+        "text": "**Ask how they plan topics, who writes, how facts are checked, how AI is used and how results are reported.** We also asked ChatGPT, with web search on, for the top three questions to put to an SEO content company that wants to win AI citations. Its answer is below."
+      },
+      {
+        "type": "image",
+        "src": "/insights/seoc-2.jpg",
+        "alt": "ChatGPT answer listing three questions to ask an SEO content company before hiring: how they will make content more likely to be cited by AI search, how they will measure AI citations and whether they can show client examples",
+        "caption": "ChatGPT's answer to \"What should I ask an SEO content company before hiring them to get cited in AI search?\", 21 December 2026, with web search on."
+      },
+      {
+        "type": "p",
+        "text": "Those three questions work. Add these to cover the rest of the process:"
+      },
+      {
+        "type": "checklist",
+        "title": "Questions to ask before you sign",
+        "items": [
+          "**How do you choose topics?** Look for a method based on search intent and gaps in the current results, not a list of keywords alone.",
+          "**Who writes and who edits?** Ask for the writer's background in your field and who checks facts.",
+          "**How do you use AI in drafting?** A good answer names where AI helps and where a human checks every claim.",
+          "**How will you reach our experts?** Strong content usually needs interviews or real product knowledge.",
+          "**Can I see a sample brief, article and report?** Ask for real examples with the client name removed.",
+          "**How do you measure AI citations?** They should name the prompts they track and the tools they use.",
+          "**What do you need from us each month?** Approvals, access and expert time all affect speed.",
+          "**Who owns the content and the accounts?** You should own both."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Our checklist for [choosing an SEO company](/insights/how-to-find-a-good-seo-company) covers the wider agency questions. This list focuses on the content process."
+      },
+      {
+        "type": "h2",
+        "text": "What should an SEO content brief include?"
+      },
+      {
+        "type": "p",
+        "text": "**A good brief tells the writer who the page is for, what question it answers, what proof to use and where it links.** The brief is where content quality is decided, so ask to see one before work starts. This sample is illustrative and uses a builder's page about loft conversion costs."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Brief field",
+          "Illustrative example",
+          "Why it matters"
+        ],
+        "rows": [
+          [
+            "Reader and stage",
+            "Homeowner comparing quotes",
+            "Sets the depth and the tone"
+          ],
+          [
+            "Target question",
+            "How much does a loft conversion cost?",
+            "Becomes the H2 and the first answer"
+          ],
+          [
+            "Direct answer",
+            "A 40 to 60 word answer with a price range",
+            "Gives search and AI tools a quotable passage"
+          ],
+          [
+            "Proof required",
+            "Your own project ranges and a named industry source",
+            "Adds information other pages lack"
+          ],
+          [
+            "Related questions",
+            "Planning permission, timescales, building regulations",
+            "Covers the follow-up questions AI tools ask"
+          ],
+          [
+            "Expert to interview",
+            "Your lead surveyor",
+            "Brings first-hand experience to the page"
+          ],
+          [
+            "Internal links",
+            "Your loft conversion service page and a planning guide",
+            "Passes authority to the page that sells"
+          ],
+          [
+            "Page goal",
+            "Quote requests",
+            "Lets you judge the page by enquiries"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Writing for search intent is the first test of any brief. Our guide to [search intent in SEO](/insights/search-intent) explains the four types and how to match each."
+      },
+      {
+        "type": "h2",
+        "text": "How do you check SEO content quality for AI citations?"
+      },
+      {
+        "type": "p",
+        "text": "**Check that each section answers its heading in the first 40 to 60 words, names the subject plainly and backs claims with a source.** Ahrefs' studies of ChatGPT citations support this approach."
+      },
+      {
+        "type": "stats",
+        "title": "What cited content looks like",
+        "items": [
+          {
+            "value": "44.2%",
+            "label": "of ChatGPT citations came from the first 30% of a page"
+          },
+          {
+            "value": "18%",
+            "label": "citation rate for question-style headings, against 8.9% without"
+          },
+          {
+            "value": "36.2%",
+            "label": "of cited text used definitive phrasing, against 20.2% of other text"
+          }
+        ],
+        "source": {
+          "label": "Ahrefs",
+          "note": "Ahrefs study of ChatGPT citations"
+        }
+      },
+      {
+        "type": "p",
+        "text": "Ahrefs also found that word count has near-zero correlation with citation, so do not pay for length. Use this checklist when you review a draft."
+      },
+      {
+        "type": "checklist",
+        "title": "Quality checks for every draft",
+        "items": [
+          "**Answer first:** each H2 is a real question and the answer comes straight after it.",
+          "**Standalone sections:** each section names its subject and makes sense if lifted out.",
+          "**Sourced facts:** every statistic names its source and date.",
+          "**First-hand detail:** an example, a quote or a figure from your business.",
+          "**Plain language:** terms are explained the first time they appear.",
+          "**Internal links:** descriptive links to your related pages, as our guide to [internal linking](/insights/internal-linking) explains.",
+          "**Author and date:** a named author and a visible update date, which supports [E-E-A-T](/insights/e-e-a-t)."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "For the wider approach to writing for AI tools, see our guide to [LLM SEO](/insights/llm-seo)."
+      },
+      {
+        "type": "h2",
+        "text": "How should you test an SEO content company before signing a long contract?"
+      },
+      {
+        "type": "p",
+        "text": "**Run a small paid pilot of two or three pages and score the results against your checklist.** A pilot shows how the company briefs, writes and reports without a long commitment."
+      },
+      {
+        "type": "steps",
+        "title": "A simple pilot",
+        "items": [
+          {
+            "title": "Choose pages that matter",
+            "text": "Pick two or three pages tied to services you sell, ideally one rewrite and one new page."
+          },
+          {
+            "title": "Agree the brief first",
+            "text": "Review the briefs before any writing starts and note what you change."
+          },
+          {
+            "title": "Score the drafts",
+            "text": "Use the quality checklist above and ask for edits where a section misses."
+          },
+          {
+            "title": "Review the report",
+            "text": "Check that the report shows queries, clicks, enquiries and AI referral visits for the pilot pages."
+          },
+          {
+            "title": "Decide on scope",
+            "text": "Expand the contract only if the process held up, not because the writing was merely competent."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Are people searching for an SEO content company?"
+      },
+      {
+        "type": "p",
+        "text": "**Yes, but buyers use broader words.** Semrush shows about 720 US searches a month for \"seo content company\". In the UK, Google Trends shows \"content marketing agency\" far ahead of \"seo content company\" and \"seo content agency\" over the past 12 months."
+      },
+      {
+        "type": "image",
+        "src": "/insights/seoc-3.jpg",
+        "alt": "Google Trends chart for the United Kingdom over 12 months comparing seo content company, seo content agency and content marketing agency, with content marketing agency far higher",
+        "caption": "Google Trends, United Kingdom, past 12 months to 21 December 2026. Trends shows relative interest, not search counts."
+      },
+      {
+        "type": "p",
+        "text": "That means your shortlist should include companies that describe themselves as content marketing agencies, as long as they can show the search-led process above."
+      },
+      {
+        "type": "h2",
+        "text": "What are the red flags when hiring an SEO content company?"
+      },
+      {
+        "type": "p",
+        "text": "**Be wary of promises about rankings, pricing based on word count and drafts with no named experts or sources.** ChatGPT's answer above warns against guaranteed AI citations, because no company controls what AI tools choose to quote."
+      },
+      {
+        "type": "compare",
+        "title": "What to look for and what to avoid",
+        "columns": [
+          {
+            "title": "Good signs",
+            "tone": "good",
+            "items": [
+              "A sample brief, article and report on request",
+              "Named writers and an expert review step",
+              "Sources and dates on every statistic",
+              "Reporting tied to enquiries and revenue"
+            ]
+          },
+          {
+            "title": "Warning signs",
+            "tone": "bad",
+            "items": [
+              "Guaranteed rankings or AI citations",
+              "Pricing and success judged by word count",
+              "Generic AI drafts with no fact-checking",
+              "Reports that show impressions only"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "How do you measure an SEO content company's work?"
+      },
+      {
+        "type": "p",
+        "text": "**Measure non-brand clicks, enquiries from content pages and visits from AI assistants.** Reports built on word counts or impressions alone hide whether the content works."
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "lead": "Search Console.",
+            "text": "Track queries, clicks and positions for each page you commissioned."
+          },
+          {
+            "lead": "Analytics.",
+            "text": "Count enquiries and conversions that start on those pages. Our guide to [tracking AI traffic for free](/insights/track-ai-traffic) shows how to separate AI referral visits."
+          },
+          {
+            "lead": "Prompt checks.",
+            "text": "Re-run a fixed set of buyer questions in AI tools each month and note whether your pages are cited."
+          },
+          {
+            "lead": "Page health.",
+            "text": "Review the pages after a few months and refresh the ones that slip."
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "What does an SEO content company do?",
+        "a": "It researches topics, writes briefs, creates and optimises content, and refreshes older pages so they rank in search and bring in customers."
+      },
+      {
+        "q": "How do I choose an SEO content company?",
+        "a": "Ask for a sample brief, a sample article and a sample report, check how it uses AI and fact-checks, and run a small paid pilot before a long contract."
+      },
+      {
+        "q": "Should an SEO content company use AI to write?",
+        "a": "It can use AI to speed up drafts, but a named human should check every claim, add first-hand detail and own the final edit."
+      },
+      {
+        "q": "Can an SEO content company guarantee AI citations?",
+        "a": "No. Nobody controls what AI tools cite. A company can improve your chances with answer-first pages, original data and measurement, then report what changed."
+      },
+      {
+        "q": "Is a content marketing agency the same as an SEO content company?",
+        "a": "They overlap. Many content marketing agencies do search-led work, so judge each one by its process and reporting rather than its label."
+      }
+    ]
   }
 ];
 
