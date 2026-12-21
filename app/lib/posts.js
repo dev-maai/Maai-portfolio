@@ -36040,6 +36040,292 @@ const ALL_POSTS = [
         "a": "Your prompt list, reports, entity notes, content and every account login. Put this in the contract."
       }
     ]
+  },
+  {
+    "slug": "geo-agency-pricing",
+    "seoTitle": "GEO Agency Pricing in 2027: UK Costs by Business Size",
+    "title": "How Much Does a GEO or AEO Agency Cost in 2027? Pricing by Business Size",
+    "description": "GEO agency pricing in the UK, with sourced monthly costs for small, mid-market and enterprise businesses, audit fees, contract terms and what drives the price.",
+    "date": "2026-12-21",
+    "author": "team",
+    "topics": [
+      "AEO/GEO"
+    ],
+    "industries": [],
+    "image": "/insights/geo-agency-pricing-banner.jpg",
+    "intro": "Ask five agencies what GEO costs and you may get five different answers, and half of them will not put a number on their website at all. That makes budgeting hard. This guide pulls together published UK GEO agency pricing from two dated sources, groups it into small business, mid-market and enterprise tiers, and shows what drives the difference. AEO work is priced the same way, so everything here applies to both labels.",
+    "tldr": [
+      "In December 2026, GEO SEO found that 24 of 46 UK agencies publish a monthly price, with starting prices from £149 to £3,500 and a median of £875.",
+      "Small business GEO plans mostly start below £1,000 a month. Mid-market plans tend to sit between £1,000 and £5,000, and enterprise programmes run from about £5,000 to £20,000 or more.",
+      "Price follows hours, bundled work, client size and contract length, so compare deliverables and not just the monthly fee.",
+      "Ask whether the price includes VAT, how long the minimum term is and what notice you must give.",
+      "Treat AI answers about GEO prices as a starting point only, because they disagree with each other and with agency pages."
+    ],
+    "body": [
+      {
+        "type": "h2",
+        "text": "How much does a GEO agency cost in 2027?"
+      },
+      {
+        "type": "p",
+        "text": "**UK GEO agency pricing spans about £150 to £20,000 a month, and most published starting prices sit between £500 and £3,500.** The widest dataset we found is a December 2026 study from [GEO SEO](https://geoseo.co.uk/guides/uk-geo-agency-pricing-study/), a UK agency, which read 46 UK agency websites that sell GEO, AI SEO or AEO. GEO SEO also sells GEO, and it says so on the page and leaves its own prices out of the figures."
+      },
+      {
+        "type": "stats",
+        "title": "What UK agencies published in December 2026",
+        "items": [
+          {
+            "value": "24 of 46",
+            "label": "agencies published a monthly price for GEO, AI SEO or AEO work"
+          },
+          {
+            "value": "£149 to £3,500",
+            "label": "the range of published starting prices a month"
+          },
+          {
+            "value": "£875",
+            "label": "the median published starting price in the sample"
+          }
+        ],
+        "source": {
+          "label": "GEO SEO",
+          "href": "https://geoseo.co.uk/guides/uk-geo-agency-pricing-study/",
+          "note": "UK GEO agency pricing study, 11 December 2026 (updated 14 December 2026)"
+        }
+      },
+      {
+        "type": "image",
+        "src": "/insights/geop-2.jpg",
+        "alt": "GEO SEO pricing study summary box stating that 24 of 46 UK GEO agencies published a monthly price, with starting prices from 149 to 3,500 pounds a month and a median of 875 pounds",
+        "caption": "The short answer in GEO SEO's UK pricing study, last updated 14 December 2026."
+      },
+      {
+        "type": "p",
+        "text": "The study adds that starting prices are a guide to what agencies advertise, not to what the same work costs everywhere. Scope, VAT and term all differ. We repeat each figure below with its source and date, so you can check it yourself. For classic SEO pricing, see our guide to [how much SEO costs in the UK](/insights/seo-pricing-uk)."
+      },
+      {
+        "type": "h2",
+        "text": "GEO agency pricing tiers compared: what does each business size pay?"
+      },
+      {
+        "type": "p",
+        "text": "**Small businesses mostly pay under £2,000 a month, mid-market firms pay about £2,000 to £5,000, and enterprise programmes start around £5,000.** The table pairs the two sources. Their bands overlap but do not match, so read them as ranges and not fixed prices."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Business size",
+          "Published monthly range",
+          "Source and date"
+        ],
+        "rows": [
+          [
+            "Small business",
+            "Starting prices from £149 up to about £999 for 13 of the 24 agencies that publish a price; MarGen's Starter tier is £800 to £2,000",
+            "GEO SEO, 11 December 2026; MarGen, Q1 2026 analysis"
+          ],
+          [
+            "Mid-market",
+            "Starting prices from £1,000 to £2,000 or more for 11 of the 24; MarGen's Foundation tier is £2,000 to £5,000",
+            "GEO SEO, 11 December 2026; MarGen, Q1 2026 analysis"
+          ],
+          [
+            "Enterprise",
+            "MarGen's Authority tier is £5,000 to £10,000 and Dominance is £10,000 to £20,000 or more; GEO SEO notes top tiers up to £20,000",
+            "MarGen, Q1 2026 analysis; GEO SEO, 11 December 2026"
+          ]
+        ]
+      },
+      {
+        "type": "image",
+        "src": "/insights/geop-1.jpg",
+        "alt": "MarGen table of UK GEO agency pricing tiers: Starter 800 to 2,000 pounds, Foundation 2,000 to 5,000 pounds, Authority 5,000 to 10,000 pounds and Dominance 10,000 to 20,000 pounds or more, with typical client size and contract length",
+        "caption": "MarGen's UK GEO agency pricing tiers, from its analysis of 34 agencies in Q1 2026. MarGen is an agency, so treat its tiers as one provider's view."
+      },
+      {
+        "type": "h2",
+        "text": "How much does GEO cost for a small business?"
+      },
+      {
+        "type": "p",
+        "text": "**A small business can expect to see published GEO plans from a few hundred pounds up to about £2,000 a month.** In GEO SEO's December 2026 sample, 6 agencies started below £500 and 7 started between £500 and £999. One consultant listed AI visibility work from £149 a month with a retainer from £1,800, and several other agencies published starting plans between £295 and £550."
+      },
+      {
+        "type": "p",
+        "text": "[MarGen](https://www.margen.net/geo-agency-pricing-guide-2026-uk/)'s Starter tier, £800 to £2,000 a month, is described as suited to small businesses and sole practitioners on 3 to 6 month contracts. MarGen says this level buys monitoring across two or three AI platforms and a small number of optimised pages each month, and it warns that some entry packages are rebranded SEO. Ask what is actually new in the work."
+      },
+      {
+        "type": "p",
+        "text": "A median published starting price of £875 is a useful anchor. As arithmetic, that is £10,500 over a year before VAT, or £12,600 with 20% VAT. Use it as an example, not a quote."
+      },
+      {
+        "type": "h2",
+        "text": "How much does GEO cost for a mid-market business?"
+      },
+      {
+        "type": "p",
+        "text": "**Mid-market businesses typically pay about £1,000 to £5,000 a month, and the price mostly follows the hours the agency commits.** In GEO SEO's sample, 5 agencies started between £1,000 and £1,999 and 6 started at £2,000 or more."
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "lead": "Rubik Digital.",
+            "text": "Published plans of £1,000, £2,500 and from £5,000 a month, covering 10, 25 and 50 or more hours, with a stated rate of £100 an hour (GEO SEO, 11 December 2026)."
+          },
+          {
+            "lead": "Tilio.",
+            "text": "From £1,500 and from £3,000 a month, on a rolling contract with 30 days' notice (GEO SEO, 11 December 2026)."
+          },
+          {
+            "lead": "The SEO Works.",
+            "text": "From £2,000 a month for GEO and SEO together (GEO SEO, 11 December 2026)."
+          },
+          {
+            "lead": "MarGen.",
+            "text": "Its Foundation tier is £2,000 to £5,000 a month on 6 to 12 month terms, and it says this is where genuine GEO programmes begin."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Prices change, so check each agency's own page before relying on a number. Tilio, for example, said plans started from £499 a month in a September 2026 post, against the £1,500 that GEO SEO recorded in December."
+      },
+      {
+        "type": "h2",
+        "text": "How much does GEO cost for an enterprise?"
+      },
+      {
+        "type": "p",
+        "text": "**Enterprise GEO programmes are priced from about £5,000 a month and reach £20,000 or more for national and multi-brand companies.** GEO SEO notes that top tiers run to £20,000 a month and describes them as a different product from a starter plan."
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "lead": "Gripped.",
+            "text": "£3,500 to £20,000 a month, rolling with 90 days' notice (GEO SEO, 11 December 2026)."
+          },
+          {
+            "lead": "NeuralAdX.",
+            "text": "Published plans of £450, £1,250, £5,000 and £10,000 a month, plus VAT (GEO SEO, 11 December 2026)."
+          },
+          {
+            "lead": "MarGen.",
+            "text": "Authority tier £5,000 to £10,000 on 12 month terms for established and regulated firms, and Dominance tier £10,000 to £20,000 or more on 12 to 24 month terms for multi-brand and national firms."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "At this level the work usually adds digital PR, several markets and board-level reporting. If you are weighing a hire against a retainer, our comparison of an [AEO agency vs an in-house team](/insights/aeo-agency-vs-in-house-team) covers the cost trade-off."
+      },
+      {
+        "type": "h2",
+        "text": "How much does a GEO audit cost?"
+      },
+      {
+        "type": "p",
+        "text": "**A paid GEO audit costs from £79 to £2,950 where it is published, and about half of agencies offer a free check.** GEO SEO found 6 agencies that publish an audit price, at £79, £300, £950, £1,500, £1,500 and £2,950, and 23 of the 46 offered a free audit or check. MarGen says most agencies also charge a one-off onboarding or audit fee of £1,500 to £5,000."
+      },
+      {
+        "type": "p",
+        "text": "A free audit can mean anything from one prompt across a few AI tools to a full report, so ask what it covers before you compare it with a paid one."
+      },
+      {
+        "type": "h2",
+        "text": "What affects GEO agency pricing?"
+      },
+      {
+        "type": "p",
+        "text": "**Four things move the price: hours, bundled work, the size of the client and the contract.** GEO SEO's study points to the same four."
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "lead": "Hours.",
+            "text": "Where an agency states what is included, the monthly fee mostly follows the time. Rubik Digital's tiers are the clearest example."
+          },
+          {
+            "lead": "Bundles.",
+            "text": "Some prices include other work. DLR Media's £1,499 a month plus VAT sits inside a 12 month package with a website and ad management."
+          },
+          {
+            "lead": "Client size.",
+            "text": "Starter plans and top-tier programmes are different products, so a £300 plan and a £20,000 plan are not comparable."
+          },
+          {
+            "lead": "Contract.",
+            "text": "In the sample, 10 of the 24 priced agencies were rolling or had no minimum term, 7 asked for 3 to 12 months and 7 did not say. A lower fee on a 12 month term can cost more overall than a higher fee you can stop after a month."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Nine of the 24 said their prices were plus VAT, and most of the others did not say. Always ask. For what a service should contain at each level, see our guide to [what GEO services include](/insights/generative-engine-optimization-services)."
+      },
+      {
+        "type": "h2",
+        "text": "Why do AI tools give different GEO agency prices?"
+      },
+      {
+        "type": "p",
+        "text": "**AI answers disagree with each other and with agency pages, so use them to frame questions and not to set a budget.** We asked ChatGPT with web search on, and it returned four monthly tiers from about £500 to £10,000 or more, which differ from both studies above."
+      },
+      {
+        "type": "image",
+        "src": "/insights/geop-3.jpg",
+        "alt": "ChatGPT answer on UK GEO agency costs for a small business, showing starter GEO at 500 to 1,200 pounds a month and growth GEO at 1,200 to 3,000 pounds a month",
+        "caption": "ChatGPT's answer to \"How much does a GEO agency cost in the UK for a small business?\", 21 December 2026, with web search on. The figures are AI-generated and not independently checked."
+      },
+      {
+        "type": "p",
+        "text": "The gap is a reminder to cite a dated source for every number, and to ask each agency for a written quote that lists the deliverables."
+      },
+      {
+        "type": "h2",
+        "text": "What should you ask before you pay for GEO?"
+      },
+      {
+        "type": "checklist",
+        "title": "Questions to ask about GEO agency pricing",
+        "items": [
+          "**What happens each month?** Ask for hours, pages, links and fixes in writing.",
+          "**Is the price plus VAT?** Many agencies do not say on their pricing pages.",
+          "**What is the minimum term and notice period?** Compare the total commitment, not only the monthly fee.",
+          "**What does the audit include?** Ask what a free audit covers compared with a paid one.",
+          "**How will results be measured?** Look for prompt-level tracking and AI referral visits tied to enquiries.",
+          "**Who owns the work?** Reports, prompt lists and content should belong to you."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "To compare providers rather than prices, read our list of [GEO and LLM optimisation agencies](/insights/generative-engine-optimization-agency) and our guide to [what an AEO agency does](/insights/aeo-agency)."
+      }
+    ],
+    "faq": [
+      {
+        "q": "How much does a GEO agency cost per month?",
+        "a": "In December 2026, GEO SEO found published UK starting prices from £149 to £3,500 a month, with a median of £875. Enterprise programmes run to about £20,000 a month."
+      },
+      {
+        "q": "Is AEO priced differently from GEO?",
+        "a": "Not usually. Agencies sell GEO, AEO and AI SEO as overlapping work and price them the same way, by hours, scope and contract length."
+      },
+      {
+        "q": "Do GEO agencies charge VAT on top?",
+        "a": "Often, but many do not say. In GEO SEO's sample, 9 of 24 priced agencies stated plus VAT, so ask before you compare quotes."
+      },
+      {
+        "q": "How much does a GEO audit cost?",
+        "a": "Published audit prices ran from £79 to £2,950 in GEO SEO's December 2026 sample, and 23 of 46 agencies offered a free audit or check."
+      },
+      {
+        "q": "What is a sensible GEO budget for a small business?",
+        "a": "The sample median starting price was £875 a month, which is about £10,500 a year before VAT. Start from what the plan includes and not from the price alone."
+      }
+    ]
   }
 ];
 
