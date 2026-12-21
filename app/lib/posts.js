@@ -36326,6 +36326,381 @@ const ALL_POSTS = [
         "a": "The sample median starting price was £875 a month, which is about £10,500 a year before VAT. Start from what the plan includes and not from the price alone."
       }
     ]
+  },
+  {
+    "slug": "aeo-agency-for-b2b-saas",
+    "seoTitle": "AEO Agency for B2B SaaS: 6 Best Picks for 2027",
+    "title": "Best AEO and GEO Agencies for B2B SaaS in 2027",
+    "description": "Compare six AEO and GEO agencies for B2B SaaS, from their own websites, with what each offers, who it suits and the criteria that matter when you choose.",
+    "date": "2026-12-21",
+    "author": "team",
+    "topics": [
+      "AEO/GEO",
+      "B2B"
+    ],
+    "industries": [],
+    "image": "/insights/aeo-agency-for-b2b-saas-banner.jpg",
+    "intro": "Software buyers now ask ChatGPT, Gemini and Google AI Overviews for a shortlist before they ever book a demo. If your product is missing from that list, you lose deals you never knew existed. An AEO agency for B2B SaaS exists to change that, but the market is crowded and many agencies describe themselves the same way. This guide compares six agencies using what each one publishes on its own website, then sets out the criteria that matter when you choose.",
+    "tldr": [
+      "An AEO or GEO agency for B2B SaaS helps your product get cited and recommended when buyers ask AI tools to compare software.",
+      "Six agencies are compared here from their own websites: Arise GTM, Flow Agency, MAAI Agency, Omniscient Digital, SaaS Hero and StartupCookie, listed alphabetically.",
+      "The strongest SaaS-specific criteria are product-led content, comparison and alternatives pages, citations from your docs and review sites, and reporting tied to demos and pipeline.",
+      "Two of the six publish prices on their own sites: StartupCookie from $5,000 a month and SaaS Hero from $6,000 a month for programmatic SEO and AEO. Ask the others for a written quote.",
+      "No agency can guarantee a citation. Ask for AI visibility baselines and CRM-linked results instead."
+    ],
+    "body": [
+      {
+        "type": "h2",
+        "text": "What does an AEO agency for B2B SaaS do?"
+      },
+      {
+        "type": "p",
+        "text": "**An AEO agency for B2B SaaS makes your software easier for AI tools to find, understand and recommend when buyers compare products.** AEO is answer engine optimisation, and GEO is generative engine optimisation. In practice the two overlap, and agencies use both labels for the same work. For the general picture, read our guide to [what an AEO agency does](/insights/aeo-agency)."
+      },
+      {
+        "type": "p",
+        "text": "SaaS adds its own needs. Buyers search the category, a job to be done and your competitors' names, so the work centres on comparison pages, alternatives pages, use-case content and documentation that AI tools can quote. Our own [SEO and AEO for SaaS](/industries/saas) service is built around that buyer journey."
+      },
+      {
+        "type": "h2",
+        "text": "Which are the best AEO agencies for B2B SaaS in 2027?"
+      },
+      {
+        "type": "p",
+        "text": "**The best AEO agency for B2B SaaS depends on your funding stage, whether you also need paid media and whether you want a UK team.** We read each agency's own website on 21 December 2026 and describe only what the pages say. They are listed alphabetically, and MAAI is our own agency."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Agency",
+          "Where it fits",
+          "What its site says"
+        ],
+        "rows": [
+          [
+            "Arise GTM",
+            "SaaS and fintech teams that want a London agency",
+            "SEO combined with AEO and GEO, built only for B2B SaaS and fintech"
+          ],
+          [
+            "Flow Agency",
+            "SaaS and service providers wanting SEO and AEO together",
+            "Says it has helped 100+ B2B startups and service providers"
+          ],
+          [
+            "MAAI Agency",
+            "SaaS teams wanting data-led AEO with authority building",
+            "Buyer-journey pages plus premium links and digital PR"
+          ],
+          [
+            "Omniscient Digital",
+            "Content-led B2B brands that want AI visibility tied to pipeline",
+            "AI visibility case studies and large-brand clients"
+          ],
+          [
+            "SaaS Hero",
+            "Mid-market SaaS wanting paid media and AEO from one team",
+            "Paid, AEO, creative and reporting under one senior team"
+          ],
+          [
+            "StartupCookie",
+            "Seed to Series B startups",
+            "AEO and GEO from $5,000 a month, month to month"
+          ]
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "Arise GTM: a London agency for SaaS and fintech"
+      },
+      {
+        "type": "p",
+        "text": "Arise GTM describes itself as a B2B SEO agency in London that specialises in SaaS and fintech, combining traditional SEO with AEO and GEO. It says it serves only B2B SaaS and fintech, not retail or consumer brands."
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "lead": "What it offers.",
+            "text": "Content, backlinks, technical work and a proprietary agentic SEO platform called Leevr, which it says monitors rankings and content gaps continuously."
+          },
+          {
+            "lead": "Proof it publishes.",
+            "text": "It says DSSI ranked for 200+ target keywords within 90 days, an ESG platform saw a 245% organic traffic uplift from SEO and a website rebuild, and 40% of traffic to its own site arrives through AI tools."
+          },
+          {
+            "lead": "Best for.",
+            "text": "UK SaaS and fintech teams that want a specialist London agency."
+          }
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "Flow Agency: SEO and AEO for SaaS and service providers"
+      },
+      {
+        "type": "p",
+        "text": "Flow Agency runs a dedicated B2B AEO service for SaaS and service providers. It says its work combines up-to-date SEO with AEO so you reach buyers in both search engines and AI answers."
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "lead": "What it offers.",
+            "text": "A bespoke AEO strategy tied to your go-to-market approach, aimed at visibility across ChatGPT, Claude, Copilot and Gemini, including Google AI Overviews and AI Mode."
+          },
+          {
+            "lead": "Proof it publishes.",
+            "text": "It says it has helped 100+ B2B startups and service providers, and that visitors arriving from AI answers on client sites convert at 0.7% on average and 2.3% at the top end."
+          },
+          {
+            "lead": "Best for.",
+            "text": "SaaS and service businesses that want SEO and AEO planned together."
+          }
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "MAAI Agency: data-led AEO with authority building"
+      },
+      {
+        "type": "p",
+        "text": "MAAI Agency is an SEO, AEO and GEO agency. Every page it writes and every growth lever it uses is tied to data, from the content it publishes to the AI answers it tracks. For SaaS, it maps the buyer journey from job-to-be-done searches through category, comparison and alternative terms, then builds pages for each stage."
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "lead": "What it offers.",
+            "text": "Authority building in your niche through premium backlinks, editorial links and digital PR, plus technical work and AI answer tracking."
+          },
+          {
+            "lead": "Proof it publishes.",
+            "text": "Pickfords' organic content clicks rose 39% and held through the 2026 Google core updates. A logistics client's organic clicks rose 53% from SEO, AEO and GEO together, and a supply chain and B2B client's organic traffic rose 81%, with all of its qualified leads arriving through country blogs."
+          },
+          {
+            "lead": "Worth knowing.",
+            "text": "Those results come from logistics, moving and B2B supply chain clients, not software, so ask to see how the same method applies to your product."
+          },
+          {
+            "lead": "Best for.",
+            "text": "SaaS teams that want measurable, data-backed AEO and strong off-site authority."
+          }
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "Omniscient Digital: organic growth with AI visibility case studies"
+      },
+      {
+        "type": "p",
+        "text": "Omniscient Digital calls itself an organic growth agency that gets B2B brands recommended across AI and search engines, then turns that visibility into pipeline. It says it has been hired by hundreds of companies including SAP, Adobe and TikTok."
+      },
+      {
+        "type": "image",
+        "src": "/insights/aeosaas-1.jpg",
+        "alt": "Omniscient Digital homepage section titled Results clients have seen, with four case study cards: OnBoard, Convert, Teambridge and Order.co",
+        "caption": "Case study cards on Omniscient Digital's homepage, 21 December 2026. The results are the agency's own claims."
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "lead": "What it offers.",
+            "text": "Organic growth work across AI search and SEO, with content and research-led programmes."
+          },
+          {
+            "lead": "Proof it publishes.",
+            "text": "OnBoard became the most visible brand in AI search with +88% AI visibility. Convert grew LLM visibility 81% and AI citations 140% in 60 days. Teambridge generated $400,000 of qualified pipeline through SEO."
+          },
+          {
+            "lead": "Best for.",
+            "text": "Content-led B2B brands that want AI visibility linked to pipeline."
+          }
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "SaaS Hero: paid media and AEO from one senior team"
+      },
+      {
+        "type": "p",
+        "text": "SaaS Hero is a B2B SaaS growth agency in which one senior team owns paid media, AEO, creative, landing pages and pipeline reporting. It says it has managed more than $70M in SaaS ad spend and worked with 100+ B2B SaaS companies."
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "lead": "What it offers.",
+            "text": "A programmatic SEO and AEO programme that publishes high-intent content built around the questions buyers ask, so AI tools cite you. Its pricing page lists this as a standalone product at $6,000 a month, or $8,500 to $18,500 a month bundled with paid ads, depending on ad spend."
+          },
+          {
+            "lead": "Proof it publishes.",
+            "text": "Its homepage lists $504,758 in net new ARR, a 300% increase in SQLs and a 10x drop in cost per acquisition. It does not say these came from AEO alone."
+          },
+          {
+            "lead": "Best for.",
+            "text": "SaaS companies that want paid acquisition and AEO under one team."
+          }
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "StartupCookie: AEO and GEO for early-stage startups"
+      },
+      {
+        "type": "p",
+        "text": "StartupCookie is an AEO and GEO agency for early-stage B2B SaaS startups, with seed and Series A teams as its core fit. It describes itself as a one-person agency in which the founder runs every engagement and AI agents handle production."
+      },
+      {
+        "type": "image",
+        "src": "/insights/aeosaas-2.jpg",
+        "alt": "StartupCookie AEO services page describing monthly AEO support from 5,000 dollars a month on a month-to-month contract, with a Tofu result of 7.00% to 16.51% AI search visibility in 90 days",
+        "caption": "StartupCookie's AEO service page, 21 December 2026. The results and prices are the agency's own."
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "lead": "What it offers.",
+            "text": "AEO-built pages every month, schema, weekly citation tracking and distribution, from $5,000 a month on a month-to-month contract."
+          },
+          {
+            "lead": "Proof it publishes.",
+            "text": "Tofu, an AI marketing platform, grew AI search visibility from 7.00% to 16.51% in 90 days and reached 67.38% within six months, measured in its Profound dashboard."
+          },
+          {
+            "lead": "Best for.",
+            "text": "Seed to Series B SaaS startups that want a founder-led partner."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "How do you choose the best AEO agency for SaaS companies?"
+      },
+      {
+        "type": "p",
+        "text": "**Choose on SaaS experience, an understanding of how software buyers compare products and honest measurement.** We asked ChatGPT, with web search on, for the top three criteria a B2B SaaS company should use. Its answer matches how we would brief any SaaS buyer."
+      },
+      {
+        "type": "image",
+        "src": "/insights/aeosaas-3.jpg",
+        "alt": "ChatGPT answer listing three criteria for choosing an AEO or GEO agency for B2B SaaS: proven B2B SaaS results, understanding of SaaS buyer intent, and transparent measurement and reporting",
+        "caption": "ChatGPT's answer to \"What should a B2B SaaS company look for in an AEO or GEO agency?\", 21 December 2026, with web search on."
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "lead": "Product-led content.",
+            "text": "Pages that explain real use cases and features in the words buyers use, not generic blog posts."
+          },
+          {
+            "lead": "Comparison and alternatives pages.",
+            "text": "Ahrefs found best-of and comparison lists make up about 49% of AI Overview citations, so being present on them matters for software."
+          },
+          {
+            "lead": "Docs and help content.",
+            "text": "Public documentation, pricing and integration pages that AI tools can read and quote."
+          },
+          {
+            "lead": "Third-party mentions and reviews.",
+            "text": "Coverage in industry publications and on review platforms, which ChatGPT lists as a way to strengthen third-party presence."
+          },
+          {
+            "lead": "Reporting tied to pipeline.",
+            "text": "AI visibility is not the same as business growth, so look for demo requests and qualified leads next to mentions and citations."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "What proof should an AEO agency for B2B SaaS show you?"
+      },
+      {
+        "type": "checklist",
+        "title": "Ask every agency for",
+        "items": [
+          "**A baseline:** how AI tools describe you and your rivals today, using buying prompts such as \"best [category] software\".",
+          "**SaaS case studies:** examples with AI visibility numbers and the dates and tools used to measure them.",
+          "**Pipeline links:** how AI referral visits connect to demos, trials and CRM records.",
+          "**Contract terms:** minimum term, notice period and what happens to your prompt lists and reports if you leave.",
+          "**Honest limits:** a clear statement that no one can guarantee a citation."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "How much does a B2B SaaS AEO agency cost?"
+      },
+      {
+        "type": "p",
+        "text": "**Two of the six agencies publish prices, and the rest ask you to book a call, so request a written quote from each.** StartupCookie states programmes from $5,000 a month on a month-to-month contract. SaaS Hero's pricing page lists programmatic SEO with an AEO and SEO strategy at $6,000 a month on its own, and $8,500 to $18,500 a month when bundled with paid ads, depending on ad spend. Both prices were checked on 21 December 2026. For wider UK and enterprise benchmarks, our guide to [GEO agency pricing](/insights/geo-agency-pricing) shows what published prices look like by business size."
+      },
+      {
+        "type": "h2",
+        "text": "Which AEO agency fits which type of SaaS company?"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Your situation",
+          "Agencies to look at first"
+        ],
+        "rows": [
+          [
+            "Seed or Series A startup with a small budget",
+            "StartupCookie"
+          ],
+          [
+            "London-based SaaS or fintech team",
+            "Arise GTM"
+          ],
+          [
+            "Mid-market SaaS that also needs paid media",
+            "SaaS Hero"
+          ],
+          [
+            "Content-led brand wanting AI visibility and pipeline",
+            "Omniscient Digital"
+          ],
+          [
+            "SaaS or services team wanting SEO and AEO planned together",
+            "Flow Agency"
+          ],
+          [
+            "SaaS team wanting data-led AEO and off-site authority",
+            "MAAI Agency"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "To compare more providers beyond SaaS, see our list of the [best GEO and LLM optimisation agencies](/insights/generative-engine-optimization-agency)."
+      }
+    ],
+    "faq": [
+      {
+        "q": "What is the best AEO agency for B2B SaaS?",
+        "a": "It depends on your stage and needs. StartupCookie targets seed to Series B startups, SaaS Hero bundles paid media with AEO, Omniscient Digital leans on content and research, and Arise GTM focuses on UK SaaS and fintech."
+      },
+      {
+        "q": "What is the difference between AEO and GEO for SaaS?",
+        "a": "The two overlap heavily. AEO focuses on getting answers and citations in AI tools, GEO on how generative engines describe your brand, and agencies often sell them as one service."
+      },
+      {
+        "q": "How long does AEO take to work for a SaaS company?",
+        "a": "Early changes in AI visibility can show within weeks, but pipeline results take months. Ask any agency for its own timeline and for dated examples."
+      },
+      {
+        "q": "Should a SaaS company use an AEO agency or build in-house?",
+        "a": "A small team usually starts with an agency for the baseline and outreach, then builds skills internally. Our comparison of an AEO agency and an in-house team covers the trade-offs."
+      },
+      {
+        "q": "Can an agency guarantee my SaaS product appears in ChatGPT?",
+        "a": "No. Nobody controls AI answers. A good agency improves your chances with better pages, mentions and measurement, and reports what changed."
+      }
+    ]
   }
 ];
 
