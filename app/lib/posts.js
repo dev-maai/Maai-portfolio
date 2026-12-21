@@ -35703,6 +35703,343 @@ const ALL_POSTS = [
         "a": "They overlap. Many content marketing agencies do search-led work, so judge each one by its process and reporting rather than its label."
       }
     ]
+  },
+  {
+    "slug": "aeo-agency-vs-in-house-team",
+    "seoTitle": "AEO Agency vs In-House Team: Which Is Right in 2027?",
+    "title": "AEO Agency vs In-House Team in 2027: Which Is Right for Your Business?",
+    "description": "AEO agency vs in-house team compared on cost, skills, speed and control, with when each fits, why many businesses choose a hybrid and what to put in a contract.",
+    "date": "2026-12-21",
+    "author": "team",
+    "topics": [
+      "AEO/GEO"
+    ],
+    "industries": [],
+    "image": "/insights/aeo-agency-vs-in-house-team-banner.jpg",
+    "intro": "Sooner or later a business that wants to show up in ChatGPT and Google AI Overviews has to decide who does the work. You can hire an agency, build an in-house AEO team or split the job between the two. Each route has a real cost, and the wrong choice shows up as months of slow progress. This guide compares an AEO agency with an in-house team on cost, skills, speed and control, and explains when each one fits.",
+    "tldr": [
+      "An AEO agency is usually faster to start, while an in-house team gives more control and keeps knowledge inside the business.",
+      "Google UK's AI Overview says a hybrid model beats pure agency or pure in-house for most teams: keep strategy and measurement inside, and buy execution and outreach.",
+      "AEO covers technical SEO, content, digital PR, entity work and analytics, so one hire rarely covers every skill.",
+      "Choose an agency when you have no AI visibility baseline, little capacity or no PR relationships. Choose in-house when AI search is core to how you win customers.",
+      "Whichever route you pick, own your prompt list, reports and logs so the knowledge stays with you."
+    ],
+    "body": [
+      {
+        "type": "h2",
+        "text": "What is the difference between an AEO agency and an in-house AEO team?"
+      },
+      {
+        "type": "p",
+        "text": "**An AEO agency is an outside team you pay to plan and carry out answer engine optimisation, while an in-house AEO team is staff you employ to do the same work inside your business.** AEO, short for answer engine optimisation, is the work of getting your brand cited and recommended in AI answers. For the full picture of what an agency does, read our guide to [what an AEO agency does and how to choose one](/insights/aeo-agency). This guide focuses on the decision between the two routes."
+      },
+      {
+        "type": "p",
+        "text": "We searched \"aeo agency vs in-house team\" on Google UK on 21 December 2026. Its AI Overview gave a clear steer: for most teams, a hybrid model beats going purely agency or purely in-house."
+      },
+      {
+        "type": "image",
+        "src": "/insights/aeoih-1.jpg",
+        "alt": "Google UK AI Overview for aeo agency vs in-house team, saying a hybrid model beats going purely agency or purely in-house and starting a side-by-side comparison table",
+        "caption": "Google UK's AI Overview for \"aeo agency vs in-house team\", 21 December 2026."
+      },
+      {
+        "type": "h2",
+        "text": "AEO agency vs in-house team: how do they compare?"
+      },
+      {
+        "type": "p",
+        "text": "**An agency wins on speed and spread of skills, and an in-house team wins on control and institutional memory.** Cost depends on how many roles you would need to hire. The table below is our summary, and the Google screenshot that follows shows the AI Overview's own comparison."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Factor",
+          "AEO agency",
+          "In-house AEO team"
+        ],
+        "rows": [
+          [
+            "Cost",
+            "Monthly retainer or sprint fee, with tools shared across clients",
+            "Salaries, overhead, recruitment, training and your own tools"
+          ],
+          [
+            "Skills",
+            "A mixed team covering prompt testing, content, outreach and technical work",
+            "You hire for each skill, and one person rarely covers all of them"
+          ],
+          [
+            "Speed to start",
+            "Faster, because processes and people already exist",
+            "Slower, because hiring and setup come first"
+          ],
+          [
+            "Control",
+            "Shared, so approvals and access need clear rules",
+            "High, because the team sits next to product and sales"
+          ],
+          [
+            "Knowledge",
+            "Can leave with the agency if the contract does not protect it",
+            "Stays and builds up inside the business"
+          ],
+          [
+            "Best when",
+            "You need to start quickly or lack PR and content capacity",
+            "AI search is core to winning customers and the budget allows headcount"
+          ]
+        ]
+      },
+      {
+        "type": "image",
+        "src": "/insights/aeoih-2.jpg",
+        "alt": "Google UK AI Overview comparison table of AEO agency and in-house team across time to first signal, cost structure, skill mix, context and accuracy, and institutional memory",
+        "caption": "The side-by-side table in Google UK's AI Overview, 21 December 2026. AI Overviews can contain mistakes."
+      },
+      {
+        "type": "h2",
+        "text": "How much does an in-house AEO team cost compared with an agency?"
+      },
+      {
+        "type": "p",
+        "text": "**An in-house team costs more upfront and an agency costs more month to month for a smaller scope.** Google's AI Overview quoted indicative figures for both routes. They come from an AI summary, so treat them as rough markers and ask for written quotes before you decide."
+      },
+      {
+        "type": "stats",
+        "title": "Indicative figures from Google UK's AI Overview",
+        "items": [
+          {
+            "value": "4 to 6 weeks",
+            "label": "often cited for an agency to produce first baselines and early work"
+          },
+          {
+            "value": "3 to 6+ months",
+            "label": "often cited for an in-house team to hire, train and set up tooling"
+          },
+          {
+            "value": "$2,500 to $4,500",
+            "label": "a month, the small-business agency retainer range the overview describes as often cited"
+          }
+        ],
+        "source": {
+          "label": "Google UK AI Overview",
+          "note": "\"aeo agency vs in-house team\", 21 December 2026. AI-generated, so check against quotes."
+        }
+      },
+      {
+        "type": "p",
+        "text": "The same overview put monitoring software for an in-house team at $500 to $5,000 or more a month, and said a multi-role first year is frequently cited in the hundreds of thousands. For classic SEO prices, see our guide to [how much SEO costs in the UK](/insights/seo-pricing-uk)."
+      },
+      {
+        "type": "h2",
+        "text": "Which skills does AEO need, and who covers them?"
+      },
+      {
+        "type": "p",
+        "text": "**AEO needs technical SEO, content, digital PR, entity and brand work, AI visibility tracking and analytics.** ChatGPT, asked the same question with web search on, made the same point: hiring one person and expecting them to cover every part of AEO can be unrealistic."
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "lead": "Technical SEO.",
+            "text": "Crawler access, rendering, structured data and indexing. Often the easiest skill to find in-house."
+          },
+          {
+            "lead": "Content strategy and writing.",
+            "text": "Answer-first pages that need subject experts. Usually strongest in-house because your team knows the product."
+          },
+          {
+            "lead": "Digital PR and mentions.",
+            "text": "Earning citations on other sites. Ahrefs found branded web mentions correlated with AI Overview brand appearance at 0.664, so this seat matters, and it is the one most in-house teams lack."
+          },
+          {
+            "lead": "Analytics and tracking.",
+            "text": "Measuring AI referrals and enquiries. Our guide to [tracking AI traffic for free](/insights/track-ai-traffic) shows the set-up."
+          },
+          {
+            "lead": "Prompt testing.",
+            "text": "Running a fixed set of buyer questions in AI tools every month. A repeatable process matters more than who runs it."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "When should you hire an AEO agency?"
+      },
+      {
+        "type": "p",
+        "text": "**Hire an AEO agency when you have no AI visibility baseline, need to move quickly or have no relationships for third-party citations.** Google's AI Overview lists the same three triggers."
+      },
+      {
+        "type": "checklist",
+        "title": "Signs an agency fits",
+        "items": [
+          "**No baseline:** you do not yet know how AI tools describe your business.",
+          "**Thin capacity:** your SEO and content team is already full.",
+          "**No PR network:** you have no route to the sites AI tools cite.",
+          "**Missing skills:** you cannot hire every specialist at once.",
+          "**Speed matters:** you need work live in weeks, not after a hiring round."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Our guide to [choosing an SEO company](/insights/how-to-find-a-good-seo-company) gives the questions to ask any provider."
+      },
+      {
+        "type": "h2",
+        "text": "When should you build an in-house AEO team?"
+      },
+      {
+        "type": "p",
+        "text": "**Build in-house when AI discovery is central to how you win customers, your product or claims change often or sit in a regulated field, and you can fund headcount and tools.** The Google overview adds that an in-house team is closest to product changes, compliance rules and revenue data."
+      },
+      {
+        "type": "compare",
+        "title": "Agency or in-house: how to lean",
+        "columns": [
+          {
+            "title": "Lean towards an agency",
+            "tone": "good",
+            "items": [
+              "First time working on AI search",
+              "A small team with no spare capacity",
+              "Little experience of digital PR",
+              "A need for early results to prove the case"
+            ]
+          },
+          {
+            "title": "Lean towards in-house",
+            "tone": "good",
+            "items": [
+              "AI search is a main sales channel",
+              "Fast-changing or regulated claims",
+              "A budget for several roles and tools",
+              "Strong SEO and content leads already"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Is a hybrid AEO model the best option?"
+      },
+      {
+        "type": "p",
+        "text": "**For most businesses the hybrid model is the safest option: keep strategy, priorities and measurement inside, and buy specialist execution.** Google's AI Overview reached that conclusion, and ChatGPT described the same split. ChatGPT also suggested that most small and mid-sized businesses start with an agency and build internal skills as AI search becomes a steady source of customers."
+      },
+      {
+        "type": "image",
+        "src": "/insights/aeoih-3.jpg",
+        "alt": "ChatGPT answer on whether to hire an AEO agency or build an in-house team, naming expertise, cost versus speed, and business priorities and control as the three biggest factors",
+        "caption": "ChatGPT's answer to \"Should a business hire an AEO agency or build an in-house team?\", 21 December 2026, with web search on."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Keep in-house",
+          "Give to an agency"
+        ],
+        "rows": [
+          [
+            "Goals and priority prompts",
+            "Baseline audit and prompt testing"
+          ],
+          [
+            "Approval of claims and facts",
+            "Technical fixes and page rewrites"
+          ],
+          [
+            "Access to product experts",
+            "Digital PR and outreach for third-party mentions"
+          ],
+          [
+            "Reporting on enquiries and revenue",
+            "Monthly tracking and refresh work"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "What should an AEO agency contract protect?"
+      },
+      {
+        "type": "p",
+        "text": "**Your contract should give you ownership of the work, the logs and the accounts, and it should say what the agency implements as well as advises.** Google's AI Overview warned that playbooks, logs and entity maps can leave with the agency if the contract does not lock in ownership."
+      },
+      {
+        "type": "checklist",
+        "title": "Contract checks",
+        "items": [
+          "**Ownership:** prompt lists, reports, entity notes and content belong to you.",
+          "**Implementation:** it states who publishes and who fixes, not just who advises.",
+          "**Access:** you keep admin access to your site, analytics and Search Console.",
+          "**Your time:** it lists the approvals and expert hours the agency needs from you.",
+          "**Exit:** it covers handover documents if you end the contract."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "How do you decide between an AEO agency and an in-house team?"
+      },
+      {
+        "type": "p",
+        "text": "**Answer five questions about your business, then pick the route most of the answers point to.** If the answers split, start with an agency for the baseline and move work in-house as skills grow."
+      },
+      {
+        "type": "steps",
+        "title": "A five-step decision",
+        "items": [
+          {
+            "title": "How central is AI search?",
+            "text": "If it is a main source of customers, plan for in-house ownership."
+          },
+          {
+            "title": "What skills do you already have?",
+            "text": "List who covers technical work, content, PR and analytics today."
+          },
+          {
+            "title": "How fast do you need to start?",
+            "text": "If you need work live within weeks, an agency is quicker."
+          },
+          {
+            "title": "What can you spend?",
+            "text": "Compare the full cost of roles and tools with agency quotes."
+          },
+          {
+            "title": "Who will own results?",
+            "text": "Name one internal owner either way, so strategy and measurement stay with you."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Whichever route you choose, measure it the same way: AI mentions and citations for a fixed prompt list, plus enquiries from AI referral visits."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Is an AEO agency better than an in-house team?",
+        "a": "Neither is better in every case. An agency starts faster and brings a mix of skills, while an in-house team gives more control. Many businesses use a hybrid of both."
+      },
+      {
+        "q": "How long does it take to build an in-house AEO team?",
+        "a": "Google UK's AI Overview described 3 to 6 months or more for hiring, training and tooling, against 4 to 6 weeks for an agency to produce early baselines. Treat both as rough guides."
+      },
+      {
+        "q": "Can one person run AEO in-house?",
+        "a": "For a small site, an experienced SEO lead can run the basics with outside help. One person rarely covers technical work, content, digital PR and analytics at the same time."
+      },
+      {
+        "q": "What is a hybrid AEO model?",
+        "a": "You keep strategy, priorities, approvals and measurement inside the business and use an agency for specialist execution such as audits, outreach and refresh work."
+      },
+      {
+        "q": "What should I own if I hire an AEO agency?",
+        "a": "Your prompt list, reports, entity notes, content and every account login. Put this in the contract."
+      }
+    ]
   }
 ];
 
