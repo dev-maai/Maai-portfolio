@@ -37579,6 +37579,348 @@ const ALL_POSTS = [
         "a": "A website is the one place where you control every fact about your business. Profiles and directories help, and a site gives AI tools a detailed source to read and cite."
       }
     ]
+  },
+  {
+    "slug": "how-to-get-my-business-on-chatgpt",
+    "seoTitle": "How to Get My Business on ChatGPT and Local AI Search",
+    "title": "How to Rank Your Local Business in AI Search in 2027: ChatGPT, Claude and Google",
+    "description": "How to get your local business on ChatGPT and into AI answers: claim your profile, match your listings, earn detailed reviews and test what AI says.",
+    "date": "2026-12-23",
+    "author": "team",
+    "topics": [
+      "AEO/GEO"
+    ],
+    "industries": [],
+    "image": "/insights/how-to-get-my-business-on-chatgpt-banner.jpg",
+    "intro": "If you are asking how to get my business on ChatGPT, there is now a direct first step: claim your profile in OpenAI's Business Hub. That alone will not make ChatGPT recommend you. Local AI search also draws on your Google Business Profile, your reviews and the directories that list you. This guide covers those local signals for ChatGPT, Claude and Google, with a test we ran on 23 December 2026.",
+    "tldr": [
+      "You can claim an eligible business in ChatGPT through Business Hub and verify it by phone, business email, website domain or Shopify, depending on the listing.",
+      "Claiming lets you manage your details. It does not promise a recommendation.",
+      "In our Sheffield dog groomer test, Google's local results and ChatGPT named entirely different businesses, so check each one separately.",
+      "Keep your name, address, phone number, category and services the same on your website, Google Business Profile, Bing Places and the directories your customers use.",
+      "Ask for recent, detailed reviews, because the words customers use can show up in AI answers."
+    ],
+    "body": [
+      {
+        "type": "h2",
+        "text": "How do I get my business on ChatGPT?"
+      },
+      {
+        "type": "p",
+        "text": "**Claim your listing in ChatGPT's Business Hub, then make sure the public facts about your business are correct everywhere.** OpenAI's help centre says Business Hub lets you claim your business, provide business details and see insights such as mentions and website clicks. You need to own the business or be authorised to represent it."
+      },
+      {
+        "type": "image",
+        "src": "/insights/lbai-1.jpg",
+        "alt": "OpenAI help centre article titled Setting up your business on ChatGPT, explaining that Business Hub lets you claim your business and view mentions and website clicks",
+        "caption": "OpenAI's help article on Business Hub, checked on 23 December 2026. Features and eligibility can change."
+      },
+      {
+        "type": "h3",
+        "text": "How to claim your business, step by step"
+      },
+      {
+        "type": "ol",
+        "items": [
+          {
+            "lead": "Sign in to ChatGPT on the web.",
+            "text": "Open Business Hub from the sidebar. Use the account you want to manage the profile with."
+          },
+          {
+            "lead": "Search for your business.",
+            "text": "Compare the website, street address and city before you pick a result."
+          },
+          {
+            "lead": "Choose a verification method.",
+            "text": "Options vary by listing and country. They can include a code by phone or business email, a website domain check or a Shopify connection."
+          },
+          {
+            "lead": "Create a listing only if offered.",
+            "text": "If your local business is missing and Business Hub offers to create it, use that option. Do not claim another branch."
+          },
+          {
+            "lead": "Wait for approval.",
+            "text": "A new business is not made public before the required verification is approved."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "OpenAI notes that for local stores and restaurants outside the US, some listings can be claimed using the business phone number or website domain. That matters for UK owners, so check which options your listing shows."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "text": "Never share a verification code with anyone who contacts you about your listing. You do not need an advertising account to claim an eligible business."
+      },
+      {
+        "type": "h2",
+        "text": "Where does local business AI search get its information?"
+      },
+      {
+        "type": "p",
+        "text": "**Local business AI search pulls from a mix of business listings, your website, reviews and other sites that mention you.** OpenAI does not publish a full list of the sources behind its local results, so be careful with anyone who says one directory controls them all. Cover the places a customer would check and keep them consistent."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Signal",
+          "Why it helps",
+          "Where to fix it"
+        ],
+        "rows": [
+          [
+            "Business profiles",
+            "A structured record of name, category, area and hours",
+            "Business Hub, Google Business Profile, Bing Places, Apple Business"
+          ],
+          [
+            "Directories and citations",
+            "Independent confirmation of the same facts",
+            "Yell, Yelp, trade bodies and niche directories"
+          ],
+          [
+            "Reviews",
+            "Evidence of what you are good at",
+            "Google, Facebook and the review sites in your trade"
+          ],
+          [
+            "Your website",
+            "The detail that profiles cannot hold",
+            "Service and location pages"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "For the technical side of each assistant, such as crawler access and page structure, follow our guides to [ranking in ChatGPT](/insights/how-to-rank-in-chatgpt) and [ranking in Claude](/insights/how-to-rank-in-claude). This post stays with the local signals."
+      },
+      {
+        "type": "h2",
+        "text": "Do ChatGPT and Google recommend the same local businesses?"
+      },
+      {
+        "type": "p",
+        "text": "**Not always. In our test they named completely different firms.** We searched Google UK for \"dog groomer sheffield\" and then asked ChatGPT, with web search on, for three groomers in Sheffield and why it chose them."
+      },
+      {
+        "type": "p",
+        "text": "Google's local results listed Hashtag Dog Grooming Sheffield, Purrfect And Pooch Ltd and Pampered Pawz, each with a star rating, review count, category and a line from a review."
+      },
+      {
+        "type": "image",
+        "src": "/insights/lbai-2.jpg",
+        "alt": "Google local results for dog groomer sheffield listing Hashtag Dog Grooming, Purrfect And Pooch and Pampered Pawz with star ratings, review counts and review quotes",
+        "caption": "Google UK local results, 23 December 2026. Results vary by location and time."
+      },
+      {
+        "type": "p",
+        "text": "ChatGPT suggested A & M Dog Grooming, Blingy Dogs and Dottie's Dog Walking & Dog Grooming. It gave ratings and review counts, then explained each pick with things customers had praised, such as gentle handling for nervous dogs."
+      },
+      {
+        "type": "image",
+        "src": "/insights/lbai-3.jpg",
+        "alt": "ChatGPT answer recommending three Sheffield dog groomers, with ratings, review counts and reasons such as gentle handling for nervous dogs",
+        "caption": "ChatGPT's answer to our prompt, 23 December 2026. One test, shown as an example and not as a ranking of groomers."
+      },
+      {
+        "type": "p",
+        "text": "A second test we ran the same day, for accountants in Leeds, did share one firm between Google and ChatGPT. So overlap happens, and you should not count on it. For your business, the lesson is to check each place your customers ask."
+      },
+      {
+        "type": "h2",
+        "text": "How do reviews affect what AI says about your business?"
+      },
+      {
+        "type": "p",
+        "text": "**Reviews give AI tools something to say about you beyond your own claims.** In the groomer answer, the reasons given were about handling, patience and the finished groom: the kind of detail customers write in reviews."
+      },
+      {
+        "type": "p",
+        "text": "Customers read them closely too. [BrightLocal](https://www.brightlocal.com/research/local-consumer-review-survey/)'s Local Consumer Review Survey 2026, which surveys US consumers, found that 31% will only use a business rated 4.5 stars or higher, up from 17% a year earlier. It also found that 42% trust AI recommendations as much as traditional reviews."
+      },
+      {
+        "type": "stats",
+        "items": [
+          {
+            "value": "31%",
+            "label": "will only use a business with 4.5 stars or more"
+          },
+          {
+            "value": "42%",
+            "label": "trust AI recommendations as much as traditional reviews"
+          }
+        ],
+        "source": {
+          "label": "BrightLocal, Local Consumer Review Survey 2026 (US consumers)"
+        }
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "lead": "Ask soon after the job.",
+            "text": "Send one direct link while the customer remembers the details."
+          },
+          {
+            "lead": "Ask an open question.",
+            "text": "For example, what did we help with, and how did it go? Do not script the words or offer rewards."
+          },
+          {
+            "lead": "Reply with specifics.",
+            "text": "Mention the service and the area where it is natural to do so."
+          },
+          {
+            "lead": "Fix repeated complaints.",
+            "text": "A pattern in your reviews can become the summary an AI gives."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Which listings and citations should you fix first?"
+      },
+      {
+        "type": "p",
+        "text": "**Start with the profiles you control, then the directories that already rank for your service and town.** A citation is any place that states your business name with your address or phone number."
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Write one master record",
+            "text": "Name, address or service area, phone number, website, main category, services and hours, exactly as you want them shown."
+          },
+          {
+            "title": "Update the profiles you own",
+            "text": "Business Hub, Google Business Profile, Bing Places and Apple Business."
+          },
+          {
+            "title": "Search your service and town",
+            "text": "Note which directories appear. Those are the ones worth claiming first."
+          },
+          {
+            "title": "Add trade and local sources",
+            "text": "Trade associations, accreditation schemes, chambers of commerce and local news."
+          },
+          {
+            "title": "Remove duplicates",
+            "text": "Old addresses and closed phone lines are a common source of wrong answers."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Our [local SEO checklist](/insights/local-seo-checklist) has the profile and listing tasks in full."
+      },
+      {
+        "type": "h2",
+        "text": "What should your website say for local AI search?"
+      },
+      {
+        "type": "p",
+        "text": "**State plainly what you do, where you do it and who it is for.** A profile holds the basics. Your website can answer the longer questions people put to AI tools, such as whether you can handle an anxious dog, an evening visit or a particular model of boiler."
+      },
+      {
+        "type": "compare",
+        "columns": [
+          {
+            "title": "Easy for an AI tool to use",
+            "tone": "good",
+            "items": [
+              "One page per main service",
+              "Towns and areas named in normal text",
+              "Prices or price ranges where you can give them",
+              "Answers to the questions customers ring about"
+            ]
+          },
+          {
+            "title": "Harder to use",
+            "tone": "neutral",
+            "items": [
+              "One page listing everything in a few words",
+              "Areas shown only on a map graphic",
+              "Details locked inside images or PDFs",
+              "Slogans with no facts"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "How do you check whether AI tools recommend you?"
+      },
+      {
+        "type": "p",
+        "text": "**Ask the questions your customers would ask, on a schedule, and write down the answers.** Leave your business name out of the prompt, so you see who is suggested when the customer does not know you."
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "lead": "Write five to ten prompts.",
+            "text": "Use your service, your town and a real need, such as \"mobile dog groomer in Sheffield for a nervous dog\"."
+          },
+          {
+            "lead": "Run them in several tools.",
+            "text": "ChatGPT, Claude, Gemini and Google's AI features."
+          },
+          {
+            "lead": "Record the facts.",
+            "text": "Were you named, was the information right and which sites were cited?"
+          },
+          {
+            "lead": "Repeat monthly.",
+            "text": "Answers change, so one result tells you very little."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Then ask each new customer how they found you. It is the simplest check you have."
+      },
+      {
+        "type": "h2",
+        "text": "What should you do this week?"
+      },
+      {
+        "type": "p",
+        "text": "**Claim your profiles and correct your facts before you spend money on anything else.** For the wider plan, including budget and when to hire help, read our guide to [GEO for small business](/insights/geo-for-small-business)."
+      },
+      {
+        "type": "checklist",
+        "title": "This week",
+        "items": [
+          "**Search for your business in ChatGPT Business Hub** and start the claim.",
+          "**Check your Google Business Profile** category, services, hours and phone number.",
+          "**Fix any directory** that shows an old address or number.",
+          "**Send three review requests** to recent customers.",
+          "**Run five prompts** and save the answers as your starting point."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Is it free to get my business on ChatGPT?",
+        "a": "OpenAI says you do not need an advertising account or an Enterprise agreement to claim an eligible business. Check Business Hub for the features and terms that apply to your listing."
+      },
+      {
+        "q": "Does claiming my business make ChatGPT recommend it?",
+        "a": "No. Claiming lets you verify and manage your details. Recommendations still depend on the question asked and the information ChatGPT finds."
+      },
+      {
+        "q": "Can UK businesses claim a ChatGPT listing?",
+        "a": "OpenAI says some listings outside the US can be claimed using the business phone number or website domain. Select your location in Business Hub to see the options."
+      },
+      {
+        "q": "Can I claim my business on Claude?",
+        "a": "We know of no claim process for Claude at the time of writing. Keep your website and public listings accurate and allow its search crawler to read your site."
+      },
+      {
+        "q": "How long does it take to appear in AI answers?",
+        "a": "There is no set time. Corrected facts can be picked up once pages are read again, while reviews and mentions build over months."
+      }
+    ]
   }
 ];
 
