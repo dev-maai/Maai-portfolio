@@ -37075,6 +37075,510 @@ const ALL_POSTS = [
         "a": "An SEO-ready build, a keyword plan made before design, named ongoing SEO after launch, and clear ownership of your site and accounts."
       }
     ]
+  },
+  {
+    "slug": "geo-for-small-business",
+    "seoTitle": "GEO for Small Business: Get Found in AI Search in 2027",
+    "title": "GEO for Small Business Owners in 2027: How to Get Found in AI Search on a Small Budget",
+    "description": "GEO for small business in plain English: how AI tools choose who to name, what to do first, what it costs, and when to do it yourself or hire help.",
+    "date": "2026-12-23",
+    "author": "team",
+    "topics": [
+      "AEO/GEO"
+    ],
+    "industries": [],
+    "image": "/insights/geo-for-small-business-banner.jpg",
+    "intro": "A customer who used to type \"accountant near me\" can now ask ChatGPT which accountant to call, and get three names back. GEO for small business is the work that helps your name be one of them. You do not need a large budget to start. You need pages that answer real questions, business details that match everywhere, recent reviews and a way to check what AI tools say about you. This guide covers what to do, what it costs in time and money, and what to hand to someone else.",
+    "tldr": [
+      "GEO (generative engine optimisation) helps AI tools such as ChatGPT, Gemini and Google's AI Overviews find, understand and recommend your business.",
+      "BrightLocal's 2026 survey found that 45% of consumers had used ChatGPT or other AI tools for local business recommendations, up from 6% a year earlier.",
+      "Start with what is free: let search and AI crawlers read your site, complete your Google Business Profile, answer customer questions on your pages and ask for reviews.",
+      "Do the business facts yourself, and consider paying for help with technical fixes, content at volume and digital PR.",
+      "Run the same set of customer questions through AI tools every month and record whether you are named and what is said."
+    ],
+    "body": [
+      {
+        "type": "h2",
+        "text": "What does GEO for small business mean?"
+      },
+      {
+        "type": "p",
+        "text": "**GEO for small business means making your business easy for AI tools to find, check and recommend.** GEO stands for generative engine optimisation. Instead of only trying to rank a page, you give ChatGPT, Gemini, Perplexity and Google's AI features clear facts about what you do, where you do it and why customers choose you."
+      },
+      {
+        "type": "p",
+        "text": "We searched \"geo for small business\" on Google UK on 23 December 2026. The AI Overview described it as structuring your website, local profiles and third-party mentions so that AI tools can extract, verify and recommend you."
+      },
+      {
+        "type": "image",
+        "src": "/insights/geosb-1.jpg",
+        "alt": "Google UK AI Overview for geo for small business, describing it as structuring your website, local profiles and third-party mentions so AI tools can recommend you",
+        "caption": "Google UK results for \"geo for small business\", 23 December 2026. AI Overviews can contain mistakes."
+      },
+      {
+        "type": "p",
+        "text": "In plain English, an AI tool has to answer two questions before it names you. Can it tell what your business does? Can it find anyone else who agrees? Everything in this guide serves one of those two. For the wider background on the term, read [what is GEO](/insights/what-is-geo)."
+      },
+      {
+        "type": "h2",
+        "text": "Why does GEO matter for a small business?"
+      },
+      {
+        "type": "p",
+        "text": "**GEO matters because customers are asking AI tools who to use, and fewer of them click through from Google when an AI summary appears.** Both changes affect a small business more than a household name, because people may not know you exist unless something names you."
+      },
+      {
+        "type": "p",
+        "text": "[BrightLocal](https://www.brightlocal.com/research/local-consumer-review-survey/)'s Local Consumer Review Survey 2026 found that use of ChatGPT and other generative AI tools for local business recommendations rose from 6% to 45% in a year. It surveys consumers in the United States, so treat it as a signal of direction if you trade in the UK."
+      },
+      {
+        "type": "image",
+        "src": "/insights/geosb-3.jpg",
+        "alt": "BrightLocal chart showing generative AI tools used by 45% of consumers for local business recommendations in 2026, up from 6% in 2025, behind Google at 71% and Facebook at 49%",
+        "caption": "Sources consumers use for local business recommendations, 2026 against 2025. Chart: BrightLocal, Local Consumer Review Survey 2026."
+      },
+      {
+        "type": "p",
+        "text": "Clicks are changing too. [Pew Research Center](https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/) studied the Google searches of 900 US adults from March 2025. People clicked a normal result in 8% of visits when an AI summary appeared, and in 15% of visits when it did not."
+      },
+      {
+        "type": "image",
+        "src": "/insights/geosb-5.jpg",
+        "alt": "Pew Research Center chart showing Google users clicked a search result on 8% of pages with an AI summary and 15% of pages without one",
+        "caption": "What Google users did next, with and without an AI summary. Chart: Pew Research Center."
+      },
+      {
+        "type": "p",
+        "text": "For your business, that means the answer itself is becoming a shop window. If you are named in it, you are in the running. If you are missing, a ranking further down the page may never be seen."
+      },
+      {
+        "type": "h2",
+        "text": "How do AI tools choose which small business to recommend?"
+      },
+      {
+        "type": "p",
+        "text": "**AI tools lean on what they can find and confirm: your website, business listings, reviews and mentions on other sites.** No company publishes a full recipe, and answers change from one search to the next. You can still see the raw material by asking the same question in two places."
+      },
+      {
+        "type": "p",
+        "text": "We ran a small test on 23 December 2026. First we searched Google UK for \"accountant near leeds for small business\". The local results led with firms showing high star ratings, review counts and clear categories."
+      },
+      {
+        "type": "image",
+        "src": "/insights/geosb-4.jpg",
+        "alt": "Google local results for accountant near Leeds for small business, showing a map and The Accounting Company Leeds rated 4.9 from 60 reviews",
+        "caption": "Google UK local results, 23 December 2026. Results vary by location and time."
+      },
+      {
+        "type": "p",
+        "text": "Then we asked ChatGPT, with web search on, to recommend three accountants for small businesses in Leeds and give reasons. It named three firms, and quoted a star rating and review count for each. One of them, The Accounting Company Leeds, also led Google's local results, with the same 4.9 rating from 60 reviews."
+      },
+      {
+        "type": "image",
+        "src": "/insights/geosb-6.jpg",
+        "alt": "ChatGPT answer recommending three accountants for small businesses in Leeds, each with a star rating, review count, services, address and website link",
+        "caption": "ChatGPT's answer to our prompt, 23 December 2026. This is one test, shown as an example and not as a ranking of firms."
+      },
+      {
+        "type": "p",
+        "text": "One test proves no rule, but it shows what to work on. The answer used services, the types of client served, an address, a phone number, reviews and a website link. Every one of those is something a small business controls or can influence."
+      },
+      {
+        "type": "callout",
+        "variant": "takeaway",
+        "text": "Before an AI tool can recommend you, the facts about you need to be written down, matching and easy to confirm."
+      },
+      {
+        "type": "h2",
+        "text": "Is generative engine optimization for small business different from SEO?"
+      },
+      {
+        "type": "p",
+        "text": "**Generative engine optimization for small business builds on SEO and does not replace it.** Google Search Central says there are no extra technical requirements to appear in AI Overviews or AI Mode: a page needs to be indexed and eligible to show with a snippet. Good SEO is the entry ticket."
+      },
+      {
+        "type": "p",
+        "text": "What changes is where you look for results, and how much weight sits outside your own site."
+      },
+      {
+        "type": "table",
+        "head": [
+          "",
+          "Classic SEO",
+          "GEO"
+        ],
+        "rows": [
+          [
+            "What you win",
+            "A position in the results",
+            "A mention or citation in an answer"
+          ],
+          [
+            "What it reads",
+            "Mostly your pages and links",
+            "Your pages, profiles, reviews and other sites"
+          ],
+          [
+            "How you check",
+            "Rankings, clicks, enquiries",
+            "Prompt tests, AI referrals, enquiries"
+          ],
+          [
+            "First job",
+            "Pages that match searches",
+            "Clear facts that answer whole questions"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Our comparison of [GEO vs SEO](/insights/geo-vs-seo) goes further into the differences."
+      },
+      {
+        "type": "h2",
+        "text": "Is AI SEO for small business the same thing?"
+      },
+      {
+        "type": "p",
+        "text": "**People use AI SEO for small business to mean two things: using AI tools to do SEO work, and getting found inside AI answers.** Only the second is GEO. Check which one an agency or app means before you pay for it."
+      },
+      {
+        "type": "p",
+        "text": "Google UK's AI Overview for \"ai seo for small business\" covered both in one definition: using AI tools and workflows to rank in search engines, and getting recommended inside AI answers."
+      },
+      {
+        "type": "image",
+        "src": "/insights/geosb-2.jpg",
+        "alt": "Google UK AI Overview for ai seo for small business, covering both using AI tools to rank and getting recommended in AI answers",
+        "caption": "Google UK results for \"ai seo for small business\", 23 December 2026. AI Overviews can contain mistakes."
+      },
+      {
+        "type": "p",
+        "text": "AI writing tools can save you time on drafts. They do not know your prices, your service area or how you handle a difficult job. Add those yourself and check every line before it goes live."
+      },
+      {
+        "type": "h2",
+        "text": "How much should a small business budget for GEO?"
+      },
+      {
+        "type": "p",
+        "text": "**You can start GEO with a few hours a month and no new software.** The first jobs are free: your website, your Google Business Profile, your reviews and a spreadsheet of test questions. Money comes in when you want more content, technical help or coverage on other sites."
+      },
+      {
+        "type": "p",
+        "text": "The split below is our suggestion for planning time. It is not a benchmark, so adjust it to your business."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Budget level",
+          "What you do",
+          "Where it suits"
+        ],
+        "rows": [
+          [
+            "Time only",
+            "Fix business details, complete profiles, answer common questions, ask for reviews, run monthly prompt checks",
+            "One location, a short list of services"
+          ],
+          [
+            "Time plus one-off help",
+            "All of the above, with a technical check and structured data set up by a specialist",
+            "A website you cannot edit yourself, or one that loads badly"
+          ],
+          [
+            "Monthly support",
+            "Ongoing content, digital PR, tracking and reporting by an agency or freelancer",
+            "Several services or locations, or a crowded market"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "If you are pricing monthly support, our guide to [GEO and AEO agency pricing](/insights/geo-agency-pricing) sets out the published UK and US figures."
+      },
+      {
+        "type": "h2",
+        "text": "What are the first GEO steps for a small business?"
+      },
+      {
+        "type": "p",
+        "text": "**Start with access, then facts, then answers, then proof.** Work through these in order, because a great page does little if crawlers cannot read it."
+      },
+      {
+        "type": "h3",
+        "text": "1. Can search and AI crawlers read your website?"
+      },
+      {
+        "type": "p",
+        "text": "Open yourdomain.com/robots.txt and look for anything that blocks Googlebot, Bingbot or OAI-SearchBot, the crawler OpenAI uses for ChatGPT search. Some hosting and security services block AI bots by default, so check those settings too."
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "lead": "Check indexing.",
+            "text": "In Google Search Console, inspect your main service pages and confirm they are on Google."
+          },
+          {
+            "lead": "Use real text.",
+            "text": "Put prices, areas, hours and services in normal page text, not only in images or PDFs."
+          },
+          {
+            "lead": "Test on a phone.",
+            "text": "If a page is slow or hard to use for a customer, fix that first."
+          }
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "2. Is your Google Business Profile complete?"
+      },
+      {
+        "type": "p",
+        "text": "For a local business, your profile is often the clearest record of who you are. Google says local results depend on relevance, distance and prominence, and a full profile helps with relevance."
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "lead": "Pick the right main category.",
+            "text": "Choose the one that matches what you earn most from."
+          },
+          {
+            "lead": "Fill in every service.",
+            "text": "Add your service area, opening hours, phone number and website."
+          },
+          {
+            "lead": "Keep it alive.",
+            "text": "Add recent photos and update holiday hours."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Our [local SEO checklist](/insights/local-seo-checklist) has the full list of profile and listing tasks."
+      },
+      {
+        "type": "h3",
+        "text": "3. Do your pages answer whole questions?"
+      },
+      {
+        "type": "p",
+        "text": "People ask AI tools long questions, such as who can do a certain job, in a certain place, for a certain kind of customer. Give each main service its own page and answer the question in the first two sentences."
+      },
+      {
+        "type": "rewrite",
+        "title": "Answer-first rewrite (illustrative example)",
+        "before": "Welcome to our family business. We have a passion for quality and a commitment to every client.",
+        "after": "We clean commercial kitchens in Bristol and Bath, mainly for cafes, pubs and school caterers. A standard visit covers canopies, filters and ductwork, and we work evenings so you do not lose service hours."
+      },
+      {
+        "type": "p",
+        "text": "The second version names the service, the places, the customers and a practical detail. A customer can act on it, and so can an AI tool."
+      },
+      {
+        "type": "h3",
+        "text": "4. Are your reviews recent and detailed?"
+      },
+      {
+        "type": "p",
+        "text": "Reviews are proof that someone else agrees with you. [BrightLocal](https://www.brightlocal.com/research/local-consumer-review-survey/) found that 47% of consumers will not use a business with fewer than 20 reviews, and 74% only care about reviews from the last three months."
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "lead": "Ask after every finished job.",
+            "text": "Send a direct review link while the work is fresh."
+          },
+          {
+            "lead": "Invite detail.",
+            "text": "Ask customers to mention what you did and where, in their own words. Never write reviews for them or offer rewards."
+          },
+          {
+            "lead": "Reply to each one.",
+            "text": "A short, specific reply shows the business is active."
+          }
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "5. Do other sites describe you the same way?"
+      },
+      {
+        "type": "p",
+        "text": "Check that your name, address, phone number and services match on directories, trade bodies, supplier pages and social profiles. Then earn a few real mentions: a local news story, a trade association listing, a partner's case page or a talk at a business group."
+      },
+      {
+        "type": "h3",
+        "text": "6. What do AI tools say about you today?"
+      },
+      {
+        "type": "p",
+        "text": "Write down ten questions a customer might ask. Run them in ChatGPT, Gemini and Google, and record who is named, what is said and which sites are cited. This is your starting line. Our guides to [ranking in ChatGPT](/insights/how-to-rank-in-chatgpt), [ranking in Claude](/insights/how-to-rank-in-claude) and [Gemini SEO](/insights/gemini-seo) cover each tool in more detail."
+      },
+      {
+        "type": "h2",
+        "text": "Should you do GEO yourself or hire help?"
+      },
+      {
+        "type": "p",
+        "text": "**Do the parts that need your knowledge yourself, and hire for the parts that need specialist skill or steady hours.** No agency knows your customers' questions as well as the person who answers the phone."
+      },
+      {
+        "type": "compare",
+        "columns": [
+          {
+            "title": "Keep in-house",
+            "tone": "good",
+            "items": [
+              "Listing real customer questions",
+              "Confirming prices, areas and services",
+              "Asking for and replying to reviews",
+              "Photos and business updates",
+              "The monthly prompt check"
+            ]
+          },
+          {
+            "title": "Consider hiring for",
+            "tone": "neutral",
+            "items": [
+              "Fixing crawling, speed and indexing problems",
+              "Structured data such as LocalBusiness markup",
+              "Writing service pages and guides at volume",
+              "Digital PR and relevant links",
+              "Tracking across many prompts, services or locations"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "If you hire, ask what will be delivered each month, which prompts will be tracked and who owns your website, analytics and business profile. Be careful with any promise of a guaranteed place in AI answers. Nobody controls what these tools say."
+      },
+      {
+        "type": "h2",
+        "text": "How do you know if GEO is working?"
+      },
+      {
+        "type": "p",
+        "text": "**Track whether you are named, whether people arrive from AI tools and whether enquiries rise.** A single screenshot of a good answer is not a result, because the next person may see something different."
+      },
+      {
+        "type": "table",
+        "head": [
+          "What to track",
+          "Where",
+          "How often"
+        ],
+        "rows": [
+          [
+            "Are you named for your ten questions?",
+            "ChatGPT, Gemini, Google",
+            "Monthly"
+          ],
+          [
+            "Is what they say correct?",
+            "The same answers",
+            "Monthly"
+          ],
+          [
+            "Visits from AI tools",
+            "Google Analytics 4 referrals",
+            "Monthly"
+          ],
+          [
+            "Searches for your business name",
+            "Google Search Console",
+            "Monthly"
+          ],
+          [
+            "Calls, forms and bookings",
+            "Your own records",
+            "Weekly"
+          ],
+          [
+            "How did you hear about us?",
+            "Ask every new customer",
+            "Always"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "The last row costs nothing and catches what analytics misses. Someone who reads your name in an AI answer may search for you later and look like an ordinary visitor."
+      },
+      {
+        "type": "h2",
+        "text": "How long does GEO take for a small business?"
+      },
+      {
+        "type": "p",
+        "text": "**Plan in months, not days.** Fixing wrong details or a blocked crawler can show an effect soon after the pages are read again. Reviews, mentions and new pages build up over longer. Judge the work at three and six months against your starting line. Our guide to [how long SEO takes](/insights/how-long-does-seo-take) explains the timeline."
+      },
+      {
+        "type": "h2",
+        "text": "What mistakes should small businesses avoid with GEO?"
+      },
+      {
+        "type": "p",
+        "text": "**The common mistake is buying a shortcut before fixing the basics.** A tool or package cannot make up for missing facts."
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "lead": "Publishing dozens of thin AI-written pages.",
+            "text": "A few useful pages that reflect real experience are worth more."
+          },
+          {
+            "lead": "Changing your business name to add keywords.",
+            "text": "It breaks Google's profile guidelines and confuses your records."
+          },
+          {
+            "lead": "Blocking crawlers without knowing it.",
+            "text": "Check robots.txt and your security settings after any website change."
+          },
+          {
+            "lead": "Testing once and stopping.",
+            "text": "Answers move, so keep the monthly check."
+          }
+        ]
+      },
+      {
+        "type": "checklist",
+        "title": "Your first month of GEO",
+        "items": [
+          "**Week 1:** check crawler access and indexing for your main pages.",
+          "**Week 2:** complete your Google Business Profile and correct mismatched details.",
+          "**Week 3:** rewrite your top service page so it answers the main question first.",
+          "**Week 4:** start asking for reviews and record your first prompt check."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "What is GEO for a small business?",
+        "a": "GEO, or generative engine optimisation, is the work of making your business easy for AI tools to find, understand and recommend. It covers your website, business profiles, reviews and mentions on other sites."
+      },
+      {
+        "q": "Is GEO replacing SEO?",
+        "a": "No. Google says a page needs to be indexed and eligible for a snippet to appear in its AI features, so SEO remains the base. GEO adds clear answers, matching facts and outside proof."
+      },
+      {
+        "q": "Can I do GEO myself?",
+        "a": "Yes, for the first steps. You can complete your profile, fix your details, answer customer questions on your pages, ask for reviews and run monthly prompt checks."
+      },
+      {
+        "q": "Do I need special schema or an llms.txt file?",
+        "a": "Google says AI features need no special schema. Standard structured data is still good housekeeping, and an llms.txt file is optional rather than a ranking lever."
+      },
+      {
+        "q": "Does a small business need a website for GEO?",
+        "a": "A website is the one place where you control every fact about your business. Profiles and directories help, and a site gives AI tools a detailed source to read and cite."
+      }
+    ]
   }
 ];
 
