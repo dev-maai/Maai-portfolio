@@ -38282,6 +38282,335 @@ const ALL_POSTS = [
         "a": "It can be a good start. Add separate service pages when you offer several services or serve several areas."
       }
     ]
+  },
+  {
+    "slug": "is-ai-content-bad-for-seo",
+    "seoTitle": "Is AI Content Bad for SEO in 2027? What Google Says",
+    "title": "Is AI Content Bad for SEO in 2027?",
+    "description": "Is AI content bad for SEO? No, not by itself. See Google's policy, what the data shows, how to check your site in Search Console and how to use AI safely.",
+    "date": "2026-12-24",
+    "author": "team",
+    "topics": [
+      "SEO - Begins",
+      "AEO/GEO"
+    ],
+    "industries": [],
+    "image": "/insights/is-ai-content-bad-for-seo-banner.jpg",
+    "intro": "Is AI content bad for SEO? Not by itself. Google judges whether a page helps the person reading it, and acts against pages produced in bulk to game rankings, however they were written. This guide covers the policy in plain English, what a large study found, how to check whether your own site has a problem and how to use AI without creating one.",
+    "tldr": [
+      "Google does not ban AI content. Its spam policy targets scaled content made mainly to manipulate rankings, whether people or tools wrote it.",
+      "An Ahrefs study of 600,000 pages found a correlation of 0.011 between AI content share and ranking position, which is effectively none.",
+      "In the same study, 86.5% of top-ranking pages contained some AI-generated content.",
+      "Check Search Console for manual actions first, then compare clicks and pages before and after any drop.",
+      "Use AI for research, outlines and editing, and have a person who knows the subject check and add to every page."
+    ],
+    "body": [
+      {
+        "type": "h2",
+        "text": "Is AI content bad for SEO?"
+      },
+      {
+        "type": "p",
+        "text": "**No. AI content is not bad for SEO because of how it was made.** It becomes a problem when it is thin, inaccurate, copied in all but wording, or published in bulk to catch searches. The same is true of human writing."
+      },
+      {
+        "type": "p",
+        "text": "Google UK's AI Overview for this question, on 24 December 2026, said much the same: AI content is fine when it is helpful, accurate and reviewed by a person."
+      },
+      {
+        "type": "image",
+        "src": "/insights/aic-1.jpg",
+        "alt": "Google UK AI Overview for is ai content bad for seo, answering that AI content is not inherently bad when it is helpful, accurate and reviewed by a human",
+        "caption": "Google UK results for \"is ai content bad for seo\", 24 December 2026. AI Overviews can contain mistakes."
+      },
+      {
+        "type": "h2",
+        "text": "Does Google penalise AI generated content?"
+      },
+      {
+        "type": "p",
+        "text": "**Google does not penalise AI generated content simply for being AI generated.** Google Search Central's guidance says that appropriate use of AI or automation is not against its guidelines. What its spam policies do cover is scaled content abuse."
+      },
+      {
+        "type": "p",
+        "text": "Scaled content abuse means making many pages mainly to manipulate search rankings and not to help people. Google's policy says this applies \"no matter how it's created\"."
+      },
+      {
+        "type": "image",
+        "src": "/insights/aic-2.jpg",
+        "alt": "Google Search Central spam policy listing examples of scaled content abuse, the first being using generative AI tools to make many pages without adding value",
+        "caption": "Google's examples of scaled content abuse, from its spam policies, checked 24 December 2026."
+      },
+      {
+        "type": "p",
+        "text": "The first example in that list names generative AI tools, and the important words are \"without adding value\". Publishing one well-checked guide drafted with AI is a different act from publishing 500 near-identical town pages overnight."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Lower risk",
+          "Higher risk"
+        ],
+        "rows": [
+          [
+            "AI drafts, a person who knows the subject edits",
+            "Pages published straight from a prompt"
+          ],
+          [
+            "A page for a real customer question",
+            "A page for every keyword variation"
+          ],
+          [
+            "Your own examples, prices and process added",
+            "Rewording of what already ranks"
+          ],
+          [
+            "Facts and links checked",
+            "Figures nobody has verified"
+          ],
+          [
+            "A steady pace you can review",
+            "Hundreds of pages at once"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "What does the data say about AI content and rankings?"
+      },
+      {
+        "type": "p",
+        "text": "**A large study found no meaningful link between using AI and ranking higher or lower.** In July 2025, [Ahrefs](https://ahrefs.com/blog/ai-generated-content-does-not-hurt-your-google-rankings/) analysed 600,000 pages taken from the top 20 results for 100,000 keywords."
+      },
+      {
+        "type": "p",
+        "text": "Its detector classed 4.6% of pages as pure AI, 13.5% as pure human and 81.9% as a mix. That means 86.5% of the ranking pages contained some AI-generated content."
+      },
+      {
+        "type": "image",
+        "src": "/insights/aic-3.jpg",
+        "alt": "Ahrefs pie chart of pages in the top 20 Google results: 4.6 percent pure AI, 13.5 percent pure human and 81.9 percent a mix of human and AI",
+        "caption": "How pages in the top 20 results were created, according to Ahrefs' AI detector. Chart: Ahrefs, July 2025."
+      },
+      {
+        "type": "p",
+        "text": "The correlation between AI content share and ranking position was 0.011, which is effectively zero. Ahrefs also noted that pure AI pages rarely reached the number one spot, and that AI detectors can be wrong. Treat the figures as a strong signal, not proof."
+      },
+      {
+        "type": "h2",
+        "text": "How can you check whether AI content has affected your site?"
+      },
+      {
+        "type": "p",
+        "text": "**Start in Google Search Console, because it tells you more than a detector score.** If you have not set it up, follow our [Google Search Console guide](/insights/google-search-console-guide)."
+      },
+      {
+        "type": "h3",
+        "text": "1. Is there a manual action?"
+      },
+      {
+        "type": "p",
+        "text": "Open Security and Manual Actions, then Manual actions. If Google has taken manual action against your site, it is listed there with the reason. \"No issues detected\" means there is none."
+      },
+      {
+        "type": "image",
+        "src": "/insights/aic-4.jpg",
+        "alt": "Google Search Console Manual actions report for maai.agency showing No issues detected",
+        "caption": "The Manual actions report for our own site, maai.agency, on 24 December 2026."
+      },
+      {
+        "type": "h3",
+        "text": "2. Did clicks or impressions fall?"
+      },
+      {
+        "type": "ol",
+        "items": [
+          {
+            "lead": "Open Performance.",
+            "text": "Choose search results and set a range of at least six months."
+          },
+          {
+            "lead": "Find the date of any drop.",
+            "text": "Then compare the periods before and after it."
+          },
+          {
+            "lead": "Look at pages.",
+            "text": "See whether the fall sits in pages you produced with AI or across the whole site."
+          },
+          {
+            "lead": "Check what else changed.",
+            "text": "Seasonality, a redesign, broken redirects and Google's announced updates can all move traffic."
+          }
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "3. Are the new pages being indexed?"
+      },
+      {
+        "type": "p",
+        "text": "Open the Pages report and look for a growing number of URLs marked as crawled or discovered but not indexed. That can happen for several reasons, and many very similar pages is one worth checking."
+      },
+      {
+        "type": "callout",
+        "variant": "note",
+        "text": "A traffic fall on its own does not prove Google penalised your AI content. Look for a pattern in specific pages before you delete anything."
+      },
+      {
+        "type": "h2",
+        "text": "How do you fix weak AI content?"
+      },
+      {
+        "type": "p",
+        "text": "**Improve the pages worth keeping and remove the ones that serve nobody.**"
+      },
+      {
+        "type": "cards",
+        "items": [
+          {
+            "title": "Keep and improve",
+            "text": "Pages that answer a real question. Add first-hand detail, correct facts and name who checked them."
+          },
+          {
+            "title": "Merge",
+            "text": "Several thin pages on one topic. Combine them and redirect the old addresses."
+          },
+          {
+            "title": "Remove",
+            "text": "Pages with no purpose for a reader. Remove them or keep them out of search."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Recovery takes time, because Google has to crawl and reassess the pages. Record what you changed and when."
+      },
+      {
+        "type": "h2",
+        "text": "How much AI content is too much?"
+      },
+      {
+        "type": "p",
+        "text": "**There is no published percentage that is safe or unsafe.** Google's guidance does not set a share of a page that may be written with AI. The better test is whether each page earns its place on your site."
+      },
+      {
+        "type": "p",
+        "text": "A page earns its place when it answers a question a customer has, adds something they would not get elsewhere and is correct. A page written entirely by hand can fail all three. A page drafted with AI and reworked by someone who knows the job can pass all three."
+      },
+      {
+        "type": "p",
+        "text": "Volume matters when it outruns checking. If you can only review four articles properly in a month, publish four. A batch nobody has read is where wrong prices, invented services and near-duplicate pages slip through."
+      },
+      {
+        "type": "h2",
+        "text": "What does useful AI-assisted content look like?"
+      },
+      {
+        "type": "p",
+        "text": "**It says something only your business could say.** AI tools write from patterns in what is already online, so a first draft tends to sound like every other page on the topic. Your job is to add what the tool cannot know."
+      },
+      {
+        "type": "rewrite",
+        "title": "From generic draft to useful page (illustrative example)",
+        "before": "Regular boiler servicing is important for efficiency and safety. A qualified engineer can identify issues early and help extend the life of your system.",
+        "after": "Our service visit takes about an hour. We check the flue, pressure, seals and controls, show you anything worn and give you a written price before replacing it. Book in late summer and you avoid the first cold week rush."
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "lead": "Real detail.",
+            "text": "How long it takes, what is checked and what happens next."
+          },
+          {
+            "lead": "A named limit.",
+            "text": "Say when your advice does not apply or when to call a specialist."
+          },
+          {
+            "lead": "Your evidence.",
+            "text": "Photos of your own work, questions you have been asked and results you can prove."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "How can a small business use AI safely for content?"
+      },
+      {
+        "type": "p",
+        "text": "**Let AI speed up the work and keep a person responsible for what is published.** Your knowledge of customers is the part no tool can supply."
+      },
+      {
+        "type": "flow",
+        "steps": [
+          {
+            "label": "Question",
+            "text": "Start from something a customer really asked."
+          },
+          {
+            "label": "Draft",
+            "text": "Use AI for research notes, an outline or a first pass."
+          },
+          {
+            "label": "Add",
+            "text": "Put in your examples, prices, photos and process."
+          },
+          {
+            "label": "Check",
+            "text": "Verify every fact, figure and link."
+          },
+          {
+            "label": "Publish",
+            "text": "Name the author or team, and date it."
+          }
+        ]
+      },
+      {
+        "type": "checklist",
+        "title": "Before you publish",
+        "items": [
+          "**Would a customer learn something** they could not get from the pages already ranking?",
+          "**Has someone who does the work read it?**",
+          "**Is every number sourced** and every quote real?",
+          "**Does it sound like your business?**",
+          "**Would you be happy to say it** to a customer in person?"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "These habits also support trust signals, which our guide to [E-E-A-T](/insights/e-e-a-t) explains. If you are wondering what AI means for the wider channel, read [will AI replace SEO](/insights/will-ai-replace-seo)."
+      },
+      {
+        "type": "h2",
+        "text": "Does AI content affect visibility in AI answers?"
+      },
+      {
+        "type": "p",
+        "text": "**The same quality questions apply.** AI assistants need clear, correct and distinctive information to quote. A page that repeats what hundreds of others say gives them little reason to choose yours. Our guide to [GEO for small business](/insights/geo-for-small-business) covers what to do next."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Is AI content bad for SEO?",
+        "a": "Not by itself. Thin, inaccurate or mass-produced content is the risk, whether a person or a tool wrote it."
+      },
+      {
+        "q": "Does Google penalise AI generated content?",
+        "a": "Not for being AI generated. Google's spam policies act against scaled content made mainly to manipulate rankings, however it was created."
+      },
+      {
+        "q": "Can Google detect AI content?",
+        "a": "Google's published guidance focuses on quality and intent, not on whether a tool was used. Do not rely on a detector score to judge your pages."
+      },
+      {
+        "q": "Should I delete all my AI-written pages?",
+        "a": "No. Review them first. Keep and improve useful pages, merge overlapping ones and remove those that do nothing for a reader."
+      },
+      {
+        "q": "Do I need to disclose that I used AI?",
+        "a": "Google suggests explaining how content was made where readers would reasonably expect it. Check any legal or industry rules that apply to you."
+      }
+    ]
   }
 ];
 
