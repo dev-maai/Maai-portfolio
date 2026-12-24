@@ -37720,7 +37720,7 @@ const ALL_POSTS = [
       {
         "type": "image",
         "src": "/insights/lbai-3.jpg",
-        "alt": "ChatGPT answer recommending three Sheffield dog groomers, with ratings, review counts and reasons such as gentle handling for nervous dogs",
+        "alt": "ChatGPT answer to a request for three Sheffield dog groomers, showing the first two picks with ratings, review counts and reasons such as gentle handling for nervous dogs",
         "caption": "ChatGPT's answer to our prompt, 23 December 2026. One test, shown as an example and not as a ranking of groomers."
       },
       {
@@ -37919,6 +37919,367 @@ const ALL_POSTS = [
       {
         "q": "How long does it take to appear in AI answers?",
         "a": "There is no set time. Corrected facts can be picked up once pages are read again, while reviews and mentions build over months."
+      }
+    ]
+  },
+  {
+    "slug": "does-my-business-need-a-website",
+    "seoTitle": "Does My Business Need a Website? CMS Options for 2027",
+    "title": "Do I Need a Website for My Small Business in 2027? CMS Platforms Compared",
+    "description": "Does my business need a website? For most, yes. See why it matters for Google and AI search, and compare WordPress, Webflow, Wix, Squarespace and Shopify.",
+    "date": "2026-12-24",
+    "author": "team",
+    "topics": [
+      "Everything Marketing",
+      "AEO/GEO"
+    ],
+    "industries": [],
+    "image": "/insights/does-my-business-need-a-website-banner.jpg",
+    "intro": "\"Does my business need a website if customers already find me on social media?\" For most small businesses the answer is yes. A website is the one place online where you decide what is said, and it gives Google and AI tools a detailed source about you. This guide explains when you can wait, what a site does for search, and how the main platforms compare.",
+    "tldr": [
+      "You are not legally required to have a website to trade, but most small businesses benefit from owning one.",
+      "BrightLocal's 2026 survey found that 54% of consumers visit a business's website after reading positive reviews.",
+      "A website gives search engines and AI tools detail that a social profile or listing cannot hold.",
+      "WordPress is the most used content management system, and Shopify, Wix, Squarespace and Webflow each suit different needs.",
+      "Pick the platform your team can keep up to date, and make sure you own the domain and the content."
+    ],
+    "body": [
+      {
+        "type": "h2",
+        "text": "Does my business need a website?"
+      },
+      {
+        "type": "p",
+        "text": "**Most businesses do, once they are past testing an idea.** A website lets customers check you are real, see what you offer and contact you at any hour. It is also yours: a social platform can change its rules or reach at any time."
+      },
+      {
+        "type": "p",
+        "text": "Google UK's AI Overview for this question, on 24 December 2026, gave a similar answer: not legally, though for most businesses a website is worth having."
+      },
+      {
+        "type": "image",
+        "src": "/insights/webs-1.jpg",
+        "alt": "Google UK AI Overview for does my business need a website, answering that it is not a legal requirement but is worth it for most businesses",
+        "caption": "Google UK results for \"does my business need a website\", 24 December 2026. AI Overviews can contain mistakes."
+      },
+      {
+        "type": "h3",
+        "text": "When can you manage without one?"
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "lead": "You are testing an idea.",
+            "text": "A social page or marketplace listing can be enough while you learn whether people will buy."
+          },
+          {
+            "lead": "All your work comes through one platform.",
+            "text": "Though that leaves your income tied to its rules."
+          },
+          {
+            "lead": "You are fully booked from referrals.",
+            "text": "A simple one-page site still helps people who were given your name check you out."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Why does a website matter for Google and AI search?"
+      },
+      {
+        "type": "p",
+        "text": "**A website gives search engines and AI tools facts in your own words, with room for detail.** A listing holds your name, category and hours. A site can explain each service, the areas you cover, how pricing works and the questions people ask before they buy."
+      },
+      {
+        "type": "p",
+        "text": "It also supports the decision after someone finds you. [BrightLocal](https://www.brightlocal.com/research/local-consumer-review-survey/)'s Local Consumer Review Survey 2026, which surveys US consumers, found that 54% of people go on to visit a business's website after reading positive reviews."
+      },
+      {
+        "type": "stats",
+        "items": [
+          {
+            "value": "54%",
+            "label": "of consumers visit a business's website after reading positive reviews"
+          }
+        ],
+        "source": {
+          "label": "BrightLocal, Local Consumer Review Survey 2026 (US consumers)"
+        }
+      },
+      {
+        "type": "p",
+        "text": "Google says a page needs to be indexed and eligible to show with a snippet to appear as a link in AI Overviews or AI Mode. If you have no page, there is nothing of yours to show. Our guides to [GEO for small business](/insights/geo-for-small-business) and [getting your business on ChatGPT](/insights/how-to-get-my-business-on-chatgpt) explain what to do around the site."
+      },
+      {
+        "type": "table",
+        "head": [
+          "",
+          "Website",
+          "Social profile",
+          "Business listing"
+        ],
+        "rows": [
+          [
+            "Who controls it",
+            "You",
+            "The platform",
+            "The platform, with your edits"
+          ],
+          [
+            "Room for detail",
+            "As much as you need",
+            "Short posts and a bio",
+            "Set fields"
+          ],
+          [
+            "Good for",
+            "Explaining and converting",
+            "Staying visible to followers",
+            "Being found nearby"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "These work together. Keep the listing and the profile, and send people to a site that answers the rest."
+      },
+      {
+        "type": "h2",
+        "text": "What is the best CMS for small business?"
+      },
+      {
+        "type": "p",
+        "text": "**There is no single best CMS for small business: the right one depends on what you sell and who will update it.** A CMS, or content management system, is the software you use to build and edit your site. Hosted website builders bundle it with hosting."
+      },
+      {
+        "type": "p",
+        "text": "Google UK's AI Overview for \"best cms for small business\" put WordPress first for flexibility, and named Shopify, Squarespace and Wix for owners who want less maintenance."
+      },
+      {
+        "type": "image",
+        "src": "/insights/webs-2.jpg",
+        "alt": "Google UK AI Overview for best cms for small business, naming WordPress as best overall and Shopify, Squarespace and Wix for low maintenance",
+        "caption": "Google UK results for \"best cms for small business\", 24 December 2026. AI Overviews can contain mistakes."
+      },
+      {
+        "type": "p",
+        "text": "For scale, [W3Techs](https://w3techs.com/technologies/overview/content_management) reported in December 2026 that WordPress was used by 37.6% of all websites it surveys, followed by Shopify at 5.6%, Wix at 4.1%, Squarespace at 2.4% and Webflow at 0.8%."
+      },
+      {
+        "type": "image",
+        "src": "/insights/webs-3.jpg",
+        "alt": "W3Techs chart of content management system usage in December 2026 showing WordPress on 37.6 percent of websites, Shopify 5.6, Wix 4.1 and Squarespace 2.4 percent",
+        "caption": "Share of websites using each system (grey) and share among sites with a known CMS (green). Chart: W3Techs, December 2026."
+      },
+      {
+        "type": "h2",
+        "text": "How do WordPress, Webflow, Wix, Squarespace and Shopify compare?"
+      },
+      {
+        "type": "p",
+        "text": "**Each of the five is a sound choice for the right job.** The table below is our summary of where each tends to fit."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Platform",
+          "What it is",
+          "Tends to suit",
+          "Plan for"
+        ],
+        "rows": [
+          [
+            "WordPress",
+            "Open source CMS you host, with themes and plugins",
+            "Service businesses and content-led sites that want flexibility",
+            "Hosting, updates and backups"
+          ],
+          [
+            "Webflow",
+            "Visual design tool with a built-in CMS and hosting",
+            "Teams that want custom design without much code",
+            "A learning curve"
+          ],
+          [
+            "Wix",
+            "Hosted drag-and-drop website builder",
+            "Owners building their own site quickly",
+            "Working within its tools"
+          ],
+          [
+            "Squarespace",
+            "Hosted builder with designed templates",
+            "Portfolios, studios, hospitality and small shops",
+            "Template-led layouts"
+          ],
+          [
+            "Shopify",
+            "Hosted ecommerce platform",
+            "Businesses whose main job is selling products online",
+            "Apps for extra features"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "If you are searching for the best website builder for small business, start with the three hosted builders and Shopify. Plans and prices change often, so check each provider's current page before you decide."
+      },
+      {
+        "type": "p",
+        "text": "Search interest gives another view of what owners are looking at. In Google Trends for the UK over the past year, Shopify drew the most searches of the five, with WordPress and Wix behind it, then Squarespace and Webflow."
+      },
+      {
+        "type": "image",
+        "src": "/insights/webs-4.jpg",
+        "alt": "Google Trends chart for the United Kingdom over 12 months comparing searches for WordPress, Wix, Squarespace, Shopify and Webflow, with Shopify highest on average",
+        "caption": "Google Trends, United Kingdom, past 12 months, checked 24 December 2026. It shows search interest, not market share or quality."
+      },
+      {
+        "type": "h2",
+        "text": "Which platform should you choose?"
+      },
+      {
+        "type": "p",
+        "text": "**Choose by the job your site has to do, then by who will look after it.**"
+      },
+      {
+        "type": "cards",
+        "items": [
+          {
+            "title": "You sell products",
+            "text": "Look at Shopify first, or WordPress with WooCommerce if you want more control."
+          },
+          {
+            "title": "You sell a local service",
+            "text": "Wix or Squarespace get you live quickly. WordPress suits you if you plan many service pages and guides."
+          },
+          {
+            "title": "Design is part of what you sell",
+            "text": "Squarespace for polished templates, or Webflow for custom layouts."
+          },
+          {
+            "title": "You have no time to maintain it",
+            "text": "Pick a hosted builder, where hosting and security updates are handled for you."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Storage operators have extra needs such as unit booking. Our guide to [self storage website design](/insights/self-storage-website-design) covers those."
+      },
+      {
+        "type": "h2",
+        "text": "What should a small business website include?"
+      },
+      {
+        "type": "p",
+        "text": "**Start with a few clear pages and add more as questions come in.**"
+      },
+      {
+        "type": "checklist",
+        "title": "Launch checklist",
+        "items": [
+          "**Home page** that says what you do, where and for whom in the first lines.",
+          "**One page for each main service or product range.**",
+          "**Contact details** that match your Google Business Profile exactly.",
+          "**Proof:** real reviews, photos, memberships and accreditations.",
+          "**Answers** to the questions customers ask before they buy.",
+          "**Basics:** works well on phones, loads quickly and uses HTTPS.",
+          "**Measurement:** Google Search Console and analytics set up in your own accounts."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Listings and local tasks sit alongside the site. Our [local SEO checklist](/insights/local-seo-checklist) lists them."
+      },
+      {
+        "type": "h2",
+        "text": "What website mistakes should a small business avoid?"
+      },
+      {
+        "type": "p",
+        "text": "**The common mistakes are about upkeep and facts more than design.** A simple site that is accurate and current does more for you than an elaborate one nobody updates."
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "lead": "Hiding the basics.",
+            "text": "A visitor should see what you do, where you work and how to reach you without hunting."
+          },
+          {
+            "lead": "Putting key details in images.",
+            "text": "Prices, areas and opening hours belong in normal text that people and search engines can read."
+          },
+          {
+            "lead": "Rebuilding without redirects.",
+            "text": "If page addresses change, send the old ones to the new ones so you keep visitors and search history."
+          },
+          {
+            "lead": "Letting it go stale.",
+            "text": "An old price list or a closed branch damages trust. Put a date in your diary to review the site every few months."
+          },
+          {
+            "lead": "Skipping measurement.",
+            "text": "Without Search Console and analytics you cannot tell which pages bring enquiries."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "What should you check before paying someone to build it?"
+      },
+      {
+        "type": "p",
+        "text": "**Make sure you will own the result.** Ask these questions before you sign."
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "lead": "Whose name is the domain in?",
+            "text": "It should be yours, with your own login."
+          },
+          {
+            "lead": "Can you edit the content yourself?",
+            "text": "Ask for a short handover on changing text, prices and photos."
+          },
+          {
+            "lead": "What does it cost each year?",
+            "text": "Include hosting, domain, plan fees and any paid plugins or apps."
+          },
+          {
+            "lead": "Can you move it later?",
+            "text": "Some hosted builders do not let you transfer the design elsewhere."
+          },
+          {
+            "lead": "Is SEO part of the build?",
+            "text": "Page titles, redirects from old addresses and indexing checks should be named in the quote."
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Does my business need a website if I have social media?",
+        "a": "In most cases, yes. Social profiles are useful for staying visible, but the platform controls them and they hold less detail than a site."
+      },
+      {
+        "q": "Is a website legally required for a small business in the UK?",
+        "a": "No, you can trade without one. If you do have one, rules on company details, privacy and cookies apply."
+      },
+      {
+        "q": "Which CMS is best for SEO?",
+        "a": "All five platforms here can produce pages that search engines index. Results depend more on useful content, clear structure, speed and accurate business details than on the platform."
+      },
+      {
+        "q": "Can I build a small business website myself?",
+        "a": "Yes. Hosted builders are made for that. Get help if you need custom features, are moving an existing site or want to protect current rankings."
+      },
+      {
+        "q": "Is a one-page website enough?",
+        "a": "It can be a good start. Add separate service pages when you offer several services or serve several areas."
       }
     ]
   }
