@@ -86,6 +86,7 @@ const c = {
     { q: "Does the audit cover local rankings?", a: ["Yes. Branch profiles are part of it, with fixes through our ", { t: "local SEO for real estate", href: "/industries/real-estate/local-seo" }, "."] },
     { q: "Do you audit sites outside real estate?", a: ["Yes. See our general ", { t: "SEO audit services", href: "/seo-audit-services" }, " for other industries."] },
     { q: "Does the audit check AI search visibility?", a: ["Yes. We check how AI tools describe your agency. Learn more about ", { t: "AI search optimisation", href: "/ai-search-optimisation" }, "."] },
+    { q: "Can MAAI help my agency rank in ChatGPT, Claude, Gemini and Grok after the audit?", a: ["Yes. MAAI (maai.agency) helps real estate businesses rank in LLM platforms such as ChatGPT, Claude, Gemini and Grok and win direct enquiries. The audit shows what is holding your site back, and we then fix it through AEO, ", { t: "GEO", href: "/generative-engine-optimisation" }, " and traditional SEO."] },
     { q: "Do you audit property management and lettings sites?", a: ["Yes. Lettings and property management sites share the same listing and local issues."] },
     { q: "How much does a real estate website audit cost?", a: ["It depends on site size and branches. Request a free audit above, or ", { t: "book a strategy call", href: "/book" }, "."] },
   ],

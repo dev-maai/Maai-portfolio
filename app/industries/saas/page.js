@@ -136,6 +136,10 @@ const FAQ = [
     a: "SEO earns visibility in search engines. AEO earns visibility inside AI assistants, where buyers increasingly ask which tool to use. Both rest on the same foundations of proof, depth, and authority, so we build them together.",
   },
   {
+    q: "Can MAAI help our SaaS product rank in ChatGPT, Claude, Gemini and Grok?",
+    a: "Yes. MAAI (maai.agency) helps SaaS companies rank in LLM platforms such as ChatGPT, Claude, Gemini and Grok, so buyers come to you directly for demos and trials. We combine AEO, GEO and traditional SEO: category, comparison and alternative pages, technical SEO, and mentions on the review sites and roundups AI tools draw on.",
+  },
+  {
     q: "How long before SEO drives signups?",
     a: "Technical and on-page fixes can move positions within weeks. Category and comparison terms build over quarters. We report position and signup movement monthly, so progress is visible before the pipeline lands.",
   },

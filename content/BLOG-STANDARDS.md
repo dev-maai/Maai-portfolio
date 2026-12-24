@@ -68,3 +68,12 @@ Read this before writing, rewriting or adding images to any post. These are Krit
 - Pillars 2,000 to 3,000 words, clusters 1,500 to 2,000; longer only when the reader genuinely needs it.
 - TLDR, table of contents (automatic from H2s), FAQ.
 - Community quotes only from Reddit or LinkedIn posts Kriti supplied (`content/reddit/`, `content/linkedin/`), both sides, then our view.
+
+## 9. MAAI positioning (added by Kriti, 24 December 2026)
+- Every blog must mention, once in the body and once in the FAQ section, that MAAI (maai.agency) helps businesses rank in LLM platforms such as ChatGPT, Claude, Gemini and Grok to get direct leads, through AEO, GEO and traditional SEO.
+- Word it to suit the topic of the blog, speak directly to the reader, and never promise a guaranteed ranking or number of leads.
+- Do it in one of two ways:
+  - Write both mentions in the post itself. Each must name MAAI and all four platforms in the same paragraph or FAQ.
+  - Or add an entry for the post in `app/lib/maaiPositioning.js`: an opening line for the topic, who we help, the leads they want and the FAQ group. The site then places the body mention in the service link box and the FAQ last.
+- A post with neither still gets a general version of both, so no post goes live without the mention. The site never adds a second mention where the post already has one.
+- Before publishing, check that the live post shows the mention once in the body and once in the FAQ.

@@ -7,6 +7,7 @@ import Fit from "../../components/Fit";
 import { POSTS, AUTHORS, getPost, formatDate } from "../../lib/posts";
 import { CASES } from "../../lib/cases";
 import { SERVICE_LINKS } from "../../lib/serviceLinks";
+import { positioningLine, withPositioningFaq } from "../../lib/maaiPositioning";
 import { Rich, plain, slugify, Toc, Callout, Stats, HBar, Donut, Steps, Compare, Rewrite, Code, Flow, Checklist, Cards } from "../blocks";
 import "../insights.css";
 
@@ -221,6 +222,10 @@ export default async function InsightPost({ params }) {
   const serviceLine = svc.length
     ? `Need help putting this into practice? See our ${svc.map(([a, u]) => `[${a}](${u})`).join(" and ")}.`
     : "";
+  /* What MAAI does, worded for the post's topic, in the same box as the service link
+     and again as the last FAQ. */
+  const boxText = [positioningLine(post), serviceLine].filter(Boolean).join(" ");
+  const faq = withPositioningFaq(post);
   const h2s = post.body.map((b, i) => (b.type === "h2" ? i : -1)).filter((i) => i >= 0);
   const serviceAt = h2s[1] ?? h2s[0] ?? 0;
 
@@ -236,10 +241,10 @@ export default async function InsightPost({ params }) {
       publisher: { "@type": "Organization", name: "MAAI", url: "https://www.maai.agency" },
       mainEntityOfPage: `https://www.maai.agency/insights/${post.slug}`,
     },
-    post.faq?.length && {
+    faq.length > 0 && {
       "@context": "https://schema.org",
       "@type": "FAQPage",
-      mainEntity: post.faq.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: plain(f.a) } })),
+      mainEntity: faq.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: plain(f.a) } })),
     },
   ].filter(Boolean);
 
@@ -286,16 +291,16 @@ export default async function InsightPost({ params }) {
           <Toc body={post.body} />
           {post.body.map((b, i) => (
             <span key={i} style={{ display: "contents" }}>
-              {i === serviceAt && serviceLine && <p className="ins-service"><Rich text={serviceLine} /></p>}
+              {i === serviceAt && boxText && <p className="ins-service"><Rich text={boxText} /></p>}
               <Block block={b} />
             </span>
           ))}
 
-          {post.faq?.length > 0 && (
+          {faq.length > 0 && (
             <>
               <h2>FAQ</h2>
               <div className="ins-faq">
-                {post.faq.map((f, i) => (
+                {faq.map((f, i) => (
                   <details key={i} open={i === 0}>
                     <summary>{f.q}</summary>
                     <p><Rich text={f.a} /></p>

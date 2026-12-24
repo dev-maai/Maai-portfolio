@@ -119,6 +119,10 @@ const FAQ = [
     a: "SEO earns visibility in traditional search engines. AEO earns visibility in AI answer engines, where buyers increasingly ask for supplier recommendations directly. Both draw on the same foundations of technical health, subject depth and external authority, so we build them together.",
   },
   {
+    q: "Can MAAI help our supply chain company rank in ChatGPT, Claude, Gemini and Grok?",
+    a: "Yes. MAAI (maai.agency) helps supply chain companies rank in LLM platforms such as ChatGPT, Claude, Gemini and Grok, so procurement, operations and finance teams find you and enquire with you directly. We combine AEO, GEO and traditional SEO: technical fixes, pages that answer each team's questions, link building and mentions on the trade sources AI tools trust.",
+  },
+  {
     q: "How long before we see results?",
     a: "Technical fixes can move positions within weeks. Content and authority work compounds over quarters. We report position movement monthly from Search Console, so you can see the trajectory before the revenue arrives.",
   },

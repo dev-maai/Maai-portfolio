@@ -86,6 +86,7 @@ const c = {
     { q: "Do you work with removals and self storage firms too?", a: ["Yes. Local search drives ", { t: "removals", href: "/industries/removals-and-relocations" }, " and ", { t: "self storage", href: "/industries/self-storage" }, " enquiries in the same way."] },
     { q: "How long does local SEO take for estate agents?", a: ["Profile fixes can show within weeks. Reviews and area pages build stronger rankings over a few months."] },
     { q: "Does local SEO help AI recommendations?", a: ["Yes. AI tools often use Google Business Profiles and reviews. Learn more about ", { t: "AI search optimisation", href: "/ai-search-optimisation" }, "."] },
+    { q: "Can MAAI help my branches rank in ChatGPT, Claude, Gemini and Grok?", a: ["Yes. MAAI (maai.agency) helps estate agents rank in LLM platforms such as ChatGPT, Claude, Gemini and Grok and win direct enquiries from local sellers and landlords. We combine AEO, ", { t: "GEO", href: "/generative-engine-optimisation" }, " and traditional local SEO, using each branch's Google Business Profile, reviews and area pages."] },
     { q: "How much does local SEO for estate agents cost?", a: ["It depends on the number of branches. ", { t: "Book a strategy call", href: "/book" }, " and we will scope it with you."] },
   ],
   ctaText: "Book a strategy call and we will show you where each branch ranks in the map pack today, and what to fix first.",

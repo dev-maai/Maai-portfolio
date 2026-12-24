@@ -139,6 +139,10 @@ const FAQ = [
     q: "What is AEO and how is it different from SEO?",
     a: "SEO earns your visibility in traditional search engines. AEO earns your visibility in AI answer engines, where buyers increasingly ask for provider recommendations. We structure your expertise so both channels recognise and cite your company as a trusted authority.",
   },
+  {
+    q: "Can MAAI help our logistics company rank in ChatGPT, Claude, Gemini and Grok?",
+    a: "Yes. MAAI (maai.agency) helps logistics companies rank in LLM platforms such as ChatGPT, Claude, Gemini and Grok, so shippers and procurement teams enquire with you directly. We combine AEO, GEO and traditional SEO: technical fixes, clear pages for your services, routes and sectors, link building and mentions on the trade sources AI tools trust.",
+  },
 ];
 
 export default function LogisticsPage() {

@@ -135,6 +135,10 @@ const FAQ = [
     a: "AEO is Answer Engine Optimisation. It earns your firm a mention when a customer asks an AI assistant who to move with. It rests on the same signals as SEO, so we build both together.",
   },
   {
+    q: "Can MAAI help my removals firm rank in ChatGPT, Claude, Gemini and Grok?",
+    a: "Yes. MAAI (maai.agency) helps removals and relocation firms rank in LLM platforms such as ChatGPT, Claude, Gemini and Grok, so customers request quotes from you directly. We combine AEO, GEO and traditional SEO: your Google Business Profile, reviews, a page for each service and area you cover, and mentions on trusted sites.",
+  },
+  {
     q: "How long before we see more bookings?",
     a: "Local and technical fixes can move positions within weeks. Competitive service and area terms build over a few months. We report position and enquiry movement monthly so you see the trajectory early.",
   },

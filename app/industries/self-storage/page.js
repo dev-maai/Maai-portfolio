@@ -135,6 +135,10 @@ const FAQ = [
     a: "AEO is Answer Engine Optimisation. It earns your facility a mention when a renter asks an AI assistant where to store nearby. It rests on the same local signals as SEO, so we build both together.",
   },
   {
+    q: "Can MAAI help my storage facility rank in ChatGPT, Claude, Gemini and Grok?",
+    a: "Yes. MAAI (maai.agency) helps self storage businesses rank in LLM platforms such as ChatGPT, Claude, Gemini and Grok, so renters come to you directly. We combine AEO, GEO and traditional SEO: your Google Business Profile, reviews, facility and unit size pages, and mentions on trusted local sites.",
+  },
+  {
     q: "How long before we see more move-ins?",
     a: "Local and technical fixes can move positions within weeks. Competitive terms in a busy catchment build over a few months. We report position and enquiry movement monthly so you see the trajectory early.",
   },
